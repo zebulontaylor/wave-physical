@@ -1,0 +1,81 @@
+# Run from build/route/<top> with the OpenROAD test/sky130hd directory in SKY130HD.
+set pdk $::env(SKY130HD)
+set top [file tail [pwd]]
+source $pdk/sky130hd.vars
+# The platform variables refer to files relative to OpenROAD/test.
+proc platform_file {path} {
+    return [file join $::pdk [file tail $path]]
+}
+
+sta::set_thread_count 1
+read_lef [platform_file $tech_lef]
+read_lef [platform_file $std_cell_lef]
+read_liberty $pdk/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog ../../$top/mapped.v
+link_design $top
+create_clock -period 10 [get_ports clk]
+set_input_transition 0.1 [get_ports clk]
+
+# Both variants get the same die and core. OpenROAD snaps rows to the site grid.
+initialize_floorplan -site $site -die_area {0 0 150 150} -core_area {10 10 140 140}
+source [platform_file $tracks_file]
+tapcell {*}$tapcell_args
+source [platform_file $pdn_cfg]
+pdngen
+
+set_routing_layers -signal $global_routing_layers -clock $global_routing_clock_layers
+foreach adjustment $global_routing_layer_adjustments {
+    set_global_routing_layer_adjustment {*}$adjustment
+}
+source [platform_file $layer_rc_file]
+set_wire_rc -signal -layer $wire_rc_layer
+set_wire_rc -clock -layer $wire_rc_layer_clk
+set_dont_use $dont_use
+
+set placement {-density 0.36 -pad_left 1 -pad_right 1}
+global_placement {*}$placement -skip_io
+place_pins -hor_layers $io_placer_hor_layer -ver_layers $io_placer_ver_layer
+global_placement {*}$placement -routability_driven
+set_placement_padding -global -left 1 -right 1
+detailed_placement
+estimate_parasitics -placement
+
+# Preserve the mapped datapath for comparison. Only synthesize the clock tree.
+clock_tree_synthesis -buf_list $cts_buffer -root_buf $cts_buffer \
+    -sink_clustering_enable -sink_clustering_max_diameter $cts_cluster_diameter
+repair_clock_nets
+detailed_placement
+check_placement -verbose
+set_propagated_clock [all_clocks]
+
+pin_access
+global_route -guide_file route.guide -congestion_iterations 100
+# Diode placement can change the routed geometry. Recheck both rules after rerouting.
+for {set pass 0} {$pass <= 4} {incr pass} {
+    detailed_route -no_pin_access -output_drc drc.rpt -verbose 0
+    set antennas [check_antennas -report_file antenna.rpt]
+    if {!$antennas || $pass == 4} {break}
+    repair_antennas
+}
+set drc [detailed_route_num_drvs]
+puts "ROUTE top=$top routed=[design_is_routed] drc=$drc antenna=$antennas"
+if {![design_is_routed] || $drc || $antennas} {
+    error "Inspect routing violations in drc.rpt, antenna.rpt and openroad.log"
+}
+
+report_design_area
+write_verilog -sort -remove_cells sky130_fd_sc_hd__tapvpwrvgnd_1 routed.v
+filler_placement $filler_cells
+global_connect
+check_placement -verbose
+write_db routed.odb
+write_def routed.def
+
+define_process_corner -ext_model_index 0 X
+extract_parasitics -ext_model_file [platform_file $rcx_rules_file]
+write_spef routed.spef
+read_spef routed.spef
+report_parasitic_annotation -report_unannotated
+report_checks -path_delay min_max -format full_clock_expanded -digits 4
+report_check_types -max_slew -max_capacitance -max_fanout -violators
+report_clock_skew -digits 4
