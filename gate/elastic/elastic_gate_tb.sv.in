@@ -1,0 +1,154 @@
+`timescale 1fs/1fs
+
+module elastic_gate_tb;
+    int period_ps, latency, fd;
+    longint period, root_edge, first_change, last_change;
+    string trace;
+    bit clk, rst = 1, out_ready;
+    wire [39:0] result;
+    wire [55:0] payload;
+    wire launch, in_ready, out_valid;
+    logic [15:0] tag_q [0:2];
+
+    // The same loaded source flop drives every experiment. Only the clock changes.
+@PARAMETERS@
+    int mode;
+    logic [80:0] offer, aligned;
+    logic [63:0] bridge;
+    wire [80:0] source_q;
+    wire [63:0] falling_q;
+    for (genvar i = 0; i < 81; i++) begin
+        assign #(Rise, Fall) source_q[i] = (mode == 0) ? offer[i] : aligned[i];
+        if (i < 64)
+            assign #(Rise, Fall) falling_q[i] = bridge[i];
+    end
+    wire [63:0] data = mode == 2 ? falling_q : source_q[63:0];
+
+    @TOP@ dut (.clk, .rows(data[31:0]), .cols(data[63:32]), .sums(result));
+    wire capture_clk = dut.@CAPTURE@.CLK;
+    wire [63:0] launch_clk = @CLOCKS@;
+    wire [63:0] launch_d = @PINS@;
+    always @(posedge capture_clk) aligned <= offer;
+    always @(negedge capture_clk) bridge <= source_q[63:0];
+
+    // Valid and tag stay with the source until transfer. Only operands need
+    // the half-cycle hold extension at the delayed launch bank.
+    wave_boundary #(.WIDTH(56), .K(2)) fifo (
+        .clk, .rst, .in_valid(source_q[80]), .in_ready, .launch,
+        .result({tag_q[2], result}), .out_ready, .out_valid, .out_data(payload)
+    );
+    always_ff @(posedge clk) begin
+        tag_q[0] <= source_q[79:64];
+        tag_q[1] <= tag_q[0];
+        tag_q[2] <= tag_q[1];
+    end
+
+    logic [63:0] sampled;
+    int local_edges [64];
+    for (genvar j = 0; j < 64; j++) begin
+        always @(posedge launch_clk[j]) begin
+            sampled[j] = launch_d[j];
+            local_edges[j]++;
+        end
+    end
+    longint rise_offset, fall_offset;
+    always @(posedge capture_clk) rise_offset = $time - root_edge;
+    always @(negedge capture_clk) fall_offset = $time - root_edge;
+    always @(result) begin
+        if ($time == root_edge && root_edge != 0)
+            $fatal(1, "Tile output changed on FIFO clock");
+        if (first_change == 0) first_change = $time - root_edge;
+        last_change = $time - root_edge;
+    end
+
+    bit [63:0] state;
+    bit held;
+    int cycle, ordinal, epoch, delivered, edges;
+    task automatic tick(input bit reset, valid, consume);
+        // Prepare the next registered offer after sampling ready. A blocked
+        // source holds its data, tag and valid even across the end of a burst.
+        rst = reset;
+        out_ready = consume;
+        if (!held || rst) begin
+            state ^= state << 13;
+            state ^= state >> 7;
+            state ^= state << 17;
+            offer = {valid, epoch[1:0], ordinal[13:0], state};
+        end
+        @(posedge clk);
+        if (cycle >= 1) begin
+            if (source_q !== offer)
+                $fatal(1, "Source not ready at root edge %0d", cycle);
+            for (int i = 0; i < 64; i++)
+                if (local_edges[i] != edges)
+                    $fatal(1, "Missing launch clock %0d at %0d", i, cycle);
+        end
+        if (fifo.reserved > 5 || fifo.queued > 5 ||
+            fifo.reserved != fifo.queued + $countones(fifo.pending))
+            $fatal(1, "Reservation mismatch at %0d", cycle);
+        $fdisplay(fd, "%0d %0d %0d %b%b%b%b%b%b %h %h %h %h %0d %0d %0d %0d %0d",
+                  mode, cycle, $time, rst, offer[80], in_ready, launch, out_valid, consume,
+                  offer[79:0], sampled, result, payload, fifo.reserved,
+                  rise_offset, fall_offset, first_change, last_change);
+        if (launch) ordinal++;
+        if (out_valid && out_ready) delivered++;
+        if (rst && cycle > 0) begin
+            epoch++;
+            ordinal = 0;
+        end
+        held = !rst && offer[80] && !in_ready;
+        edges++;
+        cycle++;
+        root_edge = $time;
+        first_change = 0;
+        last_change = 0;
+        #1;
+    endtask
+
+    initial begin
+@ANNOTATIONS@
+        if (!$value$plusargs("period_ps=%d", period_ps) ||
+            !$value$plusargs("expect_cycles=%d", latency) || latency != 2 ||
+            !$value$plusargs("trace=%s", trace))
+            $fatal(1, "Expected period, two-cycle capture and trace");
+        fd = $fopen(trace, "w");
+        if (!fd) $fatal(1, "Cannot open trace");
+        period = period_ps * 1000;
+        fork
+            begin
+                #50000000;
+                forever #(period/2) clk = !clk;
+            end
+        join_none
+        for (mode = 0; mode < 3; mode++) begin
+            state = 64'hd1b54a32d192ed03;
+            cycle = 0;
+            delivered = 0;
+            ordinal = 0;
+            epoch = 0;
+            tick(1, 0, 0);
+            tick(1, 0, 0);
+            repeat (10000) tick(0, 1, 1);
+            repeat (4) tick(0, 0, 1);
+            if (delivered != 10000) $fatal(1, "Continuous count=%0d", delivered);
+
+            repeat (2) tick(0, 1, 0);
+            repeat (32) tick(0, 0, 0);
+            repeat (2) tick(0, 0, 1);
+            repeat (5) tick(0, 1, 0);
+            tick(1, 0, 1);
+            repeat (2) tick(0, 1, 0);
+            tick(1, 0, 0);
+            // Drain after the last held offer and count only useful transfers.
+            for (int j = 0; j < 16384; j++)
+                tick(0, j%29 < 24, j%127 >= 17 && j%7 != 0);
+            repeat (8) tick(0, 0, 1);
+            if (fifo.reserved != 0 || delivered < 20000)
+                $fatal(1, "Incomplete drain mode=%0d delivered=%0d", mode, delivered);
+            $display("TRAFFIC mode=%0d cycles=%0d delivered=%0d", mode, cycle, delivered);
+        end
+        $fclose(fd);
+        $display("PASS elastic_gate_tb period_ps=%0d expect_cycles=2 checked=10000 modes=3", period_ps);
+        $finish;
+    end
+endmodule

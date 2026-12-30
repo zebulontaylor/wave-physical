@@ -1,0 +1,134 @@
+`timescale 1ps/1fs
+
+module gate_tb;
+    localparam int Words = 10000, N = @INPUT_BITS@, M = @OUTPUT_BITS@;
+@SEED@
+    logic clk;
+    logic [N-1:0] data, stream [0:Words-1];
+    logic [M-1:0] answers [0:Words-1];
+    wire [M-1:0] result;
+
+    @TOP@ dut (.clk(clk), @PORTS@);
+    wire [N-1:0] launch_clk = @LAUNCH_CLK@;
+    wire [N-1:0] launch_d = @LAUNCH_D@;
+    wire [N-1:0] launch_q = @LAUNCH_Q@;
+    wire [M-1:0] capture_clk = @CAPTURE_CLK@;
+    wire [M-1:0] capture_d = @CAPTURE_D@;
+
+    int period_ps, latency, stimulus;
+    int pin_log [0:M-1];
+    string trace, prefix;
+    bit ready;
+    bit [N-1:0] launched;
+    bit [M-1:0] done;
+    bit [Words-1:0] wrong_index [0:M-1];
+    @STATE@
+
+    function automatic longint now_fs();
+        return longint'($realtime * 1000.0);
+    endfunction
+
+@FUNCTIONS@
+    task automatic drive(input int word);
+        data = stream[word];
+        $fdisplay(stimulus, "W %0d %0d %h %h", now_fs(), word, data, answers[word]);
+    endtask
+
+@CLOCK@
+
+    initial begin
+        wait (ready);
+        #(100000 + (Words + 10) * period_ps);
+        $fatal(1, "Clock or data stalled, captures done=%b", done);
+    end
+
+    initial begin
+@SETUP@
+        prefix = trace.substr(0, trace.len()-12); // Strip _events.log.
+        stimulus = $fopen({prefix, "_stimulus.log"}, "w");
+        if (!stimulus) $fatal(1, "Cannot open stimulus log");
+        for (int j = 0; j < M; j++) begin
+            pin_log[j] = $fopen($sformatf("%s_bit%0d_events.log", prefix, j), "w");
+            if (!pin_log[j]) $fatal(1, "Cannot open trace for output %0d", j);
+        end
+        @STIMULUS@
+
+@ANNOTATIONS@
+        ready = 1;
+        #1;
+        drive(0);
+        for (int i = 1; i < Words; i++) begin
+            @(posedge capture_clk[0]);
+            #(period_ps / 2.0);
+            drive(i);
+        end
+        $fclose(stimulus);
+    end
+
+    // Use each cell's local edge. Insertion can exceed one source period.
+    for (genvar j = 0; j < N; j++) begin : launches
+        longint first_edge, last_edge;
+        initial begin
+            for (int i = 0; i < Words; i++) begin
+                @(posedge launch_clk[j]);
+                if (i == 0)
+                    first_edge = now_fs();
+                else if (now_fs() - last_edge != 1000 * period_ps)
+                    $fatal(1, "Unexpected launch spacing on input %0d edge %0d", j, i);
+                last_edge = now_fs();
+                if (launch_d[j] !== stream[i][j])
+                    $fatal(1, "Launch %0d input %0d D=%b expected=%b", i, j, launch_d[j], stream[i][j]);
+                #(0.9 * period_ps);
+                if (launch_q[j] !== stream[i][j])
+                    $fatal(1, "Launch %0d input %0d Q=%b expected=%b", i, j, launch_q[j], stream[i][j]);
+            end
+            $display("LAUNCH %0d %0d %0d %0d", j, first_edge, last_edge, Words);
+            launched[j] = 1;
+        end
+    end
+
+    for (genvar j = 0; j < M; j++) begin : captures
+        longint last_edge, changed;
+        always @(capture_d[j])
+            if (pin_log[j]) $fdisplay(pin_log[j], "D %0d %b", now_fs(), capture_d[j]);
+        always @(result[j]) changed = now_fs();
+
+        initial begin
+            wait (ready);
+            for (int i = 0; i < Words + latency; i++) begin
+                @(posedge capture_clk[j]);
+                if (i && now_fs() - last_edge != 1000 * period_ps)
+                    $fatal(1, "Unexpected spacing on output %0d edge %0d", j, i);
+                last_edge = now_fs();
+                if (i >= latency) begin
+                    $fdisplay(pin_log[j], "C %0d %0d %b", last_edge, i-latency, answers[i-latency][j]);
+                    #(0.9 * period_ps);
+                    if (result[j] !== answers[i-latency][j])
+                        $fatal(1, "Launch %0d output %0d Q=%b expected=%b on edge %0d at %0d fs",
+                               i-latency, j, result[j], answers[i-latency][j], i, last_edge);
+                    if (i > latency && answers[i-latency][j] != answers[i-latency-1][j]
+                        && changed - last_edge < 10000)
+                        $fatal(1, "Missing clock-to-Q delay on output %0d launch %0d", j, i-latency);
+                    if (i >= 2 && i < Words)
+                        wrong_index[j][i] = result[j] !== answers[i-(3-latency)][j];
+                end
+            end
+            $fdisplay(pin_log[j], "E %0d", now_fs());
+            $fclose(pin_log[j]);
+            pin_log[j] = 0;
+            done[j] = 1;
+        end
+    end
+
+    initial begin
+        bit [Words-1:0] mismatches;
+        wait (&done);
+        if (!(&launched)) $fatal(1, "Incomplete launch bank %b", launched);
+        for (int j = 0; j < M; j++) mismatches |= wrong_index[j];
+        if (!mismatches) $fatal(1, "No distinction between launch indices");
+@FINISH@
+        $display("PASS gate_tb period_ps=%0d expect_cycles=%0d checked=%0d other_epoch_mismatches=%0d",
+                 period_ps, latency, Words, $countones(mismatches));
+        $finish;
+    end
+endmodule
