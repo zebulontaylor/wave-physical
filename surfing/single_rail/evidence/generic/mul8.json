@@ -1,0 +1,486 @@
+{
+  "top": "mul8",
+  "status": "fail",
+  "options": {
+    "banks": [
+      1,
+      2,
+      3
+    ],
+    "beam": 4,
+    "shortlist": 3,
+    "variants": 8,
+    "rewrites": 4,
+    "rounds": 1,
+    "weights": [
+      2.0,
+      1.0,
+      1.0
+    ],
+    "lowerings": [
+      "abc",
+      "csa",
+      "majority"
+    ]
+  },
+  "budget": {
+    "routes": 4,
+    "max_tunes": 2,
+    "qualify": true
+  },
+  "rtl_sha256": "7b74b1b6ce86734faabcb6c59cd01b303876d7858791a6c29b0da46664844aba",
+  "search_sha256": "3aeec43082864a8fc9f797ce86038e28c58fba774e1865a8312d23312a54a376",
+  "sources_sha256": {
+    "wave-array/surfing/kernels/manifest.json": "6d4c83740f7e7566f6a5ca13e03be3693dc699c3c1ffe9e35bbdd7235251946f",
+    "wave-array/surfing/kernels/reference.py": "53b774f00015c1cc2f8cd0bf21aff037cc4051c6a4495465f77a69108ee5513f",
+    "wave-physical/surfing/single_rail/check.py": "d1bff660373d0e6d2375623bf69aee22f110331e79b8d87729fe59388ece1cdc",
+    "wave-physical/surfing/single_rail/closure.py": "40dd1634aa76ac2919a6b383a95c50ff6c6ea4a56e7edb384e24b2273461b15d",
+    "wave-physical/surfing/single_rail/cut_search.py": "28ca0cd5f02bda95acb830bb829dbd7f5b427e628c28e4d82cdedaf9104b38d5",
+    "wave-physical/surfing/single_rail/fit_banks.py": "dad9f5c3ded8a59e31870defbaadf88c50bc03afd84852bcb24f9da573c93ca2",
+    "wave-physical/surfing/single_rail/generic.py": "00cf29415686a0ef606559e7e2cffed7591955e3ae0cfbbf4380d5816472a299",
+    "wave-physical/surfing/single_rail/generic_arithmetic.py": "5ffafd5b594a84fbde61794b183743b8a760b80d9dd3f14588a4728d170b7960",
+    "wave-physical/surfing/single_rail/generic_balance.py": "2ef09ec13215346c0e0fba9044c636bee0c268779fe8be25e3f17d0ad89fe199",
+    "wave-physical/surfing/single_rail/generic_bench.py": "c79f1004669ffbd014124560ea5984136c36753bea71b962c515d7a96094a75b",
+    "wave-physical/surfing/single_rail/generic_cost.py": "320f79e55f6c1c4d099db48285c3b074866e11ad2fc6220d8b47716a196a0dac",
+    "wave-physical/surfing/single_rail/generic_cutgen.py": "9166d3dade267a9428978753326a4082113290e0906d771b4afe726f2400a2aa",
+    "wave-physical/surfing/single_rail/generic_exhaustive.py": "e28c1f6c90ddd797dbfbe1c665b520a10686f7bae68083e0e25f5ed7a68794d5",
+    "wave-physical/surfing/single_rail/generic_frontend.py": "8b909f6154370550fcf1eeb6c49db09d33570dffde9ae230b6cadab14979e013",
+    "wave-physical/surfing/single_rail/generic_hazards.py": "94428852a3e415b799ff9bb3dda0fa4d92caeb3725bbc8d37d0c2500b22f475a",
+    "wave-physical/surfing/single_rail/generic_physical.py": "d2d461ed9be09a7b3dc1d7ae00d81782acf5e07697e07950a46d62388d927cf7",
+    "wave-physical/surfing/single_rail/generic_proof.py": "c3ef5168a3802a7188a1e387d12575a314657c6b8b21e4a457aecbde2ffaf5a3",
+    "wave-physical/surfing/single_rail/generic_rewrite.py": "6c5ee44a3885120e71c5c6206d861f7e634c9ac5b26c42a1753431fb59da5f5a",
+    "wave-physical/surfing/single_rail/generic_schedule.py": "314b4a7957f1ba0d322afbf838858386adb4b77418d1e098c3e32e67ad99bd25",
+    "wave-physical/surfing/single_rail/generic_structural.py": "c102d86ead542aa0553b482fa3933904de214957abb716bae86ef0967f36db1e",
+    "wave-physical/surfing/single_rail/generic_transient.py": "e18adc938c02274fca017af78e2cd7445e5449887ac3d2a0386e8dd400570ed1",
+    "wave-physical/surfing/single_rail/generic_tree.py": "56711412d24ef067a6f1380155ed6d3acfbfa9280e6316d0849a2cc901808c6f",
+    "wave-physical/surfing/single_rail/generic_tune.py": "f5aaee1b7069361bbf42998e2d26674b0d1657516bd97cde6c780d07c992e5c5",
+    "wave-physical/surfing/single_rail/generic_vectors.py": "f104cef4ccb3bfa737f0f4456db5853c736569f378d8d632a84f4a8026483648",
+    "wave-physical/surfing/single_rail/map.py": "9074a9306b96e79d218c63a2f76658f2692ff2d0249087386a2a614ebd6e4979",
+    "wave-physical/surfing/single_rail/predict.py": "4f5a067193a47b6fe9ee3f98acac0ef09f255217aae23637b48548a13c992ef9",
+    "wave-physical/surfing/single_rail/pulse_cell/probe.json": "88a09252066bafafdbd6796a06cc6b3aca465c061daf4525797c2b410969396e",
+    "wave-physical/surfing/single_rail/pulse_cell/pulse_relay.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+    "wave-physical/surfing/single_rail/pulse_cell/pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+    "wave-physical/surfing/single_rail/pulse_check.py": "bce6807b44ec71e99f177a5403ec1154d2a0f9edfec85ee17bed1d352c445105",
+    "wave-physical/surfing/single_rail/pulse_groups.py": "97a11e0cb65a85c1038c2c79e6159a414584521a5b5d4e29e821b8dde0e8a962",
+    "wave-physical/surfing/single_rail/pulse_schedule.py": "052c949d068b01554cf129eb585c965524c2219e3a6a69494768810d7d0e7423",
+    "wave-physical/surfing/single_rail/pulse_schedule.tcl": "26cb6fcd54eb698f1e549d3eb4b39ee45e818b652dde3f44dddf17baa2d33e57",
+    "wave-physical/surfing/single_rail/route.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+    "wave-physical/surfing/single_rail/route.py": "25eba267fd3d3260a5872eece5dd28685aaa8ca2ef2a724a1f1f049565afd11d",
+    "wave-physical/surfing/single_rail/route.tcl": "66713987b330d50f51fe5a701ea933e287ed9fdce1017752b5caea97223b8d9d",
+    "wave-physical/surfing/single_rail/sizes.py": "f4c6225110df6c2dca7c700b731cdef045c453c8e3c34528bcfa042fa21a2f6c",
+    "wave-physical/surfing/single_rail/spice.py": "daa92d91f510176be2779812b9e967bd8f71ce45389a76c11e3829aed45a3084",
+    "wave-physical/surfing/single_rail/wave_place.py": "418d11cf585ff11ff123197230740d75b9d23b4e93c11886354638c6ef2e4b94",
+    "wave-physical/surfing/single_rail/wave_place.tcl": "c0321cd4e5bac26c62db297d800193868e19c1f921d0376caf99128d0f03f267",
+    "wave-physical/surfing/single_rail/wave_route.py": "a663ec9728ef44f0dcf7a01beb9386541b694bc765c5cfca7d5ae1319c59e470",
+    "wave-physical/surfing/single_rail/wave_route.tcl": "8e1fa56e268f4e83e548d319fa38f8b1a72671a5804e4024c76e303b5c88f33c",
+    "wave-physical/surfing/single_rail/window_fit.py": "b27b4ab893480291cedbe6369aa25b74ff879be9c1b2a38803f13441972912e7"
+  },
+  "liberty_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+  "explored": 196,
+  "static_rejections": [],
+  "routes_used": 4,
+  "rejected": [],
+  "static": [
+    {
+      "candidate": "candidate_0",
+      "lowering": "csa",
+      "score": 47951808259.35264,
+      "banks": 1,
+      "mapped_sha256": "2295f1b2174431b26478c5c4b65378a731d1fc9e536a20e71245e8afa528e855",
+      "period_ps": 2264,
+      "area_um2": 2055.7216,
+      "energy_pj": 4.550801
+    },
+    {
+      "candidate": "candidate_1",
+      "lowering": "csa",
+      "score": 49336351974.41583,
+      "banks": 2,
+      "mapped_sha256": "3691b627b9a533b18b4d19370f77ad7aeea88a79ba5d3566139525bec960b971",
+      "period_ps": 1641,
+      "area_um2": 2558.704,
+      "energy_pj": 7.160277
+    },
+    {
+      "candidate": "candidate_2",
+      "lowering": "csa",
+      "score": 53931272397.62265,
+      "banks": 3,
+      "mapped_sha256": "94209d7d25b68f39dd73f70fcf0c5ce4559c9f3ade4662d650d90da6e1b8af14",
+      "period_ps": 1348,
+      "area_um2": 3064.1888,
+      "energy_pj": 9.68602
+    }
+  ],
+  "routed": [
+    {
+      "rank": 1,
+      "candidate": "attempt_3",
+      "source": "attempt_2",
+      "edit": "compact",
+      "score": 36657311502.59244,
+      "sta_period_ps": 2171,
+      "estimated_period_ps": 1794,
+      "sampled_period_ps": 1416,
+      "area_um2": 2436.0864,
+      "core_area_um2": 5074.8672,
+      "estimated_energy_pj": 4.675446
+    },
+    {
+      "rank": 2,
+      "candidate": "attempt_2",
+      "source": "attempt_1",
+      "edit": "branch_2060",
+      "score": 36662768601.215385,
+      "sta_period_ps": 2135,
+      "estimated_period_ps": 1770,
+      "sampled_period_ps": 1404,
+      "area_um2": 2458.608,
+      "core_area_um2": 5074.8672,
+      "estimated_energy_pj": 4.759808
+    },
+    {
+      "rank": 3,
+      "candidate": "attempt_1",
+      "source": "attempt_0",
+      "edit": "size",
+      "score": 42322914945.21779,
+      "sta_period_ps": 2534,
+      "estimated_period_ps": 2099,
+      "sampled_period_ps": 1664,
+      "area_um2": 2158.32,
+      "core_area_um2": 4414.2336,
+      "estimated_energy_pj": 4.450767
+    },
+    {
+      "rank": 4,
+      "candidate": "attempt_0",
+      "source": "candidate_0",
+      "edit": null,
+      "score": 43544353930.993744,
+      "sta_period_ps": 2739,
+      "estimated_period_ps": 2187,
+      "sampled_period_ps": 1635,
+      "area_um2": 2055.7216,
+      "core_area_um2": 4115.1968,
+      "estimated_energy_pj": 4.428636
+    }
+  ],
+  "dynamic": [
+    {
+      "passed": false,
+      "period_ps": 1435,
+      "read_ps": 2608.283,
+      "launches": 24,
+      "fresh_occupied_pj": 5.497353,
+      "error": "fixed-read holdout failed: {'d': 1}",
+      "attempts": [
+        {
+          "bursts": {
+            "training": {
+              "errors": {
+                "d": 9
+              },
+              "launches": 8,
+              "passed": false,
+              "read_ps": 3710.435,
+              "samples_sha256": "dee5eb124a92822d0857971b57bce73e92aa26fc680994225f3656084c489502"
+            }
+          },
+          "eval_width_ps": 180,
+          "folder": "seed",
+          "period_ps": 2171,
+          "projected_min_period_ps": 1275,
+          "schedule_sha256": "980ae08b0c5ae20260e37c1a28bc4286cc82f7e14f0a3dc873d482988ba9dc57"
+        },
+        {
+          "bursts": {
+            "fresh": {
+              "errors": {
+                "d": 2
+              },
+              "launches": 8,
+              "passed": false,
+              "read_ps": 2564.825,
+              "samples_sha256": "19ceccb2a6cd4e004acf0817b330eca058b5e72bdbe2b59e0782a5bb832f45a0"
+            },
+            "training": {
+              "errors": {},
+              "launches": 8,
+              "passed": true,
+              "read_ps": 2564.825,
+              "samples_sha256": "ee7023ffe34ffb5f4c20419d78073ebbf14c9ef3fe76257c2528929d53651ecb"
+            }
+          },
+          "eval_width_ps": 137,
+          "folder": "fit1",
+          "period_ps": 1335,
+          "projected_min_period_ps": 1345,
+          "schedule_sha256": "29fed3f6b80e1d74fd17f3206f21dc15cf510f226f49d57013f3e75410cce542"
+        },
+        {
+          "bursts": {
+            "fresh": {
+              "errors": {},
+              "launches": 8,
+              "passed": true,
+              "read_ps": 2608.283,
+              "samples_sha256": "59cf7b569ab3084fbf7513a699d925f2d2418731a0ee6ffa70ea482f09eb6476"
+            },
+            "training": {
+              "errors": {},
+              "launches": 8,
+              "passed": true,
+              "read_ps": 2608.283,
+              "samples_sha256": "a10c78456202be2b1e53e99c5595e055c007fd0e77ee53b7071cc4aecf9b599e"
+            }
+          },
+          "eval_width_ps": 137,
+          "folder": "fit2",
+          "period_ps": 1435,
+          "schedule_sha256": "83709cfdf853ac39b0bafc5aa1a83971d86ceb080c9a13d9a224beedfea2dfb2"
+        }
+      ],
+      "selected": "fit2",
+      "min_read_ps": 224.283,
+      "candidate": "attempt_3"
+    }
+  ],
+  "archives": {
+    "candidate_0": {
+      "mapped_sha256": "2295f1b2174431b26478c5c4b65378a731d1fc9e536a20e71245e8afa528e855",
+      "proof_sha256": "123bb421462dcc4f384a471db20d7e7e08734e9755dfb136fd2db0c5612ae226",
+      "lowering": "csa",
+      "relays": [
+        16
+      ],
+      "archive": "mul8-candidate_0.tar.xz",
+      "sha256": "c7e5c59449d41f6a7b6f8576cb33bdc803a4c667e216e5c366bbc814168bdd83"
+    },
+    "candidate_1": {
+      "mapped_sha256": "3691b627b9a533b18b4d19370f77ad7aeea88a79ba5d3566139525bec960b971",
+      "proof_sha256": "6c26900c41db081b799f181f3e183db95e9ecb348fd3bb90fa829dcf40f16dc6",
+      "lowering": "csa",
+      "relays": [
+        24,
+        16
+      ],
+      "archive": "mul8-candidate_1.tar.xz",
+      "sha256": "3e9cba845caabfc761922f3c87fe890a6873d3307d42923156e1d26ddf8d3116"
+    },
+    "candidate_2": {
+      "mapped_sha256": "94209d7d25b68f39dd73f70fcf0c5ce4559c9f3ade4662d650d90da6e1b8af14",
+      "proof_sha256": "2f43eb94b70ed749622fef2d114a76ac5fd16debbd36afcda1b80bcef6847951",
+      "lowering": "csa",
+      "relays": [
+        26,
+        22,
+        16
+      ],
+      "archive": "mul8-candidate_2.tar.xz",
+      "sha256": "c2bbf12e50d77e53dc156e31b39e948a7591c7e4a864eb4551146ce46eb36204"
+    },
+    "attempt_3": {
+      "mapped_sha256": "d907d9c5603c88b4315d43f2e6cdd048d564ee3e6fc45b863342d3b6bc5de4e5",
+      "proof_sha256": "fc78374a68271b7f57cbcf25b33d3424ea5ea0da226e93c8258d316ea84ecf04",
+      "lowering": "csa",
+      "relays": [
+        16
+      ],
+      "route_sha256": "86631118ed0a64df48e5d69978e0f24d390293dc8c81f390ee4ed421df403b82",
+      "cell_area_um2": 2436.0864,
+      "core_area_um2": 5074.8672,
+      "parts": {
+        "logic": {
+          "cells": 225,
+          "area_um2": 1667.8496000000002
+        },
+        "clock": {
+          "cells": 5,
+          "area_um2": 37.536
+        },
+        "pulse": {
+          "cells": 16,
+          "area_um2": 220.2112
+        },
+        "padding": {
+          "cells": 51,
+          "area_um2": 510.48960000000005
+        }
+      },
+      "schedule_sha256": "980ae08b0c5ae20260e37c1a28bc4286cc82f7e14f0a3dc873d482988ba9dc57",
+      "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+      "archive": "mul8-attempt_3.tar.xz",
+      "sha256": "2844244342b983423aa46498ffdbe25365cee016ea8dce903aa0d305b2f333df"
+    },
+    "attempt_2": {
+      "mapped_sha256": "bb25bd1ac998def26b92aaa8640a5aa080c8944052017702aeade131aa5189d6",
+      "proof_sha256": "295a5f693656c8d0aac36070c2111efb4d2791efe252526a8a98f1d2dc11d1b3",
+      "lowering": "csa",
+      "relays": [
+        16
+      ],
+      "route_sha256": "9c957df2ff0296683d7456cd429c0488d070699099ec4d86e33d3898ed59bf15",
+      "cell_area_um2": 2458.608,
+      "core_area_um2": 5074.8672,
+      "parts": {
+        "logic": {
+          "cells": 225,
+          "area_um2": 1667.8496000000002
+        },
+        "clock": {
+          "cells": 8,
+          "area_um2": 60.0576
+        },
+        "pulse": {
+          "cells": 16,
+          "area_um2": 220.2112
+        },
+        "padding": {
+          "cells": 51,
+          "area_um2": 510.48960000000005
+        }
+      },
+      "schedule_sha256": "8d4f5813f3f553f3befa54c57cd7faeb3e2568a3de9b93f37eb3dd90595343d2",
+      "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+      "archive": "mul8-attempt_2.tar.xz",
+      "sha256": "483eef0018b7fc1086fed6042d4e134be20b480953e57ddb475a062a7eb9bc56"
+    },
+    "attempt_1": {
+      "mapped_sha256": "5ed10b5f661c9d5ba8d1c3b3feace3d7d6c28e9375b7601c98728919b2858c69",
+      "proof_sha256": "be1f4cf7a040caa7c4544f7bbf0ba08e39f23889be2f92a8d9c78fb622dfee47",
+      "lowering": "csa",
+      "relays": [
+        16
+      ],
+      "route_sha256": "94373cddc6cc53b999016494a43bf28ae8a2a96deb34317646ccdba7611414f8",
+      "cell_area_um2": 2158.32,
+      "core_area_um2": 4414.2336,
+      "parts": {
+        "logic": {
+          "cells": 225,
+          "area_um2": 1667.8496000000002
+        },
+        "clock": {
+          "cells": 8,
+          "area_um2": 60.0576
+        },
+        "pulse": {
+          "cells": 16,
+          "area_um2": 220.2112
+        },
+        "padding": {
+          "cells": 21,
+          "area_um2": 210.2016
+        }
+      },
+      "schedule_sha256": "6ed8b38a5a4c9696c9986af3165b8cfb3ff555a6591a798c334bcd5164d490d9",
+      "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+      "archive": "mul8-attempt_1.tar.xz",
+      "sha256": "36c2cfa1c67d8b6788758e6528db626c25fd6d5a19f8fc998d04df8d5527e3b8"
+    },
+    "attempt_0": {
+      "mapped_sha256": "2295f1b2174431b26478c5c4b65378a731d1fc9e536a20e71245e8afa528e855",
+      "proof_sha256": "123bb421462dcc4f384a471db20d7e7e08734e9755dfb136fd2db0c5612ae226",
+      "lowering": "csa",
+      "relays": [
+        16
+      ],
+      "route_sha256": "ea44cc51795cdb8c0b654296567180e675addfa5249c4c0a0d21fffcdf58db32",
+      "cell_area_um2": 2055.7216,
+      "core_area_um2": 4115.1968,
+      "parts": {
+        "logic": {
+          "cells": 225,
+          "area_um2": 1565.2512000000002
+        },
+        "clock": {
+          "cells": 8,
+          "area_um2": 60.0576
+        },
+        "pulse": {
+          "cells": 16,
+          "area_um2": 220.2112
+        },
+        "padding": {
+          "cells": 21,
+          "area_um2": 210.2016
+        }
+      },
+      "schedule_sha256": "a9997693f7220de16081f76f46cace663110cb919a74b35976e4221bfd3d9da1",
+      "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+      "archive": "mul8-attempt_0.tar.xz",
+      "sha256": "692c3ca41f9a8fc60386bff06f86c4892e7c75322f636f165a17b2747279733e"
+    }
+  },
+  "vcs": {
+    "rtl": {
+      "run": "run.Qh4rOh7K",
+      "version": "Y-2026.03_Full64",
+      "marker": "PASS generic_tb top=mul8 mode=rtl launches=10000",
+      "seed": 359070,
+      "mode": "rtl",
+      "launches": 10000,
+      "sha256": {
+        "inputs.sha256": "17e23ce105520bd48a199ece8ef6521ea4a7fb98f72c3c420f454f48162b6bc8",
+        "version.log": "d4050f3ad30f1c777c6408837c6f9689bf98a95bb3ea8ce94dd8fb7f0b3327a1",
+        "summary.log": "265c0d272bf0226a68b5fb86e8e24ad512b7b4c9441e7bc1dfa65ef7991ed055",
+        "compile_mul8.log": "48d366146a328a2f6b1dde07c891dc9fda30dc347ba1e8240783df5e4f45513e",
+        "simulation_mul8.log": "fa006e2216771ea80f1656c7c7b0d942f19eef3f1c379792d8df5f0c2fe3e449"
+      },
+      "inputs": {
+        "rtl.sv": "7b74b1b6ce86734faabcb6c59cd01b303876d7858791a6c29b0da46664844aba",
+        "generic_tb.sv": "0ba7e4a5d039516a87d101b0b2317401d35301a759c15ecd9b726cb42aefece5",
+        "vectors.hex": "5800eaedc77001ab7e4cf099709c8473b3def228237a4f05da38878466092481"
+      },
+      "candidate": "candidate_0"
+    },
+    "mapped": {
+      "run": "run.Vz3CeI3H",
+      "version": "Y-2026.03_Full64",
+      "marker": "PASS generic_tb top=mul8 mode=mapped launches=10000",
+      "seed": 359070,
+      "mode": "mapped",
+      "launches": 10000,
+      "sha256": {
+        "inputs.sha256": "6a242c8db1caf036e9883cbbda45b97c8918e0c2ebf47bcf11b96ceddfb7d54e",
+        "version.log": "c165c9a37d2e0050634ce4c70921ade69eaa43498ef0b8e613f5758fa273776c",
+        "summary.log": "9045a0d182292fd49fd14f831349beded0107a465236c3d410df72daf0cc81b7",
+        "compile_mul8.log": "a2f3f20658dc2e4aee6f43ed8d5c5b6cb95fa7de7d633640d177cc5783cca697",
+        "simulation_mul8.log": "1fe9df57417852855aaeb3927ad28b6dbcd55e9bd6c9089e1ceb551dd0f934c8"
+      },
+      "inputs": {
+        "interface.json": "2378e0ba3d935b20785536b821fae2000e5282d531dc3b29f7ac25a2b13a79cc",
+        "design.json": "1a8a1ca62452636e7e485926a0855f3450815fe25843b02db25656d95cf7b54d",
+        "proof.json": "fc78374a68271b7f57cbcf25b33d3424ea5ea0da226e93c8258d316ea84ecf04",
+        "small.lib": "49344e1752524927b59ddd4451205ebbda8487e96106e1c53429509a14888a5f",
+        "gates.ys": "c633d86ddc8323576ca34d9b24fc289505918b1f455187009ed5bd3a3077dc9f",
+        "rtl.sv": "7b74b1b6ce86734faabcb6c59cd01b303876d7858791a6c29b0da46664844aba",
+        "generic_tb.sv": "49b6f70de7f1449fbe8e92eed3fae30f0440e6b2185fae9e907ca63d6cb88402",
+        "gates.v": "2fc46feb497f8e642b70a4c294890cee22ec86d01ecba743c9fd831ad9233f35",
+        "mapped.v": "d907d9c5603c88b4315d43f2e6cdd048d564ee3e6fc45b863342d3b6bc5de4e5",
+        "collapsed.v": "8e4ac742e29bed0c77722a841fca621bf143df01becd23dc916a498a5818a619",
+        "vectors.hex": "5800eaedc77001ab7e4cf099709c8473b3def228237a4f05da38878466092481"
+      },
+      "candidate": "attempt_3"
+    }
+  },
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+  "failed_guard": {
+    "role": "holdout",
+    "pin": "pin_l0_102_d",
+    "word": 6,
+    "samples_sha256": "e1bc8a01397044778ec46469da5f93e83bd69bfb6ededfc3a5ea2643689ee951",
+    "e_ps": [
+      12111.267,
+      12324.124
+    ],
+    "d_ps": [
+      11612.5,
+      12338.5
+    ],
+    "setup_ps": 498.767,
+    "hold_ps": 14.376
+  },
+  "manifest_sha256": "91dc33123a40fca9d265870d0b55039d0f1117d26188c9fa1cfeba2da7c43c6c"
+}

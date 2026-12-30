@@ -1,0 +1,6593 @@
+{
+  "c2p1500": {
+    "archive": "compact2.tar.xz",
+    "mapped_sha256": "7886b7954475421843c73c25dd9c9e5444d0039a2ab4480f96e41d517206aad9",
+    "spef_sha256": "28d8a31ddfbedc0fbd9f8ed47ce2aeedc4e5320b25c5bfd5ac4a1359b7838f89",
+    "schedule": {
+      "calibration": {
+        "corner": "tt",
+        "method": "training trace only",
+        "projected_safety_ps": {
+          "bank0_hold": 20.217,
+          "bank0_reset": 199.97,
+          "bank0_setup": 21.054,
+          "bank0_tail": 761.902,
+          "bank1_hold": 110.32,
+          "bank1_reset": 485.244,
+          "bank1_setup": 109.451,
+          "bank1_tail": 485.518,
+          "eval_recovery": 1270
+        },
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "acf68fbc1603164b221cdc9e747f2250a696112a83e65a65795d5b4c2e5ae713",
+          "design.def": "94d6463ddf1bd65cdb683d303e093cda5f6425e5a60c64a8e4e5d9a1e190c13f",
+          "design.json": "a833dd26aef4b6d23924c1a9c5519e0a8c9206cc00ee5fbfa6a74bd83034cf46",
+          "design.odb": "7c342404ea239f3d434cb1feb9fbe43e887232d159cafd505ecefb0d14f59696",
+          "design.spef": "28d8a31ddfbedc0fbd9f8ed47ce2aeedc4e5320b25c5bfd5ac4a1359b7838f89",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "610730e76222bcd681a0abf8a7d83fc2ce62bccf4339823003244b3dee2fe564",
+          "mapped.v": "7886b7954475421843c73c25dd9c9e5444d0039a2ab4480f96e41d517206aad9",
+          "nets.json": "44bd519d18207dd96582b70b96e939074fefd4e01a323c8ae78459037c9ca2de",
+          "pins.tsv": "f20d6a39eb86edd528dc9124d68c85e88c653aa879642a8da4b1a958c0154bf8",
+          "placed.def": "6d62c096a213e3f95a886c92be349bb62721dd41ff574038c1318d0987f35681",
+          "placement.json": "0a778621dd7eed3bf47feed8fcc6fa540f5b21efcaee99482a1318ad4ac40c20",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "589985b8611c70cee8455e32131282caa99bfbd7efc4742300f24020336c44d3",
+          "route.guide": "9cdbc23dbe78116aad44e9db4e12d6d4fcbcf8ac4109f757fec29dab06161e72",
+          "route.log": "82658f314b9c9559991b87cf010836aa75c9e73688ebe9ba17c3a7d4526675ef",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "samples_sha256": "a2acb681ece0afb913f38363de5d2ee500adb2cbe85a1a22848b47bf46d6c6c9",
+        "source": "c2Train/training",
+        "source_audit": {},
+        "source_period_ps": 2100,
+        "source_words": 8,
+        "sta_min_period_ps": 2016,
+        "step_ps": 5
+      },
+      "eval_ps": [
+        1403,
+        2457
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "min_period_ps": 1459,
+      "period_ps": 1500,
+      "phases_ps": [
+        1325,
+        2379
+      ],
+      "stages": [
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 278.217,
+          "measured_max_reset_ps": 406.5,
+          "measured_max_x_ps": 402.5,
+          "measured_min_lead_ps": 53.092,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 1018,
+          "reset_late_ps": 410,
+          "x_late_ps": 405
+        },
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 70.32,
+          "measured_max_reset_ps": 377.5,
+          "measured_max_x_ps": 372.5,
+          "measured_min_lead_ps": 65.568,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 758,
+          "reset_late_ps": 380,
+          "x_late_ps": 375
+        }
+      ],
+      "widths_ps": [
+        1038,
+        778
+      ]
+    },
+    "training": {
+      "area_um2": 2401.0528,
+      "corner": "tt",
+      "diagnostics": [],
+      "energy_fj_per_word": 6790.91525,
+      "energy_pj": 54.327322,
+      "errors": {},
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1468,
+        "coupling_ff": 180.199265,
+        "ground_caps": 1263,
+        "ground_ff": 573.689587,
+        "internal_nodes": 368,
+        "resistors": 1076
+      },
+      "launches": 8,
+      "margin_ps": [
+        263.497,
+        263.496
+      ],
+      "min_margin_ps": 263.496,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 4.598356,
+      "occupied_pj": 6.897534,
+      "occupied_start": 3,
+      "period_ps": 1500,
+      "read_guard_ps": 20,
+      "read_ps": 3125.497,
+      "samples": 3773,
+      "samples_sha256": "226be15758fa7511f6ff0c498f0db431a1adf6b27473eb9c9f39710efad9e113",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "5b1965881c7b6842041673f1af023c03bd47f69415057971cd7474b86da93ecf"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 411.5,
+          "max_x_delay_ps": 401.5,
+          "min_d_margin_ps": 48.024,
+          "min_x_high_ps": 895.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 377.5,
+          "max_x_delay_ps": 375.5,
+          "min_d_margin_ps": 139.111,
+          "min_x_high_ps": 637.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "pass",
+      "words_in_flight": 3
+    },
+    "fresh": {
+      "area_um2": 2401.0528,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_236_d",
+          "reason": "expected 1 from 13544.217 to 13889.957 ps",
+          "word": 7
+        }
+      ],
+      "energy_fj_per_word": 6989.184083,
+      "energy_pj": 83.870209,
+      "errors": {
+        "d": 1
+      },
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1468,
+        "coupling_ff": 180.199265,
+        "ground_caps": 1263,
+        "ground_ff": 573.689587,
+        "internal_nodes": 368,
+        "resistors": 1076
+      },
+      "launches": 12,
+      "margin_ps": [
+        263.497,
+        264.667
+      ],
+      "min_margin_ps": 263.497,
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "occupied_mw": 4.746933,
+      "occupied_pj": 7.120399,
+      "occupied_start": 3,
+      "period_ps": 1500,
+      "read_guard_ps": 20,
+      "read_ps": 3125.497,
+      "samples": 5193,
+      "samples_sha256": "c280ca3185b97570a63e5510af5f0106d408d54c50eb18c4feda24e78df2a39b",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "9a624a5f2af61ed4a6eebd9c08c3e3512a71f9638b4ba00e8bb1e39e229bcdda"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 406.5,
+          "max_x_delay_ps": 421.5,
+          "min_d_margin_ps": 49.143,
+          "min_x_high_ps": 875.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 377.5,
+          "max_x_delay_ps": 375.5,
+          "min_d_margin_ps": 67.527,
+          "min_x_high_ps": 637.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 3
+    },
+    "failed_burst": "fresh"
+  },
+  "trimp1310": {
+    "archive": "feedback2.tar.xz",
+    "mapped_sha256": "f8b5462d51f76145f0d3991caf2191ae92f83edfd5e07cdb770a52d4bec811cb",
+    "spef_sha256": "1dd9d12d9bd01b7fb76574bec98bd237e316e6ca0fecd1edb0c88943c410dfca",
+    "schedule": {
+      "calibration": {
+        "corner": "tt",
+        "method": "training trace only",
+        "projected_safety_ps": {
+          "bank0_hold": 9.342,
+          "bank0_reset": 98.766,
+          "bank0_setup": 10.128,
+          "bank0_tail": 661.001,
+          "bank1_hold": 53.644,
+          "bank1_reset": 391.24,
+          "bank1_setup": 54.192,
+          "bank1_tail": 390.862,
+          "eval_recovery": 1080
+        },
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "2b2cd6b3242a89ed3fb0b9d7ed5f874b006df318467a9fa5d7c2f66bcd11bbf5",
+          "design.def": "b50bfa14c02f53f09d68ed86fa12324ba4f2553e49ce8585b90fd3a17e860cbc",
+          "design.json": "a34ca5fda79734838992cfe981c3ddf98bd451365fd11773ed4f2ad9846d5d31",
+          "design.odb": "9eeb497bad792a522694d2dced64e93eb47412e36e91e4ae87bf356fd91dce39",
+          "design.spef": "1dd9d12d9bd01b7fb76574bec98bd237e316e6ca0fecd1edb0c88943c410dfca",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "893b60b35074e2eef529890a742d378e71ce148976f44af3d5b679cc5256cacb",
+          "mapped.v": "f8b5462d51f76145f0d3991caf2191ae92f83edfd5e07cdb770a52d4bec811cb",
+          "nets.json": "6fdea5763144be427d7e61b6b37b77d7133b639b5cf268dada8b86b301594713",
+          "pins.tsv": "1aa56ae508d91606c4870d047e51cd7b5cddd9e6465df56d6167e06e17299c9d",
+          "placed.def": "804796553f800afb32128abb04ae95e258d56e35f7c1835f9a9d65db240425cd",
+          "placement.json": "c289934b6fd325aa27b1dcbcd81ef7b4e1770ae200abdf3b8f2cf25d7204e31e",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "f9ffc96e17908fe1a041086ca4ef461f42fc2f1036c176eda16af8ef267e08d0",
+          "route.guide": "08b2008e9a935750f4503e0a69b5892de9b3fcff111e0d35e17e59d0b93ba838",
+          "route.log": "2dcfecc14d7214cd08909defbd476fb317618e7622144f80c209ecf9a235b520",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "samples_sha256": "2ec00497c8aa846ae7243db0679a44cb9107d8925d67c90480f045dcd967c283",
+        "source": "trimTrain/training",
+        "source_audit": {},
+        "source_period_ps": 2110,
+        "source_words": 8,
+        "sta_min_period_ps": 2040,
+        "step_ps": 5
+      },
+      "eval_ps": [
+        1366,
+        2379
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "min_period_ps": 1291,
+      "period_ps": 1310,
+      "phases_ps": [
+        1287,
+        2301
+      ],
+      "stages": [
+        {
+          "advance_ps": 79,
+          "measured_d_margin_ps": 438.128,
+          "measured_max_reset_ps": 411.5,
+          "measured_max_x_ps": 428.5,
+          "measured_min_lead_ps": 48.86,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 927,
+          "reset_late_ps": 415,
+          "x_late_ps": 430
+        },
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 64.644,
+          "measured_max_reset_ps": 382.5,
+          "measured_max_x_ps": 372.5,
+          "measured_min_lead_ps": 61.085,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 659,
+          "reset_late_ps": 385,
+          "x_late_ps": 375
+        }
+      ],
+      "widths_ps": [
+        947,
+        679
+      ]
+    },
+    "training": {
+      "area_um2": 2451.1008,
+      "corner": "tt",
+      "diagnostics": [],
+      "energy_fj_per_word": 6709.693625,
+      "energy_pj": 53.677549,
+      "errors": {},
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1560,
+        "coupling_ff": 190.104742,
+        "ground_caps": 1274,
+        "ground_ff": 578.417442,
+        "internal_nodes": 368,
+        "resistors": 1081
+      },
+      "launches": 8,
+      "margin_ps": [
+        216.276,
+        216.275
+      ],
+      "min_margin_ps": 216.275,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 5.201965,
+      "occupied_pj": 6.814574,
+      "occupied_start": 3,
+      "period_ps": 1310,
+      "read_guard_ps": 20,
+      "read_ps": 3000.276,
+      "samples": 3390,
+      "samples_sha256": "b8dfaeaf132682c00df1f5cc4b2f71b369225aea4792f7043cfe78c020821175",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "e9ea01f27f8bfe7c1a3eb1589d069850e178c71ef3c0662aa3a20e28a3282eaa"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 413.5,
+          "max_x_delay_ps": 427.5,
+          "min_d_margin_ps": 38.201,
+          "min_x_high_ps": 778.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 382.5,
+          "max_x_delay_ps": 374.5,
+          "min_d_margin_ps": 82.372,
+          "min_x_high_ps": 534.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "pass",
+      "words_in_flight": 3
+    },
+    "fresh": {
+      "area_um2": 2451.1008,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_173_d",
+          "reason": "expected 1 from 8057.207 to 8413.293 ps",
+          "word": 4
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_173_d",
+          "reason": "expected 1 from 10677.178 to 11031.990 ps",
+          "word": 6
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_268_d",
+          "reason": "expected 0 from 9369.441 to 9711.430 ps",
+          "word": 5
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_268_d",
+          "reason": "expected 0 from 13299.456 to 13643.502 ps",
+          "word": 8
+        }
+      ],
+      "energy_fj_per_word": 6913.925583,
+      "energy_pj": 82.967107,
+      "errors": {
+        "d": 6
+      },
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1560,
+        "coupling_ff": 190.104742,
+        "ground_caps": 1274,
+        "ground_ff": 578.417442,
+        "internal_nodes": 368,
+        "resistors": 1081
+      },
+      "launches": 12,
+      "margin_ps": [
+        216.276,
+        217.104
+      ],
+      "min_margin_ps": 216.276,
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "occupied_mw": 5.368351,
+      "occupied_pj": 7.03254,
+      "occupied_start": 3,
+      "period_ps": 1310,
+      "read_guard_ps": 20,
+      "read_ps": 3000.276,
+      "samples": 4654,
+      "samples_sha256": "0382d987afcc80113b0b74c770b0f0d14ffb0010869363e3fa8ee5c6236466f1",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "5cff12dbec0c50cfcc8816d36aac77a28e4fe97af2ebd3d3706de9d976ed2e9a"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 413.5,
+          "max_x_delay_ps": 427.5,
+          "min_d_margin_ps": 46.324,
+          "min_x_high_ps": 778.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 387.5,
+          "max_x_delay_ps": 374.5,
+          "min_d_margin_ps": 73.175,
+          "min_x_high_ps": 534.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 3
+    },
+    "failed_burst": "fresh"
+  },
+  "c5p1230": {
+    "archive": "compact5.tar.xz",
+    "mapped_sha256": "3afc456150e322e82a90b01c6947198a9f752a3bc97f9a51f6b81ac664652c09",
+    "spef_sha256": "e4b2cdc9224fdec8f071d6e701098c590e0fd6707cbadd00e3e36efb6ce6312b",
+    "schedule": {
+      "calibration": {
+        "corner": "tt",
+        "method": "training trace only",
+        "projected_safety_ps": {
+          "bank0_hold": 139.961,
+          "bank0_reset": 43.49,
+          "bank0_setup": 140.57,
+          "bank0_tail": 567.329,
+          "bank1_hold": 36.813,
+          "bank1_reset": 56.092,
+          "bank1_setup": 35.084,
+          "bank1_tail": 557.659,
+          "bank2_hold": 42.596,
+          "bank2_reset": 27.949,
+          "bank2_setup": 42.606,
+          "bank2_tail": 627.981,
+          "bank3_hold": 28.472,
+          "bank3_reset": 38.692,
+          "bank3_setup": 28.248,
+          "bank3_tail": 656.118,
+          "bank4_hold": 33.286,
+          "bank4_reset": 356.175,
+          "bank4_setup": 33.689,
+          "bank4_tail": 355.147,
+          "eval_recovery": 1000
+        },
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "b84d2d66620dda85b18619bf9e37aedb8c4296c7b1489669f63214ad62907e55",
+          "design.def": "4b2a6d0d3c93006c11d648c3e6b44980840eb425c3cb1a7fb760ce7a13daf21c",
+          "design.json": "1201ce0adf07d29ca5f905e7400a3f2a13b2e45e2f69e9ad9000a2ab5d97cb86",
+          "design.odb": "1a62705f5c63253c5b0ef3e3f7526972e2894c7aa9c4991f0d56186f2fc971bc",
+          "design.spef": "e4b2cdc9224fdec8f071d6e701098c590e0fd6707cbadd00e3e36efb6ce6312b",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "61c330135536c5231e7883ecb64a0bbf8515f22acd5fcecf2fa08df5b92e2b22",
+          "mapped.v": "3afc456150e322e82a90b01c6947198a9f752a3bc97f9a51f6b81ac664652c09",
+          "nets.json": "cb55d80eb96033bc06ddd06027987720e43486df460a645e3846d35e4fbd16c6",
+          "pins.tsv": "eacd5acc20a974cbff81ecc4d76b38df8065babfdd66def094826506e1835479",
+          "placed.def": "36bec03a9fc1d8379bdc639abfced6d564429e21401b59e1df508ca976e5a49a",
+          "placement.json": "c10c86432cc519bcc2d5f36f57a66d438ce83bf40300915ca9ded5e5ae58c655",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "50821246b93608434b5a040ac9086d5f621b97046ee2090c1b89be9325c9384b",
+          "route.guide": "e5e11fc19447cf44e3558bf00ad9e49e43ed739a3fd514d141e00dc1f7084530",
+          "route.log": "51f1c9313cd0102f9e7842291387493ce2ee1d1c92b327b573e1c9ea11943307",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "samples_sha256": "1c3573ae0e1fe1f646a39d5023e128af9db2be14a7c9f27a975df279b30ea2db",
+        "source": "c5Train/training",
+        "source_audit": {
+          "window": 441
+        },
+        "source_period_ps": 1850,
+        "source_words": 8,
+        "sta_min_period_ps": 1784,
+        "step_ps": 5
+      },
+      "eval_ps": [
+        578,
+        1392,
+        2194,
+        3027,
+        3871
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "min_period_ps": 1147,
+      "period_ps": 1230,
+      "phases_ps": [
+        500,
+        1301,
+        2116,
+        2949,
+        3793
+      ],
+      "stages": [
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 89.57,
+          "measured_max_reset_ps": 458.0,
+          "measured_max_x_ps": 516.5,
+          "measured_min_lead_ps": 72.781,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 895,
+          "reset_late_ps": 460,
+          "x_late_ps": 520
+        },
+        {
+          "advance_ps": 91,
+          "measured_d_margin_ps": 114.813,
+          "measured_max_reset_ps": 439.5,
+          "measured_max_x_ps": 494.5,
+          "measured_min_lead_ps": 55.063,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 885,
+          "reset_late_ps": 440,
+          "x_late_ps": 495
+        },
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 156.596,
+          "measured_max_reset_ps": 414.5,
+          "measured_max_x_ps": 447.5,
+          "measured_min_lead_ps": 59.461,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 919,
+          "reset_late_ps": 415,
+          "x_late_ps": 450
+        },
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 176.472,
+          "measured_max_reset_ps": 399.5,
+          "measured_max_x_ps": 405.5,
+          "measured_min_lead_ps": 59.567,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 919,
+          "reset_late_ps": 400,
+          "x_late_ps": 410
+        },
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 84.286,
+          "measured_max_reset_ps": 377.5,
+          "measured_max_x_ps": 367.5,
+          "measured_min_lead_ps": 57.845,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 620,
+          "reset_late_ps": 380,
+          "x_late_ps": 370
+        }
+      ],
+      "widths_ps": [
+        915,
+        905,
+        939,
+        939,
+        640
+      ]
+    },
+    "training": {
+      "area_um2": 4327.9008,
+      "corner": "tt",
+      "diagnostics": [],
+      "energy_fj_per_word": 20584.21425,
+      "energy_pj": 164.673714,
+      "errors": {},
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2179,
+        "coupling_ff": 276.486771,
+        "ground_caps": 1946,
+        "ground_ff": 1031.845599,
+        "internal_nodes": 557,
+        "resistors": 1622
+      },
+      "launches": 8,
+      "margin_ps": [
+        198.178,
+        198.179
+      ],
+      "min_margin_ps": 198.178,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 16.727068,
+      "occupied_pj": 20.574293,
+      "occupied_start": 4,
+      "period_ps": 1230,
+      "read_guard_ps": 20,
+      "read_ps": 4469.178,
+      "samples": 4120,
+      "samples_sha256": "70a1bf3c41259fa164cf6a01214a0b2582a4aa6d39e53abe71e0898fe0f12de5",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "78148c40cc3e4ca7e4763b8b6d9762f1f1761732f875d5b603df8bd2c6b7d5ad"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 457.5,
+          "max_x_delay_ps": 515.5,
+          "min_d_margin_ps": 168.508,
+          "min_x_high_ps": 691.0,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 440.8,
+          "max_x_delay_ps": 495.5,
+          "min_d_margin_ps": 62.288,
+          "min_x_high_ps": 676.0,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 413.5,
+          "max_x_delay_ps": 445.2,
+          "min_d_margin_ps": 73.38,
+          "min_x_high_ps": 749.3,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 400.0,
+          "max_x_delay_ps": 401.5,
+          "min_d_margin_ps": 53.77,
+          "min_x_high_ps": 785.0,
+          "pulses": 14,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 380.5,
+          "max_x_delay_ps": 366.0,
+          "min_d_margin_ps": 47.702,
+          "min_x_high_ps": 501.5,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "pass",
+      "words_in_flight": 4
+    },
+    "fresh": {
+      "area_um2": 4327.9008,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l4_42_d",
+          "reason": "expected 1 from 5238.109 to 5563.073 ps",
+          "word": 0
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l4_42_d",
+          "reason": "expected 1 from 11388.022 to 11710.935 ps",
+          "word": 5
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l4_42_d",
+          "reason": "expected 1 from 16308.158 to 16633.063 ps",
+          "word": 9
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l4_42_d",
+          "reason": "expected 1 from 17538.029 to 17861.142 ps",
+          "word": 10
+        }
+      ],
+      "energy_fj_per_word": 20650.116167,
+      "energy_pj": 247.801394,
+      "errors": {
+        "d": 4
+      },
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2179,
+        "coupling_ff": 276.486771,
+        "ground_caps": 1946,
+        "ground_ff": 1031.845599,
+        "internal_nodes": 557,
+        "resistors": 1622
+      },
+      "launches": 12,
+      "margin_ps": [
+        198.178,
+        198.179
+      ],
+      "min_margin_ps": 198.178,
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "occupied_mw": 16.800692,
+      "occupied_pj": 20.664851,
+      "occupied_start": 4,
+      "period_ps": 1230,
+      "read_guard_ps": 20,
+      "read_ps": 4469.178,
+      "samples": 5612,
+      "samples_sha256": "6372434cd5fe1be9e51d640b23aa99968445f9c7c7aaba7b724fb07c0bbc5395",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "88fb8c04c052a32ce09825adcb79bd838742806e20d13ce805f0c5027e1813ca"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 457.5,
+          "max_x_delay_ps": 520.5,
+          "min_d_margin_ps": 171.836,
+          "min_x_high_ps": 682.0,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 439.5,
+          "max_x_delay_ps": 500.5,
+          "min_d_margin_ps": 34.784,
+          "min_x_high_ps": 666.0,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 418.5,
+          "max_x_delay_ps": 444.4,
+          "min_d_margin_ps": 47.891,
+          "min_x_high_ps": 750.5,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 400.0,
+          "max_x_delay_ps": 406.5,
+          "min_d_margin_ps": 60.423,
+          "min_x_high_ps": 784.0,
+          "pulses": 14,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 381.5,
+          "max_x_delay_ps": 373.5,
+          "min_d_margin_ps": 69.235,
+          "min_x_high_ps": 499.0,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 4
+    },
+    "failed_burst": "fresh"
+  },
+  "c5p820": {
+    "archive": "compact5.tar.xz",
+    "mapped_sha256": "3afc456150e322e82a90b01c6947198a9f752a3bc97f9a51f6b81ac664652c09",
+    "spef_sha256": "e4b2cdc9224fdec8f071d6e701098c590e0fd6707cbadd00e3e36efb6ce6312b",
+    "schedule": {
+      "eval_ps": [
+        373,
+        997,
+        1614,
+        2248,
+        2898
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "period_ps": 820,
+      "phases_ps": [
+        295,
+        906,
+        1536,
+        2170,
+        2820
+      ],
+      "stages": [
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 89.57,
+          "measured_max_reset_ps": 458.0,
+          "measured_max_x_ps": 516.5,
+          "measured_min_lead_ps": 72.781,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 513,
+          "reset_late_ps": 460,
+          "x_late_ps": 520
+        },
+        {
+          "advance_ps": 91,
+          "measured_d_margin_ps": 114.813,
+          "measured_max_reset_ps": 439.5,
+          "measured_max_x_ps": 494.5,
+          "measured_min_lead_ps": 55.063,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 516,
+          "reset_late_ps": 440,
+          "x_late_ps": 495
+        },
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 156.596,
+          "measured_max_reset_ps": 414.5,
+          "measured_max_x_ps": 447.5,
+          "measured_min_lead_ps": 59.461,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 521,
+          "reset_late_ps": 415,
+          "x_late_ps": 450
+        },
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 176.472,
+          "measured_max_reset_ps": 399.5,
+          "measured_max_x_ps": 405.5,
+          "measured_min_lead_ps": 59.567,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 532,
+          "reset_late_ps": 400,
+          "x_late_ps": 410
+        },
+        {
+          "advance_ps": 78,
+          "measured_d_margin_ps": 84.286,
+          "measured_max_reset_ps": 377.5,
+          "measured_max_x_ps": 367.5,
+          "measured_min_lead_ps": 57.845,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 551,
+          "reset_late_ps": 380,
+          "x_late_ps": 370
+        }
+      ],
+      "widths_ps": [
+        533,
+        536,
+        541,
+        552,
+        571
+      ]
+    },
+    "training": {
+      "area_um2": 4327.9008,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_189_d",
+          "reason": "expected 0 from 2213.068 to 2544.065 ps",
+          "word": 1
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_189_d",
+          "reason": "expected 1 from 3036.059 to 3364.150 ps",
+          "word": 2
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_189_d",
+          "reason": "expected 0 from 4672.785 to 5003.503 ps",
+          "word": 4
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_55_d",
+          "reason": "expected 1 from 2212.800 to 2549.525 ps",
+          "word": 1
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_72_x",
+          "reason": "10% crossings 8/8, expected 6",
+          "word": null
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_72_x",
+          "reason": "50% crossings 7/7, expected 6",
+          "word": null
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_72_x",
+          "reason": "90% crossings 7/7, expected 6",
+          "word": null
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_72_x",
+          "reason": "expected 0 from 6442.000 to 6637.330 ps",
+          "word": 5
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_72_x",
+          "reason": "expected 0 from 7262.000 to 7457.699 ps",
+          "word": 6
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_153_x",
+          "reason": "10% crossings 5/5, expected 4",
+          "word": null
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_153_x",
+          "reason": "expected 0 from 5622.000 to 5821.723 ps",
+          "word": 4
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l3_261_x",
+          "reason": "expected 0 from 4328.000 to 4610.961 ps",
+          "word": 1
+        }
+      ],
+      "energy_fj_per_word": 17306.511375,
+      "energy_pj": 138.452091,
+      "errors": {
+        "d": 306,
+        "pulse": 5,
+        "x": 5
+      },
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2179,
+        "coupling_ff": 276.486771,
+        "ground_caps": 1946,
+        "ground_ff": 1031.845599,
+        "internal_nodes": 557,
+        "resistors": 1622
+      },
+      "launches": 8,
+      "margin_ps": [
+        163.693,
+        163.694
+      ],
+      "min_margin_ps": 163.693,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 21.238359,
+      "occupied_pj": 17.415454,
+      "occupied_start": 5,
+      "period_ps": 820,
+      "read_guard_ps": 20,
+      "read_ps": 3461.693,
+      "samples": 3253,
+      "samples_sha256": "3a76e47d484b3cdd03f05b03595f74b83d826c921db13de52dbdd1e7159df20e",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "77fc2bb05441225d866fd2afe239f1c67dbfbfebdedbf7467017c330465d46f6"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 461.5,
+          "max_x_delay_ps": 514.5,
+          "min_d_margin_ps": 30.257,
+          "min_x_high_ps": 307.3,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 440.0,
+          "max_x_delay_ps": 497.0,
+          "min_d_margin_ps": 30.298,
+          "min_x_high_ps": 306.5,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 410.8,
+          "max_x_delay_ps": 444.0,
+          "min_d_margin_ps": 30.932,
+          "min_x_high_ps": 351.5,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 402.0,
+          "max_x_delay_ps": 403.5,
+          "min_d_margin_ps": 57.566,
+          "min_x_high_ps": 400.0,
+          "pulses": 14,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 382.04,
+          "max_x_delay_ps": 369.8,
+          "min_d_margin_ps": 47.222,
+          "min_x_high_ps": 431.4,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 5
+    },
+    "failed_burst": "training"
+  },
+  "trimp1430": {
+    "archive": "feedback2.tar.xz",
+    "mapped_sha256": "f8b5462d51f76145f0d3991caf2191ae92f83edfd5e07cdb770a52d4bec811cb",
+    "spef_sha256": "1dd9d12d9bd01b7fb76574bec98bd237e316e6ca0fecd1edb0c88943c410dfca",
+    "schedule": {
+      "calibration": {
+        "method": "candidate phase search",
+        "sta_min_period_ps": 2040
+      },
+      "eval_ps": [
+        1420,
+        2525
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "period_ps": 1430,
+      "phases_ps": [
+        1342,
+        2447
+      ],
+      "stages": [
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 1030,
+          "reset_late_ps": 425,
+          "x_late_ps": 485
+        },
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 790,
+          "reset_late_ps": 405,
+          "x_late_ps": 485
+        }
+      ],
+      "widths_ps": [
+        1050,
+        810
+      ]
+    },
+    "failed_burst": "challenge",
+    "training": {
+      "area_um2": 2451.1008,
+      "corner": "tt",
+      "diagnostics": [],
+      "energy_fj_per_word": 6924.607375,
+      "energy_pj": 55.396859,
+      "errors": {},
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1560,
+        "coupling_ff": 190.104742,
+        "ground_caps": 1274,
+        "ground_ff": 578.417442,
+        "internal_nodes": 368,
+        "resistors": 1081
+      },
+      "launches": 8,
+      "margin_ps": [
+        226.776,
+        226.775
+      ],
+      "min_margin_ps": 226.775,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 4.921423,
+      "occupied_pj": 7.037636,
+      "occupied_start": 3,
+      "period_ps": 1430,
+      "read_guard_ps": 20,
+      "read_ps": 3266.776,
+      "samples": 3660,
+      "samples_sha256": "f40b6c353b5f23400f9f38f64a0fbdaa34db76cb0c04b67dd4f0910bc6f183c9",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "f67837a0cf8b9d0da3debf76a856b756903b256805872fc194a98c409e13989c"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 412.5,
+          "max_x_delay_ps": 427.5,
+          "min_d_margin_ps": 94.091,
+          "min_x_high_ps": 880.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 382.5,
+          "max_x_delay_ps": 376.0,
+          "min_d_margin_ps": 95.434,
+          "min_x_high_ps": 668.5,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "pass",
+      "words_in_flight": 3
+    },
+    "fresh": {
+      "area_um2": 2451.1008,
+      "corner": "tt",
+      "diagnostics": [],
+      "energy_fj_per_word": 7139.084333,
+      "energy_pj": 85.669012,
+      "errors": {},
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1560,
+        "coupling_ff": 190.104742,
+        "ground_caps": 1274,
+        "ground_ff": 578.417442,
+        "internal_nodes": 368,
+        "resistors": 1081
+      },
+      "launches": 12,
+      "margin_ps": [
+        226.776,
+        227.649
+      ],
+      "min_margin_ps": 226.776,
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "occupied_mw": 5.069257,
+      "occupied_pj": 7.249038,
+      "occupied_start": 3,
+      "period_ps": 1430,
+      "read_guard_ps": 20,
+      "read_ps": 3266.776,
+      "samples": 5020,
+      "samples_sha256": "4e25fe602ffb21d5d84686040f98050711e83443aa5996472b77040a035f50c3",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "3ebd5028e992b83e73d2a4d982d09c687ef13f0c2180910872e3b255a2a642df"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 412.5,
+          "max_x_delay_ps": 427.5,
+          "min_d_margin_ps": 52.048,
+          "min_x_high_ps": 880.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 387.5,
+          "max_x_delay_ps": 376.0,
+          "min_d_margin_ps": 95.44,
+          "min_x_high_ps": 668.5,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "pass",
+      "words_in_flight": 3
+    },
+    "challenge": {
+      "area_um2": 2451.1008,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_125_d",
+          "reason": "expected 0 from 4424.003 to 4765.546 ps",
+          "word": 1
+        }
+      ],
+      "energy_fj_per_word": 6869.064,
+      "energy_pj": 41.214384,
+      "errors": {
+        "d": 1
+      },
+      "expected_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1560,
+        "coupling_ff": 190.104742,
+        "ground_caps": 1274,
+        "ground_ff": 578.417442,
+        "internal_nodes": 368,
+        "resistors": 1081
+      },
+      "launches": 6,
+      "margin_ps": [
+        226.776,
+        227.525
+      ],
+      "min_margin_ps": 226.776,
+      "observed_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "occupied_mw": 4.3723,
+      "occupied_pj": 6.252389,
+      "occupied_start": 3,
+      "period_ps": 1430,
+      "read_guard_ps": 20,
+      "read_ps": 3266.776,
+      "samples": 2974,
+      "samples_sha256": "ed22b1e3f0a6fb28510fc624065f80bdac22be249ec72c1b87daa1a857d89bf9",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "366e504c8db950884c71b460527a1bb0f8d26d7735948f833eaecdeb800c9f46"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 412.5,
+          "max_x_delay_ps": 437.5,
+          "min_d_margin_ps": 34.238,
+          "min_x_high_ps": 875.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 382.5,
+          "max_x_delay_ps": 372.5,
+          "min_d_margin_ps": 101.178,
+          "min_x_high_ps": 667.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 3
+    },
+    "holdout": {
+      "area_um2": 2451.1008,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_268_d",
+          "reason": "expected 0 from 8713.527 to 9058.373 ps",
+          "word": 4
+        }
+      ],
+      "energy_fj_per_word": 7458.481167,
+      "energy_pj": 44.750887,
+      "errors": {
+        "d": 1
+      },
+      "expected_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1560,
+        "coupling_ff": 190.104742,
+        "ground_caps": 1274,
+        "ground_ff": 578.417442,
+        "internal_nodes": 368,
+        "resistors": 1081
+      },
+      "launches": 6,
+      "margin_ps": [
+        226.776,
+        227.526
+      ],
+      "min_margin_ps": 226.776,
+      "observed_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "occupied_mw": 5.142968,
+      "occupied_pj": 7.354444,
+      "occupied_start": 3,
+      "period_ps": 1430,
+      "read_guard_ps": 20,
+      "read_ps": 3266.776,
+      "samples": 2980,
+      "samples_sha256": "37b270b5f31417a8d69c7cf11bf1a9dedc1f1c6e045327caf1cb3fa5fd3175bf",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "fc0455b13c9dc37ca9a41b49ca8531128a6016f1dcb313f4c32b13e05ff5ab11"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 410.5,
+          "max_x_delay_ps": 437.5,
+          "min_d_margin_ps": 48.658,
+          "min_x_high_ps": 875.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 387.5,
+          "max_x_delay_ps": 372.5,
+          "min_d_margin_ps": 101.274,
+          "min_x_high_ps": 667.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 3
+    }
+  },
+  "c5p1400": {
+    "archive": "compact5.tar.xz",
+    "mapped_sha256": "3afc456150e322e82a90b01c6947198a9f752a3bc97f9a51f6b81ac664652c09",
+    "spef_sha256": "e4b2cdc9224fdec8f071d6e701098c590e0fd6707cbadd00e3e36efb6ce6312b",
+    "schedule": {
+      "calibration": {
+        "method": "data-window repair",
+        "source": "c5p1230",
+        "sta_min_period_ps": 1784
+      },
+      "eval_ps": [
+        630,
+        1490,
+        2330,
+        3195,
+        4255
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "period_ps": 1400,
+      "phases_ps": [
+        552,
+        1399,
+        2252,
+        3140,
+        4177
+      ],
+      "stages": [
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 968,
+          "reset_late_ps": 475,
+          "x_late_ps": 540
+        },
+        {
+          "advance_ps": 91,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 991,
+          "reset_late_ps": 465,
+          "x_late_ps": 515
+        },
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 973,
+          "reset_late_ps": 435,
+          "x_late_ps": 475
+        },
+        {
+          "advance_ps": 55,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 1101,
+          "reset_late_ps": 410,
+          "x_late_ps": 440
+        },
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 750,
+          "reset_late_ps": 400,
+          "x_late_ps": 400
+        }
+      ],
+      "widths_ps": [
+        988,
+        1011,
+        993,
+        1121,
+        770
+      ]
+    },
+    "failed_burst": "challenge",
+    "training": {
+      "area_um2": 4327.9008,
+      "corner": "tt",
+      "diagnostics": [],
+      "energy_fj_per_word": 21488.6995,
+      "energy_pj": 171.909596,
+      "errors": {},
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2179,
+        "coupling_ff": 276.486771,
+        "ground_caps": 1946,
+        "ground_ff": 1031.845599,
+        "internal_nodes": 557,
+        "resistors": 1622
+      },
+      "launches": 8,
+      "margin_ps": [
+        248.15,
+        248.15
+      ],
+      "min_margin_ps": 248.15,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 15.335364,
+      "occupied_pj": 21.46951,
+      "occupied_start": 4,
+      "period_ps": 1400,
+      "read_guard_ps": 20,
+      "read_ps": 4933.15,
+      "samples": 4526,
+      "samples_sha256": "79f2ed769ef0be9173878295857b7a54345e09bd062a27f6f379ed559096304d",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "d78a711257d92cd3f70984d8de680c72ac711803d9cef6ef93840c3d9ca9da99"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 458.0,
+          "max_x_delay_ps": 517.5,
+          "min_d_margin_ps": 221.821,
+          "min_x_high_ps": 760.0,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 442.0,
+          "max_x_delay_ps": 494.5,
+          "min_d_margin_ps": 94.955,
+          "min_x_high_ps": 781.5,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 412.5,
+          "max_x_delay_ps": 449.0,
+          "min_d_margin_ps": 120.599,
+          "min_x_high_ps": 800.5,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 401.5,
+          "max_x_delay_ps": 404.5,
+          "min_d_margin_ps": 79.447,
+          "min_x_high_ps": 988.0,
+          "pulses": 14,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 380.5,
+          "max_x_delay_ps": 367.5,
+          "min_d_margin_ps": 52.238,
+          "min_x_high_ps": 630.0,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "pass",
+      "words_in_flight": 4
+    },
+    "fresh": {
+      "area_um2": 4327.9008,
+      "corner": "tt",
+      "diagnostics": [],
+      "energy_fj_per_word": 21576.78175,
+      "energy_pj": 258.921381,
+      "errors": {},
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2179,
+        "coupling_ff": 276.486771,
+        "ground_caps": 1946,
+        "ground_ff": 1031.845599,
+        "internal_nodes": 557,
+        "resistors": 1622
+      },
+      "launches": 12,
+      "margin_ps": [
+        248.15,
+        248.152
+      ],
+      "min_margin_ps": 248.15,
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "occupied_mw": 15.436968,
+      "occupied_pj": 21.611756,
+      "occupied_start": 4,
+      "period_ps": 1400,
+      "read_guard_ps": 20,
+      "read_ps": 4933.15,
+      "samples": 6154,
+      "samples_sha256": "347858c74f6dfbf97acbf6044f5b09c4d08d97921fb86b7c2e899035db0d3445",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "4b8a892d11be66306debf3e9cf67882cf6ffff8bd3d8d1e0c299d6d69b000ccd"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 458.0,
+          "max_x_delay_ps": 517.5,
+          "min_d_margin_ps": 237.074,
+          "min_x_high_ps": 760.0,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 442.0,
+          "max_x_delay_ps": 498.0,
+          "min_d_margin_ps": 70.791,
+          "min_x_high_ps": 776.5,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 417.5,
+          "max_x_delay_ps": 449.0,
+          "min_d_margin_ps": 116.551,
+          "min_x_high_ps": 800.5,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 401.5,
+          "max_x_delay_ps": 406.5,
+          "min_d_margin_ps": 84.034,
+          "min_x_high_ps": 991.0,
+          "pulses": 14,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 382.5,
+          "max_x_delay_ps": 367.5,
+          "min_d_margin_ps": 44.508,
+          "min_x_high_ps": 634.0,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "pass",
+      "words_in_flight": 4
+    },
+    "challenge": {
+      "area_um2": 4327.9008,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l2_37_d",
+          "reason": "expected 1 from 6678.140 to 7011.995 ps",
+          "word": 2
+        }
+      ],
+      "energy_fj_per_word": 21291.1995,
+      "energy_pj": 127.747197,
+      "errors": {
+        "d": 1
+      },
+      "expected_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2179,
+        "coupling_ff": 276.486771,
+        "ground_caps": 1946,
+        "ground_ff": 1031.845599,
+        "internal_nodes": 557,
+        "resistors": 1622
+      },
+      "launches": 6,
+      "margin_ps": [
+        248.15,
+        249.387
+      ],
+      "min_margin_ps": 248.15,
+      "observed_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "occupied_mw": 14.787461,
+      "occupied_pj": 20.702445,
+      "occupied_start": 4,
+      "period_ps": 1400,
+      "read_guard_ps": 20,
+      "read_ps": 4933.15,
+      "samples": 3704,
+      "samples_sha256": "3a1d5575892b1238a0be84085167e865f2d82cfd1a51ab76464a749a3a733705",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "f6b9e8c22b81494b3d8c3a60e4e683555bbdb7d7f653e80677da84c7a5895b13"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 463.0,
+          "max_x_delay_ps": 507.5,
+          "min_d_margin_ps": 251.488,
+          "min_x_high_ps": 760.0,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 442.0,
+          "max_x_delay_ps": 499.5,
+          "min_d_margin_ps": 63.363,
+          "min_x_high_ps": 776.5,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 412.5,
+          "max_x_delay_ps": 439.5,
+          "min_d_margin_ps": 95.615,
+          "min_x_high_ps": 810.0,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 401.5,
+          "max_x_delay_ps": 406.5,
+          "min_d_margin_ps": 80.153,
+          "min_x_high_ps": 991.0,
+          "pulses": 14,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 380.5,
+          "max_x_delay_ps": 367.5,
+          "min_d_margin_ps": 60.982,
+          "min_x_high_ps": 632.0,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 4
+    },
+    "holdout": {
+      "area_um2": 4327.9008,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l2_37_d",
+          "reason": "expected 1 from 6678.139 to 7011.996 ps",
+          "word": 2
+        }
+      ],
+      "energy_fj_per_word": 21555.678667,
+      "energy_pj": 129.334072,
+      "errors": {
+        "d": 1
+      },
+      "expected_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2179,
+        "coupling_ff": 276.486771,
+        "ground_caps": 1946,
+        "ground_ff": 1031.845599,
+        "internal_nodes": 557,
+        "resistors": 1622
+      },
+      "launches": 6,
+      "margin_ps": [
+        248.15,
+        249.387
+      ],
+      "min_margin_ps": 248.15,
+      "observed_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "occupied_mw": 15.421785,
+      "occupied_pj": 21.590499,
+      "occupied_start": 4,
+      "period_ps": 1400,
+      "read_guard_ps": 20,
+      "read_ps": 4933.15,
+      "samples": 3712,
+      "samples_sha256": "9edf1d0762e9a556229151c3627fa810ab2f15cce8ca9661d178f9719a6e8eb1",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "047d12f60f32ebd7eeb3ca5e765fa1afc8716e33b1c49ce9980e3fc3373e24a4"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 463.0,
+          "max_x_delay_ps": 517.5,
+          "min_d_margin_ps": 258.052,
+          "min_x_high_ps": 760.0,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 442.0,
+          "max_x_delay_ps": 499.5,
+          "min_d_margin_ps": 63.665,
+          "min_x_high_ps": 777.0,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 414.5,
+          "max_x_delay_ps": 449.0,
+          "min_d_margin_ps": 125.604,
+          "min_x_high_ps": 800.5,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 396.5,
+          "max_x_delay_ps": 408.5,
+          "min_d_margin_ps": 81.451,
+          "min_x_high_ps": 984.0,
+          "pulses": 14,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 375.5,
+          "max_x_delay_ps": 363.5,
+          "min_d_margin_ps": 60.741,
+          "min_x_high_ps": 634.0,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 4
+    }
+  },
+  "lean1430": {
+    "archive": "lean2.tar.xz",
+    "mapped_sha256": "da943a3fb2f49600f822a365b8624d8b3d017e0c6ad29cf6059005c3f07257d3",
+    "spef_sha256": "d1bfc8350ea25ae7071961ceba8c6de110510aefdf4bf10defd3f31ebd41b60a",
+    "schedule": {
+      "calibration": {
+        "method": "candidate phase search after remapping",
+        "sta_min_period_ps": 2249
+      },
+      "eval_ps": [
+        1407,
+        2458
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "period_ps": 1430,
+      "phases_ps": [
+        1329,
+        2380
+      ],
+      "stages": [
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 1131,
+          "reset_late_ps": 420,
+          "x_late_ps": 485
+        },
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 750,
+          "reset_late_ps": 405,
+          "x_late_ps": 410
+        }
+      ],
+      "widths_ps": [
+        1151,
+        770
+      ]
+    },
+    "failed_burst": "training",
+    "training": {
+      "area_um2": 2320.976,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l1_43_d",
+          "reason": "expected 1 from 11188.157 to 11522.277 ps",
+          "word": 5
+        }
+      ],
+      "energy_fj_per_word": 6694.681875,
+      "energy_pj": 53.557455,
+      "errors": {
+        "d": 1
+      },
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1511,
+        "coupling_ff": 183.658535,
+        "ground_caps": 1245,
+        "ground_ff": 590.185871,
+        "internal_nodes": 367,
+        "resistors": 1067
+      },
+      "launches": 8,
+      "margin_ps": [
+        241.689,
+        241.69
+      ],
+      "min_margin_ps": 241.689,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 4.713276,
+      "occupied_pj": 6.739985,
+      "occupied_start": 3,
+      "period_ps": 1430,
+      "read_guard_ps": 20,
+      "read_ps": 3139.689,
+      "samples": 3646,
+      "samples_sha256": "73526b53c0c64b7eb44f6cbe9340626b1d8c2720fe78bd4a5539d724bce4a4dc",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "904be90e5fe75a53a2c6bc77fe9f8405af728d8462848e2875553baf637f5b85"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 407.5,
+          "max_x_delay_ps": 392.5,
+          "min_d_margin_ps": 45.46,
+          "min_x_high_ps": 1012.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 382.5,
+          "max_x_delay_ps": 386.5,
+          "min_d_margin_ps": 63.33,
+          "min_x_high_ps": 618.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 3
+    }
+  },
+  "padTrain": {
+    "archive": "padded3.tar.xz",
+    "mapped_sha256": "f6759ad3df64a43708552284eda1dc7e673b9efc106c11d4d1c0a8b9e96768f5",
+    "spef_sha256": "1b41a3cac434381914288f887554ea74fc7c22da871cc0d50668f3f5106403b4",
+    "schedule": {
+      "estimated_pin_caps_ff": {
+        "D": 1.4,
+        "E": 1.4,
+        "FAST": 3.4
+      },
+      "eval_ps": [
+        960,
+        2483,
+        4029
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "min_period_ps": 1825,
+      "period_ps": 1825,
+      "phases_ps": [
+        882,
+        2405,
+        3951
+      ],
+      "stages": [
+        {
+          "advance_ps": 78,
+          "eval_closing_ps": 356,
+          "eval_early_ps": 299,
+          "eval_fall_early_ps": 303,
+          "eval_late_ps": 311,
+          "eval_opening_ps": 249,
+          "fall_early_ps": 319,
+          "fall_late_ps": 327,
+          "fast_closing_ps": 384,
+          "fast_opening_ps": 245,
+          "first_ps": 215,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 1380,
+          "min_tail_ps": 257,
+          "recovery_ps": 490,
+          "reset_first_ps": 215,
+          "reset_late_ps": 627,
+          "reset_settled_ps": 1179,
+          "rise_early_ps": 322,
+          "rise_late_ps": 332,
+          "settled_ps": 1179,
+          "x_late_ps": 531
+        },
+        {
+          "advance_ps": 78,
+          "clear_ps": 1620,
+          "eval_closing_ps": 330,
+          "eval_early_ps": 271,
+          "eval_fall_early_ps": 281,
+          "eval_late_ps": 277,
+          "eval_opening_ps": 212,
+          "fall_early_ps": 303,
+          "fall_late_ps": 312,
+          "fast_closing_ps": 375,
+          "fast_opening_ps": 219,
+          "first_ps": 661,
+          "hold_ps": -188,
+          "min_delta_ps": 1523,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 1366,
+          "min_tail_ps": 247,
+          "recovery_ps": 501,
+          "reset_first_ps": 738,
+          "reset_late_ps": 612,
+          "reset_settled_ps": 1802,
+          "rise_early_ps": 300,
+          "rise_late_ps": 312,
+          "settled_ps": 1705,
+          "x_late_ps": 497
+        },
+        {
+          "advance_ps": 78,
+          "clear_ps": 1645,
+          "eval_closing_ps": 310,
+          "eval_early_ps": 247,
+          "eval_fall_early_ps": 262,
+          "eval_late_ps": 260,
+          "eval_opening_ps": 210,
+          "fall_early_ps": 287,
+          "fall_late_ps": 296,
+          "fast_closing_ps": 346,
+          "fast_opening_ps": 221,
+          "first_ps": 682,
+          "hold_ps": -232,
+          "min_delta_ps": 1543,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 847,
+          "min_tail_ps": 243,
+          "recovery_ps": 483,
+          "reset_first_ps": 762,
+          "reset_late_ps": 596,
+          "reset_settled_ps": 1825,
+          "rise_early_ps": 278,
+          "rise_late_ps": 290,
+          "settled_ps": 1723,
+          "x_late_ps": 480
+        }
+      ],
+      "widths_ps": [
+        1413,
+        1395,
+        870
+      ]
+    },
+    "failed_burst": "training",
+    "training": {
+      "area_um2": 3359.472,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "window",
+          "pin": "pin_l0_243_x",
+          "reason": "no complete pulse and reset window",
+          "word": 0
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_243_x",
+          "reason": "no complete pulse and reset window",
+          "word": 1
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_243_x",
+          "reason": "no complete pulse and reset window",
+          "word": 2
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_243_x",
+          "reason": "no complete pulse and reset window",
+          "word": 3
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l2_34_d",
+          "reason": "expected 1 from 5995.663 to 6322.328 ps",
+          "word": 0
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l2_34_d",
+          "reason": "expected 1 from 9645.635 to 9973.099 ps",
+          "word": 2
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l2_34_d",
+          "reason": "expected 1 from 13295.635 to 13623.098 ps",
+          "word": 4
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l2_34_d",
+          "reason": "expected 1 from 16945.623 to 17270.467 ps",
+          "word": 6
+        }
+      ],
+      "energy_fj_per_word": 14772.124,
+      "energy_pj": 118.176992,
+      "errors": {
+        "d": 16,
+        "window": 350
+      },
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1852,
+        "coupling_ff": 243.154799,
+        "ground_caps": 1551,
+        "ground_ff": 762.594029,
+        "internal_nodes": 430,
+        "resistors": 1292
+      },
+      "launches": 8,
+      "margin_ps": [
+        260.498,
+        260.498
+      ],
+      "min_margin_ps": 260.498,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 8.130324,
+      "occupied_pj": 14.837842,
+      "occupied_start": 3,
+      "period_ps": 1825,
+      "read_guard_ps": 20,
+      "read_ps": 4799.498,
+      "samples": 4884,
+      "samples_sha256": "7480733c4e2ab8b2e88028b281f2f529279e77e4327da6417d88f8efbcc15d11",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "6b507af107f430630a742914b879ff68bea62319fba6e2c93ccbae5e9003d332"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 429.0,
+          "max_x_delay_ps": 458.5,
+          "min_d_margin_ps": 204.453,
+          "min_x_high_ps": 1217.0,
+          "pulses": 34,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 417.5,
+          "max_x_delay_ps": 422.5,
+          "min_d_margin_ps": 52.305,
+          "min_x_high_ps": 1235.0,
+          "pulses": 16,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 392.5,
+          "max_x_delay_ps": 382.5,
+          "min_d_margin_ps": 75.494,
+          "min_x_high_ps": 733.0,
+          "pulses": 10,
+          "stage": 2
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 3
+    }
+  },
+  "rt1280": {
+    "archive": "retime5.tar.xz",
+    "mapped_sha256": "15782faa4c9564ec7dd755c14fd7bf5860ffe5d9018169710dc7b94aa561dd01",
+    "spef_sha256": "edfae615ec60ab4f0199b90f5186422a1022d0b53f02c63103fcd6285db0b687",
+    "schedule": {
+      "calibration": {
+        "method": "candidate phase search after remapping",
+        "sta_min_period_ps": 1759
+      },
+      "eval_ps": [
+        592,
+        1432,
+        2304,
+        3200,
+        4105
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "period_ps": 1280,
+      "phases_ps": [
+        514,
+        1341,
+        2226,
+        3145,
+        4027
+      ],
+      "stages": [
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 947,
+          "reset_late_ps": 475,
+          "x_late_ps": 540
+        },
+        {
+          "advance_ps": 91,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 959,
+          "reset_late_ps": 460,
+          "x_late_ps": 515
+        },
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 971,
+          "reset_late_ps": 430,
+          "x_late_ps": 475
+        },
+        {
+          "advance_ps": 55,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 982,
+          "reset_late_ps": 415,
+          "x_late_ps": 450
+        },
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 712,
+          "reset_late_ps": 400,
+          "x_late_ps": 400
+        }
+      ],
+      "widths_ps": [
+        967,
+        979,
+        991,
+        1002,
+        732
+      ]
+    },
+    "failed_burst": "fresh",
+    "training": {
+      "area_um2": 4351.6736,
+      "corner": "tt",
+      "diagnostics": [],
+      "energy_fj_per_word": 21198.053,
+      "energy_pj": 169.584424,
+      "errors": {},
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fixed_read": false,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2271,
+        "coupling_ff": 286.822236,
+        "ground_caps": 1926,
+        "ground_ff": 1027.522741,
+        "internal_nodes": 566,
+        "resistors": 1635
+      },
+      "launches": 8,
+      "margin_ps": [
+        226.462,
+        226.463
+      ],
+      "min_margin_ps": 226.462,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 16.49739,
+      "occupied_pj": 21.116659,
+      "occupied_start": 4,
+      "period_ps": 1280,
+      "read_guard_ps": 20,
+      "read_ps": 4761.462,
+      "samples": 4314,
+      "samples_sha256": "a8a3c43cab98e0e542c8938eaaf8af0ec066274bc5cd86a991a11bfd6dd32f88",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "cb8d47bef8b090c1c38eba3f0960306783bcd1fa8855c18eeefcb908a1c37297"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 463.5,
+          "max_x_delay_ps": 510.5,
+          "min_d_margin_ps": 168.232,
+          "min_x_high_ps": 742.0,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 429.5,
+          "max_x_delay_ps": 432.5,
+          "min_d_margin_ps": 85.718,
+          "min_x_high_ps": 804.0,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 410.5,
+          "max_x_delay_ps": 459.5,
+          "min_d_margin_ps": 49.908,
+          "min_x_high_ps": 785.0,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 412.5,
+          "max_x_delay_ps": 416.5,
+          "min_d_margin_ps": 42.271,
+          "min_x_high_ps": 864.0,
+          "pulses": 15,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 373.5,
+          "max_x_delay_ps": 362.5,
+          "min_d_margin_ps": 53.78,
+          "min_x_high_ps": 594.0,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "pass",
+      "words_in_flight": 4
+    },
+    "fresh": {
+      "area_um2": 4351.6736,
+      "corner": "tt",
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l3_269_d",
+          "reason": "expected 1 from 5905.490 to 6253.680 ps",
+          "word": 1
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l3_269_d",
+          "reason": "expected 1 from 16145.441 to 16495.512 ps",
+          "word": 9
+        }
+      ],
+      "energy_fj_per_word": 21279.516667,
+      "energy_pj": 255.3542,
+      "errors": {
+        "d": 2
+      },
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 2271,
+        "coupling_ff": 286.822236,
+        "ground_caps": 1926,
+        "ground_ff": 1027.522741,
+        "internal_nodes": 566,
+        "resistors": 1635
+      },
+      "launches": 12,
+      "margin_ps": [
+        226.462,
+        226.819
+      ],
+      "min_margin_ps": 226.462,
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "occupied_mw": 16.609709,
+      "occupied_pj": 21.260428,
+      "occupied_start": 4,
+      "period_ps": 1280,
+      "read_guard_ps": 20,
+      "read_ps": 4761.462,
+      "samples": 5866,
+      "samples_sha256": "f2ea8c856e9629bc6b2265ef33aef7459154d25927b9ab9d00b1da496b7a0c51",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "310761da43f46655782bd20bbbce27cf734f023aa4c1a17b44372b53df57780e"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 462.5,
+          "max_x_delay_ps": 510.5,
+          "min_d_margin_ps": 190.917,
+          "min_x_high_ps": 734.0,
+          "pulses": 49,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 433.5,
+          "max_x_delay_ps": 436.0,
+          "min_d_margin_ps": 65.614,
+          "min_x_high_ps": 800.5,
+          "pulses": 31,
+          "stage": 1
+        },
+        {
+          "max_reset_delay_ps": 415.5,
+          "max_x_delay_ps": 454.5,
+          "min_d_margin_ps": 39.793,
+          "min_x_high_ps": 790.0,
+          "pulses": 18,
+          "stage": 2
+        },
+        {
+          "max_reset_delay_ps": 412.5,
+          "max_x_delay_ps": 416.5,
+          "min_d_margin_ps": 43.975,
+          "min_x_high_ps": 864.0,
+          "pulses": 15,
+          "stage": 3
+        },
+        {
+          "max_reset_delay_ps": 373.5,
+          "max_x_delay_ps": 362.5,
+          "min_d_margin_ps": 47.772,
+          "min_x_high_ps": 594.0,
+          "pulses": 10,
+          "stage": 4
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "verdict": "fail",
+      "words_in_flight": 4
+    }
+  },
+  "lean820": {
+    "archive": "lean2.tar.xz",
+    "mapped_sha256": "da943a3fb2f49600f822a365b8624d8b3d017e0c6ad29cf6059005c3f07257d3",
+    "spef_sha256": "d1bfc8350ea25ae7071961ceba8c6de110510aefdf4bf10defd3f31ebd41b60a",
+    "schedule": {
+      "calibration": {
+        "method": "candidate phase search on the original route",
+        "sta_min_period_ps": 2237
+      },
+      "eval_ps": [
+        1135,
+        1954
+      ],
+      "eval_width_ps": 180,
+      "guard_ps": 30,
+      "period_ps": 820,
+      "phases_ps": [
+        1080,
+        1899
+      ],
+      "stages": [
+        {
+          "advance_ps": 55,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 575,
+          "reset_late_ps": 420,
+          "x_late_ps": 485
+        },
+        {
+          "advance_ps": 55,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 525,
+          "reset_late_ps": 405,
+          "x_late_ps": 410
+        }
+      ],
+      "widths_ps": [
+        595,
+        545
+      ]
+    },
+    "failed_burst": "training",
+    "training": {
+      "verdict": "fail",
+      "errors": {
+        "d": 82,
+        "window": 112,
+        "reset": 49,
+        "pulse": 46,
+        "x": 38,
+        "read": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 0,
+          "reason": "expected 1 from 2098.149 to 2437.840 ps"
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "word": 0,
+          "reason": "no complete pulse and reset window"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 1,
+          "reason": "expected 0 from 2918.079 to 3256.600 ps"
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "word": 1,
+          "reason": "no complete pulse and reset window"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 2,
+          "reason": "expected 1 from 3737.955 to 4077.893 ps"
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "word": 2,
+          "reason": "no complete pulse and reset window"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 3,
+          "reason": "expected 0 from 4558.018 to 4898.003 ps"
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "word": 3,
+          "reason": "no complete pulse and reset window"
+        },
+        {
+          "kind": "reset",
+          "pin": "pin_l0_34_x",
+          "word": 0,
+          "reason": "expected low from 2945.000 to 2898.587 ps"
+        },
+        {
+          "kind": "reset",
+          "pin": "pin_l0_34_x",
+          "word": 6,
+          "reason": "expected low from 7865.000 to 7817.554 ps"
+        },
+        {
+          "kind": "reset",
+          "pin": "pin_l0_35_x",
+          "word": 2,
+          "reason": "expected low from 4585.000 to 4538.685 ps"
+        },
+        {
+          "kind": "reset",
+          "pin": "pin_l0_265_x",
+          "word": 0,
+          "reason": "expected low from 2945.000 to 2897.695 ps"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_34_x",
+          "word": 0,
+          "reason": "90% crossings at 3231.458 and 3555.015 ps"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_34_x",
+          "word": 2,
+          "reason": "90% crossings at 4948.225 and 5184.450 ps"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_34_x",
+          "word": 4,
+          "reason": "90% crossings at 6526.942 and 6830.666 ps"
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_34_x",
+          "word": 0,
+          "reason": "expected 1 from 3214.000 to 3495.221 ps"
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_34_x",
+          "word": 2,
+          "reason": "expected 1 from 4854.000 to 5133.951 ps"
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_34_x",
+          "word": 4,
+          "reason": "expected 1 from 6494.000 to 6773.944 ps"
+        },
+        {
+          "kind": "pulse",
+          "pin": "sum0",
+          "word": 0,
+          "reason": "90% crossings at 3231.523 and 3555.078 ps"
+        },
+        {
+          "kind": "x",
+          "pin": "sum0",
+          "word": 0,
+          "reason": "expected 1 from 3214.000 to 3495.221 ps"
+        },
+        {
+          "kind": "read",
+          "pin": null,
+          "word": null,
+          "reason": "no common output read with 20 ps on both sides"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": 43.1,
+          "max_x_delay_ps": 496.5,
+          "max_reset_delay_ps": 396.5,
+          "min_x_high_ps": 370.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 35.868,
+          "max_x_delay_ps": 436.04,
+          "max_reset_delay_ps": 381.04,
+          "min_x_high_ps": 357.46
+        }
+      ],
+      "launches": 8,
+      "samples": 2507,
+      "area_um2": 2320.976,
+      "period_ps": 820,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": null,
+      "margin_ps": null,
+      "min_margin_ps": null,
+      "energy_pj": 46.325921,
+      "energy_fj_per_word": 5790.740125,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [],
+      "words_in_flight": null,
+      "occupied_start": null,
+      "occupied_pj": null,
+      "occupied_mw": null,
+      "samples_sha256": "ec9ab194e5d1b82f06053a6878eea7ac4d4d263232794f5c7324a9e7ca337b82",
+      "sha256": {
+        "run.sp": "d60b6ea7ed3dca5406e9f8b114b76f7587034c6652305ac2e96db5652720e286",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1067,
+        "ground_caps": 1245,
+        "coupling_caps": 1511,
+        "internal_nodes": 367,
+        "ground_ff": 590.185871,
+        "coupling_ff": 183.658535
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "lean1456": {
+    "archive": "lean2.tar.xz",
+    "mapped_sha256": "da943a3fb2f49600f822a365b8624d8b3d017e0c6ad29cf6059005c3f07257d3",
+    "spef_sha256": "d1bfc8350ea25ae7071961ceba8c6de110510aefdf4bf10defd3f31ebd41b60a",
+    "schedule": {
+      "calibration": {
+        "method": "candidate phase search on the original route",
+        "sta_min_period_ps": 2237
+      },
+      "eval_ps": [
+        1453,
+        2547
+      ],
+      "eval_width_ps": 180,
+      "guard_ps": 30,
+      "period_ps": 1456,
+      "phases_ps": [
+        1398,
+        2492
+      ],
+      "stages": [
+        {
+          "advance_ps": 55,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 1136,
+          "reset_late_ps": 420,
+          "x_late_ps": 485
+        },
+        {
+          "advance_ps": 55,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 750,
+          "reset_late_ps": 405,
+          "x_late_ps": 410
+        }
+      ],
+      "widths_ps": [
+        1156,
+        770
+      ]
+    },
+    "failed_burst": "holdout",
+    "training": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": 90.506,
+          "max_x_delay_ps": 392.5,
+          "max_reset_delay_ps": 404.96,
+          "min_x_high_ps": 1038.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 47.26,
+          "max_x_delay_ps": 382.5,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 645.0
+        }
+      ],
+      "launches": 8,
+      "samples": 3741,
+      "area_um2": 2320.976,
+      "period_ps": 1456,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 3240.188,
+      "margin_ps": [
+        253.188,
+        253.188
+      ],
+      "min_margin_ps": 253.188,
+      "energy_pj": 53.253426,
+      "energy_fj_per_word": 6656.67825,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.698379,
+      "occupied_mw": 4.600535,
+      "samples_sha256": "781b03f61e9f68fc2d63b097e4409f40ca7e0cd4b5ee2316772d8aa5d1077a5c",
+      "sha256": {
+        "run.sp": "6a1d174c7ef3db7deac95d330523469d54e7d8b2e5f1a5805ed370dc1799cc08",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1067,
+        "ground_caps": 1245,
+        "coupling_caps": 1511,
+        "internal_nodes": 367,
+        "ground_ff": 590.185871,
+        "coupling_ff": 183.658535
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "fresh": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": 32.97,
+          "max_x_delay_ps": 395.5,
+          "max_reset_delay_ps": 409.96,
+          "min_x_high_ps": 1038.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 47.262,
+          "max_x_delay_ps": 382.5,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 645.0
+        }
+      ],
+      "launches": 12,
+      "samples": 5141,
+      "area_um2": 2320.976,
+      "period_ps": 1456,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3240.188,
+      "margin_ps": [
+        253.188,
+        254.334
+      ],
+      "min_margin_ps": 253.188,
+      "energy_pj": 81.364334,
+      "energy_fj_per_word": 6780.361167,
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.954296,
+      "occupied_mw": 4.776302,
+      "samples_sha256": "8e01dfc717c66a77fdd6811f6a31b877bed74478b2d375072f233f74cbcb7846",
+      "sha256": {
+        "run.sp": "a40f1a63ee77a284ebf495a9c1a2b49cef4cf42216d33ad734aca6b256722573",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1067,
+        "ground_caps": 1245,
+        "coupling_caps": 1511,
+        "internal_nodes": 367,
+        "ground_ff": 590.185871,
+        "coupling_ff": 183.658535
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "challenge": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": 33.867,
+          "max_x_delay_ps": 397.5,
+          "max_reset_delay_ps": 409.96,
+          "min_x_high_ps": 1038.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 53.697,
+          "max_x_delay_ps": 383.5,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 643.0
+        }
+      ],
+      "launches": 6,
+      "samples": 3030,
+      "area_um2": 2320.976,
+      "period_ps": 1456,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3240.188,
+      "margin_ps": [
+        253.188,
+        254.313
+      ],
+      "min_margin_ps": 253.188,
+      "energy_pj": 39.135222,
+      "energy_fj_per_word": 6522.537,
+      "expected_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "observed_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 5.854738,
+      "occupied_mw": 4.021111,
+      "samples_sha256": "cb6084066efaf9cc1661fe9317b11aa8da4e87353352a90579c334298e332496",
+      "sha256": {
+        "run.sp": "c39857d04c1ddadb4c62049be284775855c6139652608712ea787a1d9fd99bc4",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1067,
+        "ground_caps": 1245,
+        "coupling_caps": 1511,
+        "internal_nodes": 367,
+        "ground_ff": 590.185871,
+        "coupling_ff": 183.658535
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "holdout": {
+      "verdict": "fail",
+      "errors": {
+        "d": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_268_d",
+          "word": 4,
+          "reason": "expected 0 from 8875.510 to 9210.311 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": 32.572,
+          "max_x_delay_ps": 397.5,
+          "max_reset_delay_ps": 409.96,
+          "min_x_high_ps": 1038.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 53.696,
+          "max_x_delay_ps": 383.12,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 643.0
+        }
+      ],
+      "launches": 6,
+      "samples": 3041,
+      "area_um2": 2320.976,
+      "period_ps": 1456,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3240.188,
+      "margin_ps": [
+        253.188,
+        254.314
+      ],
+      "min_margin_ps": 253.188,
+      "energy_pj": 42.903825,
+      "energy_fj_per_word": 7150.6375,
+      "expected_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "observed_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 7.035644,
+      "occupied_mw": 4.832173,
+      "samples_sha256": "8dc3ab0ce5df1ee4aa690d16d44ffe15a4f08566f4d71d8b0cfa0e16340dd911",
+      "sha256": {
+        "run.sp": "d1f95b37daa1dad9bb2c80329371f388c9e27432f6bd0b07c51154a305e88997",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1067,
+        "ground_caps": 1245,
+        "coupling_caps": 1511,
+        "internal_nodes": 367,
+        "ground_ff": 590.185871,
+        "coupling_ff": 183.658535
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "compact2try1470": {
+    "archive": "trim14.tar.xz",
+    "mapped_sha256": "815eaa0cd0f9e3f97ff63a73d7f559782db92efdc2c05b397ce2a24f8c7f19a4",
+    "spef_sha256": "794ed4baf122b0c609e9d5fdb983906fae5d2083e97d5f94e0a065f671d49dac",
+    "schedule": {
+      "calibration": {
+        "method": "candidate phase search after remapping",
+        "source": "lean1480",
+        "sta_min_period_ps": 2178
+      },
+      "eval_ps": [
+        1455,
+        2542
+      ],
+      "eval_width_ps": 190,
+      "guard_ps": 30,
+      "period_ps": 1470,
+      "phases_ps": [
+        1381,
+        2464
+      ],
+      "stages": [
+        {
+          "advance_ps": 74,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 1159,
+          "reset_late_ps": 420,
+          "x_late_ps": 485
+        },
+        {
+          "advance_ps": 78,
+          "min_eval_ps": 170,
+          "min_leaf_ps": 745,
+          "reset_late_ps": 405,
+          "x_late_ps": 410
+        }
+      ],
+      "widths_ps": [
+        1179,
+        765
+      ]
+    },
+    "failed_burst": "challenge",
+    "training": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": 82.166,
+          "max_x_delay_ps": 397.5,
+          "max_reset_delay_ps": 412.5,
+          "min_x_high_ps": 1031.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 44.17,
+          "max_x_delay_ps": 382.5,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 617.0
+        }
+      ],
+      "launches": 8,
+      "samples": 3733,
+      "area_um2": 2300.9568,
+      "period_ps": 1470,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 3224.53,
+      "margin_ps": [
+        242.53,
+        242.531
+      ],
+      "min_margin_ps": 242.53,
+      "energy_pj": 53.763216,
+      "energy_fj_per_word": 6720.402,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.77831,
+      "occupied_mw": 4.611095,
+      "samples_sha256": "6c35bbb835da5641d4a55561d39eeef19a0f469d3a5ed38ef5e134e7eb0c1a67",
+      "sha256": {
+        "run.sp": "70ca37db0dfac060961382bd19cf2035a9684f5db3085ea76c1f381228f4cd5a",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1075,
+        "ground_caps": 1251,
+        "coupling_caps": 1535,
+        "internal_nodes": 377,
+        "ground_ff": 566.005006,
+        "coupling_ff": 190.296022
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "fresh": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": 30.781,
+          "max_x_delay_ps": 406.5,
+          "max_reset_delay_ps": 412.5,
+          "min_x_high_ps": 1031.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 49.18,
+          "max_x_delay_ps": 380.5,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 619.0
+        }
+      ],
+      "launches": 12,
+      "samples": 5129,
+      "area_um2": 2300.9568,
+      "period_ps": 1470,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3224.53,
+      "margin_ps": [
+        242.53,
+        242.75
+      ],
+      "min_margin_ps": 242.53,
+      "energy_pj": 81.854189,
+      "energy_fj_per_word": 6821.182417,
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 7.012513,
+      "occupied_mw": 4.770417,
+      "samples_sha256": "4cae04281a8ca64f185d9fc2a12acd258a021f81d31a1ac11cde71bdcec3de9e",
+      "sha256": {
+        "run.sp": "32c8798b572bdbe98beb360b25b857ba943b8abac448fc0163e25e32ce9dcd25",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1075,
+        "ground_caps": 1251,
+        "coupling_caps": 1535,
+        "internal_nodes": 377,
+        "ground_ff": 566.005006,
+        "coupling_ff": 190.296022
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "challenge": {
+      "verdict": "fail",
+      "errors": {
+        "d": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_237_d",
+          "word": 1,
+          "reason": "expected 0 from 4540.014 to 4886.308 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": 69.866,
+          "max_x_delay_ps": 402.5,
+          "max_reset_delay_ps": 412.5,
+          "min_x_high_ps": 1032.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 49.975,
+          "max_x_delay_ps": 380.5,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 619.0
+        }
+      ],
+      "launches": 6,
+      "samples": 3029,
+      "area_um2": 2300.9568,
+      "period_ps": 1470,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3224.53,
+      "margin_ps": [
+        242.53,
+        243.005
+      ],
+      "min_margin_ps": 242.53,
+      "energy_pj": 39.448166,
+      "energy_fj_per_word": 6574.694333,
+      "expected_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "observed_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 5.87624,
+      "occupied_mw": 3.997442,
+      "samples_sha256": "ede0dcf31f74a810b473d3007f1b3350aa63239484ee4b23c41094e1f89757c9",
+      "sha256": {
+        "run.sp": "adff3cd0a7a9a802a1250288801a43f553f0f1200fe7fb36c44ae76b08c33c3f",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1075,
+        "ground_caps": 1251,
+        "coupling_caps": 1535,
+        "internal_nodes": 377,
+        "ground_ff": 566.005006,
+        "coupling_ff": 190.296022
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "lean1376e100": {
+    "archive": "lean2.tar.xz",
+    "mapped_sha256": "da943a3fb2f49600f822a365b8624d8b3d017e0c6ad29cf6059005c3f07257d3",
+    "spef_sha256": "d1bfc8350ea25ae7071961ceba8c6de110510aefdf4bf10defd3f31ebd41b60a",
+    "schedule": {
+      "calibration": {
+        "method": "measured phase search below the automatic planner's 180 ps floor",
+        "source": "lean1480",
+        "source_bursts": [
+          "training",
+          "fresh",
+          "challenge"
+        ]
+      },
+      "eval_ps": [
+        1453,
+        2544
+      ],
+      "eval_width_ps": 100,
+      "guard_ps": 30,
+      "period_ps": 1376,
+      "phases_ps": [
+        1398,
+        2489
+      ],
+      "stages": [
+        {
+          "advance_ps": 55,
+          "min_eval_ps": 80,
+          "min_leaf_ps": 1060,
+          "reset_late_ps": 420,
+          "x_late_ps": 485
+        },
+        {
+          "advance_ps": 55,
+          "min_eval_ps": 80,
+          "min_leaf_ps": 630,
+          "reset_late_ps": 405,
+          "x_late_ps": 410
+        }
+      ],
+      "widths_ps": [
+        1080,
+        650
+      ]
+    },
+    "failed_burst": "training",
+    "training": {
+      "verdict": "fail",
+      "errors": {
+        "e": 26,
+        "read": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "e",
+          "pin": "pin_l0_125_e",
+          "word": null,
+          "reason": "missing or extra gate crossings"
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_169_e",
+          "word": null,
+          "reason": "missing or extra gate crossings"
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_171_e",
+          "word": null,
+          "reason": "missing or extra gate crossings"
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_173_e",
+          "word": null,
+          "reason": "missing or extra gate crossings"
+        },
+        {
+          "kind": "read",
+          "pin": null,
+          "word": null,
+          "reason": "no common output read with 20 ps on both sides"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 16,
+          "min_d_margin_ps": null,
+          "max_x_delay_ps": null,
+          "max_reset_delay_ps": null,
+          "min_x_high_ps": null
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": null,
+          "max_x_delay_ps": null,
+          "max_reset_delay_ps": null,
+          "min_x_high_ps": null
+        }
+      ],
+      "launches": 8,
+      "samples": 3537,
+      "area_um2": 2320.976,
+      "period_ps": 1376,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": null,
+      "margin_ps": null,
+      "min_margin_ps": null,
+      "energy_pj": 50.549233,
+      "energy_fj_per_word": 6318.654125,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [],
+      "words_in_flight": null,
+      "occupied_start": null,
+      "occupied_pj": null,
+      "occupied_mw": null,
+      "samples_sha256": "e350db5e092546f0e642a0fd0eafe5f63b5698806eecb6c3053db878b6f67cb8",
+      "sha256": {
+        "run.sp": "a09d9d8ff334e06fa93446ec82fb303d9028c5074910ba4eccd40537139bb433",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1067,
+        "ground_caps": 1245,
+        "coupling_caps": 1511,
+        "internal_nodes": 367,
+        "ground_ff": 590.185871,
+        "coupling_ff": 183.658535
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "threeBank1230": {
+    "archive": "threeBank.tar.xz",
+    "mapped_sha256": "3f9881ec283722c0128f234939a658a9cbac446a6382d7be99e637b1bba6c16b",
+    "spef_sha256": "e7aa77714dedc431b809b7b8a15c0bf4db42069d132eeecd8c7ea42fb0a4b812",
+    "schedule": {
+      "calibration": {
+        "method": "measured phase search after changing first cut and padding",
+        "source": "v2cal",
+        "source_bursts": [
+          "training"
+        ],
+        "source_route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "c4392e9129ac1266304e43b09fa362902b6fb502c9f34098211c46b88b18712c",
+          "design.def": "c6fdbb1b74af610949ba1a8f1d46f6b90e98b248b00b8307a35b361500c4e831",
+          "design.json": "91fc9ea765a1f3f8405493b56654ecb730294cf5b3d8204bd867a71d59668db9",
+          "design.odb": "8f67b1c5c7db941f78d4bdf0c7f78eefa308e4b9269b05f8525cb4d87aac171c",
+          "design.spef": "a6e7fd41676e68807028ea911da48565571184448560ca95079f57e645e7872a",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "6ea3fe543a35816112bcac9de0080e45a92a867291df9d447ce4e00a4c92140d",
+          "mapped.v": "664c01be784d6fe805c384472fca4b0d2e1665317a00afc7c02e83a0ca066af2",
+          "nets.json": "c77ed5c56decd0ab81c827a3dbc7dc2809d1b92d821042ff220e2bef40f5f362",
+          "pins.tsv": "a0989e700413a3280933202dffe741bdb53a31beed45c33141688ce0177e0555",
+          "placed.def": "646e4e568ab361380f02da552838b8890545eafd3393c703b1e452e7582d2309",
+          "placement.json": "4be6d5019a7adcc73b69c7522860498396c346b0c3979115d58aadc1e79c2372",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "485f149ed3cb93868ea7c316fc4506ad4be575f6265a0b31e5bbebbb05f85095",
+          "route.guide": "f1e9cebd6127ff37cee11c50b6c6f62298560e574305e796e6abc58e42e1c1d4",
+          "route.log": "2a72c7d302f86ccbecc576dfae9cbb22f75584aec580e66024a82bbb60e65351",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "sta_reference_190_ps": 1925
+      },
+      "eval_ps": [
+        1185,
+        2020,
+        2855
+      ],
+      "eval_width_ps": 145,
+      "guard_ps": 30,
+      "period_ps": 1230,
+      "phases_ps": [
+        1112,
+        1956,
+        2792
+      ],
+      "stages": [
+        {
+          "advance_ps": 73,
+          "min_eval_ps": 125,
+          "min_leaf_ps": 921,
+          "reset_late_ps": 460,
+          "x_late_ps": 460
+        },
+        {
+          "advance_ps": 64,
+          "min_eval_ps": 125,
+          "min_leaf_ps": 910,
+          "reset_late_ps": 445,
+          "x_late_ps": 430
+        },
+        {
+          "advance_ps": 63,
+          "min_eval_ps": 125,
+          "min_leaf_ps": 665,
+          "reset_late_ps": 430,
+          "x_late_ps": 415
+        }
+      ],
+      "widths_ps": [
+        941,
+        930,
+        685
+      ]
+    },
+    "failed_burst": "training",
+    "training": {
+      "verdict": "fail",
+      "errors": {
+        "window": 140,
+        "d": 3
+      },
+      "diagnostics": [
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "word": 0,
+          "reason": "no complete pulse and reset window"
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "word": 1,
+          "reason": "no complete pulse and reset window"
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "word": 2,
+          "reason": "no complete pulse and reset window"
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "word": 3,
+          "reason": "no complete pulse and reset window"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_232_d",
+          "word": 6,
+          "reason": "expected 1 from 9942.110 to 10228.882 ps"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l1_238_d",
+          "word": 1,
+          "reason": "expected 1 from 4617.890 to 4905.230 ps"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l1_238_d",
+          "word": 5,
+          "reason": "expected 1 from 9537.878 to 9824.120 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 20,
+          "min_d_margin_ps": 48.261,
+          "max_x_delay_ps": 409.5,
+          "max_reset_delay_ps": 414.5,
+          "min_x_high_ps": 790.0
+        },
+        {
+          "stage": 1,
+          "pulses": 14,
+          "min_d_margin_ps": 37.152,
+          "max_x_delay_ps": 392.5,
+          "max_reset_delay_ps": 405.0,
+          "min_x_high_ps": 806.0
+        },
+        {
+          "stage": 2,
+          "pulses": 10,
+          "min_d_margin_ps": 61.662,
+          "max_x_delay_ps": 377.5,
+          "max_reset_delay_ps": 385.5,
+          "min_x_high_ps": 559.0
+        }
+      ],
+      "launches": 8,
+      "samples": 3536,
+      "area_um2": 2741.3792,
+      "period_ps": 1230,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 3503.715,
+      "margin_ps": [
+        203.715,
+        203.715
+      ],
+      "min_margin_ps": 203.715,
+      "energy_pj": 71.463949,
+      "energy_fj_per_word": 8932.993625,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 9.001558,
+      "occupied_mw": 7.31834,
+      "samples_sha256": "bed120ad7c8d7bbffd231b1b6568acb738744d31c119802e1f2192179a4fd4c6",
+      "sha256": {
+        "run.sp": "7de05541b18df541e4013a2cc372d60e436825bb477de1b7e4f685af0df7b96d",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1173,
+        "ground_caps": 1371,
+        "coupling_caps": 1629,
+        "internal_nodes": 397,
+        "ground_ff": 627.465592,
+        "coupling_ff": 196.940878
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "join31450": {
+    "archive": "join3.tar.xz",
+    "mapped_sha256": "161ed68fc1266d227dcb7dd78780d0cded064f2385930be7a9370f045dcaff67",
+    "spef_sha256": "869add72f00c8522c56cc7cae3a5e60a1d0375e244cb504af29af972aae6c21d",
+    "schedule": {
+      "calibration": {
+        "method": "phase search using routed data and carry windows",
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "cdd799960d17ff85db708136f88853b429f7c9123fd5105c8143af7d8b4f1e79",
+          "design.def": "cb4b3f68adfedfa58e5a1ecd0575a2193af2f682396d37bf876343c4217a37f5",
+          "design.json": "6e3f9df424866f93a37fcde8f05b913478d7ded2b110291ab59ef92b46a5137d",
+          "design.odb": "fca6022900521eb48f4cfa8b6dfd1cf9400cdc1d2e2980392f857850590330bc",
+          "design.spef": "869add72f00c8522c56cc7cae3a5e60a1d0375e244cb504af29af972aae6c21d",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "026f7b85189e387fc74add2714765a32d11341140e0b7563ecdd5ac870d41c1c",
+          "mapped.v": "161ed68fc1266d227dcb7dd78780d0cded064f2385930be7a9370f045dcaff67",
+          "nets.json": "0a357d6914a86c7a3aae922d854bca7eb982d17d706e50bc94c55226d92a9ed8",
+          "pins.tsv": "f99c83eea125c21be5766181d533a9c5ad433cbc379bde1230de397248716748",
+          "placed.def": "18cf8a2ee60a579e28aadb8e90081253d3120f68c95899223dbf447a77d9e6cc",
+          "placement.json": "22f7c6641b4e6ff928f52a6947d4b94a483d1c06b365d06d68a861815ac92bc3",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "6417408ec8b907a9e8ad4f9f281d893eceb5ae21d5054bb721693504d7f4480c",
+          "route.guide": "bda260a37f3450ae80ffb4451dddeca1cbe3af900ff3077028ee1270bcd01c70",
+          "route.log": "e735a9a3ce0e67a9421dfd070e9876a960da98d738fba2fe9d83f16c0c5ffead",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "source": "lean2",
+        "sta_min_period_ps": 2247
+      },
+      "eval_ps": [
+        1405,
+        2493
+      ],
+      "eval_width_ps": 180,
+      "guard_ps": 30,
+      "period_ps": 1450,
+      "phases_ps": [
+        1356,
+        2413
+      ],
+      "stages": [
+        {
+          "advance_ps": 49,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 1150,
+          "reset_late_ps": 330,
+          "x_late_ps": 485
+        },
+        {
+          "advance_ps": 80,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 670,
+          "reset_late_ps": 350,
+          "x_late_ps": 460
+        }
+      ],
+      "widths_ps": [
+        1170,
+        690
+      ]
+    },
+    "failed_burst": "training",
+    "training": {
+      "verdict": "fail",
+      "errors": {
+        "d": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l1_41_d",
+          "word": 5,
+          "reason": "expected 0 from 11351.022 to 11653.732 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 155.129,
+          "max_x_delay_ps": 430.5,
+          "max_reset_delay_ps": 282.5,
+          "min_x_high_ps": 900.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 33.754,
+          "max_x_delay_ps": 379.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 453.0
+        }
+      ],
+      "launches": 8,
+      "samples": 3672,
+      "area_um2": 2239.648,
+      "period_ps": 1450,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 3113.824,
+      "margin_ps": [
+        130.824,
+        130.824
+      ],
+      "min_margin_ps": 130.824,
+      "energy_pj": 48.895829,
+      "energy_fj_per_word": 6111.978625,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.187957,
+      "occupied_mw": 4.267556,
+      "samples_sha256": "ee8afb906262d598ce00a5b05293d2710e6fdf38ea65dd3b17cf51202961cb71",
+      "sha256": {
+        "run.sp": "522e74f2b1bd1d3774507f28f162144b8c6266d494f8302cbd97d9bfc415b20e",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1053,
+        "ground_caps": 1221,
+        "coupling_caps": 1396,
+        "internal_nodes": 364,
+        "ground_ff": 550.60665,
+        "coupling_ff": 167.329503
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "join31400": {
+    "archive": "join3.tar.xz",
+    "mapped_sha256": "161ed68fc1266d227dcb7dd78780d0cded064f2385930be7a9370f045dcaff67",
+    "spef_sha256": "869add72f00c8522c56cc7cae3a5e60a1d0375e244cb504af29af972aae6c21d",
+    "schedule": {
+      "calibration": {
+        "corner": "tt",
+        "method": "carry only with midpoint D guard repair",
+        "projected_safety_ps": {
+          "bank0_hold": 131.383,
+          "bank0_reset": 10.872,
+          "bank0_setup": 131.129,
+          "bank0_tail": 774.737,
+          "bank1_hold": 10.768,
+          "bank1_reset": 381.743,
+          "bank1_setup": 11.586,
+          "bank1_tail": 380.055,
+          "eval_recovery": 1180
+        },
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "cdd799960d17ff85db708136f88853b429f7c9123fd5105c8143af7d8b4f1e79",
+          "design.def": "cb4b3f68adfedfa58e5a1ecd0575a2193af2f682396d37bf876343c4217a37f5",
+          "design.json": "6e3f9df424866f93a37fcde8f05b913478d7ded2b110291ab59ef92b46a5137d",
+          "design.odb": "fca6022900521eb48f4cfa8b6dfd1cf9400cdc1d2e2980392f857850590330bc",
+          "design.spef": "869add72f00c8522c56cc7cae3a5e60a1d0375e244cb504af29af972aae6c21d",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "026f7b85189e387fc74add2714765a32d11341140e0b7563ecdd5ac870d41c1c",
+          "mapped.v": "161ed68fc1266d227dcb7dd78780d0cded064f2385930be7a9370f045dcaff67",
+          "nets.json": "0a357d6914a86c7a3aae922d854bca7eb982d17d706e50bc94c55226d92a9ed8",
+          "pins.tsv": "f99c83eea125c21be5766181d533a9c5ad433cbc379bde1230de397248716748",
+          "placed.def": "18cf8a2ee60a579e28aadb8e90081253d3120f68c95899223dbf447a77d9e6cc",
+          "placement.json": "22f7c6641b4e6ff928f52a6947d4b94a483d1c06b365d06d68a861815ac92bc3",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "6417408ec8b907a9e8ad4f9f281d893eceb5ae21d5054bb721693504d7f4480c",
+          "route.guide": "bda260a37f3450ae80ffb4451dddeca1cbe3af900ff3077028ee1270bcd01c70",
+          "route.log": "e735a9a3ce0e67a9421dfd070e9876a960da98d738fba2fe9d83f16c0c5ffead",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "samples_sha256": "ee8afb906262d598ce00a5b05293d2710e6fdf38ea65dd3b17cf51202961cb71",
+        "source": "join31450",
+        "source_audit": {
+          "d": 1
+        },
+        "source_period_ps": 1450,
+        "source_words": 8,
+        "sta_min_period_ps": 2247,
+        "step_ps": 5
+      },
+      "eval_ps": [
+        1411,
+        2473
+      ],
+      "eval_width_ps": 180,
+      "guard_ps": 30,
+      "min_period_ps": 1369,
+      "period_ps": 1400,
+      "phases_ps": [
+        1362,
+        2393
+      ],
+      "stages": [
+        {
+          "advance_ps": 49,
+          "measured_d_margin_ps": 155.129,
+          "measured_max_reset_ps": 282.5,
+          "measured_max_x_ps": 430.5,
+          "measured_min_lead_ps": 41.29,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 1136,
+          "reset_late_ps": 285,
+          "x_late_ps": 435
+        },
+        {
+          "advance_ps": 80,
+          "measured_d_margin_ps": 28.768,
+          "measured_max_reset_ps": 302.5,
+          "measured_max_x_ps": 379.5,
+          "measured_min_lead_ps": 47.53,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 749,
+          "reset_late_ps": 305,
+          "x_late_ps": 380
+        }
+      ],
+      "widths_ps": [
+        1156,
+        769
+      ]
+    },
+    "failed_burst": "challenge",
+    "training": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 160.134,
+          "max_x_delay_ps": 428.5,
+          "max_reset_delay_ps": 283.76,
+          "min_x_high_ps": 886.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 40.729,
+          "max_x_delay_ps": 380.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 531.0
+        }
+      ],
+      "launches": 8,
+      "samples": 3594,
+      "area_um2": 2239.648,
+      "period_ps": 1400,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 3093.324,
+      "margin_ps": [
+        210.324,
+        210.324
+      ],
+      "min_margin_ps": 210.324,
+      "energy_pj": 49.024148,
+      "energy_fj_per_word": 6128.0185,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.205369,
+      "occupied_mw": 4.432406,
+      "samples_sha256": "0117a91b117d88cb11d03cf4a95c03a40489f97062dbd3e5cf876e90a80957f5",
+      "sha256": {
+        "run.sp": "cc2c69bdf886129c935f83918a9780a7f79dd5d90cd56f705155acf85bf3a98b",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1053,
+        "ground_caps": 1221,
+        "coupling_caps": 1396,
+        "internal_nodes": 364,
+        "ground_ff": 550.60665,
+        "coupling_ff": 167.329503
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "fresh": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 90.981,
+          "max_x_delay_ps": 433.5,
+          "max_reset_delay_ps": 280.5,
+          "min_x_high_ps": 886.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 43.271,
+          "max_x_delay_ps": 380.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 531.0
+        }
+      ],
+      "launches": 12,
+      "samples": 4934,
+      "area_um2": 2239.648,
+      "period_ps": 1400,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3093.324,
+      "margin_ps": [
+        210.324,
+        210.32
+      ],
+      "min_margin_ps": 210.32,
+      "energy_pj": 77.309528,
+      "energy_fj_per_word": 6442.460667,
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.652616,
+      "occupied_mw": 4.751869,
+      "samples_sha256": "516a627dde8188d5df49b2c24fa14de2ff9b916c5a9a255bf374e6e7eaebbad2",
+      "sha256": {
+        "run.sp": "6170547bc48759017cae688def408f8af01eb3d2c750a8623ae83268b037555c",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1053,
+        "ground_caps": 1221,
+        "coupling_caps": 1396,
+        "internal_nodes": 364,
+        "ground_ff": 550.60665,
+        "coupling_ff": 167.329503
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "challenge": {
+      "verdict": "fail",
+      "errors": {
+        "d": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l1_42_d",
+          "word": 1,
+          "reason": "expected 1 from 5432.245 to 5736.288 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 56.327,
+          "max_x_delay_ps": 433.5,
+          "max_reset_delay_ps": 278.76,
+          "min_x_high_ps": 886.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 48.531,
+          "max_x_delay_ps": 380.5,
+          "max_reset_delay_ps": 297.5,
+          "min_x_high_ps": 536.0
+        }
+      ],
+      "launches": 6,
+      "samples": 2917,
+      "area_um2": 2239.648,
+      "period_ps": 1400,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3093.324,
+      "margin_ps": [
+        210.324,
+        211.957
+      ],
+      "min_margin_ps": 210.324,
+      "energy_pj": 36.979434,
+      "energy_fj_per_word": 6163.239,
+      "expected_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "observed_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 5.573174,
+      "occupied_mw": 3.980839,
+      "samples_sha256": "9dab0e75eebbf5f6e4f4e59a8bce542dfb8e7d3d48ab9007e7de4e269eeead45",
+      "sha256": {
+        "run.sp": "22e25afcc5cbe23fe4ca5c2fa2a949ebe92b772984b363984361ebbde33460d5",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1053,
+        "ground_caps": 1221,
+        "coupling_caps": 1396,
+        "internal_nodes": 364,
+        "ground_ff": 550.60665,
+        "coupling_ff": 167.329503
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "join31398": {
+    "archive": "join3.tar.xz",
+    "mapped_sha256": "161ed68fc1266d227dcb7dd78780d0cded064f2385930be7a9370f045dcaff67",
+    "spef_sha256": "869add72f00c8522c56cc7cae3a5e60a1d0375e244cb504af29af972aae6c21d",
+    "schedule": {
+      "calibration": {
+        "corner": "tt",
+        "method": "project prior routed D windows onto the requested E width",
+        "projected_safety_ps": {
+          "bank0_hold": 58.327,
+          "bank0_reset": 7.443,
+          "bank0_setup": 57.917,
+          "bank0_tail": 765.136,
+          "bank1_hold": 7.212,
+          "bank1_reset": 372.742,
+          "bank1_setup": 6.729,
+          "bank1_tail": 372.05,
+          "eval_recovery": 1193
+        },
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "cdd799960d17ff85db708136f88853b429f7c9123fd5105c8143af7d8b4f1e79",
+          "design.def": "cb4b3f68adfedfa58e5a1ecd0575a2193af2f682396d37bf876343c4217a37f5",
+          "design.json": "6e3f9df424866f93a37fcde8f05b913478d7ded2b110291ab59ef92b46a5137d",
+          "design.odb": "fca6022900521eb48f4cfa8b6dfd1cf9400cdc1d2e2980392f857850590330bc",
+          "design.spef": "869add72f00c8522c56cc7cae3a5e60a1d0375e244cb504af29af972aae6c21d",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "026f7b85189e387fc74add2714765a32d11341140e0b7563ecdd5ac870d41c1c",
+          "mapped.v": "161ed68fc1266d227dcb7dd78780d0cded064f2385930be7a9370f045dcaff67",
+          "nets.json": "0a357d6914a86c7a3aae922d854bca7eb982d17d706e50bc94c55226d92a9ed8",
+          "pins.tsv": "f99c83eea125c21be5766181d533a9c5ad433cbc379bde1230de397248716748",
+          "placed.def": "18cf8a2ee60a579e28aadb8e90081253d3120f68c95899223dbf447a77d9e6cc",
+          "placement.json": "22f7c6641b4e6ff928f52a6947d4b94a483d1c06b365d06d68a861815ac92bc3",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "6417408ec8b907a9e8ad4f9f281d893eceb5ae21d5054bb721693504d7f4480c",
+          "route.guide": "bda260a37f3450ae80ffb4451dddeca1cbe3af900ff3077028ee1270bcd01c70",
+          "route.log": "e735a9a3ce0e67a9421dfd070e9876a960da98d738fba2fe9d83f16c0c5ffead",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "source": "join31400",
+        "source_eval_width_ps": 180,
+        "source_period_ps": 1400,
+        "step_ps": 5,
+        "supply_v": 1.8,
+        "traces": {
+          "challenge": {
+            "d_margins_ps": [
+              56.327,
+              27.212
+            ],
+            "errors": {
+              "d": 1
+            },
+            "samples_sha256": "9dab0e75eebbf5f6e4f4e59a8bce542dfb8e7d3d48ab9007e7de4e269eeead45",
+            "words": 6
+          },
+          "fresh": {
+            "d_margins_ps": [
+              90.981,
+              43.271
+            ],
+            "errors": {},
+            "samples_sha256": "516a627dde8188d5df49b2c24fa14de2ff9b916c5a9a255bf374e6e7eaebbad2",
+            "words": 12
+          },
+          "training": {
+            "d_margins_ps": [
+              160.134,
+              40.729
+            ],
+            "errors": {},
+            "samples_sha256": "0117a91b117d88cb11d03cf4a95c03a40489f97062dbd3e5cf876e90a80957f5",
+            "words": 8
+          }
+        }
+      },
+      "eval_ps": [
+        1392,
+        2450
+      ],
+      "eval_width_ps": 165,
+      "guard_ps": 30,
+      "min_period_ps": 1378,
+      "period_ps": 1398,
+      "phases_ps": [
+        1343,
+        2370
+      ],
+      "stages": [
+        {
+          "advance_ps": 49,
+          "measured_d_margin_ps": 56.327,
+          "measured_max_reset_ps": 283.76,
+          "measured_max_x_ps": 433.5,
+          "measured_min_lead_ps": 41.745,
+          "min_eval_ps": 145,
+          "min_leaf_ps": 1127,
+          "reset_late_ps": 295,
+          "x_late_ps": 455
+        },
+        {
+          "advance_ps": 80,
+          "measured_d_margin_ps": 27.212,
+          "measured_max_reset_ps": 302.5,
+          "measured_max_x_ps": 380.5,
+          "measured_min_lead_ps": 47.644,
+          "min_eval_ps": 145,
+          "min_leaf_ps": 746,
+          "reset_late_ps": 315,
+          "x_late_ps": 405
+        }
+      ],
+      "widths_ps": [
+        1147,
+        766
+      ]
+    },
+    "failed_burst": "holdout",
+    "training": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 141.279,
+          "max_x_delay_ps": 428.5,
+          "max_reset_delay_ps": 278.5,
+          "min_x_high_ps": 877.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 39.807,
+          "max_x_delay_ps": 381.04,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 527.46
+        }
+      ],
+      "launches": 8,
+      "samples": 3571,
+      "area_um2": 2239.648,
+      "period_ps": 1398,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 3081.32,
+      "margin_ps": [
+        196.32,
+        196.32
+      ],
+      "min_margin_ps": 196.32,
+      "energy_pj": 48.914441,
+      "energy_fj_per_word": 6114.305125,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.193901,
+      "occupied_mw": 4.430544,
+      "samples_sha256": "8f1837bec6c4c4c6b95833485241b622d15a7c42be0c1b099c7fe55bce599db2",
+      "sha256": {
+        "run.sp": "8b320a79a21dffdd27e255f640e47a6b301def9cef69b65bbfcaaeddf6fdc3e8",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1053,
+        "ground_caps": 1221,
+        "coupling_caps": 1396,
+        "internal_nodes": 364,
+        "ground_ff": 550.60665,
+        "coupling_ff": 167.329503
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "fresh": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 127.872,
+          "max_x_delay_ps": 433.5,
+          "max_reset_delay_ps": 278.5,
+          "min_x_high_ps": 872.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 56.48,
+          "max_x_delay_ps": 381.04,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 527.46
+        }
+      ],
+      "launches": 12,
+      "samples": 4903,
+      "area_um2": 2239.648,
+      "period_ps": 1398,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3081.32,
+      "margin_ps": [
+        196.32,
+        196.316
+      ],
+      "min_margin_ps": 196.316,
+      "energy_pj": 77.140778,
+      "energy_fj_per_word": 6428.398167,
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.638767,
+      "occupied_mw": 4.748761,
+      "samples_sha256": "2f5827eefd3258660db913d9cdd200656b594719ec48cd32d71122db2521da9a",
+      "sha256": {
+        "run.sp": "7dc3e9881c44253c81ce936e5b11f21332a4f993205a0c7f8df88a1ae7e5e045",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1053,
+        "ground_caps": 1221,
+        "coupling_caps": 1396,
+        "internal_nodes": 364,
+        "ground_ff": 550.60665,
+        "coupling_ff": 167.329503
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "challenge": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 88.03,
+          "max_x_delay_ps": 433.5,
+          "max_reset_delay_ps": 278.5,
+          "min_x_high_ps": 873.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 40.635,
+          "max_x_delay_ps": 377.5,
+          "max_reset_delay_ps": 297.5,
+          "min_x_high_ps": 536.0
+        }
+      ],
+      "launches": 6,
+      "samples": 2896,
+      "area_um2": 2239.648,
+      "period_ps": 1398,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3081.32,
+      "margin_ps": [
+        196.32,
+        197.957
+      ],
+      "min_margin_ps": 196.32,
+      "energy_pj": 36.925638,
+      "energy_fj_per_word": 6154.273,
+      "expected_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "observed_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 5.559391,
+      "occupied_mw": 3.976675,
+      "samples_sha256": "ad29f55f5511a31a074764f807c0491ceeba5c490d8424c1cc4a05cdf16873c7",
+      "sha256": {
+        "run.sp": "b6ee309e2ddba8ea2f9655384e5bf4cceaecfb8dec7aee2130c74ea9b129a2c5",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1053,
+        "ground_caps": 1221,
+        "coupling_caps": 1396,
+        "internal_nodes": 364,
+        "ground_ff": 550.60665,
+        "coupling_ff": 167.329503
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "holdout": {
+      "verdict": "fail",
+      "errors": {
+        "d": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l1_42_d",
+          "word": 1,
+          "reason": "expected 1 from 5409.421 to 5692.033 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 91.362,
+          "max_x_delay_ps": 433.5,
+          "max_reset_delay_ps": 278.5,
+          "min_x_high_ps": 873.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 61.621,
+          "max_x_delay_ps": 377.5,
+          "max_reset_delay_ps": 297.5,
+          "min_x_high_ps": 536.0
+        }
+      ],
+      "launches": 6,
+      "samples": 2905,
+      "area_um2": 2239.648,
+      "period_ps": 1398,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3081.32,
+      "margin_ps": [
+        196.32,
+        197.958
+      ],
+      "min_margin_ps": 196.32,
+      "energy_pj": 40.211002,
+      "energy_fj_per_word": 6701.833667,
+      "expected_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "observed_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.685585,
+      "occupied_mw": 4.78225,
+      "samples_sha256": "e073280bd26df9dff9ab6adedbaa5fb5549b5fea54e5e31c5477e06056690508",
+      "sha256": {
+        "run.sp": "35e8048d6cebffade865eb6b9a708cb8715a96cd886b4dca12d652e7f90d1b62",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "eeb261b2e7915e579cd28784509d58da25945d811431f7970c88f6ec9f9b2201",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1053,
+        "ground_caps": 1221,
+        "coupling_caps": 1396,
+        "internal_nodes": 364,
+        "ground_ff": 550.60665,
+        "coupling_ff": 167.329503
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "cut3direct820": {
+    "archive": "cut3direct.tar.xz",
+    "mapped_sha256": "9cec79de6cfa5bc7e6f18bf416ba00e5737034b92e43d45235a5e003ab104058",
+    "spef_sha256": "09b0188763096afb1517620e23141d38859cda3a4ea56ca5fa110e2e9e270bc4",
+    "schedule": {
+      "calibration": {
+        "method": "center measured D intervals at 820 ps with recovery reserve",
+        "source": "cut3directp1350-140-1514-2483-64-79-1060-648",
+        "source_period_ps": 1350,
+        "traces": {
+          "challenge": "badcf974731ec9b7d94a019de0fcf55bf5a6853406d1c0f06f1506f43324ffd2",
+          "fresh": "b7f8a633f64dfb373b8a6031eedf92cb7676c9ebd6a74d57d2f422fb8054b020",
+          "training": "54efb26a46becac9a478239189a98184904d533af90cd1ae81afd0a9e3b8b079"
+        }
+      },
+      "eval_ps": [
+        1234,
+        1933
+      ],
+      "eval_width_ps": 140,
+      "guard_ps": 30,
+      "period_ps": 820,
+      "phases_ps": [
+        1170,
+        1854
+      ],
+      "stages": [
+        {
+          "advance_ps": 64,
+          "min_eval_ps": 120,
+          "min_leaf_ps": 535,
+          "reset_late_ps": 295,
+          "x_late_ps": 310
+        },
+        {
+          "advance_ps": 79,
+          "min_eval_ps": 120,
+          "min_leaf_ps": 510,
+          "reset_late_ps": 315,
+          "x_late_ps": 405
+        }
+      ],
+      "widths_ps": [
+        555,
+        530
+      ]
+    },
+    "failed_burst": "training",
+    "training": {
+      "verdict": "fail",
+      "errors": {
+        "d": 58,
+        "pulse": 12,
+        "x": 6,
+        "read": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 0,
+          "reason": "expected 1 from 2102.061 to 2368.718 ps"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 2,
+          "reason": "expected 1 from 3742.096 to 4008.650 ps"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 4,
+          "reason": "expected 1 from 5382.089 to 5649.096 ps"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 6,
+          "reason": "expected 1 from 7021.524 to 7288.721 ps"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_41_x",
+          "word": null,
+          "reason": "10% crossings 8/8, expected 6"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_41_x",
+          "word": null,
+          "reason": "50% crossings 8/8, expected 6"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_41_x",
+          "word": null,
+          "reason": "90% crossings 8/8, expected 6"
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_41_x",
+          "word": 1,
+          "reason": "expected 0 from 4008.000 to 4174.246 ps"
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_41_x",
+          "word": 5,
+          "reason": "expected 0 from 7288.000 to 7453.124 ps"
+        },
+        {
+          "kind": "pulse",
+          "pin": "sum7",
+          "word": null,
+          "reason": "10% crossings 8/8, expected 6"
+        },
+        {
+          "kind": "x",
+          "pin": "sum7",
+          "word": 1,
+          "reason": "expected 0 from 4008.000 to 4174.246 ps"
+        },
+        {
+          "kind": "x",
+          "pin": "sum7",
+          "word": 5,
+          "reason": "expected 0 from 7288.000 to 7453.124 ps"
+        },
+        {
+          "kind": "read",
+          "pin": null,
+          "word": null,
+          "reason": "no common output read with 20 ps on both sides"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 32.324,
+          "max_x_delay_ps": 287.5,
+          "max_reset_delay_ps": 288.5,
+          "min_x_high_ps": 419.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 36.98,
+          "max_x_delay_ps": 431.0,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 248.5
+        }
+      ],
+      "launches": 8,
+      "samples": 2387,
+      "area_um2": 2277.184,
+      "period_ps": 820,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": null,
+      "margin_ps": null,
+      "min_margin_ps": null,
+      "energy_pj": 42.593426,
+      "energy_fj_per_word": 5324.17825,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [],
+      "words_in_flight": null,
+      "occupied_start": null,
+      "occupied_pj": null,
+      "occupied_mw": null,
+      "samples_sha256": "503d5678754361eb08d98bef7e033fb79586810a3dab294f440ed338371dd290",
+      "sha256": {
+        "run.sp": "44af7bc803b70767708ce1b2a0eb2721090feb04377a54055a490cffcc0938c1",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1057,
+        "ground_caps": 1230,
+        "coupling_caps": 1428,
+        "internal_nodes": 364,
+        "ground_ff": 549.453066,
+        "coupling_ff": 182.45106
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "carry5820": {
+    "archive": "carry5.tar.xz",
+    "mapped_sha256": "fce8a0f2cae11547eb02b60843fb13ba18c20715a7aafc7c78b50d32a4fa0f45",
+    "spef_sha256": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+    "schedule": {
+      "calibration": {
+        "method": "center measured D intervals at 820 ps with recovery reserve",
+        "source": "p1330r",
+        "source_period_ps": 1330,
+        "traces": {
+          "challenge": "30686827c202bfa7e324fedcb1e4accc75ce75c32f4a7d5ebf6336a9ef93b110",
+          "fresh": "b6d60a6bd47820d4a04813f0e43db3ed794b04968ced0d9f4cd90f993862406a",
+          "training": "f250d4dbd353efe2e27bdc376d81aef9d1a9dda7b84c070739b84235dcce116f"
+        }
+      },
+      "eval_ps": [
+        1249,
+        1900
+      ],
+      "eval_width_ps": 155,
+      "guard_ps": 30,
+      "period_ps": 820,
+      "phases_ps": [
+        1185,
+        1815
+      ],
+      "stages": [
+        {
+          "advance_ps": 64,
+          "min_eval_ps": 135,
+          "min_leaf_ps": 520,
+          "reset_late_ps": 310,
+          "x_late_ps": 485
+        },
+        {
+          "advance_ps": 85,
+          "min_eval_ps": 135,
+          "min_leaf_ps": 505,
+          "reset_late_ps": 330,
+          "x_late_ps": 480
+        }
+      ],
+      "widths_ps": [
+        540,
+        525
+      ]
+    },
+    "failed_burst": "training",
+    "training": {
+      "verdict": "fail",
+      "errors": {
+        "d": 60,
+        "pulse": 6,
+        "x": 4,
+        "read": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 0,
+          "reason": "expected 1 from 2118.271 to 2410.878 ps"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 2,
+          "reason": "expected 1 from 3758.201 to 4051.328 ps"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 3,
+          "reason": "expected 0 from 4578.305 to 4871.503 ps"
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "word": 4,
+          "reason": "expected 1 from 5397.489 to 5691.291 ps"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_42_x",
+          "word": null,
+          "reason": "10% crossings 5/5, expected 3"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_42_x",
+          "word": null,
+          "reason": "50% crossings 5/5, expected 3"
+        },
+        {
+          "kind": "pulse",
+          "pin": "pin_l1_42_x",
+          "word": null,
+          "reason": "90% crossings 4/4, expected 3"
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_42_x",
+          "word": 1,
+          "reason": "expected 0 from 4050.000 to 4130.649 ps"
+        },
+        {
+          "kind": "x",
+          "pin": "pin_l1_42_x",
+          "word": 5,
+          "reason": "expected 0 from 7330.000 to 7410.779 ps"
+        },
+        {
+          "kind": "pulse",
+          "pin": "sum8",
+          "word": null,
+          "reason": "10% crossings 5/5, expected 3"
+        },
+        {
+          "kind": "x",
+          "pin": "sum8",
+          "word": 1,
+          "reason": "expected 0 from 4050.000 to 4130.649 ps"
+        },
+        {
+          "kind": "x",
+          "pin": "sum8",
+          "word": 5,
+          "reason": "expected 0 from 7330.000 to 7410.779 ps"
+        },
+        {
+          "kind": "read",
+          "pin": null,
+          "word": null,
+          "reason": "no common output read with 20 ps on both sides"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 36.418,
+          "max_x_delay_ps": 413.5,
+          "max_reset_delay_ps": 297.5,
+          "min_x_high_ps": 285.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 43.55,
+          "max_x_delay_ps": 421.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 251.0
+        }
+      ],
+      "launches": 8,
+      "samples": 2378,
+      "area_um2": 2278.4352,
+      "period_ps": 820,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": null,
+      "margin_ps": null,
+      "min_margin_ps": null,
+      "energy_pj": 42.53651,
+      "energy_fj_per_word": 5317.06375,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [],
+      "words_in_flight": null,
+      "occupied_start": null,
+      "occupied_pj": null,
+      "occupied_mw": null,
+      "samples_sha256": "509e108c85375f3feaca3b1403c175c8477ed4855a01e34bbabac41e2c204897",
+      "sha256": {
+        "run.sp": "8ba80309d4f54cb3c2daf3329dc5f53f238e32b329e8ec39c5657275eebf765d",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "ac057d940bcd1dd2ad41ad2e316d98e1fb7c183f35bfe6811960978e93dd68dd",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1071,
+        "ground_caps": 1263,
+        "coupling_caps": 1482,
+        "internal_nodes": 373,
+        "ground_ff": 572.633559,
+        "coupling_ff": 181.996813
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "staggered1325": {
+    "archive": "staggeredCarry.tar.xz",
+    "mapped_sha256": "8c37e719942618617d2067df632062390ef307b9c98356e8942f6d35bb03f7bf",
+    "spef_sha256": "b152c43c047374a75bbb691315386c86a5be0549d8980a51221d89844d88e92b",
+    "schedule": {
+      "calibration": {
+        "corner": "tt",
+        "method": "merged traces with midpoint D guard repair",
+        "projected_safety_ps": {
+          "bank0_hold": 15.488,
+          "bank0_reset": 15.598,
+          "bank0_setup": 15.706,
+          "bank0_tail": 651.841,
+          "bank1_hold": 14.967,
+          "bank1_reset": 341.953,
+          "bank1_setup": 15.142,
+          "bank1_tail": 340.521,
+          "eval_recovery": 1115
+        },
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "75996917d0ad3563550708fa68b85873f76595716ad023077d8673f732a8fe69",
+          "design.def": "b17c511b614e4d550e3dfa09fee2922fd6b529b66fe6ae2ae051dc247496cd96",
+          "design.json": "e5ada49d9dedb1a55cf4dc74902d347c58c95779c0adc429dfefe1050fcba14e",
+          "design.odb": "0eb0c644e63729baaf522f3cd84fbaf5dfa69cb39b179312df0f99fdfcc516a9",
+          "design.spef": "b152c43c047374a75bbb691315386c86a5be0549d8980a51221d89844d88e92b",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "eb9defa518bd74b72be7728c82cb7fd6d9a36b6ad9bdec35ab98694660a5aaaf",
+          "mapped.v": "8c37e719942618617d2067df632062390ef307b9c98356e8942f6d35bb03f7bf",
+          "nets.json": "2db0d6b7a9c8526902c97cb4710fe9f8fbd090690aebd0f66c62b402ec70d25d",
+          "pins.tsv": "319b56cfd21ce7c04c00c7343929aa3ef954099e0ed5648cd5dae24b18c663cf",
+          "placed.def": "58fca03831e3f4d8140a53bf0832f1348256eb7fe3ed5612a1e8b4dc3c9740c9",
+          "placement.json": "f9a4cc694b0e1adbfe10f6ee3b1520a5b572d598b26c8b7d6a6e53d825178d02",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "974680bcee540e833265f97af8be6f0c3728e1b5f251a787e08bc2124288c724",
+          "route.guide": "83e0a3ba3066dc1b74e5f744e464c5e42207ee08a96bbf7009b2c27236fc9593",
+          "route.log": "058d1894d5d4ae61eebcb7fb4d6b28461985f160d6753129c9726e4161202228",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "source": "j1385",
+        "source_period_ps": 1385,
+        "step_ps": 5,
+        "supply_v": 1.8,
+        "traces": {
+          "challenge": {
+            "d_margins_ps": [
+              74.706,
+              75.199
+            ],
+            "errors": {},
+            "samples_sha256": "bcfbab68c90df22a99884fb0379dd4b23a96bdd48eea59821a581c2549e89566",
+            "words": 6
+          },
+          "fresh": {
+            "d_margins_ps": [
+              113.571,
+              65.967
+            ],
+            "errors": {},
+            "samples_sha256": "5faf96336b22b4f3d74df79a0cee8af3628486ab62cee04b10e4758cbdacf88f",
+            "words": 12
+          },
+          "training": {
+            "d_margins_ps": [
+              107.759,
+              48.142
+            ],
+            "errors": {},
+            "samples_sha256": "e76fcc1cc35d2c8d19174ec7071adb0a852aef137519fd19b29978b488cd28de",
+            "words": 8
+          }
+        }
+      },
+      "eval_ps": [
+        1351,
+        2328
+      ],
+      "eval_width_ps": 170,
+      "guard_ps": 30,
+      "min_period_ps": 1295,
+      "period_ps": 1325,
+      "phases_ps": [
+        1299,
+        2248
+      ],
+      "stages": [
+        {
+          "advance_ps": 52,
+          "measured_d_margin_ps": 74.706,
+          "measured_max_reset_ps": 292.5,
+          "measured_max_x_ps": 462.5,
+          "measured_min_lead_ps": 48.094,
+          "min_eval_ps": 150,
+          "min_leaf_ps": 1046,
+          "reset_late_ps": 295,
+          "x_late_ps": 465
+        },
+        {
+          "advance_ps": 80,
+          "measured_d_margin_ps": 48.142,
+          "measured_max_reset_ps": 302.5,
+          "measured_max_x_ps": 380.5,
+          "measured_min_lead_ps": 46.631,
+          "min_eval_ps": 150,
+          "min_leaf_ps": 714,
+          "reset_late_ps": 305,
+          "x_late_ps": 385
+        }
+      ],
+      "widths_ps": [
+        1066,
+        734
+      ]
+    },
+    "failed_burst": "holdout",
+    "training": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 82.722,
+          "max_x_delay_ps": 463.5,
+          "max_reset_delay_ps": 291.0,
+          "min_x_high_ps": 761.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 44.147,
+          "max_x_delay_ps": 380.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 496.0
+        }
+      ],
+      "launches": 8,
+      "samples": 3416,
+      "area_um2": 2253.4112,
+      "period_ps": 1325,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 2933.336,
+      "margin_ps": [
+        190.336,
+        190.337
+      ],
+      "min_margin_ps": 190.336,
+      "energy_pj": 48.800213,
+      "energy_fj_per_word": 6100.026625,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.176709,
+      "occupied_mw": 4.661667,
+      "samples_sha256": "54a3325647cfdb77ee8ee6e492e589eba713d3fdc1283b954845bf63247a5c9f",
+      "sha256": {
+        "run.sp": "9654ecb448c0e51cd36776e387f9e1ad3c6fd891d805ee1b618d2ddca312a74a",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "ac057d940bcd1dd2ad41ad2e316d98e1fb7c183f35bfe6811960978e93dd68dd",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1065,
+        "ground_caps": 1223,
+        "coupling_caps": 1486,
+        "internal_nodes": 371,
+        "ground_ff": 558.125256,
+        "coupling_ff": 180.649982
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "fresh": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 83.55,
+          "max_x_delay_ps": 458.5,
+          "max_reset_delay_ps": 291.0,
+          "min_x_high_ps": 762.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 49.063,
+          "max_x_delay_ps": 380.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 496.0
+        }
+      ],
+      "launches": 12,
+      "samples": 4692,
+      "area_um2": 2253.4112,
+      "period_ps": 1325,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 2933.336,
+      "margin_ps": [
+        190.336,
+        190.337
+      ],
+      "min_margin_ps": 190.336,
+      "energy_pj": 76.457334,
+      "energy_fj_per_word": 6371.4445,
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.565879,
+      "occupied_mw": 4.95538,
+      "samples_sha256": "779c33ae9d39d85eedec64e87b2e9cfffec56cf39505bc8eaaf70fa74a96100c",
+      "sha256": {
+        "run.sp": "59d2fa41567cde395ce3ba69fe7b9ff5d38cbc50a9eb95b4d3715bf6fd8cd093",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "ac057d940bcd1dd2ad41ad2e316d98e1fb7c183f35bfe6811960978e93dd68dd",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1065,
+        "ground_caps": 1223,
+        "coupling_caps": 1486,
+        "internal_nodes": 371,
+        "ground_ff": 558.125256,
+        "coupling_ff": 180.649982
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "challenge": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 44.62,
+          "max_x_delay_ps": 463.5,
+          "max_reset_delay_ps": 286.5,
+          "min_x_high_ps": 761.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 54.166,
+          "max_x_delay_ps": 377.5,
+          "max_reset_delay_ps": 297.5,
+          "min_x_high_ps": 504.0
+        }
+      ],
+      "launches": 6,
+      "samples": 2772,
+      "area_um2": 2253.4112,
+      "period_ps": 1325,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 2933.336,
+      "margin_ps": [
+        190.336,
+        192.406
+      ],
+      "min_margin_ps": 190.336,
+      "energy_pj": 36.620189,
+      "energy_fj_per_word": 6103.364833,
+      "expected_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "observed_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 5.53853,
+      "occupied_mw": 4.180023,
+      "samples_sha256": "ab16efaf02e84e8ce999270565acdc645e44bcef6b3191683cb3e7b1ad0f2a41",
+      "sha256": {
+        "run.sp": "07e224fdec789c62a30fb229fccb6b6ccb19b64fb376d8858f3cb3b54656150d",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "ac057d940bcd1dd2ad41ad2e316d98e1fb7c183f35bfe6811960978e93dd68dd",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1065,
+        "ground_caps": 1223,
+        "coupling_caps": 1486,
+        "internal_nodes": 371,
+        "ground_ff": 558.125256,
+        "coupling_ff": 180.649982
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "holdout": {
+      "verdict": "fail",
+      "errors": {
+        "d": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l1_42_d",
+          "word": 1,
+          "reason": "expected 1 from 5141.957 to 5431.592 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 76.509,
+          "max_x_delay_ps": 463.5,
+          "max_reset_delay_ps": 290.5,
+          "min_x_high_ps": 761.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 49.243,
+          "max_x_delay_ps": 375.5,
+          "max_reset_delay_ps": 297.5,
+          "min_x_high_ps": 506.0
+        }
+      ],
+      "launches": 6,
+      "samples": 2778,
+      "area_um2": 2253.4112,
+      "period_ps": 1325,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 2933.336,
+      "margin_ps": [
+        190.336,
+        192.406
+      ],
+      "min_margin_ps": 190.336,
+      "energy_pj": 39.880245,
+      "energy_fj_per_word": 6646.7075,
+      "expected_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "observed_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.673135,
+      "occupied_mw": 5.036328,
+      "samples_sha256": "6f7039e5faa81b60d1b63efcca86a5b5c8425a88df9f3af52206d828e2300182",
+      "sha256": {
+        "run.sp": "aa4f007a971e2e0a970693717e8404bb0a17a0c64ef3f2902e78f695f3adf723",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "ac057d940bcd1dd2ad41ad2e316d98e1fb7c183f35bfe6811960978e93dd68dd",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1065,
+        "ground_caps": 1223,
+        "coupling_caps": 1486,
+        "internal_nodes": 371,
+        "ground_ff": 558.125256,
+        "coupling_ff": 180.649982
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "cut2p1450": {
+    "archive": "cut2.tar.xz",
+    "mapped_sha256": "be3200f1b773d6a14b9cd8fbc9e874fd5bcc20d879e23adf2f69fcd45b5fc60f",
+    "spef_sha256": "6a3c9c4c5e158d82cc7f5fa29b4c9f20dd3f2d4a8928a8d04a60655bb38f6d97",
+    "schedule": {
+      "calibration": {
+        "method": "candidate search using P15 training, fresh and challenge windows",
+        "source_sha256": "da943a3fb2f49600f822a365b8624d8b3d017e0c6ad29cf6059005c3f07257d3",
+        "sta_min_period_ps": 2136
+      },
+      "eval_ps": [
+        1445,
+        2525
+      ],
+      "eval_width_ps": 180,
+      "guard_ps": 30,
+      "period_ps": 1450,
+      "phases_ps": [
+        1383,
+        2457
+      ],
+      "stages": [
+        {
+          "advance_ps": 62,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 1145,
+          "reset_late_ps": 425,
+          "x_late_ps": 470
+        },
+        {
+          "advance_ps": 68,
+          "min_eval_ps": 160,
+          "min_leaf_ps": 720,
+          "reset_late_ps": 410,
+          "x_late_ps": 420
+        }
+      ],
+      "widths_ps": [
+        1165,
+        740
+      ]
+    },
+    "failed_burst": "fresh",
+    "training": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 77.482,
+          "max_x_delay_ps": 402.5,
+          "max_reset_delay_ps": 404.5,
+          "min_x_high_ps": 1031.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 81.121,
+          "max_x_delay_ps": 367.5,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 617.0
+        }
+      ],
+      "launches": 8,
+      "samples": 3662,
+      "area_um2": 2307.2128,
+      "period_ps": 1450,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 3201.479,
+      "margin_ps": [
+        226.479,
+        226.48
+      ],
+      "min_margin_ps": 226.479,
+      "energy_pj": 51.964555,
+      "energy_fj_per_word": 6495.569375,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.599985,
+      "occupied_mw": 4.551714,
+      "samples_sha256": "326645d57f4ac67463e20442060958396de9e223f028cfad818459fd201eb863",
+      "sha256": {
+        "run.sp": "a286935fbafd8f7e3cf36450c159f4fe6dba40cb1f374a375a432b6cc392515c",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1065,
+        "ground_caps": 1247,
+        "coupling_caps": 1483,
+        "internal_nodes": 368,
+        "ground_ff": 548.717314,
+        "coupling_ff": 185.006712
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "fresh": {
+      "verdict": "fail",
+      "errors": {
+        "d": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_236_d",
+          "word": 7,
+          "reason": "expected 1 from 13190.358 to 13523.176 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 103.199,
+          "max_x_delay_ps": 409.5,
+          "max_reset_delay_ps": 404.5,
+          "min_x_high_ps": 1021.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 76.478,
+          "max_x_delay_ps": 367.5,
+          "max_reset_delay_ps": 382.5,
+          "min_x_high_ps": 617.0
+        }
+      ],
+      "launches": 12,
+      "samples": 5026,
+      "area_um2": 2307.2128,
+      "period_ps": 1450,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3201.479,
+      "margin_ps": [
+        226.479,
+        227.683
+      ],
+      "min_margin_ps": 226.479,
+      "energy_pj": 80.78057,
+      "energy_fj_per_word": 6731.714167,
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.911711,
+      "occupied_mw": 4.766697,
+      "samples_sha256": "4166ed92add58ba66afe74a08cd8537d81af8e5fb0fd0878754c900dfd9dec8d",
+      "sha256": {
+        "run.sp": "8255464f378044e8b16a7e5ab0b43609303193bfcf015ece855a6903b4cfb8c9",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1065,
+        "ground_caps": 1247,
+        "coupling_caps": 1483,
+        "internal_nodes": 368,
+        "ground_ff": 548.717314,
+        "coupling_ff": 185.006712
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  },
+  "cut3direct1310": {
+    "archive": "cut3direct.tar.xz",
+    "mapped_sha256": "9cec79de6cfa5bc7e6f18bf416ba00e5737034b92e43d45235a5e003ab104058",
+    "spef_sha256": "09b0188763096afb1517620e23141d38859cda3a4ea56ca5fa110e2e9e270bc4",
+    "schedule": {
+      "calibration": {
+        "corner": "tt",
+        "method": "merged traces with midpoint D guard repair",
+        "projected_safety_ps": {
+          "bank0_hold": 10.676,
+          "bank0_reset": 53.019,
+          "bank0_setup": 10.402,
+          "bank0_tail": 768.985,
+          "bank1_hold": 31.745,
+          "bank1_reset": 337.176,
+          "bank1_setup": 31.323,
+          "bank1_tail": 337.009,
+          "eval_recovery": 1130
+        },
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "632e0c2dec0d93e0fcfeb8c1899a46de69d49bbab064efbfc4c5c76f763689fd",
+          "design.def": "c227ce93afbb2e06c76d6a38e135026e803359ba163943098d2330301527a0b1",
+          "design.json": "38f00fc13009cc069b5df70fdd08e3557cff42c3145eba90bde680f4dd938a0d",
+          "design.odb": "fa6707eda0f47a6ce70a62b174cb84986d27e2fb09d626fda3e4ce60714d9160",
+          "design.spef": "09b0188763096afb1517620e23141d38859cda3a4ea56ca5fa110e2e9e270bc4",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "layout.tsv": "4df1f7f7d429a7a04b0d167d8ff1771002823e24dd93e7a56e42b1fa699be040",
+          "mapped.v": "9cec79de6cfa5bc7e6f18bf416ba00e5737034b92e43d45235a5e003ab104058",
+          "nets.json": "c9bf1e01b601b1eb4856a0c286accad355bfa6f8d5c13f8df3922025cdbe9c85",
+          "pins.tsv": "d04ba0aa58b5b37125815ccb4be12c057fda48c30a636b6f7344d827c5962d4f",
+          "placed.def": "8f42e5207be89e3de6d0e32519e875e314a35e874648220f7b8e2c9e64106f15",
+          "placement.json": "ab8e2afeeef33ae7ee30453ea6bc2706ea4673bc2fc2f7cdc2325c01682c08a1",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "d56c71e03a5dae31828a4e0e3da2e88f9e6f8570406a4b0fc8f5dfb4da51e1e2",
+          "route.guide": "59f98a69dea45d0ee11ac479d5185ecae3ec8d5e9fbc3b49220179e235cf42df",
+          "route.log": "799a146c9121d48f303393cae1a13f6a84925d5f71ec768e9fa87f28aa8fc6ca",
+          "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+        },
+        "source": "cut3directp1350-140-1514-2483-64-79-1060-648",
+        "source_period_ps": 1350,
+        "sta_eval_width_ps": 180,
+        "step_ps": 5,
+        "supply_v": 1.8,
+        "traces": {
+          "challenge": {
+            "d_margins_ps": [
+              45.676,
+              64.745
+            ],
+            "errors": {},
+            "samples_sha256": "badcf974731ec9b7d94a019de0fcf55bf5a6853406d1c0f06f1506f43324ffd2",
+            "words": 6
+          },
+          "fresh": {
+            "d_margins_ps": [
+              75.402,
+              75.708
+            ],
+            "errors": {},
+            "samples_sha256": "b7f8a633f64dfb373b8a6031eedf92cb7676c9ebd6a74d57d2f422fb8054b020",
+            "words": 12
+          },
+          "training": {
+            "d_margins_ps": [
+              135.242,
+              71.132
+            ],
+            "errors": {},
+            "samples_sha256": "54efb26a46becac9a478239189a98184904d533af90cd1ae81afd0a9e3b8b079",
+            "words": 8
+          }
+        },
+        "sta_reference_180_ps": 2212
+      },
+      "eval_ps": [
+        1479,
+        2410
+      ],
+      "eval_width_ps": 140,
+      "guard_ps": 30,
+      "min_period_ps": 1290,
+      "period_ps": 1310,
+      "phases_ps": [
+        1415,
+        2331
+      ],
+      "stages": [
+        {
+          "advance_ps": 64,
+          "measured_d_margin_ps": 45.676,
+          "measured_max_reset_ps": 287.5,
+          "measured_max_x_ps": 287.5,
+          "measured_min_lead_ps": 33.151,
+          "min_eval_ps": 120,
+          "min_leaf_ps": 999,
+          "reset_late_ps": 290,
+          "x_late_ps": 290
+        },
+        {
+          "advance_ps": 79,
+          "measured_d_margin_ps": 64.745,
+          "measured_max_reset_ps": 302.5,
+          "measured_max_x_ps": 378.5,
+          "measured_min_lead_ps": 45.337,
+          "min_eval_ps": 120,
+          "min_leaf_ps": 704,
+          "reset_late_ps": 305,
+          "x_late_ps": 380
+        }
+      ],
+      "widths_ps": [
+        1019,
+        724
+      ]
+    },
+    "failed_burst": "holdout",
+    "training": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 128.235,
+          "max_x_delay_ps": 287.5,
+          "max_reset_delay_ps": 288.5,
+          "min_x_high_ps": 880.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 69.129,
+          "max_x_delay_ps": 381.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 486.0
+        }
+      ],
+      "launches": 8,
+      "samples": 3403,
+      "area_um2": 2277.184,
+      "period_ps": 1310,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": false,
+      "read_ps": 3008.809,
+      "margin_ps": [
+        188.809,
+        188.809
+      ],
+      "min_margin_ps": 188.809,
+      "energy_pj": 47.973147,
+      "energy_fj_per_word": 5996.643375,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.08396,
+      "occupied_mw": 4.644245,
+      "samples_sha256": "ae681721113da6903e868afb82dab179389cbe16673383b81e73693b922eebd8",
+      "sha256": {
+        "run.sp": "c4f980a014aa0824958bd464b76f991e458e9e271687508a2b34f0b8a35b861f",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1057,
+        "ground_caps": 1230,
+        "coupling_caps": 1428,
+        "internal_nodes": 364,
+        "ground_ff": 549.453066,
+        "coupling_ff": 182.45106
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "fresh": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 40.396,
+          "max_x_delay_ps": 286.0,
+          "max_reset_delay_ps": 288.5,
+          "min_x_high_ps": 881.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 65.273,
+          "max_x_delay_ps": 381.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 486.0
+        }
+      ],
+      "launches": 12,
+      "samples": 4667,
+      "area_um2": 2277.184,
+      "period_ps": 1310,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3008.809,
+      "margin_ps": [
+        188.809,
+        188.791
+      ],
+      "min_margin_ps": 188.791,
+      "energy_pj": 75.100094,
+      "energy_fj_per_word": 6258.341167,
+      "expected_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "observed_words": [
+        271,
+        511,
+        512,
+        409,
+        0,
+        800,
+        406,
+        512,
+        511,
+        295,
+        258,
+        108
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.444823,
+      "occupied_mw": 4.919712,
+      "samples_sha256": "99f257ea000d02c2d45c30b8db1f886855d1484af760fe855576362eca9229e9",
+      "sha256": {
+        "run.sp": "b75275e4c4912082ee99ab822ff8920e4a94acbba32459429305c7dc1ea411f7",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1057,
+        "ground_caps": 1230,
+        "coupling_caps": 1428,
+        "internal_nodes": 364,
+        "ground_ff": 549.453066,
+        "coupling_ff": 182.45106
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "challenge": {
+      "verdict": "pass",
+      "errors": {},
+      "diagnostics": [],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 38.602,
+          "max_x_delay_ps": 287.5,
+          "max_reset_delay_ps": 288.5,
+          "min_x_high_ps": 881.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 62.375,
+          "max_x_delay_ps": 377.5,
+          "max_reset_delay_ps": 297.5,
+          "min_x_high_ps": 495.0
+        }
+      ],
+      "launches": 6,
+      "samples": 2765,
+      "area_um2": 2277.184,
+      "period_ps": 1310,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3008.809,
+      "margin_ps": [
+        188.809,
+        189.658
+      ],
+      "min_margin_ps": 188.809,
+      "energy_pj": 35.990831,
+      "energy_fj_per_word": 5998.471833,
+      "expected_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "observed_words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 5.400058,
+      "occupied_mw": 4.122182,
+      "samples_sha256": "1d67d59e80e21868ef015e81a34236668b562e837832e7d142906dcb50a8346e",
+      "sha256": {
+        "run.sp": "3c70fc6dc65ef2af6d7596529201c4332b01867ce785d939043e8f44a469c0e4",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1057,
+        "ground_caps": 1230,
+        "coupling_caps": 1428,
+        "internal_nodes": 364,
+        "ground_ff": 549.453066,
+        "coupling_ff": 182.45106
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    },
+    "holdout": {
+      "verdict": "fail",
+      "errors": {
+        "d": 1
+      },
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l1_42_d",
+          "word": 1,
+          "reason": "expected 1 from 5194.038 to 5442.967 ps"
+        }
+      ],
+      "stages": [
+        {
+          "stage": 0,
+          "pulses": 15,
+          "min_d_margin_ps": 52.823,
+          "max_x_delay_ps": 287.5,
+          "max_reset_delay_ps": 288.5,
+          "min_x_high_ps": 881.0
+        },
+        {
+          "stage": 1,
+          "pulses": 10,
+          "min_d_margin_ps": 94.005,
+          "max_x_delay_ps": 376.5,
+          "max_reset_delay_ps": 302.5,
+          "min_x_high_ps": 496.0
+        }
+      ],
+      "launches": 6,
+      "samples": 2771,
+      "area_um2": 2277.184,
+      "period_ps": 1310,
+      "guard_ps": 30,
+      "read_guard_ps": 20,
+      "fixed_read": true,
+      "read_ps": 3008.809,
+      "margin_ps": [
+        188.809,
+        190.475
+      ],
+      "min_margin_ps": 188.809,
+      "energy_pj": 39.373187,
+      "energy_fj_per_word": 6562.197833,
+      "expected_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "observed_words": [
+        0,
+        885,
+        123,
+        552,
+        471,
+        70
+      ],
+      "words_in_flight": 3,
+      "occupied_start": 3,
+      "occupied_pj": 6.57767,
+      "occupied_mw": 5.021122,
+      "samples_sha256": "1e8cb3e373dcae2fe987ec3ce3949c9925babcd10ea008e9a8aa06e80bce67ee",
+      "sha256": {
+        "run.sp": "14493e82f232c8da2e3702f37433a91f07bdca296b019d84e96298b0612382b4",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "a984067ddb160f4dc35634be49280e80edda813b4906ad589160fd6ed9460ecc",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f"
+      },
+      "interconnect": {
+        "resistors": 1057,
+        "ground_caps": 1230,
+        "coupling_caps": 1428,
+        "internal_nodes": 364,
+        "ground_ff": 549.453066,
+        "coupling_ff": 182.45106
+      },
+      "corner": "tt",
+      "step_ps": 5,
+      "supply_v": 1.8
+    }
+  }
+}

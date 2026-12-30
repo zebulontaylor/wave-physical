@@ -1,0 +1,30 @@
+.subckt pulse_relay D E FAST X vdd
+X0 X FAST vdd 0 sky130_fd_pr__nfet_01v8 l=0.5 w=0.42 as=0.1239 ps=1.43 ad=0.1239 pd=1.43
+X1 g FAST vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.65 as=0.195 ps=1.9 ad=0.195 pd=1.9
+X2 vdd g X vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.9 as=0.27 ps=2.4 ad=0.27 pd=2.4
+X3 0 g X 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.65 as=0.195 ps=1.9 ad=0.195 pd=1.9
+X4 g E mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.65 as=0.10725 ps=0.98 ad=0.195 pd=1.9
+X5 mid D 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.65 as=0.195 ps=1.9 ad=0.10725 pd=0.98
+C0 vdd FAST 0.13793f
+C1 vdd g 0.53084f
+C2 vdd X 0.1622f
+C3 vdd D 0.03042f
+C4 vdd E 0.0485f
+C5 vdd mid 0.00144f
+C6 FAST g 0.05027f
+C7 FAST X 0.04363f
+C8 FAST E 0.01275f
+C9 g X 0.11965f
+C10 g D 0.00361f
+C11 g E 0.04789f
+C12 g mid 0.00649f
+C16 D E 0.07576f
+C18 E mid 0.00275f
+C19 mid 0 0.01098f
+C20 E 0 0.09948f
+C21 D 0 0.09447f
+C22 X 0 0.20776f
+C23 g 0 0.40872f
+C24 FAST 0 0.1786f
+C25 vdd 0 1.55534f
+.ends

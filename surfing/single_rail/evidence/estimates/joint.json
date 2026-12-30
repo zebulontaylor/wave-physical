@@ -1,0 +1,2737 @@
+{
+  "advance_ps": 110,
+  "archive": "joint.tar.xz",
+  "archive_sha256": "8266975c092fd83791370e6dc965b157a4ea25cd37959b1004125a9c72ceb31f",
+  "area_limit_um2": 2321.0,
+  "command": "python3 -B -m surfing.single_rail.optimize build/surfing/ns_search/joint --cuts 3 --rounds 2 --beam 2 --moves-per-parent 12 --target-ps 1000 --area-limit 2321 --guard-ps 30 --advance-ps 110 --eval-width-ps 155 --route-rounds 1 --route-budget 4 --wave-route",
+  "energy_limit_ff": null,
+  "eval_width_ps": 155,
+  "guard_ps": 30,
+  "liberty_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+  "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+  "p24_extracted": {
+    "area_um2": 2278.4352,
+    "energy_proxy_ff": 927.230552,
+    "mapped_sha256": "fce8a0f2cae11547eb02b60843fb13ba18c20715a7aafc7c78b50d32a4fa0f45",
+    "min_period_ps": 1923,
+    "move": {
+      "archive": "carry5.tar.xz",
+      "kind": "seed"
+    },
+    "parent": null,
+    "proved": true,
+    "relays": [
+      15,
+      10
+    ],
+    "spef_sha256": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+    "variant": "seed00",
+    "wiring": "extracted"
+  },
+  "physical": {
+    "beam": 2,
+    "best": "seed000",
+    "moves_per_parent": 12,
+    "proposed": [
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 971.904514,
+        "mapped_sha256": "9c1dc95fbde6e83075eb06e443c00331d6a0af12f98d37d2d854a1f1c305e310",
+        "min_period_ps": 1814,
+        "move": {
+          "changes": [
+            {
+              "from": "leaf0_1",
+              "relay": "l0_37",
+              "to": "root0"
+            }
+          ],
+          "fanout_limit": 10,
+          "gain_ps": 0,
+          "kind": "pulse",
+          "pin": "FAST",
+          "stage": 0
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "61d4889794d43e643addd4a6d0a366c7742e43221f7953f33ab41f0fe7bc10b4",
+        "variant": "seed000_r1_011",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 972.97749,
+        "mapped_sha256": "b4822b95704ab8fd362a3c7d4911b7fea885bb43d53e32a8605a11d887da0605",
+        "min_period_ps": 1815,
+        "move": {
+          "changes": [
+            {
+              "from": "leaf0_1",
+              "relay": "l0_37",
+              "to": "root0"
+            },
+            {
+              "from": "root0",
+              "relay": "l0_260",
+              "to": "leaf0_1"
+            }
+          ],
+          "gain_ps": 0,
+          "kind": "pulse",
+          "pin": "FAST",
+          "stage": 0
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "3d30c497c8a4d9002a110bcbce55a79fd0d0badbbf1d92671b86c7f64c376121",
+        "variant": "seed000_r1_010",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 975.467254,
+        "mapped_sha256": "13fb8f39a1ffccb8ab79b4b002db816f5e980d6552bac68fb412c28340efafdd",
+        "min_period_ps": 1815,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "A",
+            "B"
+          ],
+          "target": "g233"
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "a1ae7beb5cb2949581618abe8233b3f5933057e0dcc8612a97dc39eb99b20b66",
+        "variant": "seed000_r1_001",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 975.467254,
+        "mapped_sha256": "704f6c018f208dba9c547e448a6e2d1b9e02fba45304656214ddd72b295c990e",
+        "min_period_ps": 1815,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "B1",
+            "B2"
+          ],
+          "target": "g201"
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "2c8ce12c84f9ec1dab6c523d258434d969a9a86120c77ffef56148640678f624",
+        "variant": "seed000_r1_006",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2305.9616,
+        "energy_proxy_ff": 975.481449,
+        "mapped_sha256": "05e146bdfd314afeac50c2a0c64c8a688ffdbc1e23892c373ac02e979aba8915",
+        "min_period_ps": 1815,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g260/A1"
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "35dbb843083e0a0e3663362beaa43f7c720f4f5789e31d6a245a7d293e986ac2",
+        "variant": "seed000_r1_002",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2302.208,
+        "energy_proxy_ff": 976.112042,
+        "mapped_sha256": "ef3093a87c13b81e53dda6f8d6dd791b7a9f1bba9a910f263266d7e37c3302ff",
+        "min_period_ps": 1815,
+        "move": {
+          "kind": "rewrite",
+          "option": "split",
+          "target": "g201"
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "c3afe0cf7fd69a289f5526c3bd87050be7ffad701a186d47e8c5eb2d0a97e506",
+        "variant": "seed000_r1_003",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2303.4592,
+        "energy_proxy_ff": 976.942199,
+        "mapped_sha256": "bf5c10fa8ee801e32b0ba159cdcb7c57b02693a4d35d7ece44f2da0c17d901cc",
+        "min_period_ps": 1815,
+        "move": {
+          "cell": "xor2_2",
+          "kind": "size",
+          "target": "g233"
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "865d21e1c43ef9a7ee96a51ec7ccf4647fcbc00b63620eb848af2331e005e765",
+        "variant": "seed000_r1_005",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2304.7104,
+        "energy_proxy_ff": 977.92471,
+        "mapped_sha256": "bd8d3f429dbec7cad6c9d991065cbb343ffa0d99ff1f71e27a2f2907ac871ade",
+        "min_period_ps": 1815,
+        "move": {
+          "kind": "duplicate",
+          "sink": "g237/B2",
+          "target": "g233"
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "9d62fa6ecd3abdb7f3a92f276adb794204dcb6f528ce0b9b7d64af6c7c7fabae",
+        "variant": "seed000_r1_004",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2315.9712,
+        "energy_proxy_ff": 1023.348618,
+        "mapped_sha256": "cfcf42465e2449715e86dbdfd84dc64865db276ca981ea4e8537759bd6a83fd5",
+        "min_period_ps": 1815,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g122/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g234/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g260/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g262/A2"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "g43/B1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g93/B"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_268/D"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_36/D"
+            }
+          ]
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "717db21982b9d5086d3eddc4c9a63dc89518493b9cc39878396c103eead15e8d",
+        "variant": "seed000_r1_008",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 976.69419,
+        "mapped_sha256": "7e831de5f1812a15c7cd9ce750311ae4462445c6bb30ce0e33ca9914a6d4604c",
+        "min_period_ps": 1826,
+        "move": {
+          "changes": [
+            {
+              "from": "eroot0",
+              "relay": "l0_237",
+              "to": "eleaf0_1"
+            }
+          ],
+          "fanout_limit": 10,
+          "gain_ps": 4,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "52a88c83fd3bbc52ced51e7c4b193c84664b885515a8ff1d5473c93d0d83739d",
+        "variant": "seed000_r1_009",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2318.4736,
+        "energy_proxy_ff": 963.578341,
+        "mapped_sha256": "f53fbca3457fdb498200c1944f5758ca0de479674958016c846e0468ad921aa7",
+        "min_period_ps": 1827,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "cell": "o22ai_2",
+              "kind": "size",
+              "target": "g171"
+            },
+            {
+              "cell": "a22oi_2",
+              "kind": "size",
+              "target": "g157"
+            },
+            {
+              "cell": "o22ai_2",
+              "kind": "size",
+              "target": "g99"
+            },
+            {
+              "cell": "a22oi_2",
+              "kind": "size",
+              "target": "g61"
+            }
+          ]
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "3b289bbd9dfadc8f6bbfe671168fd4a2ff34a15aedf23ffe921b230e312b9bd9",
+        "variant": "seed001_r1_000",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2305.9616,
+        "energy_proxy_ff": 975.258562,
+        "mapped_sha256": "122381152dafb74eb72b8276addc0d0f49a26af5d25653d15ecaa2500c011c1d",
+        "min_period_ps": 1842,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g169/B"
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "9a2ce2c74ab7783934a66c94029bfdc6e693153ddb8eaf2f75fe57e91eb0512d",
+        "variant": "seed000_r1_007",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2307.2128,
+        "energy_proxy_ff": 978.172259,
+        "mapped_sha256": "ce89d59117284efb1b4318b47980b0b3deacd91c7251b044fbd188bae3e219ad",
+        "min_period_ps": 1859,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "cell": "o22ai_2",
+              "kind": "size",
+              "target": "g193"
+            },
+            {
+              "cell": "a22oi_2",
+              "kind": "size",
+              "target": "g117"
+            }
+          ]
+        },
+        "parent": "seed000",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "08f9f442e682247026c3b9279fd0c7be0b9bbd0bcefddc298d078229b1f22c06",
+        "variant": "seed000_r1_000",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2315.9712,
+        "energy_proxy_ff": 1012.922094,
+        "mapped_sha256": "201ad63dd049bab9bcf3121174700782e5f8cb2b8d7bb5990123b123afa61ec2",
+        "min_period_ps": 1912,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g169/B"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g172/A"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g234/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g262/A2"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "g43/B1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g93/B"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_268/D"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_36/D"
+            }
+          ]
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "39ef0eb7dea62a190f7fe63db4e1fdc322fae3a6272a76675d38b751866c20da",
+        "variant": "seed001_r1_011",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2305.9616,
+        "energy_proxy_ff": 959.565603,
+        "mapped_sha256": "dda4ff8943a337e87fb51018161910e8efc9fb8b2eb6b7c87e7d88795b6f47f1",
+        "min_period_ps": 1916,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g171/A1"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "ad82e2963d9d88dbd21d75f87d1430d6d0b3b2705123bffce9b51f50a4054952",
+        "variant": "seed001_r1_002",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 959.60465,
+        "mapped_sha256": "d146e585fbcad99c3aa2f4950a5f24c92ad343c847fcc1020d356016bb381873",
+        "min_period_ps": 1916,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "A",
+            "B"
+          ],
+          "target": "g236"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "d34d1993862465eae0c4b92b494700adb9e7d92b1a3a648b4aef857e8ecec46a",
+        "variant": "seed001_r1_001",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 959.61415,
+        "mapped_sha256": "983e4efd07745bd9d83b8fc18e5bfea319dd9cf75735b42e94c2945bff9c312e",
+        "min_period_ps": 1916,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "A",
+            "B"
+          ],
+          "target": "g235"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "9b5fd1df12be40e98b17445b2ee31d432979bc7e8dcaebb00aa05dd946d18852",
+        "variant": "seed001_r1_006",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2303.4592,
+        "energy_proxy_ff": 960.14845,
+        "mapped_sha256": "8bf9ef8480afe358f32f78ac12fdc002e5d10d2b04bed4ced5523b1fa7974e6a",
+        "min_period_ps": 1916,
+        "move": {
+          "kind": "rewrite",
+          "option": "majority",
+          "target": "g203"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "b76dd112cb4a9b251fe26040863826ffae73faf2246066e3967496b4dc72d980",
+        "variant": "seed001_r1_008",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2302.208,
+        "energy_proxy_ff": 960.665827,
+        "mapped_sha256": "2c1c6dda220a4fbb990dd65d23e8738002f694ca609504d4e41d45635775f84d",
+        "min_period_ps": 1916,
+        "move": {
+          "kind": "rewrite",
+          "option": "split",
+          "target": "g203"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "a387e8b925825ddd44359bdb55c3c40d40c6b33ea67200eb1d4dfcc16f9a23f3",
+        "variant": "seed001_r1_003",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2303.4592,
+        "energy_proxy_ff": 961.494488,
+        "mapped_sha256": "b3f0a8b7ee04895b3a73bc83c6750a2958e81d1da991c1f0216a8faf98a82881",
+        "min_period_ps": 1916,
+        "move": {
+          "cell": "xor2_2",
+          "kind": "size",
+          "target": "g236"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "b10a1b4d1d32d7cce3d1a3ead177b51860249decd44d4b30dfb41f603907068f",
+        "variant": "seed001_r1_005",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2304.7104,
+        "energy_proxy_ff": 962.135047,
+        "mapped_sha256": "ab3957061fc038683d1ee2ba7df034e00fed92ef5523905de2cada95914fc2f9",
+        "min_period_ps": 1916,
+        "move": {
+          "kind": "duplicate",
+          "sink": "g236/B",
+          "target": "g235"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "f72fbc8471a52480418c2f91c04b58f75d70cbf6abf9727f286795cd59a63cba",
+        "variant": "seed001_r1_009",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2304.7104,
+        "energy_proxy_ff": 962.507115,
+        "mapped_sha256": "410c549dd74935e8d5d0b2518224c2f42f5e3d538bb66a97df0699d29b40726e",
+        "min_period_ps": 1916,
+        "move": {
+          "kind": "duplicate",
+          "sink": "g273/B",
+          "target": "g236"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "a9b6c9b4b6eeb56936c834162f8ea8c616b544ad619bc238dbe1a653c5bec76b",
+        "variant": "seed001_r1_004",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2305.9616,
+        "energy_proxy_ff": 960.139241,
+        "mapped_sha256": "7d84fec612c920cf75aa3880cf2baf3bf9fd258c91cef2a356e1070b18a7d450",
+        "min_period_ps": 1944,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g169/B"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "5edc163022da910213b791d59a832ac89aa0ccd841b46134e7027037def8e899",
+        "variant": "seed001_r1_007",
+        "wiring": "estimated_from_placement"
+      },
+      {
+        "area_um2": 2314.72,
+        "energy_proxy_ff": 966.366113,
+        "mapped_sha256": "6f0a59ac2f4e678241cd8b14e5a279da6feb8dd622e664e59f07c4e62a9a4fb9",
+        "min_period_ps": 1958,
+        "move": {
+          "cell": "xor2_4",
+          "kind": "size",
+          "target": "g236"
+        },
+        "parent": "seed001",
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "b10a1b4d1d32d7cce3d1a3ead177b51860249decd44d4b30dfb41f603907068f",
+        "variant": "seed001_r1_010",
+        "wiring": "estimated_from_placement"
+      }
+    ],
+    "rejected": [],
+    "rounds": 1,
+    "route_budget": 4,
+    "routes_used": 4,
+    "selected": [
+      "seed000",
+      "seed000_r1_010"
+    ],
+    "threads": 4,
+    "util": 0.47826086956521746,
+    "variants": [
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 985.864248,
+        "mapped_sha256": "38804783eec2c4206aa118a1495fca5704e6c9dc5e8df0676b33dc2a28f90cec",
+        "min_period_ps": 1831,
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "round": 0,
+        "source": "r02p00m10",
+        "spef_sha256": "fdf13c50a12891da15ad4a9f82916d1440b36aa5908a81c4e819fa756e42d658",
+        "variant": "seed000",
+        "wiring": "extracted"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 949.815795,
+        "mapped_sha256": "b4822b95704ab8fd362a3c7d4911b7fea885bb43d53e32a8605a11d887da0605",
+        "min_period_ps": 1852,
+        "move": {
+          "changes": [
+            {
+              "from": "leaf0_1",
+              "relay": "l0_37",
+              "to": "root0"
+            },
+            {
+              "from": "root0",
+              "relay": "l0_260",
+              "to": "leaf0_1"
+            }
+          ],
+          "gain_ps": 0,
+          "kind": "pulse",
+          "pin": "FAST",
+          "stage": 0
+        },
+        "parent": "seed000",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "3c0b062c401de9490e58c435732d6ce9ea1e8106983b12d8096c44d50abe6123",
+        "variant": "seed000_r1_010",
+        "wiring": "extracted"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 964.083114,
+        "mapped_sha256": "9c1dc95fbde6e83075eb06e443c00331d6a0af12f98d37d2d854a1f1c305e310",
+        "min_period_ps": 1878,
+        "move": {
+          "changes": [
+            {
+              "from": "leaf0_1",
+              "relay": "l0_37",
+              "to": "root0"
+            }
+          ],
+          "fanout_limit": 10,
+          "gain_ps": 0,
+          "kind": "pulse",
+          "pin": "FAST",
+          "stage": 0
+        },
+        "parent": "seed000",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "round": 1,
+        "spef_sha256": "bba42f612b76e2ab16add2ab21b660d124e8a09677c507a3e2da6483a576e91a",
+        "variant": "seed000_r1_011",
+        "wiring": "extracted"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 964.093493,
+        "mapped_sha256": "5cf8d32234c64bef760006db115e72093ac1c663639a087c08b97a7c4233878a",
+        "min_period_ps": 1896,
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "round": 0,
+        "source": "r02p00m11",
+        "spef_sha256": "42a60eadcbd509643b5a672ff4154c177b9779df8ca98194fcd924ae36bdee5c",
+        "variant": "seed001",
+        "wiring": "extracted"
+      }
+    ],
+    "wave_place": true,
+    "wave_route": true
+  },
+  "platform_sha256": {
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130hd.pdn.tcl": "b195cd440b8ec849b54a5e40e2f82b1eb5209afed011b72b5e47300245ffbc67",
+    "sky130hd.rcx_rules": "d5bd9b1077ceac9929416abca272a6d52e51cd9a575453a31d129817bb286476",
+    "sky130hd.tlef": "c8351e320a3d89640a1aae4cc0991d41646553362007fb45f40d3882d3b1688f",
+    "sky130hd.tracks": "b4b280f0d5f3d52007e2531d2abd74d7f4aa600ceb9fffdf3041c781fe82ad8c",
+    "sky130hd.vars": "361ef88b1af5c3cd438ed3a6d90f0c3d7952f4e3a7b3e3bf8e8ec49b1f2f342a",
+    "sky130hd_std_cell.lef": "41edf421b336e163cdfab97aca8d11e96f4563ceae857f0618d402aef063e980"
+  },
+  "replay": [
+    "w=$(mktemp -d)",
+    "mkdir \"$w/dot\"",
+    "tar -xJf surfing/single_rail/evidence/estimates/joint.tar.xz -C \"$w/dot\"",
+    "mkdir \"$w/p24\"",
+    "tar -xJf surfing/single_rail/evidence/carry5.tar.xz -C \"$w/p24\"",
+    "python3 -B -m surfing.single_rail.optimize \"$w/seeded\" --source \"$w/p24\" --source \"$w/dot/cuts/cut000\" --source \"$w/dot/cuts/cut001\" --source \"$w/dot/cuts/cut004\" --rounds 2 --beam 2 --moves-per-parent 12",
+    "python3 -B -m surfing.single_rail.optimize \"$w/rescore\" --routed \"$w/dot\" --routed \"$w/p24\""
+  ],
+  "rtl_sha256": "2f2bd3cb6010605d1eda9b0a495d295cdc63cce10f685b8f154f1f18a4c3f43a",
+  "search": {
+    "beam": 2,
+    "best": "r02p00m10",
+    "cuts": 3,
+    "moves_per_parent": 12,
+    "pareto": [
+      "r02p00m10",
+      "r02p00m11",
+      "r01p01m00",
+      "r02p01m11",
+      "r01p00m00",
+      "r02p01m01",
+      "r02p00m00",
+      "r02p01m00",
+      "r01p00m08",
+      "r01p00m05",
+      "r01p00m10",
+      "cut_cut000",
+      "r01p01m09",
+      "r01p01m10",
+      "r01p01m11",
+      "cut_cut004"
+    ],
+    "rejected": [],
+    "rounds": 2,
+    "selected": [
+      "r02p00m10",
+      "r02p00m11"
+    ],
+    "variants": [
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 968.503317,
+        "mapped_sha256": "38804783eec2c4206aa118a1495fca5704e6c9dc5e8df0676b33dc2a28f90cec",
+        "min_period_ps": 1867,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_1",
+              "relay": "l0_37",
+              "to": "eroot0"
+            },
+            {
+              "from": "eroot0",
+              "relay": "l0_260",
+              "to": "eleaf0_1"
+            }
+          ],
+          "gain_ps": 9,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "r01p01m00",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "825d19b95c4527b442061029870c7264fc483fcdb9bde02e3e11dbb549a93f0c",
+        "variant": "r02p00m10",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 968.503317,
+        "mapped_sha256": "5cf8d32234c64bef760006db115e72093ac1c663639a087c08b97a7c4233878a",
+        "min_period_ps": 1867,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_1",
+              "relay": "l0_37",
+              "to": "eroot0"
+            },
+            {
+              "from": "eroot0",
+              "relay": "l0_265",
+              "to": "eleaf0_1"
+            }
+          ],
+          "gain_ps": 9,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "r01p01m00",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "475f13e79b6151d411aa8e38bbe1902592b0a9b6fa533a64045fcb71b0691394",
+        "variant": "r02p00m11",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 968.503317,
+        "mapped_sha256": "ee51d6f798aa0af8b94ff21cdba117bfc1421105182decf4a35e6145db8299ac",
+        "min_period_ps": 1867,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "cell": "a22oi_2",
+              "kind": "size",
+              "target": "g270"
+            },
+            {
+              "cell": "o22ai_2",
+              "kind": "size",
+              "target": "g262"
+            },
+            {
+              "cell": "a22oi_2",
+              "kind": "size",
+              "target": "g239"
+            },
+            {
+              "cell": "a22oi_2",
+              "kind": "size",
+              "target": "g174"
+            }
+          ]
+        },
+        "parent": "cut_cut000",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "979c4a3621aa07462721df33c97bdbf912803dc265d5c3dba0ba837047d1ffe3",
+        "variant": "r01p01m00",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 968.516192,
+        "mapped_sha256": "ed2abf402048876c93505957b04c9fd866d20b152ec64c2a9ab86f4630e10894",
+        "min_period_ps": 1867,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "A1",
+            "A2"
+          ],
+          "target": "g270"
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "cddb4c2f5e3eedcb8b29c9de6a9375af0550ebf58a954b810e8bc34ee947f2d2",
+        "variant": "r02p00m06",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2315.9712,
+        "energy_proxy_ff": 968.642991,
+        "mapped_sha256": "87325140cc37e50aaa020de8c2ddb84d30c77f190d124e33fb7e44fd57b8acf0",
+        "min_period_ps": 1867,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g105/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g122/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g171/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g234/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g262/A2"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "g43/B1"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_268/D"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_36/D"
+            }
+          ]
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "d2cb87496a975f8a09dd030f4bea4d6181b0004b740592a65035c1279816251b",
+        "variant": "r02p00m08",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2305.9616,
+        "energy_proxy_ff": 969.267543,
+        "mapped_sha256": "f501ebebde6dc3da1deb626205ecec8f24272ab615192e908fc3be2b368978ac",
+        "min_period_ps": 1867,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g37/B"
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "b6f86a40a4db2af838eb06695cab2bf8e0859f86f14e6b1d08cb1e2a3c2e3506",
+        "variant": "r02p00m07",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2305.9616,
+        "energy_proxy_ff": 970.413883,
+        "mapped_sha256": "48c5c06ba132e5eaa36695c52452d3d897273068b9411171b14c575ed3e9af44",
+        "min_period_ps": 1867,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1",
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g43/A1"
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "3e2797fa83f6c31b04a08198d804cdeddb656cc12fac72909f669054058b8aba",
+        "variant": "r02p00m02",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2294.7008,
+        "energy_proxy_ff": 962.220684,
+        "mapped_sha256": "5bab1a7deca4d66d496834b2ef906f6e84bc89f9f018cadcfc7450bdb932173a",
+        "min_period_ps": 1871,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_0",
+              "relay": "l0_172",
+              "to": "eroot0"
+            },
+            {
+              "from": "eroot0",
+              "relay": "l0_37",
+              "to": "eleaf0_0"
+            }
+          ],
+          "gain_ps": 6,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "r01p00m00",
+        "proved": true,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "449b5852953ae3993b01f2efeb05fe0c9613a75b89c7918a0eba8a61a8565384",
+        "variant": "r02p01m11",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2294.7008,
+        "energy_proxy_ff": 962.220684,
+        "mapped_sha256": "72a76613c77c13368e8d89f891bf8f2a2762ea09f1b2c81fbad62af3825e7b9e",
+        "min_period_ps": 1871,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "cell": "a22oi_2",
+              "kind": "size",
+              "target": "g270"
+            },
+            {
+              "cell": "o22ai_2",
+              "kind": "size",
+              "target": "g262"
+            },
+            {
+              "cell": "a22oi_2",
+              "kind": "size",
+              "target": "g239"
+            }
+          ]
+        },
+        "parent": "p24",
+        "proved": true,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "c0da51a912151d892811451359c8ed262bb741b085defa5237926bab2911f495",
+        "variant": "r01p00m00",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2304.7104,
+        "energy_proxy_ff": 962.984911,
+        "mapped_sha256": "1bb7fa26568b998d391a305cc5ae45746259c7a2f290fcaf71529db6a7bf4347",
+        "min_period_ps": 1871,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g37/B"
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "4b2fbfff5d8c99c2c418ca766fbce5a324e1d1698dd3882b5de8e15a84a1b7a6",
+        "variant": "r02p01m07",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2314.72,
+        "energy_proxy_ff": 963.795696,
+        "mapped_sha256": "05a074fe4fc49aca1785e575b58964721756adc147d1e0916becfc53ae1cf2b8",
+        "min_period_ps": 1871,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g105/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g234/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g260/A1"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_171/D"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "l0_236/D"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l1_39/D"
+            }
+          ]
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "d26a1a78b9d7a92c5a23c30fe05026358683311a81e91dac07662462f02e6541",
+        "variant": "r02p01m08",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2304.7104,
+        "energy_proxy_ff": 964.131251,
+        "mapped_sha256": "870da094a43321d1935a3741da355f970f181111b2296d0a2138e6f05d30f2ad",
+        "min_period_ps": 1871,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1",
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g43/A1"
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "1d0ed84520015f2617aa12dead2416419074ce65dfa98d9f2f7debb3d3a9c2ff",
+        "variant": "r02p01m02",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2294.7008,
+        "energy_proxy_ff": 962.233559,
+        "mapped_sha256": "7dce75aca52602b00e2d2b4c9d148895d69b1ff86871e1abd7091696b07e90b1",
+        "min_period_ps": 1876,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "A1",
+            "A2"
+          ],
+          "target": "g270"
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "de99f4a47f408174c1e776206908c0996555f5fe2966bfb6a7c5d6877ea76fd1",
+        "variant": "r02p01m06",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2304.7104,
+        "energy_proxy_ff": 975.294567,
+        "mapped_sha256": "1858e62be9e149206b3a778b65373f9dab15289bae394ecdc650e8d0f0badcfc",
+        "min_period_ps": 1881,
+        "move": {
+          "cell": "a22oi_4",
+          "kind": "size",
+          "target": "g270"
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "979c4a3621aa07462721df33c97bdbf912803dc265d5c3dba0ba837047d1ffe3",
+        "variant": "r02p00m05",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 968.503317,
+        "mapped_sha256": "7db591e9e6b5e114a678c650b31c20cdfbcba1596e34d391d518427e3b63b283",
+        "min_period_ps": 1885,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_1",
+              "relay": "l0_37",
+              "to": "eroot0"
+            },
+            {
+              "from": "eroot0",
+              "relay": "l0_237",
+              "to": "eleaf0_1"
+            }
+          ],
+          "gain_ps": 9,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "88b68bd229e48b3179f9ebf35589cb6088e82bc26b327957ef59724131ae873f",
+        "variant": "r02p00m09",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2295.952,
+        "energy_proxy_ff": 968.494567,
+        "mapped_sha256": "53725ec251574ecad2b0da7998d8b039de2fdd586150fd798d2765f7ae39bca2",
+        "min_period_ps": 1893,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "B1",
+            "B2"
+          ],
+          "target": "g270"
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "7ceb465e57d1cc21be298d6e7ebe3e29c6a118945dcf6429811cb201f7c8b3e4",
+        "variant": "r02p00m01",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2303.4592,
+        "energy_proxy_ff": 972.425044,
+        "mapped_sha256": "2c7c83dec46cb1bf405825f28f84a290a59be0eed503333bbe86b13794d2002a",
+        "min_period_ps": 1896,
+        "move": {
+          "kind": "rewrite",
+          "option": "split",
+          "target": "g270"
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "d9dc378ad1c730e1b2278160f11012a8150a169ed9e0965437e712146ae338c5",
+        "variant": "r02p00m03",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2294.7008,
+        "energy_proxy_ff": 962.211934,
+        "mapped_sha256": "ff551f7fdeed3cc35f0e65a87f233d965fb92388a151558e10af2e7d4bd5630f",
+        "min_period_ps": 1897,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "B1",
+            "B2"
+          ],
+          "target": "g270"
+        },
+        "parent": "r01p00m00",
+        "proved": true,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "e5274522b9628873fa58037cccc2a3a991077421c0719e796b1fc678749ca726",
+        "variant": "r02p01m01",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2290.9472,
+        "energy_proxy_ff": 965.366692,
+        "mapped_sha256": "c54644f026e7531a9c667b630b4b18cead22c6ca132116a7aa280b78512c5548",
+        "min_period_ps": 1897,
+        "move": {
+          "cell": "a22oi_1",
+          "kind": "size",
+          "target": "g270"
+        },
+        "parent": "r01p01m00",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "979c4a3621aa07462721df33c97bdbf912803dc265d5c3dba0ba837047d1ffe3",
+        "variant": "r02p00m00",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2303.4592,
+        "energy_proxy_ff": 969.011934,
+        "mapped_sha256": "a8ef086023d370c7f79997f78b2b1938f99d3db95fad8e2cb17c0a6ffbd755b8",
+        "min_period_ps": 1898,
+        "move": {
+          "cell": "a22oi_4",
+          "kind": "size",
+          "target": "g270"
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "c0da51a912151d892811451359c8ed262bb741b085defa5237926bab2911f495",
+        "variant": "r02p01m05",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2302.208,
+        "energy_proxy_ff": 966.142411,
+        "mapped_sha256": "ebd31ba114a39e24ad8ecefe2f16542ad41397468b6306fb3a09a47f692f00e8",
+        "min_period_ps": 1899,
+        "move": {
+          "kind": "rewrite",
+          "option": "split",
+          "target": "g270"
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "ea5ef35638b88d61968bf0184a96a05fe6ea10957ee8022c141c7c4772d8994d",
+        "variant": "r02p01m03",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2308.464,
+        "energy_proxy_ff": 977.236941,
+        "mapped_sha256": "e92ea91025d887db6e63c52611f67fb33a395110f178326174cf6560673a959d",
+        "min_period_ps": 1907,
+        "move": {
+          "kind": "duplicate",
+          "sink": "g42/B",
+          "target": "g270"
+        },
+        "parent": "r01p01m00",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "acf4054e66644783482728bca15ea3db5af922eb6b46e3ae8bc3ad829a5bf7d8",
+        "variant": "r02p00m04",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2289.696,
+        "energy_proxy_ff": 959.084059,
+        "mapped_sha256": "26317e9bf860dafed391339edf250162056db6856bf8c2c68c928cb0e5c26a1d",
+        "min_period_ps": 1911,
+        "move": {
+          "cell": "a22oi_1",
+          "kind": "size",
+          "target": "g270"
+        },
+        "parent": "r01p00m00",
+        "proved": true,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "c0da51a912151d892811451359c8ed262bb741b085defa5237926bab2911f495",
+        "variant": "r02p01m00",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2307.2128,
+        "energy_proxy_ff": 970.954309,
+        "mapped_sha256": "57a5117e37eb3c5ea1da5a25494c79b31cadf2c1fca9ab016f7a1b1a3cd4c380",
+        "min_period_ps": 1916,
+        "move": {
+          "kind": "duplicate",
+          "sink": "g42/B",
+          "target": "g270"
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "d2663d36ef7a4fff3054f4218beaea96470f2415d1c535aaa831e69fb2f87074",
+        "variant": "r02p01m04",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2294.7008,
+        "energy_proxy_ff": 962.220684,
+        "mapped_sha256": "bbdb58d89bc064770da895a1a3859cde361f51345c58affdec6a6d285a144736",
+        "min_period_ps": 1941,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_0",
+              "relay": "l0_172",
+              "to": "eleaf0_1"
+            },
+            {
+              "from": "eleaf0_1",
+              "relay": "l0_236",
+              "to": "eleaf0_0"
+            }
+          ],
+          "gain_ps": 45,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "dae18d2ce6146e15d229455d95788e650da65fd734dacc30071416d61bc8ad9d",
+        "variant": "r02p01m10",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2318.4736,
+        "energy_proxy_ff": 956.190227,
+        "mapped_sha256": "a19a897a5580701a2fba291f2d099df73f8d9f1b4c9e1ecb0111ffde6b6dd19b",
+        "min_period_ps": 1948,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g105/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g260/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g270/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g270/A2"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g43/B1"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_268/D"
+            }
+          ]
+        },
+        "parent": "p24",
+        "proved": true,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "813b2b25d623b6de5ed5cd8b00023d2c8f9307c613bd867ca25b11fe525815c5",
+        "variant": "r01p00m08",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2294.7008,
+        "energy_proxy_ff": 963.552864,
+        "mapped_sha256": "3ef67025b8893698dd2a858fa0580620c391efa8dc592d649ab863e5a729ceff",
+        "min_period_ps": 1949,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_0",
+              "relay": "l0_172",
+              "to": "eleaf0_1"
+            }
+          ],
+          "fanout_limit": 10,
+          "gain_ps": 45,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "r01p00m00",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "d9d25a79c3d136446465f22317bc7e883dc4f01256a2c0342907f81fe5e632b8",
+        "variant": "r02p01m09",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2283.44,
+        "energy_proxy_ff": 954.694934,
+        "mapped_sha256": "7daebee66f78b640835a292bd61d47d596e076315ffd72a27022511360c399ea",
+        "min_period_ps": 1951,
+        "move": {
+          "cell": "a22oi_2",
+          "kind": "size",
+          "target": "g270"
+        },
+        "parent": "p24",
+        "proved": true,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "c0da51a912151d892811451359c8ed262bb741b085defa5237926bab2911f495",
+        "variant": "r01p00m05",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2278.4352,
+        "energy_proxy_ff": 951.558309,
+        "mapped_sha256": "06d81a6885777bbc8ac3fc75c465e6ef894b59f2a108aa647e074617d8c3cc93",
+        "min_period_ps": 1978,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_0",
+              "relay": "l0_172",
+              "to": "eleaf0_1"
+            },
+            {
+              "from": "eleaf0_1",
+              "relay": "l0_236",
+              "to": "eleaf0_0"
+            }
+          ],
+          "gain_ps": 45,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "p24",
+        "proved": true,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "dae18d2ce6146e15d229455d95788e650da65fd734dacc30071416d61bc8ad9d",
+        "variant": "r01p00m10",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2278.4352,
+        "energy_proxy_ff": 951.558309,
+        "mapped_sha256": "e94fe8949655f5e4d07da0a37eb1378a9126413000682ed62136783af9e4ed8c",
+        "min_period_ps": 1983,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_0",
+              "relay": "l0_172",
+              "to": "eroot0"
+            },
+            {
+              "from": "eroot0",
+              "relay": "l0_37",
+              "to": "eleaf0_0"
+            }
+          ],
+          "gain_ps": 6,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "p24",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "449b5852953ae3993b01f2efeb05fe0c9613a75b89c7918a0eba8a61a8565384",
+        "variant": "r01p00m11",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2278.4352,
+        "energy_proxy_ff": 951.558309,
+        "mapped_sha256": "fce8a0f2cae11547eb02b60843fb13ba18c20715a7aafc7c78b50d32a4fa0f45",
+        "min_period_ps": 1983,
+        "move": {
+          "archive": "carry5.tar.xz",
+          "kind": "seed"
+        },
+        "parent": null,
+        "proved": true,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "c0da51a912151d892811451359c8ed262bb741b085defa5237926bab2911f495",
+        "variant": "p24",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2278.4352,
+        "energy_proxy_ff": 951.560434,
+        "mapped_sha256": "daced3fb2e3566bd148c5dbde4b075b39244e92a68e6938c61f61a2af36eb430",
+        "min_period_ps": 1983,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "A1",
+            "A2"
+          ],
+          "target": "g270"
+        },
+        "parent": "p24",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "de99f4a47f408174c1e776206908c0996555f5fe2966bfb6a7c5d6877ea76fd1",
+        "variant": "r01p00m06",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2288.4448,
+        "energy_proxy_ff": 952.322536,
+        "mapped_sha256": "bb03e1200cd88c0c0b3ec4ed9a3078221aa00c20b847342cf9fd620172f2e3a2",
+        "min_period_ps": 1983,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g37/B"
+        },
+        "parent": "p24",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "4b2fbfff5d8c99c2c418ca766fbce5a324e1d1698dd3882b5de8e15a84a1b7a6",
+        "variant": "r01p00m07",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2288.4448,
+        "energy_proxy_ff": 953.468876,
+        "mapped_sha256": "caece2edc430194f1c2031080575d1be359a266de2a543a854e40ab4de7e0a2f",
+        "min_period_ps": 1983,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1",
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g43/A1"
+        },
+        "parent": "p24",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "1d0ed84520015f2617aa12dead2416419074ce65dfa98d9f2f7debb3d3a9c2ff",
+        "variant": "r01p00m02",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2285.9424,
+        "energy_proxy_ff": 957.155309,
+        "mapped_sha256": "6350e6832a0da15b2a8025ec92606952aaf974225dc33dfa7bb0318c81223784",
+        "min_period_ps": 1988,
+        "move": {
+          "kind": "duplicate",
+          "sink": "g42/B",
+          "target": "g270"
+        },
+        "parent": "p24",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "d2663d36ef7a4fff3054f4218beaea96470f2415d1c535aaa831e69fb2f87074",
+        "variant": "r01p00m04",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2278.4352,
+        "energy_proxy_ff": 952.890489,
+        "mapped_sha256": "57e33006381146ae91f5c4831f3b6ce7fcb7c7a1e254d74168ffd763c31ab4d8",
+        "min_period_ps": 1991,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_0",
+              "relay": "l0_172",
+              "to": "eleaf0_1"
+            }
+          ],
+          "fanout_limit": 10,
+          "gain_ps": 45,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "p24",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "d9d25a79c3d136446465f22317bc7e883dc4f01256a2c0342907f81fe5e632b8",
+        "variant": "r01p00m09",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2278.4352,
+        "energy_proxy_ff": 951.563309,
+        "mapped_sha256": "98e6671c80679a4d91164c22381d771bd1fd2bcfc87be2beffc14f29b98ca3b0",
+        "min_period_ps": 1999,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "B1",
+            "B2"
+          ],
+          "target": "g270"
+        },
+        "parent": "p24",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "e5274522b9628873fa58037cccc2a3a991077421c0719e796b1fc678749ca726",
+        "variant": "r01p00m01",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2285.9424,
+        "energy_proxy_ff": 955.493786,
+        "mapped_sha256": "1a72e29ad6a99079166808305194ca8c4323850b691cf9368a3d086f9b83a0b7",
+        "min_period_ps": 1999,
+        "move": {
+          "kind": "rewrite",
+          "option": "split",
+          "target": "g270"
+        },
+        "parent": "p24",
+        "proved": false,
+        "relays": [
+          15,
+          10
+        ],
+        "spef_sha256": "ea5ef35638b88d61968bf0184a96a05fe6ea10957ee8022c141c7c4772d8994d",
+        "variant": "r01p00m03",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2314.72,
+        "energy_proxy_ff": 960.612961,
+        "mapped_sha256": "b8ff764ba22f8a2b481f54a62ce0acffe398c449901fd406cafd253d7e8402d8",
+        "min_period_ps": 2010,
+        "move": {
+          "kind": "batch",
+          "moves": [
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g105/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g262/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g262/A2"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g270/A1"
+            },
+            {
+              "chain": [
+                "clkdlybuf4s25_1"
+              ],
+              "kind": "pad",
+              "target": "g41/A"
+            },
+            {
+              "chain": [],
+              "kind": "pad",
+              "target": "l0_268/D"
+            }
+          ]
+        },
+        "parent": "cut_cut000",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "553b222d5dc125815fd2f372cfba52363b8d5821be72e1f7de431d1b4ca0a3ef",
+        "variant": "r01p01m08",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2274.6816,
+        "energy_proxy_ff": 955.216817,
+        "mapped_sha256": "2121d6b13d0f59e949cb05bf909a30eec475b932d691102bf0afa9377ea272d3",
+        "min_period_ps": 2014,
+        "move": {
+          "budget_ps": [
+            1900,
+            900
+          ],
+          "kind": "cut"
+        },
+        "parent": null,
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "979c4a3621aa07462721df33c97bdbf912803dc265d5c3dba0ba837047d1ffe3",
+        "variant": "cut_cut000",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2274.6816,
+        "energy_proxy_ff": 955.216817,
+        "mapped_sha256": "5cecb8203f20fec15e86b954ba43685359c4185610e45195ca50e1501ea64679",
+        "min_period_ps": 2014,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_1",
+              "relay": "l0_37",
+              "to": "eroot0"
+            },
+            {
+              "from": "eroot0",
+              "relay": "l0_237",
+              "to": "eleaf0_1"
+            }
+          ],
+          "gain_ps": 9,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "cut_cut000",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "88b68bd229e48b3179f9ebf35589cb6088e82bc26b327957ef59724131ae873f",
+        "variant": "r01p01m09",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2274.6816,
+        "energy_proxy_ff": 955.216817,
+        "mapped_sha256": "68ce55a971fbbef9be268aae07b2b26f4fc0238aece31c3263f4484d178b2718",
+        "min_period_ps": 2014,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_1",
+              "relay": "l0_37",
+              "to": "eroot0"
+            },
+            {
+              "from": "eroot0",
+              "relay": "l0_260",
+              "to": "eleaf0_1"
+            }
+          ],
+          "gain_ps": 9,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "cut_cut000",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "825d19b95c4527b442061029870c7264fc483fcdb9bde02e3e11dbb549a93f0c",
+        "variant": "r01p01m10",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2274.6816,
+        "energy_proxy_ff": 955.216817,
+        "mapped_sha256": "8eb976bbc807dd1f928c24c53b624b0266a92c4719a108b4a2660f97e47ecf44",
+        "min_period_ps": 2014,
+        "move": {
+          "changes": [
+            {
+              "from": "eleaf0_1",
+              "relay": "l0_37",
+              "to": "eroot0"
+            },
+            {
+              "from": "eroot0",
+              "relay": "l0_265",
+              "to": "eleaf0_1"
+            }
+          ],
+          "gain_ps": 9,
+          "kind": "pulse",
+          "pin": "E",
+          "stage": 0
+        },
+        "parent": "cut_cut000",
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "475f13e79b6151d411aa8e38bbe1902592b0a9b6fa533a64045fcb71b0691394",
+        "variant": "r01p01m11",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2274.6816,
+        "energy_proxy_ff": 955.218942,
+        "mapped_sha256": "06aedcdd4b51e55d56bf76f33a00cd4d07d4db7503a8033737a68cc938c064c5",
+        "min_period_ps": 2014,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "A1",
+            "A2"
+          ],
+          "target": "g270"
+        },
+        "parent": "cut_cut000",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "cddb4c2f5e3eedcb8b29c9de6a9375af0550ebf58a954b810e8bc34ee947f2d2",
+        "variant": "r01p01m06",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2284.6912,
+        "energy_proxy_ff": 957.127383,
+        "mapped_sha256": "035adb96e71de39e821b3d5476439337680797b41104a7c7679ce89e91499e49",
+        "min_period_ps": 2014,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1",
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g43/A1"
+        },
+        "parent": "cut_cut000",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "3e2797fa83f6c31b04a08198d804cdeddb656cc12fac72909f669054058b8aba",
+        "variant": "r01p01m02",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2284.6912,
+        "energy_proxy_ff": 957.127383,
+        "mapped_sha256": "c3fcc3f91ff605e86b7cd98821f6b64890ee948afe329122cdd9c7b3722a2592",
+        "min_period_ps": 2014,
+        "move": {
+          "chain": [
+            "clkdlybuf4s25_1"
+          ],
+          "kind": "pad",
+          "target": "g41/A"
+        },
+        "parent": "cut_cut000",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "220885bee57545ee5641af7a1887709eae89d45165ff6b95b747629292944c2e",
+        "variant": "r01p01m07",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2284.6912,
+        "energy_proxy_ff": 958.909445,
+        "mapped_sha256": "dc4f7bd06f20f6268d792c4beec620653ff0a9b003e10fe417cd69487d8427a3",
+        "min_period_ps": 2014,
+        "move": {
+          "budget_ps": [
+            1900,
+            900
+          ],
+          "kind": "cut"
+        },
+        "parent": null,
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "ce50395ea559f117612f7dbae6451961ec3a00d3b5ad30f1f67e79021a775e5c",
+        "variant": "cut_cut001",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2274.6816,
+        "energy_proxy_ff": 955.221817,
+        "mapped_sha256": "b133119a7c90bc31e9074f10cf0b16e9d5b353f8e2f8c9bb04294a272f310c6b",
+        "min_period_ps": 2017,
+        "move": {
+          "kind": "swap",
+          "pins": [
+            "B1",
+            "B2"
+          ],
+          "target": "g270"
+        },
+        "parent": "cut_cut000",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "7ceb465e57d1cc21be298d6e7ebe3e29c6a118945dcf6429811cb201f7c8b3e4",
+        "variant": "r01p01m01",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2284.6912,
+        "energy_proxy_ff": 950.897853,
+        "mapped_sha256": "3766afb18389db4e8a695365726ad9975bdf18e27190e9ac1714734b09438b1b",
+        "min_period_ps": 2018,
+        "move": {
+          "budget_ps": [
+            1900,
+            900
+          ],
+          "kind": "cut"
+        },
+        "parent": null,
+        "proved": true,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "58b50817e4acba434c8c446fefa06cb6d04f38f804027854ed22d61247e32b79",
+        "variant": "cut_cut004",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2282.1888,
+        "energy_proxy_ff": 959.152294,
+        "mapped_sha256": "d9d198830609298283eb07f0fafaa93946dffffbbff4d7e40a7fc18ab8d1a305",
+        "min_period_ps": 2019,
+        "move": {
+          "kind": "rewrite",
+          "option": "split",
+          "target": "g270"
+        },
+        "parent": "cut_cut000",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "d9dc378ad1c730e1b2278160f11012a8150a169ed9e0965437e712146ae338c5",
+        "variant": "r01p01m03",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2279.6864,
+        "energy_proxy_ff": 958.353442,
+        "mapped_sha256": "b4cf6cb56dc470d09e4c3c1bf468a88e9b6381afa567a2451a1cb9f8998536f5",
+        "min_period_ps": 2038,
+        "move": {
+          "cell": "a22oi_2",
+          "kind": "size",
+          "target": "g270"
+        },
+        "parent": "cut_cut000",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "979c4a3621aa07462721df33c97bdbf912803dc265d5c3dba0ba837047d1ffe3",
+        "variant": "r01p01m05",
+        "wiring": "estimated"
+      },
+      {
+        "area_um2": 2282.1888,
+        "energy_proxy_ff": 960.813816,
+        "mapped_sha256": "538c3f26b914afef754ecaa046111a3b4cf85d614ea3446ab732394f90b95f0b",
+        "min_period_ps": 2096,
+        "move": {
+          "kind": "duplicate",
+          "sink": "g42/B",
+          "target": "g270"
+        },
+        "parent": "cut_cut000",
+        "proved": false,
+        "relays": [
+          16,
+          10
+        ],
+        "spef_sha256": "acf4054e66644783482728bca15ea3db5af922eb6b46e3ae8bc3ad829a5bf7d8",
+        "variant": "r01p01m04",
+        "wiring": "estimated"
+      }
+    ]
+  },
+  "source_archive_sha256": "fee99dc981b3a080974e5e2584d8dfd8a5fd130871c4e8013fe818967e746a9f",
+  "sta": "2.7.0",
+  "target_ps": 1000,
+  "training": {
+    "best_e155": {
+      "command": "python3 -B -m surfing.single_rail \"$w/dot\" \"$w/trial\" --train-only --calibrated-width --eval-width 155 --advance 110 --guard 30 --step 5",
+      "corner": "tt",
+      "deck_sha256": "03fd73394dd942d446ca03c29050c00b9668e1294a3ffa9e82b9e6631654b79b",
+      "diagnostics": [
+        {
+          "kind": "e",
+          "pin": "pin_l0_169_e",
+          "reason": "gate high for 134.393 ps at launch 2, need 135 ps",
+          "word": null
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_171_e",
+          "reason": "gate high for 134.392 ps at launch 2, need 135 ps",
+          "word": null
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_172_e",
+          "reason": "gate high for 134.392 ps at launch 2, need 135 ps",
+          "word": null
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_236_e",
+          "reason": "gate high for 134.392 ps at launch 2, need 135 ps",
+          "word": null
+        }
+      ],
+      "errors": {
+        "e": 16
+      },
+      "expected_exit": 1,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fit_command": "python3 -B -m surfing.single_rail.window_fit \"$w/trial\" --training-only --lead 110 --eval-width 155",
+      "fit_expected_exit": 1,
+      "guard_ps": 30,
+      "hd_revision": "9cb2d7cb8ed4619094263614039a61b6b2d22a88",
+      "launches": 8,
+      "min_e_high_50_ps": {
+        "launch": 2,
+        "relay": "l0_259",
+        "value": 134.385
+      },
+      "min_e_peak_v": {
+        "launch": 4,
+        "relay": "l0_35",
+        "value": 1.6072
+      },
+      "min_margin_ps": 225.451,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 3.913006,
+      "occupied_pj": 7.164713,
+      "occupied_start": 3,
+      "period_ps": 1831,
+      "read_ps": 3834.452,
+      "samples_sha256": "19f086b59f3ea4afd55fbe1445d3b75f260beb5a4750f27e64502c2aa7f0cc2a",
+      "schedule": {
+        "eval_ps": [
+          1940,
+          3074
+        ],
+        "eval_width_ps": 155,
+        "phases_ps": [
+          1830,
+          2964
+        ],
+        "widths_ps": [
+          1410,
+          949
+        ]
+      },
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "04e835ecd028e7e8112a1cb98d79feb97ec61b61c71215cc59c6e46985cba688",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "03fd73394dd942d446ca03c29050c00b9668e1294a3ffa9e82b9e6631654b79b"
+      },
+      "spef_sha256": "fdf13c50a12891da15ad4a9f82916d1440b36aa5908a81c4e819fa756e42d658",
+      "stages": [
+        {
+          "max_reset_delay_ps": null,
+          "max_x_delay_ps": null,
+          "min_d_margin_ps": null,
+          "min_x_high_ps": null,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 310.5,
+          "max_x_delay_ps": 393.5,
+          "min_d_margin_ps": 223.699,
+          "min_x_high_ps": 676.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "temperature_c": 25,
+      "verdict": "fail"
+    },
+    "best_e180": {
+      "command": "python3 -B -m surfing.single_rail \"$w/dot\" \"$w/trial180\" --train-only --eval-width 180 --advance 110 --guard 30 --step 5",
+      "corner": "tt",
+      "deck_sha256": "df6c42c79197bd1b1870b618dc576f26e7604b875c028c8d97551f8399d6a3bc",
+      "diagnostics": [
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "reason": "no complete pulse and reset window",
+          "word": 0
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "reason": "no complete pulse and reset window",
+          "word": 1
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "reason": "no complete pulse and reset window",
+          "word": 2
+        },
+        {
+          "kind": "window",
+          "pin": "pin_l0_34_x",
+          "reason": "no complete pulse and reset window",
+          "word": 3
+        }
+      ],
+      "errors": {
+        "window": 112
+      },
+      "expected_exit": 1,
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "fit_command": "python3 -B -m surfing.single_rail.window_fit \"$w/trial180\" --training-only --lead 110 --eval-width 180",
+      "fit_expected_exit": 0,
+      "guard_ps": 30,
+      "hd_revision": "9cb2d7cb8ed4619094263614039a61b6b2d22a88",
+      "launches": 8,
+      "min_e_high_50_ps": {
+        "launch": 4,
+        "relay": "l0_260",
+        "value": 181.326
+      },
+      "min_e_peak_v": {
+        "launch": 2,
+        "relay": "l0_34",
+        "value": 1.73291
+      },
+      "min_margin_ps": 231.476,
+      "nominal_reset_overlap_ps": {
+        "count": 112,
+        "maximum": 7.9,
+        "minimum": 6.728,
+        "worst_launch": 6,
+        "worst_relay": "l0_260"
+      },
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 3.888133,
+      "occupied_pj": 7.216374,
+      "occupied_start": 3,
+      "period_ps": 1856,
+      "read_ps": 3840.476,
+      "samples_sha256": "db295dac98fb364fa03fe34d1ddd096b9664943751b594ba204757f7ed447f1d",
+      "schedule": {
+        "eval_ps": [
+          1940,
+          3074
+        ],
+        "eval_width_ps": 180,
+        "phases_ps": [
+          1830,
+          2964
+        ],
+        "widths_ps": [
+          1435,
+          961
+        ]
+      },
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "04e835ecd028e7e8112a1cb98d79feb97ec61b61c71215cc59c6e46985cba688",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "df6c42c79197bd1b1870b618dc576f26e7604b875c028c8d97551f8399d6a3bc"
+      },
+      "spef_sha256": "fdf13c50a12891da15ad4a9f82916d1440b36aa5908a81c4e819fa756e42d658",
+      "stages": [
+        {
+          "max_reset_delay_ps": 312.5,
+          "max_x_delay_ps": 492.5,
+          "min_d_margin_ps": 137.355,
+          "min_x_high_ps": 1060.0,
+          "pulses": 16,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 313.5,
+          "max_x_delay_ps": 393.5,
+          "min_d_margin_ps": 217.11,
+          "min_x_high_ps": 691.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "temperature_c": 25,
+      "training_only_projection": {
+        "eval_ps": [
+          1592,
+          2470
+        ],
+        "eval_width_ps": 180,
+        "min_period_ps": 1401,
+        "phases_ps": [
+          1482,
+          2360
+        ],
+        "widths_ps": [
+          1042,
+          786
+        ]
+      },
+      "verdict": "fail"
+    },
+    "p24": {
+      "corner": "tt",
+      "deck_sha256": "5e7933f3dbec5b737cddfde4013030f0c10cc2f942ad5fd742da1cb0d3ca6116",
+      "diagnostics": [],
+      "errors": {},
+      "expected_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "guard_ps": 30,
+      "hd_revision": "9cb2d7cb8ed4619094263614039a61b6b2d22a88",
+      "launches": 8,
+      "min_e_high_50_ps": {
+        "launch": 4,
+        "relay": "l0_265",
+        "value": 161.611
+      },
+      "min_e_peak_v": {
+        "launch": 4,
+        "relay": "l0_171",
+        "value": 1.74625
+      },
+      "min_margin_ps": 174.499,
+      "observed_words": [
+        437,
+        512,
+        511,
+        246,
+        511,
+        512,
+        165,
+        182
+      ],
+      "occupied_mw": 4.785159,
+      "occupied_pj": 6.077151,
+      "occupied_start": 3,
+      "period_ps": 1270,
+      "projection_at_180_ps_e": {
+        "eval_ps": [
+          1413,
+          2231
+        ],
+        "eval_width_ps": 180,
+        "min_period_ps": 1173,
+        "phases_ps": [
+          1303,
+          2121
+        ],
+        "widths_ps": [
+          919,
+          673
+        ]
+      },
+      "read_ps": 2927.499,
+      "samples_sha256": "bc46be7834df9c57e804658f21fb0fcc34538618dbe322988eebdaf9aeacdea2",
+      "schedule": {
+        "eval_ps": [
+          1474,
+          2333
+        ],
+        "eval_width_ps": 155,
+        "phases_ps": [
+          1410,
+          2248
+        ],
+        "widths_ps": [
+          956,
+          711
+        ]
+      },
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "ac057d940bcd1dd2ad41ad2e316d98e1fb7c183f35bfe6811960978e93dd68dd",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "5e7933f3dbec5b737cddfde4013030f0c10cc2f942ad5fd742da1cb0d3ca6116"
+      },
+      "spef_sha256": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+      "stages": [
+        {
+          "max_reset_delay_ps": 297.5,
+          "max_x_delay_ps": 407.5,
+          "min_d_margin_ps": 108.848,
+          "min_x_high_ps": 706.0,
+          "pulses": 15,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 302.5,
+          "max_x_delay_ps": 384.5,
+          "min_d_margin_ps": 71.069,
+          "min_x_high_ps": 469.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "temperature_c": 25,
+      "training_only_projection": {
+        "eval_ps": [
+          1413,
+          2231
+        ],
+        "eval_width_ps": 155,
+        "min_period_ps": 1148,
+        "phases_ps": [
+          1303,
+          2121
+        ],
+        "widths_ps": [
+          894,
+          661
+        ]
+      },
+      "verdict": "pass"
+    }
+  },
+  "training_sha256": "d880d39203922d0ab9c3dae2f6260d8789dbafca0bb6eef770229dbf202c282e",
+  "updated_cut_estimate": {
+    "area_um2": 2308.464,
+    "energy_proxy_ff": 975.813381,
+    "mapped_sha256": "0926036e9763fcd3989ac89cc0459d9c18871ec970af4ac4d6441745fa8ed006",
+    "min_period_ps": 1800,
+    "move": {
+      "kind": "batch",
+      "moves": [
+        {
+          "cell": "a22oi_2",
+          "kind": "size",
+          "target": "g270"
+        },
+        {
+          "cell": "o22ai_2",
+          "kind": "size",
+          "target": "g262"
+        },
+        {
+          "cell": "a22oi_2",
+          "kind": "size",
+          "target": "g239"
+        },
+        {
+          "cell": "a22oi_2",
+          "kind": "size",
+          "target": "g174"
+        }
+      ]
+    },
+    "parent": "r01p00m05",
+    "proved": true,
+    "relays": [
+      16,
+      10
+    ],
+    "spef_sha256": "b434baef64caeb3139ac43d26405ae77897f46d35a3e2b20ed7c2b708d786422",
+    "variant": "r02p00m00",
+    "wiring": "estimated"
+  },
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)"
+}

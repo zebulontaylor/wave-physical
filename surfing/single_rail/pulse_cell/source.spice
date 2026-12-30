@@ -1,0 +1,9 @@
+* Single-rail pulse. E disconnects the evaluation stack from g.
+.subckt pulse_relay D E FAST X vdd
+Xdata mid D 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.65
+Xeval g E mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.65
+Xpre g FAST vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.65
+Xassist X FAST vdd 0 sky130_fd_pr__nfet_01v8 l=0.5 w=0.42
+Xdown X g 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.65
+Xup X g vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.9
+.ends

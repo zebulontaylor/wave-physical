@@ -1,0 +1,893 @@
+{
+  "advance_ps": 110,
+  "archive_sha256": "fee99dc981b3a080974e5e2584d8dfd8a5fd130871c4e8013fe818967e746a9f",
+  "area_limit_um2": 2321.0,
+  "beam": 3,
+  "best": "seed000",
+  "command": "python3 -B -m surfing.single_rail.closure build/surfing/ns_feedback/live build/surfing/p15_split/carry5 --reuse --trace build/surfing/p15_split/p1330r --eval-width-ps 138 --moves-per-parent 16 --beam 3 --wave-route --area-limit 2321 --route-budget 3",
+  "energy_limit_ff": null,
+  "eval_width_ps": 138,
+  "guard_ps": 30,
+  "moves_per_parent": 16,
+  "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2 ",
+  "platform_sha256": {
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130hd.pdn.tcl": "b195cd440b8ec849b54a5e40e2f82b1eb5209afed011b72b5e47300245ffbc67",
+    "sky130hd.rcx_rules": "d5bd9b1077ceac9929416abca272a6d52e51cd9a575453a31d129817bb286476",
+    "sky130hd.tlef": "c8351e320a3d89640a1aae4cc0991d41646553362007fb45f40d3882d3b1688f",
+    "sky130hd.tracks": "b4b280f0d5f3d52007e2531d2abd74d7f4aa600ceb9fffdf3041c781fe82ad8c",
+    "sky130hd.vars": "361ef88b1af5c3cd438ed3a6d90f0c3d7952f4e3a7b3e3bf8e8ec49b1f2f342a",
+    "sky130hd_std_cell.lef": "41edf421b336e163cdfab97aca8d11e96f4563ceae857f0618d402aef063e980"
+  },
+  "proposed": [
+    {
+      "area_um2": 2278.4352,
+      "energy_proxy_ff": 937.271329,
+      "estimated_schedule_sha256": "c5320d45da007e69bac9b75314d4dc3b732eaadde243aa8f748d1cf799e79908",
+      "estimated_trace_fit_sha256": "a052ddce9fd8f6506d1d1cecb69e3fe6e5dbdacdf7ca646c17d9637f10b011ba",
+      "mapped_sha256": "90e6e29c71916fb57d7b67eb606fd8204faebb00112c0a527cc11f881a4cf2cc",
+      "min_period_ps": 1916,
+      "move": {
+        "changes": [
+          {
+            "from": "eleaf0_0",
+            "relay": "l0_259",
+            "to": "eroot0"
+          },
+          {
+            "from": "eroot0",
+            "relay": "l0_169",
+            "to": "eleaf0_0"
+          }
+        ],
+        "gain_ps": 12.426999999999992,
+        "kind": "pulse",
+        "pin": "E",
+        "stage": 0
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1203,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "04c7f76d5944d3af617c738073a48ac66c807e9538517c8e12bef576444319dc",
+      "variant": "seed000_r1_012",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2278.4352,
+      "energy_proxy_ff": 937.271329,
+      "estimated_schedule_sha256": "537ed4225cdd515d13e1cabe1c4b376b3c0e77d6c52e49b08dc38bd76e8b7e68",
+      "estimated_trace_fit_sha256": "37acc37e90c1d2e440aea3cd4baae3c5b4a716fc8d7f2047bbc51b3b7eeee5d1",
+      "mapped_sha256": "b800c316d71126287bc20e461be068ef5eada973df0be78a3e692d638b0b5b89",
+      "min_period_ps": 1916,
+      "move": {
+        "kind": "swap",
+        "pins": [
+          "A",
+          "B"
+        ],
+        "target": "g259"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1203,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "ba1e16bdea65be51681f081621b01c10a1ffcbdedbc8b0280717d4e3c2100d59",
+      "variant": "seed000_r1_001",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2278.4352,
+      "energy_proxy_ff": 937.257829,
+      "estimated_schedule_sha256": "29414f1354a1bd3ac28fc4e2da9ef5459d77b88994a9ece451658790d6a6f856",
+      "estimated_trace_fit_sha256": "010d900030dea12c667150100b8a10964b852280749c121bbc563e79cc819d8f",
+      "mapped_sha256": "21150f5ccf15f5af544b37e58d2ce94df98a09a9718c681aada08c45ca14eaff",
+      "min_period_ps": 1916,
+      "move": {
+        "kind": "swap",
+        "pins": [
+          "A",
+          "B"
+        ],
+        "target": "g258"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1204,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "1e7f2199351bd2c33a3d3d4ad46dd7344615b0de558a29bd56fb65fc2d4839a8",
+      "variant": "seed000_r1_006",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2278.4352,
+      "energy_proxy_ff": 937.271329,
+      "estimated_schedule_sha256": "994f0d33e9bcfd7c464a4fe8ff657050b2e4f570e5855295e03a505ace73adcc",
+      "estimated_trace_fit_sha256": "fe22e5cb3c3d4b18e8821c31c699c6ba38e6ff2f25224c3fad1b7e8ce5cfd90d",
+      "mapped_sha256": "7fc07637509f786411d4d10e57700c6d26f211400acc30e0ff10d0942f7c3b27",
+      "min_period_ps": 1916,
+      "move": {
+        "changes": [
+          {
+            "from": "eleaf0_0",
+            "relay": "l0_260",
+            "to": "eroot0"
+          },
+          {
+            "from": "eroot0",
+            "relay": "l0_169",
+            "to": "eleaf0_0"
+          }
+        ],
+        "gain_ps": 11.426999999999992,
+        "kind": "pulse",
+        "pin": "E",
+        "stage": 0
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1204,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "7d266038ecf3b18068265ce9a0d7cf44a7694ef8f4f06ff22277bcf8c2c4a6bc",
+      "variant": "seed000_r1_014",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2278.4352,
+      "energy_proxy_ff": 937.271329,
+      "estimated_schedule_sha256": "23199e536e80e8fda7c2dd244523347c1591ceb80b5748313338a51d3f2773ab",
+      "estimated_trace_fit_sha256": "ef965b030e21e4df518b52fe551788a6c0a780c6826a76d921aaf4d30ac0c1ee",
+      "mapped_sha256": "a0b2fd137f88facd85814a67531e4fb63635b4f45d5a9d7692e0b6fd052c07ea",
+      "min_period_ps": 1916,
+      "move": {
+        "changes": [
+          {
+            "from": "eleaf0_0",
+            "relay": "l0_172",
+            "to": "eroot0"
+          },
+          {
+            "from": "eroot0",
+            "relay": "l0_169",
+            "to": "eleaf0_0"
+          }
+        ],
+        "gain_ps": 11.426999999999992,
+        "kind": "pulse",
+        "pin": "E",
+        "stage": 0
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1204,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "108e865ca335f11da0fbea0f2369240e0e50f617d08da919f32bf8ae6e78af7b",
+      "variant": "seed000_r1_013",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2278.4352,
+      "energy_proxy_ff": 937.278079,
+      "estimated_schedule_sha256": "ff17bce7f37993fc8d6d7aaca473288e6b845f6feba06b534ab241ed0368d139",
+      "estimated_trace_fit_sha256": "e6f4b4089a5e8b4aa5ea8982a1722238a9c4146b17174758bf62e21d54c0aa15",
+      "mapped_sha256": "5ff2d5cd9395da3662618248b3b8a06f8f64ade3adef02a4c5fa6a2921242906",
+      "min_period_ps": 1916,
+      "move": {
+        "kind": "swap",
+        "pins": [
+          "A",
+          "B"
+        ],
+        "target": "g256"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1204,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "824479cbf00b920ede0fe85b2233c936275c4019d1f58d78cfe851c2a3c7915e",
+      "variant": "seed000_r1_011",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2285.9424,
+      "energy_proxy_ff": 938.915332,
+      "estimated_schedule_sha256": "37bfea6890057dcd910699053ea326c2d9ef63e348fdc9ceb936a4c1c08fdf18",
+      "estimated_trace_fit_sha256": "7b6c7ba59c952c3f1fdbd5ace6e7ce6f419c3a3ecedbe7f1662071ad1f221571",
+      "mapped_sha256": "e134537383c8e2e09f32c12c4cb004b8f58c1e54ced6d681b5b4728b1f85f30f",
+      "min_period_ps": 1916,
+      "move": {
+        "cell": "xnor2_2",
+        "kind": "size",
+        "target": "g258"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1204,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "0374889b01493081a64e41c77fd1578ec520d3e2c65dfdc8e4fb5456056a0f85",
+      "variant": "seed000_r1_010",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2285.9424,
+      "energy_proxy_ff": 940.499609,
+      "estimated_schedule_sha256": "c130b0b65e87604ef246920388f390f4850f99a54ab162c4d3a02eba02288283",
+      "estimated_trace_fit_sha256": "e7499507af5b3e526848a35c5a3e4d7ce6e8717794df2362cc7ab98fe08783f4",
+      "mapped_sha256": "19234c36775da9ff5807ac47fb54848e94542bdddccdf7140c1717071a606385",
+      "min_period_ps": 1916,
+      "move": {
+        "kind": "rewrite",
+        "option": "split",
+        "target": "g228"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1204,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "e33cf6e32dd99feed346113e70e9cbe245801abd8e8f23a10fbf60dd826854bd",
+      "variant": "seed000_r1_003",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2278.4352,
+      "energy_proxy_ff": 936.86602,
+      "estimated_schedule_sha256": "59c17190a0969e8071f38540a66d25b877e835599c913d408d61cd70c4e176ec",
+      "estimated_trace_fit_sha256": "e089fb9457673d5c9f507c3b701f60f64bb8b1c41855e5fdbbaf45ac7d84913c",
+      "mapped_sha256": "fcb8bf6c6690caa7b8dcbc5bb5d8b3965a0639cd6bcaf78290498504cd06ecec",
+      "min_period_ps": 1916,
+      "move": {
+        "changes": [
+          {
+            "from": "eleaf0_0",
+            "relay": "l0_268",
+            "to": "eroot0"
+          },
+          {
+            "from": "eroot0",
+            "relay": "l0_169",
+            "to": "eleaf0_0"
+          }
+        ],
+        "gain_ps": 11.426999999999992,
+        "kind": "pulse",
+        "pin": "E",
+        "stage": 0
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1205,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "5281a71d886b6ea75506bb0adc9f20629388436784a3dfb6548039bf7071bbbb",
+      "variant": "seed000_r1_015",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2287.1936,
+      "energy_proxy_ff": 939.864816,
+      "estimated_schedule_sha256": "b59496d4edc568bc73e5b929bb82067675233dce3a07242b65bb59a0c480ca9e",
+      "estimated_trace_fit_sha256": "9b5d0b78d6a4923c372d55ad383cd798f42ac80782527dd5158440548c479602",
+      "mapped_sha256": "7225ff96b006270afed1439a40547c0b71b48858791b4dd722fef7092cfa9f24",
+      "min_period_ps": 1916,
+      "move": {
+        "kind": "duplicate",
+        "sink": "g259/A",
+        "target": "g258"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1222,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "df30f9c394e66134eca235928b2882f68d733281a4791a91c96bc95f5da59263",
+      "variant": "seed000_r1_004",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2287.1936,
+      "energy_proxy_ff": 940.061734,
+      "estimated_schedule_sha256": "4f4368cf26f2a883d0214a033b1cf1603be6ecc51c372ed8ec7500af58784799",
+      "estimated_trace_fit_sha256": "e17f3d70232e6fa1e3d3008deb01d8b2401d37e12689039c519662fc03c28351",
+      "mapped_sha256": "2be0e0be27bd55afe970144a2d7b414f4ead507f9328d2ceb5f1e888b33c63ca",
+      "min_period_ps": 1916,
+      "move": {
+        "kind": "duplicate",
+        "sink": "g258/B",
+        "target": "g256"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1223,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "20964e5686f0cd073ffe4b1237598597f2e933f8ace51e9382aaa0252dcf504c",
+      "variant": "seed000_r1_009",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2285.9424,
+      "energy_proxy_ff": 939.648738,
+      "estimated_schedule_sha256": "49b0e30cc7f6f8fe9d4e9036c65f03e28248a0d92da42cc128c76acff00ccc75",
+      "estimated_trace_fit_sha256": "72ba9249389ba74f7cabc8719b2f97bb828061c14e4ab03119000a0ef0812366",
+      "mapped_sha256": "7508eae9865aac4013a0000e22945db0a0b741bde603776b118e3745530f6ef8",
+      "min_period_ps": 1916,
+      "move": {
+        "cell": "xnor2_2",
+        "kind": "size",
+        "target": "g259"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1249,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "001dd272fe57757e64b3f07723e15465b1382063ba8432be22c9600aef9a5e5b",
+      "variant": "seed000_r1_000",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2284.6912,
+      "energy_proxy_ff": 936.683329,
+      "estimated_schedule_sha256": "f5274fc3711fe828aabfcfc6642751d2bdeafb923e28e9eaf15f40b1ac721b1d",
+      "estimated_trace_fit_sha256": "100f3096bcb883cde3e3556d93f3bc1fbddcd00df8dfc2920d7a98b6ece2040f",
+      "mapped_sha256": "c6db0eb1e210920dd8eb1d61996f2d4989619b68e12d65eedbdc130fe505c5a9",
+      "min_period_ps": 1916,
+      "move": {
+        "kind": "rewrite",
+        "option": "majority",
+        "target": "g228"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1293,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "12bd7187b35ef3ebef922a40d5f8730b9dd58959583ad3b3af1b2bad6d144c5b",
+      "variant": "seed000_r1_008",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2288.4448,
+      "energy_proxy_ff": 963.623593,
+      "estimated_schedule_sha256": "bf83c75d841d6dea4490ebe865bc8171c371464687c84ac35c574a14890b5c52",
+      "estimated_trace_fit_sha256": "70135875abaaffad443e04f7980914095c7d5d8fd48edfe38b301d6c637f29ec",
+      "mapped_sha256": "6d59d9a800b492d485fd53a4cf26bb2e06136bfc443d140df2353d31706a25a4",
+      "min_period_ps": 1915,
+      "move": {
+        "chain": [
+          "clkdlybuf4s25_1",
+          "clkdlybuf4s25_1"
+        ],
+        "kind": "pad",
+        "target": "l0_35/D"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1366,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "3f463e570e353ff978b7400de737cc164872956bd72ac815d483c4146ca3dc34",
+      "variant": "seed000_r1_007",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2297.2032,
+      "energy_proxy_ff": 943.587738,
+      "estimated_schedule_sha256": "c5d6a20fc8e5c121f43bba1758d344214a33eb602347ce89daf97eaa45e9c575",
+      "estimated_trace_fit_sha256": "3ad804e48422a4d016376954be4c31b042a493bdf5ada822d11afda3dda448fc",
+      "mapped_sha256": "87f9d055c243d12783b1a3427110ac1af63bdbdb650af64529cd21aee62a59f4",
+      "min_period_ps": 1916,
+      "move": {
+        "cell": "xnor2_4",
+        "kind": "size",
+        "target": "g259"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1369,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "001dd272fe57757e64b3f07723e15465b1382063ba8432be22c9600aef9a5e5b",
+      "variant": "seed000_r1_005",
+      "wiring": "estimated_from_placement"
+    },
+    {
+      "area_um2": 2288.4448,
+      "energy_proxy_ff": 938.237532,
+      "estimated_schedule_sha256": "2cb665050ac392b8a29cd5551576c6d264d2f2b2cf5a453bb835ff63fcd7b524",
+      "estimated_trace_fit_sha256": "fc6229a0a8d2dcb9d92ef1c002079148ba2654085660c513c4e98453690bc3dd",
+      "mapped_sha256": "73c77baf4839441b291761cec1de0d136daa021f2548b30d075d58aec89c931b",
+      "min_period_ps": 1916,
+      "move": {
+        "chain": [
+          "clkdlybuf4s25_1"
+        ],
+        "kind": "pad",
+        "target": "l0_169/D"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1390,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "spef_sha256": "bca216b4ec4f8a8637cc2ed06f740c70e4d68f7e4d9d4a7cab931327d0d3bc1d",
+      "variant": "seed000_r1_002",
+      "wiring": "estimated_from_placement"
+    }
+  ],
+  "ranking": "projected",
+  "rejected": [],
+  "replay": false,
+  "reuse": true,
+  "rounds": 1,
+  "route_budget": 3,
+  "routes_used": 3,
+  "rtl_sha256": "2f2bd3cb6010605d1eda9b0a495d295cdc63cce10f685b8f154f1f18a4c3f43a",
+  "seed_archive": "surfing/single_rail/evidence/carry5.tar.xz",
+  "selected": [
+    "seed000",
+    "seed000_r1_012",
+    "seed000_r1_006"
+  ],
+  "sta": "2.7.0",
+  "target_ps": 1000,
+  "threads": 4,
+  "trace": "build/surfing/p15_split/p1330r",
+  "trace_inputs": {
+    "corner": "tt",
+    "source_eval_width_ps": 155,
+    "source_leads_ps": [
+      64,
+      85
+    ],
+    "source_period_ps": 1330,
+    "step_ps": 5,
+    "traces": {
+      "challenge": {
+        "d_margins_ps": [
+          54.207,
+          87.093
+        ],
+        "errors": {},
+        "samples_sha256": "30686827c202bfa7e324fedcb1e4accc75ce75c32f4a7d5ebf6336a9ef93b110",
+        "words": 6
+      },
+      "fresh": {
+        "d_margins_ps": [
+          42.78,
+          121.878
+        ],
+        "errors": {},
+        "samples_sha256": "b6d60a6bd47820d4a04813f0e43db3ed794b04968ced0d9f4cd90f993862406a",
+        "words": 12
+      },
+      "training": {
+        "d_margins_ps": [
+          97.777,
+          116.457
+        ],
+        "errors": {},
+        "samples_sha256": "f250d4dbd353efe2e27bdc376d81aef9d1a9dda7b84c070739b84235dcce116f",
+        "words": 8
+      }
+    }
+  },
+  "training_sha256": "d880d39203922d0ab9c3dae2f6260d8789dbafca0bb6eef770229dbf202c282e",
+  "util": 0.47826086956521746,
+  "variants": [
+    {
+      "antennas": 0,
+      "area_um2": 2278.4352,
+      "critical": [
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_265",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_267",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "setup"
+          ],
+          "name": "l1_42",
+          "slack_ps": 0,
+          "stage": 1
+        },
+        {
+          "checks": [
+            "hold"
+          ],
+          "name": "l1_43",
+          "slack_ps": 0,
+          "stage": 1
+        }
+      ],
+      "drc": 0,
+      "energy_proxy_ff": 927.230552,
+      "mapped_sha256": "fce8a0f2cae11547eb02b60843fb13ba18c20715a7aafc7c78b50d32a4fa0f45",
+      "min_period_ps": 1906,
+      "projected_period_ps": 1212,
+      "proof_sha256": "0b2743118b47d7768b0f64f2fc33111f342c6e41fc9ecf966f350450f27ae9a4",
+      "proved": true,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 0,
+      "route_sha256": {
+        "design.json": "1318fb46c945447fe8a719ef04c7b6d462e49e6f690b23a5f8c48d5a61e83a49",
+        "design.spef": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+        "mapped.v": "fce8a0f2cae11547eb02b60843fb13ba18c20715a7aafc7c78b50d32a4fa0f45",
+        "placement.json": "b99abbb7a4a0e87ccb8d29231fb69c85faa204f0dc462108956f19ccf9555d83",
+        "route.log": "d0b87f9b882631d8e4e4122d5061841e43117e84a3d0f067ddb76340ff01a788",
+        "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+      },
+      "routed": true,
+      "schedule_sha256": "8fb6d1ed840f086fff8523635fd4c51a77bb988f012236df3ebfe4886a61a940",
+      "source": "build/surfing/p15_split/carry5",
+      "spef_sha256": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+      "trace_fit_sha256": "bf52438ad83248dc9afd1953448caf54513ae2bd7d315d4c2f8fd9f26dee9d97",
+      "variant": "seed000",
+      "wiring": "extracted"
+    },
+    {
+      "antennas": 0,
+      "area_um2": 2278.4352,
+      "critical": [
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_265",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_267",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_171",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_236",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "setup"
+          ],
+          "name": "l1_42",
+          "slack_ps": 0,
+          "stage": 1
+        },
+        {
+          "checks": [
+            "hold"
+          ],
+          "name": "l1_43",
+          "slack_ps": 0,
+          "stage": 1
+        }
+      ],
+      "drc": 0,
+      "energy_proxy_ff": 956.017676,
+      "mapped_sha256": "90e6e29c71916fb57d7b67eb606fd8204faebb00112c0a527cc11f881a4cf2cc",
+      "min_period_ps": 1916,
+      "move": {
+        "changes": [
+          {
+            "from": "eleaf0_0",
+            "relay": "l0_259",
+            "to": "eroot0"
+          },
+          {
+            "from": "eroot0",
+            "relay": "l0_169",
+            "to": "eleaf0_0"
+          }
+        ],
+        "gain_ps": 12.426999999999992,
+        "kind": "pulse",
+        "pin": "E",
+        "stage": 0
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1214,
+      "proof_sha256": "b620bfd6182eb47f814af0d922317ae9a21c314880ac1f53dfee158caa53d6ca",
+      "proved": true,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "route_sha256": {
+        "design.json": "8c11e19ad94a0d7bfd71ebb2586bd43c63686c1ec881b09393c2e4fde5b735f0",
+        "design.spef": "eeef310c06a933285524b47e1077a5ccd5d6ac3a0530553afa364d6604b3e988",
+        "mapped.v": "90e6e29c71916fb57d7b67eb606fd8204faebb00112c0a527cc11f881a4cf2cc",
+        "placement.json": "13707e6983a7c717f3235fb92b84c39015af600c002bedd5d798bd29587449d3",
+        "route.log": "0379210bb8247e4c7e61a01980730c79ea1e93488ba336e2c52da81317613842",
+        "route.tcl": "0f963b182ba4386ecbba9b281e99d86296b6e7e5e9427654f280a02566f8a64e",
+        "wave_place.json": "68ddfd9d359fec64a57cec27d7db3d8b86cbc456edc3b5125528b4ea30857595",
+        "wave_place_report.json": "ca8ef8d72b4220a08c0670bc30a1eb3ba71ee53572baba16a49490e32492e023",
+        "wave_route.json": "20ed77cacbf11862a37a6518014582066a848e25a97538540d66c4230b6a777a",
+        "wave_route_report.json": "65b500d24266aeb9de45654a4e5a0ec223300d180dee5618917d6f693f99fe72"
+      },
+      "routed": true,
+      "schedule_sha256": "aae37e589cf4cb864d5f35df3232bf431bb204b168bbdae5fd922d6e35813249",
+      "spef_sha256": "eeef310c06a933285524b47e1077a5ccd5d6ac3a0530553afa364d6604b3e988",
+      "trace_fit_sha256": "016d39de12bf3bde93b7e0060aaea2baa7f771523219a0416fef3bba8727f182",
+      "variant": "seed000_r1_012",
+      "wave_place": {
+        "moved": 101,
+        "paired": true
+      },
+      "wave_route": {
+        "data_nets": 8,
+        "pulse_pairs": 2,
+        "report": "wave_route_report.json",
+        "rule": "wave_spacing",
+        "selected_nets": 12
+      },
+      "wiring": "extracted"
+    },
+    {
+      "antennas": 0,
+      "area_um2": 2278.4352,
+      "critical": [
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_265",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_267",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "setup"
+          ],
+          "name": "l1_42",
+          "slack_ps": 0,
+          "stage": 1
+        },
+        {
+          "checks": [
+            "hold"
+          ],
+          "name": "l1_43",
+          "slack_ps": 0,
+          "stage": 1
+        }
+      ],
+      "drc": 0,
+      "energy_proxy_ff": 951.680496,
+      "mapped_sha256": "21150f5ccf15f5af544b37e58d2ce94df98a09a9718c681aada08c45ca14eaff",
+      "min_period_ps": 1895,
+      "move": {
+        "kind": "swap",
+        "pins": [
+          "A",
+          "B"
+        ],
+        "target": "g258"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1238,
+      "proof_sha256": "b620bfd6182eb47f814af0d922317ae9a21c314880ac1f53dfee158caa53d6ca",
+      "proved": true,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "route_sha256": {
+        "design.json": "e4e934e2b3b4f65fa91043ea4bcab79c5dd1f6de326eb6dad6801f3016b3aef9",
+        "design.spef": "b7b9680644caffc183576739cec1e5e4d143361eb1ea35e52e7277188f685b44",
+        "mapped.v": "21150f5ccf15f5af544b37e58d2ce94df98a09a9718c681aada08c45ca14eaff",
+        "placement.json": "bc6f650078e83a0f1bff125caee555037fd0f8c45ef5bd5eb6b19aa845f37a6e",
+        "route.log": "9cfcce9ea8121f4c52d8af092000c6c772c3aa96d9963f4de8dd46d1d1c76ab1",
+        "route.tcl": "0f963b182ba4386ecbba9b281e99d86296b6e7e5e9427654f280a02566f8a64e",
+        "wave_place.json": "e8bd958e99127f5ec1fa990a5a8d7ffd787c89aa5abf2d6652ce26869bc9c3fc",
+        "wave_place_report.json": "8a9053091167d8b34fd41ab945dd3e1e802f576a286eac2abf8c6dd10bd3eaea",
+        "wave_route.json": "be2f3856c2b815a3120e6fed2c691d0c28ab832c208786eb3f107d42968c261f",
+        "wave_route_report.json": "6723cd62378239d54b50898927895fa2279d9e724d5e9798226e123265fd6950"
+      },
+      "routed": true,
+      "schedule_sha256": "2efc6c3267be23678c1525132e0b3e3caf168a46475a23922b3c360f4ba9a614",
+      "spef_sha256": "b7b9680644caffc183576739cec1e5e4d143361eb1ea35e52e7277188f685b44",
+      "trace_fit_sha256": "ae2d9201d23ab4ab6bcd3655b0dc3cac261c3ebc81de04cad047909a8f26032a",
+      "variant": "seed000_r1_006",
+      "wave_place": {
+        "moved": 104,
+        "paired": true
+      },
+      "wave_route": {
+        "data_nets": 8,
+        "pulse_pairs": 2,
+        "report": "wave_route_report.json",
+        "rule": "wave_spacing",
+        "selected_nets": 12
+      },
+      "wiring": "extracted"
+    },
+    {
+      "antennas": 0,
+      "area_um2": 2278.4352,
+      "critical": [
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_268",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_237",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_259",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "recovery"
+          ],
+          "name": "l0_260",
+          "slack_ps": 0,
+          "stage": 0
+        },
+        {
+          "checks": [
+            "setup"
+          ],
+          "name": "l1_42",
+          "slack_ps": 0,
+          "stage": 1
+        },
+        {
+          "checks": [
+            "hold"
+          ],
+          "name": "l1_43",
+          "slack_ps": 0,
+          "stage": 1
+        }
+      ],
+      "drc": 0,
+      "energy_proxy_ff": 950.605765,
+      "mapped_sha256": "b800c316d71126287bc20e461be068ef5eada973df0be78a3e692d638b0b5b89",
+      "min_period_ps": 1898,
+      "move": {
+        "kind": "swap",
+        "pins": [
+          "A",
+          "B"
+        ],
+        "target": "g259"
+      },
+      "parent": "seed000",
+      "projected_period_ps": 1250,
+      "proof_sha256": "aebd3d6a8d50a656e6b89dcf8da51d83bbbd8142f19f23876ac6c3dd929edd16",
+      "proved": true,
+      "relays": [
+        15,
+        10
+      ],
+      "round": 1,
+      "route_sha256": {
+        "design.json": "c2aa50c4dce2ed636af356c396cf13fb36fade8be7f4d6649f9627e98285fa7b",
+        "design.spef": "bc5c9dd452157dde9d50c14f3224c2283ace05fc3824a552bb6fd4cfef170341",
+        "mapped.v": "b800c316d71126287bc20e461be068ef5eada973df0be78a3e692d638b0b5b89",
+        "placement.json": "93bc8cb445717fce6a748afd371f8e02d2013c99dab2008d0c5bf7379b6a5b7f",
+        "route.log": "051881c9e584e7613b2d62e1197e65170de05b24a32d70578bc60b01e2a15c69",
+        "route.tcl": "0f963b182ba4386ecbba9b281e99d86296b6e7e5e9427654f280a02566f8a64e",
+        "wave_place.json": "f7ffcbe9f0a49a7721f96ea26bbc89f03aefea2d59e5f8abdb0e3ff66e414a4e",
+        "wave_place_report.json": "e5d1dcebfd543e65f4f7c71db061037aaa7b1cad4e2cf3907857b67b86fa638e",
+        "wave_route.json": "557254551577179bcb07b72bf51d6d9cb37494399166b046f134ff012624a1b4",
+        "wave_route_report.json": "af12b46890e21d8382866965b39ce4a6b3b556586a00866300ec1d25de5fec72"
+      },
+      "routed": true,
+      "schedule_sha256": "ad50d37f8747edbc8fc450f6320acdb0aa72639ba4eb205d0beecb260fea36a2",
+      "spef_sha256": "bc5c9dd452157dde9d50c14f3224c2283ace05fc3824a552bb6fd4cfef170341",
+      "trace_fit_sha256": "db5b28c232ce71f768597aafdf62a838ac2359f9599cea99f5883deb70ecff3e",
+      "variant": "seed000_r1_001",
+      "wave_place": {
+        "moved": 113,
+        "paired": true
+      },
+      "wave_route": {
+        "data_nets": 8,
+        "pulse_pairs": 2,
+        "report": "wave_route_report.json",
+        "rule": "wave_spacing",
+        "selected_nets": 12
+      },
+      "wiring": "extracted"
+    }
+  ],
+  "wave_place": true,
+  "wave_route": true,
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)"
+}

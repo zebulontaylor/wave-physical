@@ -1,0 +1,3323 @@
+{
+  "common_all_rc": {
+    "eval_width_ps": 603,
+    "limiting_checks": {
+      "hold": {
+        "case": "ff/rc0.8",
+        "failures": 0,
+        "relay": "l0_236",
+        "worst_ps": 0
+      },
+      "read_hold": {
+        "case": "ff/rc0.8",
+        "failures": 0,
+        "relay": "l1_34",
+        "worst_ps": 0
+      },
+      "read_setup": {
+        "case": "ss/rc1.2",
+        "failures": 0,
+        "relay": "l1_34",
+        "worst_ps": 0
+      },
+      "reset": {
+        "case": "ss/rc1.2",
+        "failures": 0,
+        "relay": "l0_36",
+        "worst_ps": 0
+      },
+      "setup": {
+        "case": "ss/rc1.2",
+        "failures": 0,
+        "relay": "l0_172",
+        "worst_ps": 0
+      }
+    },
+    "offsets_ps": {
+      "E0": 9157,
+      "E1": 14590,
+      "F0": 6745,
+      "F1": 7601,
+      "Z0": 15353,
+      "Z1": 16195,
+      "launch": 0,
+      "read": 16277
+    },
+    "passes_width_policy": false,
+    "period_ps": 9607,
+    "width_policy": {
+      "eval_width": {
+        "case": "tt/rc1.2",
+        "failures": 158,
+        "relay": "l0_236",
+        "worst_ps": -26
+      },
+      "fast_width": {
+        "case": "ss/rc1.2",
+        "failures": 225,
+        "relay": "l1_34",
+        "worst_ps": -115
+      }
+    }
+  },
+  "common_nominal_rc": {
+    "eval_width_ps": 493,
+    "limiting_checks": {
+      "hold": {
+        "case": "ff/rc1",
+        "failures": 0,
+        "relay": "l0_260",
+        "worst_ps": 0
+      },
+      "read_hold": {
+        "case": "ff/rc1",
+        "failures": 0,
+        "relay": "l1_36",
+        "worst_ps": 0
+      },
+      "read_setup": {
+        "case": "ss/rc1",
+        "failures": 0,
+        "relay": "l1_34",
+        "worst_ps": 0
+      },
+      "reset": {
+        "case": "ss/rc1",
+        "failures": 0,
+        "relay": "l0_268",
+        "worst_ps": 0
+      },
+      "setup": {
+        "case": "ss/rc1",
+        "failures": 0,
+        "relay": "l0_172",
+        "worst_ps": 0
+      }
+    },
+    "offsets_ps": {
+      "E0": 8372,
+      "E1": 13375,
+      "F0": 6142,
+      "F1": 7090,
+      "Z0": 13900,
+      "Z1": 14832,
+      "launch": 0,
+      "read": 14943
+    },
+    "passes_width_policy": false,
+    "period_ps": 8660,
+    "width_policy": {
+      "eval_width": {
+        "case": "tt/rc1",
+        "failures": 0,
+        "relay": "l0_34",
+        "worst_ps": 20
+      },
+      "fast_width": {
+        "case": "ss/rc1",
+        "failures": 10,
+        "relay": "l1_36",
+        "worst_ps": -23
+      }
+    }
+  },
+  "corners": {
+    "ff": {
+      "clkbuf_ps": [
+        84.855,
+        91.41199999999999
+      ],
+      "liberty": "sky130_fd_sc_hd__ff_n40C_1v95.lib",
+      "min_eval_ps": 137,
+      "proxy": {
+        "cap_ff": [
+          1.4,
+          1.4,
+          3.4
+        ],
+        "reset_early_ps": 0,
+        "reset_late_ps": 116,
+        "slew_ps": 95,
+        "x_early_ps": 0,
+        "x_late_ps": 168
+      },
+      "rc": {
+        "0.8": {
+          "fixed_failures": {
+            "hold": {
+              "case": "ff/rc0.8",
+              "failures": 15,
+              "relay": "l0_260",
+              "worst_ps": -141
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 136,
+            "limiting_checks": {
+              "hold": {
+                "case": "ff/rc0.8",
+                "failures": 0,
+                "relay": "l1_43",
+                "worst_ps": 0
+              },
+              "lead": {
+                "case": "ff/rc0.8",
+                "failures": 0,
+                "relay": "l0_237",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "ff/rc0.8",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "ff/rc0.8",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "ff/rc0.8",
+                "failures": 0,
+                "relay": "l0_265",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "ff/rc0.8",
+                "failures": 0,
+                "relay": "l0_171",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 1238,
+              "E1": 2001,
+              "F0": 1195,
+              "F1": 1319,
+              "Z0": 2171,
+              "Z1": 2293,
+              "launch": 0,
+              "read": 2402
+            },
+            "passes_width_policy": true,
+            "period_ps": 1184,
+            "width_policy": {
+              "eval_width": {
+                "case": "ff/rc0.8",
+                "failures": 0,
+                "relay": "l0_267",
+                "worst_ps": 21
+              },
+              "fast_width": {
+                "case": "ff/rc0.8",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 12
+              }
+            }
+          },
+          "spef_sha256": "e1926ff24c6c066eeaa4cb71b327796aab92f67253bdc01475d60ffd06ef94d3",
+          "stressed_failures": {
+            "eval_width": {
+              "case": "ff/rc0.8",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -12
+            },
+            "fast_width": {
+              "case": "ff/rc0.8",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -22
+            },
+            "hold": {
+              "case": "ff/rc0.8",
+              "failures": 24,
+              "relay": "l0_236",
+              "worst_ps": -186
+            },
+            "lead": {
+              "case": "ff/rc0.8",
+              "failures": 22,
+              "relay": "l0_34",
+              "worst_ps": -10
+            },
+            "proxy_aperture": {
+              "case": "ff/rc0.8",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -36
+            }
+          }
+        },
+        "1": {
+          "fixed_failures": {
+            "hold": {
+              "case": "ff/rc1",
+              "failures": 14,
+              "relay": "l1_43",
+              "worst_ps": -139
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 137,
+            "limiting_checks": {
+              "hold": {
+                "case": "ff/rc1",
+                "failures": 0,
+                "relay": "l0_260",
+                "worst_ps": 0
+              },
+              "lead": {
+                "case": "ff/rc1",
+                "failures": 0,
+                "relay": "l0_36",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "ff/rc1",
+                "failures": 0,
+                "relay": "l1_36",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "ff/rc1",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "ff/rc1",
+                "failures": 0,
+                "relay": "l0_268",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "ff/rc1",
+                "failures": 0,
+                "relay": "l0_172",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 1263,
+              "E1": 2038,
+              "F0": 1221,
+              "F1": 1354,
+              "Z0": 2207,
+              "Z1": 2332,
+              "launch": 0,
+              "read": 2443
+            },
+            "passes_width_policy": true,
+            "period_ps": 1195,
+            "width_policy": {
+              "eval_width": {
+                "case": "ff/rc1",
+                "failures": 0,
+                "relay": "l0_34",
+                "worst_ps": 20
+              },
+              "fast_width": {
+                "case": "ff/rc1",
+                "failures": 0,
+                "relay": "l1_36",
+                "worst_ps": 10
+              }
+            }
+          },
+          "spef_sha256": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+          "stressed_failures": {
+            "eval_width": {
+              "case": "ff/rc1",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -14
+            },
+            "fast_width": {
+              "case": "ff/rc1",
+              "failures": 25,
+              "relay": "l1_36",
+              "worst_ps": -24
+            },
+            "hold": {
+              "case": "ff/rc1",
+              "failures": 23,
+              "relay": "l1_43",
+              "worst_ps": -181
+            },
+            "lead": {
+              "case": "ff/rc1",
+              "failures": 22,
+              "relay": "l0_34",
+              "worst_ps": -10
+            },
+            "proxy_aperture": {
+              "case": "ff/rc1",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -38
+            },
+            "setup": {
+              "case": "ff/rc1",
+              "failures": 1,
+              "relay": "l1_42",
+              "worst_ps": -7
+            }
+          }
+        },
+        "1.2": {
+          "fixed_failures": {
+            "hold": {
+              "case": "ff/rc1.2",
+              "failures": 14,
+              "relay": "l1_43",
+              "worst_ps": -143
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 139,
+            "limiting_checks": {
+              "hold": {
+                "case": "ff/rc1.2",
+                "failures": 0,
+                "relay": "l0_37",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "ff/rc1.2",
+                "failures": 0,
+                "relay": "l1_39",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "ff/rc1.2",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "ff/rc1.2",
+                "failures": 0,
+                "relay": "l0_268",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "ff/rc1.2",
+                "failures": 0,
+                "relay": "l0_172",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 1300,
+              "E1": 2093,
+              "F0": 1250,
+              "F1": 1377,
+              "Z0": 2268,
+              "Z1": 2389,
+              "launch": 0,
+              "read": 2502
+            },
+            "passes_width_policy": true,
+            "period_ps": 1227,
+            "width_policy": {
+              "eval_width": {
+                "case": "ff/rc1.2",
+                "failures": 0,
+                "relay": "l0_34",
+                "worst_ps": 18
+              },
+              "fast_width": {
+                "case": "ff/rc1.2",
+                "failures": 0,
+                "relay": "l1_39",
+                "worst_ps": 9
+              }
+            }
+          },
+          "spef_sha256": "419cfb8518bdc3eb3729976e3f90fcf5686500d3afb0068dede318dd561ba2be",
+          "stressed_failures": {
+            "eval_width": {
+              "case": "ff/rc1.2",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -16
+            },
+            "fast_width": {
+              "case": "ff/rc1.2",
+              "failures": 25,
+              "relay": "l1_39",
+              "worst_ps": -25
+            },
+            "hold": {
+              "case": "ff/rc1.2",
+              "failures": 21,
+              "relay": "l1_43",
+              "worst_ps": -185
+            },
+            "lead": {
+              "case": "ff/rc1.2",
+              "failures": 22,
+              "relay": "l0_36",
+              "worst_ps": -11
+            },
+            "proxy_aperture": {
+              "case": "ff/rc1.2",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -40
+            },
+            "setup": {
+              "case": "ff/rc1.2",
+              "failures": 2,
+              "relay": "l1_42",
+              "worst_ps": -26
+            }
+          }
+        }
+      },
+      "retimed_all_rc": {
+        "eval_width_ps": 180,
+        "limiting_checks": {
+          "hold": {
+            "case": "ff/rc1.2",
+            "failures": 0,
+            "relay": "l1_43",
+            "worst_ps": 0
+          },
+          "lead": {
+            "case": "ff/rc1.2",
+            "failures": 0,
+            "relay": "l0_36",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "ff/rc0.8",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "ff/rc1.2",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_268",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "ff/rc1.2",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 1391,
+          "E1": 2260,
+          "F0": 1316,
+          "F1": 1431,
+          "Z0": 2518,
+          "Z1": 2625,
+          "launch": 0,
+          "read": 2707
+        },
+        "passes_width_policy": false,
+        "period_ps": 1448,
+        "width_policy": {
+          "eval_width": {
+            "case": "ff/rc1.2",
+            "failures": 75,
+            "relay": "l0_236",
+            "worst_ps": -16
+          },
+          "fast_width": {
+            "case": "ff/rc1.2",
+            "failures": 75,
+            "relay": "l1_39",
+            "worst_ps": -25
+          }
+        }
+      },
+      "retimed_jitter_only": {
+        "eval_width_ps": 157,
+        "limiting_checks": {
+          "hold": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l1_43",
+            "worst_ps": 0
+          },
+          "lead": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_36",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l1_36",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_268",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 1283,
+          "E1": 2078,
+          "F0": 1221,
+          "F1": 1354,
+          "Z0": 2287,
+          "Z1": 2412,
+          "launch": 0,
+          "read": 2503
+        },
+        "passes_width_policy": false,
+        "period_ps": 1295,
+        "width_policy": {
+          "eval_width": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_34",
+            "worst_ps": 0
+          },
+          "fast_width": {
+            "case": "ff/rc1",
+            "failures": 25,
+            "relay": "l1_36",
+            "worst_ps": -10
+          }
+        }
+      },
+      "retimed_rc_only": {
+        "eval_width_ps": 139,
+        "limiting_checks": {
+          "hold": {
+            "case": "ff/rc0.8",
+            "failures": 0,
+            "relay": "l0_260",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "ff/rc0.8",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "ff/rc1.2",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_268",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "ff/rc1.2",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 1300,
+          "E1": 2093,
+          "F0": 1236,
+          "F1": 1369,
+          "Z0": 2268,
+          "Z1": 2393,
+          "launch": 0,
+          "read": 2502
+        },
+        "passes_width_policy": true,
+        "period_ps": 1241,
+        "width_policy": {
+          "eval_width": {
+            "case": "ff/rc1.2",
+            "failures": 0,
+            "relay": "l0_34",
+            "worst_ps": 18
+          },
+          "fast_width": {
+            "case": "ff/rc1.2",
+            "failures": 0,
+            "relay": "l1_39",
+            "worst_ps": 9
+          }
+        }
+      },
+      "retimed_variation_only": {
+        "eval_width_ps": 158,
+        "limiting_checks": {
+          "hold": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l1_43",
+            "worst_ps": 0
+          },
+          "lead": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_34",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l1_36",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_268",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 1332,
+          "E1": 2162,
+          "F0": 1278,
+          "F1": 1393,
+          "Z0": 2374,
+          "Z1": 2481,
+          "launch": 0,
+          "read": 2585
+        },
+        "passes_width_policy": false,
+        "period_ps": 1322,
+        "width_policy": {
+          "eval_width": {
+            "case": "ff/rc1",
+            "failures": 0,
+            "relay": "l0_236",
+            "worst_ps": 6
+          },
+          "fast_width": {
+            "case": "ff/rc1",
+            "failures": 10,
+            "relay": "l1_36",
+            "worst_ps": -4
+          }
+        }
+      },
+      "sha256": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+      "supply_v": 1.95,
+      "temperature_c": -40
+    },
+    "ss": {
+      "clkbuf_ps": [
+        340.19,
+        457.46999999999997
+      ],
+      "liberty": "sky130_fd_sc_hd__ss_n40C_1v40.lib",
+      "min_eval_ps": 548,
+      "proxy": {
+        "cap_ff": [
+          1.4,
+          1.4,
+          3.4
+        ],
+        "reset_early_ps": 0,
+        "reset_late_ps": 577,
+        "slew_ps": 380,
+        "x_early_ps": 0,
+        "x_late_ps": 671
+      },
+      "rc": {
+        "0.8": {
+          "fixed_failures": {
+            "clear": {
+              "case": "ss/rc0.8",
+              "failures": 10,
+              "relay": "l1_41",
+              "worst_ps": -3370
+            },
+            "eval_before_valid": {
+              "case": "ss/rc0.8",
+              "failures": 3,
+              "relay": "l0_236",
+              "worst_ps": -343
+            },
+            "fast_low": {
+              "case": "ss/rc0.8",
+              "failures": 15,
+              "relay": "l0_34",
+              "worst_ps": -124
+            },
+            "fast_width": {
+              "case": "ss/rc0.8",
+              "failures": 10,
+              "relay": "l1_40",
+              "worst_ps": -13
+            },
+            "hold": {
+              "case": "ss/rc0.8",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -143
+            },
+            "lead": {
+              "case": "ss/rc0.8",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -130
+            },
+            "proxy_aperture": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l0_34",
+              "worst_ps": -341
+            },
+            "reset_late_ps": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -839
+            },
+            "setup": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l0_172",
+              "worst_ps": -6689
+            },
+            "tail": {
+              "case": "ss/rc0.8",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -9
+            },
+            "x_late_ps": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l1_42",
+              "worst_ps": -1095
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 481,
+            "limiting_checks": {
+              "hold": {
+                "case": "ss/rc0.8",
+                "failures": 0,
+                "relay": "l0_236",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "ss/rc0.8",
+                "failures": 0,
+                "relay": "l1_40",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "ss/rc0.8",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "ss/rc0.8",
+                "failures": 0,
+                "relay": "l0_36",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "ss/rc0.8",
+                "failures": 0,
+                "relay": "l0_172",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 8146,
+              "E1": 13050,
+              "F0": 7171,
+              "F1": 7663,
+              "Z0": 13567,
+              "Z1": 14045,
+              "launch": 0,
+              "read": 14595
+            },
+            "passes_width_policy": false,
+            "period_ps": 7296,
+            "width_policy": {
+              "eval_width": {
+                "case": "ss/rc0.8",
+                "failures": 0,
+                "relay": "l0_34",
+                "worst_ps": 87
+              },
+              "fast_width": {
+                "case": "ss/rc0.8",
+                "failures": 10,
+                "relay": "l1_40",
+                "worst_ps": -13
+              }
+            }
+          },
+          "spef_sha256": "e1926ff24c6c066eeaa4cb71b327796aab92f67253bdc01475d60ffd06ef94d3",
+          "stressed_failures": {
+            "clear": {
+              "case": "ss/rc0.8",
+              "failures": 10,
+              "relay": "l1_41",
+              "worst_ps": -3644
+            },
+            "eval_before_valid": {
+              "case": "ss/rc0.8",
+              "failures": 3,
+              "relay": "l0_236",
+              "worst_ps": -383
+            },
+            "fast_low": {
+              "case": "ss/rc0.8",
+              "failures": 15,
+              "relay": "l0_34",
+              "worst_ps": -192
+            },
+            "fast_width": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l1_40",
+              "worst_ps": -92
+            },
+            "hold": {
+              "case": "ss/rc0.8",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -267
+            },
+            "lead": {
+              "case": "ss/rc0.8",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -202
+            },
+            "proxy_aperture": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l0_34",
+              "worst_ps": -436
+            },
+            "reset_late_ps": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -897
+            },
+            "setup": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l0_172",
+              "worst_ps": -7140
+            },
+            "tail": {
+              "case": "ss/rc0.8",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -110
+            },
+            "trail": {
+              "case": "ss/rc0.8",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -48
+            },
+            "x_late_ps": {
+              "case": "ss/rc0.8",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -1170
+            }
+          }
+        },
+        "1": {
+          "fixed_failures": {
+            "clear": {
+              "case": "ss/rc1",
+              "failures": 10,
+              "relay": "l1_41",
+              "worst_ps": -3495
+            },
+            "eval_before_valid": {
+              "case": "ss/rc1",
+              "failures": 3,
+              "relay": "l0_236",
+              "worst_ps": -380
+            },
+            "fast_low": {
+              "case": "ss/rc1",
+              "failures": 15,
+              "relay": "l0_267",
+              "worst_ps": -135
+            },
+            "fast_width": {
+              "case": "ss/rc1",
+              "failures": 10,
+              "relay": "l1_36",
+              "worst_ps": -23
+            },
+            "hold": {
+              "case": "ss/rc1",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -137
+            },
+            "lead": {
+              "case": "ss/rc1",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -137
+            },
+            "proxy_aperture": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l0_265",
+              "worst_ps": -353
+            },
+            "reset_late_ps": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -846
+            },
+            "setup": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l0_172",
+              "worst_ps": -6915
+            },
+            "tail": {
+              "case": "ss/rc1",
+              "failures": 2,
+              "relay": "l1_42",
+              "worst_ps": -20
+            },
+            "x_late_ps": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -1131
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 493,
+            "limiting_checks": {
+              "hold": {
+                "case": "ss/rc1",
+                "failures": 0,
+                "relay": "l0_236",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "ss/rc1",
+                "failures": 0,
+                "relay": "l1_36",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "ss/rc1",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "ss/rc1",
+                "failures": 0,
+                "relay": "l0_268",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "ss/rc1",
+                "failures": 0,
+                "relay": "l0_172",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 8372,
+              "E1": 13375,
+              "F0": 7302,
+              "F1": 7806,
+              "Z0": 13898,
+              "Z1": 14386,
+              "launch": 0,
+              "read": 14943
+            },
+            "passes_width_policy": false,
+            "period_ps": 7498,
+            "width_policy": {
+              "eval_width": {
+                "case": "ss/rc1",
+                "failures": 0,
+                "relay": "l0_265",
+                "worst_ps": 75
+              },
+              "fast_width": {
+                "case": "ss/rc1",
+                "failures": 10,
+                "relay": "l1_36",
+                "worst_ps": -23
+              }
+            }
+          },
+          "spef_sha256": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+          "stressed_failures": {
+            "clear": {
+              "case": "ss/rc1",
+              "failures": 10,
+              "relay": "l1_41",
+              "worst_ps": -3775
+            },
+            "eval_before_valid": {
+              "case": "ss/rc1",
+              "failures": 3,
+              "relay": "l0_236",
+              "worst_ps": -422
+            },
+            "fast_low": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l0_267",
+              "worst_ps": -204
+            },
+            "fast_width": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l1_36",
+              "worst_ps": -103
+            },
+            "hold": {
+              "case": "ss/rc1",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -263
+            },
+            "lead": {
+              "case": "ss/rc1",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -209
+            },
+            "proxy_aperture": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l0_34",
+              "worst_ps": -449
+            },
+            "reset_late_ps": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -904
+            },
+            "setup": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l0_172",
+              "worst_ps": -7378
+            },
+            "tail": {
+              "case": "ss/rc1",
+              "failures": 2,
+              "relay": "l1_42",
+              "worst_ps": -122
+            },
+            "trail": {
+              "case": "ss/rc1",
+              "failures": 2,
+              "relay": "l1_42",
+              "worst_ps": -53
+            },
+            "x_late_ps": {
+              "case": "ss/rc1",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -1209
+            }
+          }
+        },
+        "1.2": {
+          "fixed_failures": {
+            "clear": {
+              "case": "ss/rc1.2",
+              "failures": 10,
+              "relay": "l1_41",
+              "worst_ps": -3614
+            },
+            "eval_before_valid": {
+              "case": "ss/rc1.2",
+              "failures": 3,
+              "relay": "l0_236",
+              "worst_ps": -416
+            },
+            "fast_low": {
+              "case": "ss/rc1.2",
+              "failures": 15,
+              "relay": "l0_236",
+              "worst_ps": -139
+            },
+            "fast_width": {
+              "case": "ss/rc1.2",
+              "failures": 10,
+              "relay": "l1_34",
+              "worst_ps": -33
+            },
+            "hold": {
+              "case": "ss/rc1.2",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -126
+            },
+            "lead": {
+              "case": "ss/rc1.2",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -143
+            },
+            "proxy_aperture": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l0_265",
+              "worst_ps": -365
+            },
+            "reset_late_ps": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -852
+            },
+            "setup": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l0_172",
+              "worst_ps": -7222
+            },
+            "tail": {
+              "case": "ss/rc1.2",
+              "failures": 2,
+              "relay": "l1_42",
+              "worst_ps": -26
+            },
+            "x_late_ps": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -1167
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 505,
+            "limiting_checks": {
+              "hold": {
+                "case": "ss/rc1.2",
+                "failures": 0,
+                "relay": "l0_236",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "ss/rc1.2",
+                "failures": 0,
+                "relay": "l1_40",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "ss/rc1.2",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "ss/rc1.2",
+                "failures": 0,
+                "relay": "l0_268",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "ss/rc1.2",
+                "failures": 0,
+                "relay": "l0_172",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 8679,
+              "E1": 13759,
+              "F0": 7416,
+              "F1": 7930,
+              "Z0": 14283,
+              "Z1": 14786,
+              "launch": 0,
+              "read": 15349
+            },
+            "passes_width_policy": false,
+            "period_ps": 7776,
+            "width_policy": {
+              "eval_width": {
+                "case": "ss/rc1.2",
+                "failures": 0,
+                "relay": "l0_265",
+                "worst_ps": 63
+              },
+              "fast_width": {
+                "case": "ss/rc1.2",
+                "failures": 10,
+                "relay": "l1_34",
+                "worst_ps": -33
+              }
+            }
+          },
+          "spef_sha256": "419cfb8518bdc3eb3729976e3f90fcf5686500d3afb0068dede318dd561ba2be",
+          "stressed_failures": {
+            "clear": {
+              "case": "ss/rc1.2",
+              "failures": 10,
+              "relay": "l1_41",
+              "worst_ps": -3901
+            },
+            "eval_before_valid": {
+              "case": "ss/rc1.2",
+              "failures": 3,
+              "relay": "l0_236",
+              "worst_ps": -460
+            },
+            "eval_width": {
+              "case": "ss/rc1.2",
+              "failures": 8,
+              "relay": "l0_171",
+              "worst_ps": -8
+            },
+            "fast_low": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -208
+            },
+            "fast_width": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -115
+            },
+            "hold": {
+              "case": "ss/rc1.2",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -254
+            },
+            "lead": {
+              "case": "ss/rc1.2",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -217
+            },
+            "proxy_aperture": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l0_265",
+              "worst_ps": -463
+            },
+            "reset_late_ps": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -911
+            },
+            "setup": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l0_172",
+              "worst_ps": -7700
+            },
+            "tail": {
+              "case": "ss/rc1.2",
+              "failures": 2,
+              "relay": "l1_42",
+              "worst_ps": -130
+            },
+            "trail": {
+              "case": "ss/rc1.2",
+              "failures": 2,
+              "relay": "l1_42",
+              "worst_ps": -60
+            },
+            "x_late_ps": {
+              "case": "ss/rc1.2",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -1247
+            }
+          }
+        }
+      },
+      "retimed_all_rc": {
+        "eval_width_ps": 603,
+        "limiting_checks": {
+          "hold": {
+            "case": "ss/rc0.8",
+            "failures": 0,
+            "relay": "l0_236",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "ss/rc1.2",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "ss/rc1.2",
+            "failures": 0,
+            "relay": "l0_36",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "ss/rc1.2",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          },
+          "tail": {
+            "case": "ss/rc1.2",
+            "failures": 0,
+            "relay": "l1_42",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 9157,
+          "E1": 14590,
+          "F0": 7730,
+          "F1": 8200,
+          "Z0": 15353,
+          "Z1": 15809,
+          "launch": 0,
+          "read": 16277
+        },
+        "passes_width_policy": false,
+        "period_ps": 8622,
+        "width_policy": {
+          "eval_width": {
+            "case": "ss/rc1.2",
+            "failures": 8,
+            "relay": "l0_171",
+            "worst_ps": -8
+          },
+          "fast_width": {
+            "case": "ss/rc1.2",
+            "failures": 75,
+            "relay": "l1_34",
+            "worst_ps": -115
+          }
+        }
+      },
+      "retimed_jitter_only": {
+        "eval_width_ps": 513,
+        "limiting_checks": {
+          "hold": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l0_236",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l1_36",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l0_268",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 8392,
+          "E1": 13415,
+          "F0": 7342,
+          "F1": 7846,
+          "Z0": 13978,
+          "Z1": 14466,
+          "launch": 0,
+          "read": 15003
+        },
+        "passes_width_policy": false,
+        "period_ps": 7558,
+        "width_policy": {
+          "eval_width": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l0_265",
+            "worst_ps": 55
+          },
+          "fast_width": {
+            "case": "ss/rc1",
+            "failures": 18,
+            "relay": "l1_36",
+            "worst_ps": -43
+          }
+        }
+      },
+      "retimed_rc_only": {
+        "eval_width_ps": 505,
+        "limiting_checks": {
+          "hold": {
+            "case": "ss/rc0.8",
+            "failures": 0,
+            "relay": "l0_236",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "ss/rc0.8",
+            "failures": 0,
+            "relay": "l1_40",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "ss/rc1.2",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "ss/rc1.2",
+            "failures": 0,
+            "relay": "l0_268",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "ss/rc1.2",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 8679,
+          "E1": 13759,
+          "F0": 7356,
+          "F1": 7866,
+          "Z0": 14300,
+          "Z1": 14799,
+          "launch": 0,
+          "read": 15349
+        },
+        "passes_width_policy": false,
+        "period_ps": 7853,
+        "width_policy": {
+          "eval_width": {
+            "case": "ss/rc1.2",
+            "failures": 0,
+            "relay": "l0_265",
+            "worst_ps": 63
+          },
+          "fast_width": {
+            "case": "ss/rc1.2",
+            "failures": 30,
+            "relay": "l1_34",
+            "worst_ps": -33
+          }
+        }
+      },
+      "retimed_variation_only": {
+        "eval_width_ps": 569,
+        "limiting_checks": {
+          "hold": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l0_236",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l0_268",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          },
+          "tail": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l1_42",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 8815,
+          "E1": 14145,
+          "F0": 7630,
+          "F1": 8099,
+          "Z0": 14850,
+          "Z1": 15302,
+          "launch": 0,
+          "read": 15789
+        },
+        "passes_width_policy": false,
+        "period_ps": 8193,
+        "width_policy": {
+          "eval_width": {
+            "case": "ss/rc1",
+            "failures": 0,
+            "relay": "l0_265",
+            "worst_ps": 26
+          },
+          "fast_width": {
+            "case": "ss/rc1",
+            "failures": 25,
+            "relay": "l1_36",
+            "worst_ps": -83
+          }
+        }
+      },
+      "sha256": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+      "supply_v": 1.4,
+      "temperature_c": -40
+    },
+    "tt": {
+      "clkbuf_ps": [
+        124.277,
+        132.773
+      ],
+      "liberty": "sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "min_eval_ps": 200,
+      "proxy": {
+        "cap_ff": [
+          1.4,
+          1.4,
+          3.4
+        ],
+        "reset_early_ps": 0,
+        "reset_late_ps": 168,
+        "slew_ps": 139,
+        "x_early_ps": 0,
+        "x_late_ps": 246
+      },
+      "rc": {
+        "0.8": {
+          "fixed_failures": {
+            "hold": {
+              "case": "tt/rc0.8",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -125
+            },
+            "proxy_aperture": {
+              "case": "tt/rc0.8",
+              "failures": 25,
+              "relay": "l0_171",
+              "worst_ps": -59
+            },
+            "reset_late_ps": {
+              "case": "tt/rc0.8",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -45
+            },
+            "setup": {
+              "case": "tt/rc0.8",
+              "failures": 18,
+              "relay": "l0_172",
+              "worst_ps": -534
+            },
+            "x_late_ps": {
+              "case": "tt/rc0.8",
+              "failures": 3,
+              "relay": "l1_42",
+              "worst_ps": -118
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 199,
+            "limiting_checks": {
+              "hold": {
+                "case": "tt/rc0.8",
+                "failures": 0,
+                "relay": "l1_43",
+                "worst_ps": 0
+              },
+              "lead": {
+                "case": "tt/rc0.8",
+                "failures": 0,
+                "relay": "l0_36",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "tt/rc0.8",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "tt/rc0.8",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "tt/rc0.8",
+                "failures": 0,
+                "relay": "l0_268",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "tt/rc0.8",
+                "failures": 0,
+                "relay": "l0_172",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 1991,
+              "E1": 3286,
+              "F0": 1942,
+              "F1": 2131,
+              "Z0": 3503,
+              "Z1": 3688,
+              "launch": 0,
+              "read": 3854
+            },
+            "passes_width_policy": true,
+            "period_ps": 1838,
+            "width_policy": {
+              "eval_width": {
+                "case": "tt/rc0.8",
+                "failures": 0,
+                "relay": "l0_171",
+                "worst_ps": 21
+              },
+              "fast_width": {
+                "case": "tt/rc0.8",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 11
+              }
+            }
+          },
+          "spef_sha256": "e1926ff24c6c066eeaa4cb71b327796aab92f67253bdc01475d60ffd06ef94d3",
+          "stressed_failures": {
+            "clear": {
+              "case": "tt/rc0.8",
+              "failures": 2,
+              "relay": "l1_41",
+              "worst_ps": -17
+            },
+            "eval_width": {
+              "case": "tt/rc0.8",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -20
+            },
+            "fast_width": {
+              "case": "tt/rc0.8",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -29
+            },
+            "hold": {
+              "case": "tt/rc0.8",
+              "failures": 6,
+              "relay": "l1_43",
+              "worst_ps": -177
+            },
+            "lead": {
+              "case": "tt/rc0.8",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -24
+            },
+            "proxy_aperture": {
+              "case": "tt/rc0.8",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -110
+            },
+            "reset_late_ps": {
+              "case": "tt/rc0.8",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -63
+            },
+            "setup": {
+              "case": "tt/rc0.8",
+              "failures": 19,
+              "relay": "l0_172",
+              "worst_ps": -662
+            },
+            "x_late_ps": {
+              "case": "tt/rc0.8",
+              "failures": 11,
+              "relay": "l1_42",
+              "worst_ps": -144
+            }
+          }
+        },
+        "1": {
+          "fixed_failures": {
+            "hold": {
+              "case": "tt/rc1",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -121
+            },
+            "proxy_aperture": {
+              "case": "tt/rc1",
+              "failures": 25,
+              "relay": "l0_34",
+              "worst_ps": -60
+            },
+            "reset_late_ps": {
+              "case": "tt/rc1",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -49
+            },
+            "setup": {
+              "case": "tt/rc1",
+              "failures": 18,
+              "relay": "l0_172",
+              "worst_ps": -588
+            },
+            "x_late_ps": {
+              "case": "tt/rc1",
+              "failures": 3,
+              "relay": "l1_42",
+              "worst_ps": -124
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 200,
+            "limiting_checks": {
+              "hold": {
+                "case": "tt/rc1",
+                "failures": 0,
+                "relay": "l0_37",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "tt/rc1",
+                "failures": 0,
+                "relay": "l1_38",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "tt/rc1",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "tt/rc1",
+                "failures": 0,
+                "relay": "l0_265",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "tt/rc1",
+                "failures": 0,
+                "relay": "l0_172",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 2045,
+              "E1": 3362,
+              "F0": 1990,
+              "F1": 2190,
+              "Z0": 3576,
+              "Z1": 3767,
+              "launch": 0,
+              "read": 3936
+            },
+            "passes_width_policy": true,
+            "period_ps": 1865,
+            "width_policy": {
+              "eval_width": {
+                "case": "tt/rc1",
+                "failures": 0,
+                "relay": "l0_34",
+                "worst_ps": 20
+              },
+              "fast_width": {
+                "case": "tt/rc1",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 10
+              }
+            }
+          },
+          "spef_sha256": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+          "stressed_failures": {
+            "clear": {
+              "case": "tt/rc1",
+              "failures": 3,
+              "relay": "l1_41",
+              "worst_ps": -42
+            },
+            "eval_width": {
+              "case": "tt/rc1",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -23
+            },
+            "fast_width": {
+              "case": "tt/rc1",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -30
+            },
+            "hold": {
+              "case": "tt/rc1",
+              "failures": 6,
+              "relay": "l1_43",
+              "worst_ps": -174
+            },
+            "lead": {
+              "case": "tt/rc1",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -26
+            },
+            "proxy_aperture": {
+              "case": "tt/rc1",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -113
+            },
+            "reset_late_ps": {
+              "case": "tt/rc1",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -67
+            },
+            "setup": {
+              "case": "tt/rc1",
+              "failures": 19,
+              "relay": "l0_172",
+              "worst_ps": -719
+            },
+            "x_late_ps": {
+              "case": "tt/rc1",
+              "failures": 14,
+              "relay": "l1_42",
+              "worst_ps": -151
+            }
+          }
+        },
+        "1.2": {
+          "fixed_failures": {
+            "hold": {
+              "case": "tt/rc1.2",
+              "failures": 2,
+              "relay": "l1_43",
+              "worst_ps": -124
+            },
+            "proxy_aperture": {
+              "case": "tt/rc1.2",
+              "failures": 25,
+              "relay": "l0_34",
+              "worst_ps": -61
+            },
+            "reset_late_ps": {
+              "case": "tt/rc1.2",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -52
+            },
+            "setup": {
+              "case": "tt/rc1.2",
+              "failures": 18,
+              "relay": "l0_172",
+              "worst_ps": -634
+            },
+            "x_late_ps": {
+              "case": "tt/rc1.2",
+              "failures": 3,
+              "relay": "l1_42",
+              "worst_ps": -129
+            }
+          },
+          "retimed": {
+            "eval_width_ps": 201,
+            "limiting_checks": {
+              "hold": {
+                "case": "tt/rc1.2",
+                "failures": 0,
+                "relay": "l0_37",
+                "worst_ps": 0
+              },
+              "read_hold": {
+                "case": "tt/rc1.2",
+                "failures": 0,
+                "relay": "l1_39",
+                "worst_ps": 0
+              },
+              "read_setup": {
+                "case": "tt/rc1.2",
+                "failures": 0,
+                "relay": "l1_34",
+                "worst_ps": 0
+              },
+              "reset": {
+                "case": "tt/rc1.2",
+                "failures": 0,
+                "relay": "l0_265",
+                "worst_ps": 0
+              },
+              "setup": {
+                "case": "tt/rc1.2",
+                "failures": 0,
+                "relay": "l0_172",
+                "worst_ps": 0
+              }
+            },
+            "offsets_ps": {
+              "E0": 2091,
+              "E1": 3437,
+              "F0": 2036,
+              "F1": 2233,
+              "Z0": 3655,
+              "Z1": 3844,
+              "launch": 0,
+              "read": 4016
+            },
+            "passes_width_policy": true,
+            "period_ps": 1904,
+            "width_policy": {
+              "eval_width": {
+                "case": "tt/rc1.2",
+                "failures": 0,
+                "relay": "l0_34",
+                "worst_ps": 19
+              },
+              "fast_width": {
+                "case": "tt/rc1.2",
+                "failures": 0,
+                "relay": "l1_39",
+                "worst_ps": 8
+              }
+            }
+          },
+          "spef_sha256": "419cfb8518bdc3eb3729976e3f90fcf5686500d3afb0068dede318dd561ba2be",
+          "stressed_failures": {
+            "clear": {
+              "case": "tt/rc1.2",
+              "failures": 3,
+              "relay": "l1_41",
+              "worst_ps": -72
+            },
+            "eval_width": {
+              "case": "tt/rc1.2",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -26
+            },
+            "fast_width": {
+              "case": "tt/rc1.2",
+              "failures": 25,
+              "relay": "l1_39",
+              "worst_ps": -32
+            },
+            "hold": {
+              "case": "tt/rc1.2",
+              "failures": 6,
+              "relay": "l1_43",
+              "worst_ps": -177
+            },
+            "lead": {
+              "case": "tt/rc1.2",
+              "failures": 22,
+              "relay": "l1_34",
+              "worst_ps": -29
+            },
+            "proxy_aperture": {
+              "case": "tt/rc1.2",
+              "failures": 25,
+              "relay": "l0_236",
+              "worst_ps": -116
+            },
+            "reset_late_ps": {
+              "case": "tt/rc1.2",
+              "failures": 25,
+              "relay": "l1_34",
+              "worst_ps": -71
+            },
+            "setup": {
+              "case": "tt/rc1.2",
+              "failures": 19,
+              "relay": "l0_172",
+              "worst_ps": -767
+            },
+            "x_late_ps": {
+              "case": "tt/rc1.2",
+              "failures": 18,
+              "relay": "l1_42",
+              "worst_ps": -156
+            }
+          }
+        }
+      },
+      "retimed_all_rc": {
+        "eval_width_ps": 256,
+        "limiting_checks": {
+          "hold": {
+            "case": "tt/rc0.8",
+            "failures": 0,
+            "relay": "l1_43",
+            "worst_ps": 0
+          },
+          "lead": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l0_36",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "tt/rc0.8",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "tt/rc1.2",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "tt/rc1.2",
+            "failures": 0,
+            "relay": "l0_265",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "tt/rc1.2",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 2224,
+          "E1": 3682,
+          "F0": 2138,
+          "F1": 2311,
+          "Z0": 4008,
+          "Z1": 4172,
+          "launch": 0,
+          "read": 4308
+        },
+        "passes_width_policy": false,
+        "period_ps": 2198,
+        "width_policy": {
+          "eval_width": {
+            "case": "tt/rc1.2",
+            "failures": 75,
+            "relay": "l0_236",
+            "worst_ps": -26
+          },
+          "fast_width": {
+            "case": "tt/rc1.2",
+            "failures": 75,
+            "relay": "l1_39",
+            "worst_ps": -32
+          }
+        }
+      },
+      "retimed_jitter_only": {
+        "eval_width_ps": 220,
+        "limiting_checks": {
+          "hold": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l1_43",
+            "worst_ps": 0
+          },
+          "lead": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l0_36",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l1_38",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l0_265",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 2065,
+          "E1": 3402,
+          "F0": 1996,
+          "F1": 2196,
+          "Z0": 3656,
+          "Z1": 3847,
+          "launch": 0,
+          "read": 3996
+        },
+        "passes_width_policy": false,
+        "period_ps": 1959,
+        "width_policy": {
+          "eval_width": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l0_34",
+            "worst_ps": 0
+          },
+          "fast_width": {
+            "case": "tt/rc1",
+            "failures": 25,
+            "relay": "l1_34",
+            "worst_ps": -10
+          }
+        }
+      },
+      "retimed_rc_only": {
+        "eval_width_ps": 201,
+        "limiting_checks": {
+          "hold": {
+            "case": "tt/rc0.8",
+            "failures": 0,
+            "relay": "l0_37",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "tt/rc0.8",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "tt/rc1.2",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "tt/rc1.2",
+            "failures": 0,
+            "relay": "l0_265",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "tt/rc1.2",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 2091,
+          "E1": 3437,
+          "F0": 2021,
+          "F1": 2223,
+          "Z0": 3656,
+          "Z1": 3850,
+          "launch": 0,
+          "read": 4016
+        },
+        "passes_width_policy": true,
+        "period_ps": 1920,
+        "width_policy": {
+          "eval_width": {
+            "case": "tt/rc1.2",
+            "failures": 0,
+            "relay": "l0_34",
+            "worst_ps": 19
+          },
+          "fast_width": {
+            "case": "tt/rc1.2",
+            "failures": 0,
+            "relay": "l1_39",
+            "worst_ps": 8
+          }
+        }
+      },
+      "retimed_variation_only": {
+        "eval_width_ps": 233,
+        "limiting_checks": {
+          "hold": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l1_43",
+            "worst_ps": 0
+          },
+          "lead": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l0_36",
+            "worst_ps": 0
+          },
+          "read_hold": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l1_38",
+            "worst_ps": 0
+          },
+          "read_setup": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l1_34",
+            "worst_ps": 0
+          },
+          "reset": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l0_265",
+            "worst_ps": 0
+          },
+          "setup": {
+            "case": "tt/rc1",
+            "failures": 0,
+            "relay": "l0_172",
+            "worst_ps": 0
+          }
+        },
+        "offsets_ps": {
+          "E0": 2156,
+          "E1": 3563,
+          "F0": 2090,
+          "F1": 2262,
+          "Z0": 3843,
+          "Z1": 4005,
+          "launch": 0,
+          "read": 4164
+        },
+        "passes_width_policy": false,
+        "period_ps": 2055,
+        "width_policy": {
+          "eval_width": {
+            "case": "tt/rc1",
+            "failures": 3,
+            "relay": "l0_236",
+            "worst_ps": -3
+          },
+          "fast_width": {
+            "case": "tt/rc1",
+            "failures": 23,
+            "relay": "l1_34",
+            "worst_ps": -10
+          }
+        }
+      },
+      "sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "supply_v": 1.8,
+      "temperature_c": 25
+    }
+  },
+  "fixed_read_ps": 2899.492,
+  "fixed_schedule": {
+    "calibration": {
+      "method": "Add 28 ps to the 1230 ps interval for the directed first-bank hold miss and 2 ps to E for pulse height",
+      "route_sha256": {
+        "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "cells.tsv": "b77d9e85f4747208a511fbd6dfd111ebf598d04ae0d9fb2333d1b959ebe471ed",
+        "design.def": "beab44f11b3ef6c00cd58a05aaf264281fd31ea7605de9d88615d8ea47b5422e",
+        "design.json": "1318fb46c945447fe8a719ef04c7b6d462e49e6f690b23a5f8c48d5a61e83a49",
+        "design.odb": "c02933a0cf448a433af4dbd4068526c5a8383a8e6113e93d9fc77b019746c381",
+        "design.spef": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+        "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+        "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+        "layout.tsv": "f161d341bd50adbd0c3b3b029449b6bac01816776a57f58ba1014434803ea495",
+        "mapped.v": "fce8a0f2cae11547eb02b60843fb13ba18c20715a7aafc7c78b50d32a4fa0f45",
+        "nets.json": "7790fc78e2fec1786f703a02bae045242f0b03e26d7f8560adb87e46528ef564",
+        "pins.tsv": "c8ed8d9eec71a575aacc69620646baaa372288d6a604d4cb3b069dbff569b355",
+        "placed.def": "b8dea810dd03a8dcc69e3da216c667dec065f89bdc9bfd324cc9c814be7bfd68",
+        "placement.json": "b99abbb7a4a0e87ccb8d29231fb69c85faa204f0dc462108956f19ccf9555d83",
+        "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+        "rc.json": "5631132749e1370d611c46b17756a70bd47416085b27179483c83c8796937c8b",
+        "route.guide": "76610b7a48cd6e33013fbaaf9bc1ff077fb31af2a8d06a947995a62c0254f146",
+        "route.log": "d0b87f9b882631d8e4e4122d5061841e43117e84a3d0f067ddb76340ff01a788",
+        "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+      },
+      "source": "p1230e138",
+      "traces": {
+        "challenge": "fe48f62042a83361d8d24d5a9c752c2d8e12a53e18720be0347a43d46a877b1b",
+        "fresh": "9fca9d26b4276e415f6064c3b6f3d85b8dffae9ea361aa26e526e1346487ecc5",
+        "training": "c08b9cecfe3a7991f6db93f650606910b72e2926c60c3e755b314d8dcbad3f3b"
+      }
+    },
+    "eval_ps": [
+      1457,
+      2300
+    ],
+    "eval_width_ps": 140,
+    "guard_ps": 30,
+    "period_ps": 1258,
+    "phases_ps": [
+      1393,
+      2215
+    ],
+    "stages": [
+      {
+        "advance_ps": 64,
+        "min_eval_ps": 120,
+        "min_leaf_ps": 920,
+        "reset_late_ps": 310,
+        "x_late_ps": 425
+      },
+      {
+        "advance_ps": 85,
+        "min_eval_ps": 120,
+        "min_leaf_ps": 691,
+        "reset_late_ps": 310,
+        "x_late_ps": 400
+      }
+    ],
+    "widths_ps": [
+      940,
+      711
+    ]
+  },
+  "leaf_thresholds": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "measurements": {
+    "ff": {
+      "area_um2": 2278.4352,
+      "corner": "ff",
+      "d_failures": [
+        {
+          "expected": 0,
+          "hold_ps": 29.001,
+          "launch": 0,
+          "pin": "pin_l0_172_d",
+          "setup_ps": 2766.926,
+          "stage": 0,
+          "word": 4294906129
+        },
+        {
+          "expected": 1,
+          "hold_ps": -13.175,
+          "launch": 2,
+          "pin": "pin_l0_34_d",
+          "setup_ps": 2227.085,
+          "stage": 0,
+          "word": 536813294
+        }
+      ],
+      "d_limits": [
+        {
+          "hold": {
+            "expected": 1,
+            "hold_ps": -13.175,
+            "launch": 2,
+            "pin": "pin_l0_34_d",
+            "setup_ps": 2227.085,
+            "stage": 0,
+            "word": 536813294
+          },
+          "measured": 60,
+          "setup": {
+            "expected": 0,
+            "hold_ps": 5000.729,
+            "launch": 1,
+            "pin": "pin_l0_268_d",
+            "setup_ps": 702.108,
+            "stage": 0,
+            "word": 536813294
+          },
+          "stage": 0
+        },
+        {
+          "hold": {
+            "expected": 1,
+            "hold_ps": 31.014,
+            "launch": 2,
+            "pin": "pin_l1_36_d",
+            "setup_ps": 646.814,
+            "stage": 1,
+            "word": 536813294
+          },
+          "measured": 40,
+          "setup": {
+            "expected": 1,
+            "hold_ps": 1638.652,
+            "launch": 3,
+            "pin": "pin_l1_41_d",
+            "setup_ps": 367.056,
+            "stage": 1,
+            "word": 536813295
+          },
+          "stage": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "kind": "d",
+          "pin": "pin_l0_34_d",
+          "reason": "expected 1 from 5254.585 to 5512.675 ps",
+          "word": 2
+        },
+        {
+          "kind": "d",
+          "pin": "pin_l0_172_d",
+          "reason": "expected 0 from 2736.926 to 2988.499 ps",
+          "word": 0
+        }
+      ],
+      "energy_fj_per_word": 6709.60825,
+      "energy_pj": 26.838433,
+      "errors": {
+        "d": 2
+      },
+      "expected_words": [
+        60,
+        631,
+        631,
+        646
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1482,
+        "coupling_ff": 181.996813,
+        "ground_caps": 1263,
+        "ground_ff": 572.633559,
+        "internal_nodes": 373,
+        "resistors": 1071
+      },
+      "launches": 4,
+      "leaf_crossings": [
+        {
+          "e": {
+            "leaves": 15,
+            "max_rises": [
+              4,
+              4,
+              4
+            ],
+            "min_rises": [
+              4,
+              4,
+              4
+            ],
+            "peak_v": 2.031883
+          },
+          "fast": {
+            "leaves": 15,
+            "max_rises": [
+              4,
+              4,
+              4
+            ],
+            "min_rises": [
+              4,
+              4,
+              4
+            ],
+            "peak_v": 2.045604
+          }
+        },
+        {
+          "e": {
+            "leaves": 10,
+            "max_rises": [
+              4,
+              4,
+              4
+            ],
+            "min_rises": [
+              4,
+              4,
+              4
+            ],
+            "peak_v": 2.029437
+          },
+          "fast": {
+            "leaves": 10,
+            "max_rises": [
+              4,
+              4,
+              4
+            ],
+            "min_rises": [
+              4,
+              4,
+              4
+            ],
+            "peak_v": 2.041448
+          }
+        }
+      ],
+      "margin_ps": [
+        169.492,
+        126.163
+      ],
+      "min_margin_ps": 126.163,
+      "observed_words": [
+        60,
+        631,
+        631,
+        646
+      ],
+      "occupied_mw": 5.0399,
+      "occupied_pj": 6.340194,
+      "occupied_start": 3,
+      "period_ps": 1258,
+      "read_failures": [],
+      "read_guard_ps": 20,
+      "read_ps": 2899.492,
+      "samples": 2054,
+      "samples_sha256": "bfa222083e43ae035252ca503835ffec24a98077e41a0d8cc33e572c772fa321",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "91ebda935960906c8b2b85dd4640cd292749d22f435c654516c8052f1b08ec99",
+        "models.spice": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "dd72dc6f2fde6ce3462882db4d8c17b5bdba0f99c34d377801ec8f00d219cf3b"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 199.5,
+          "max_x_delay_ps": 268.5,
+          "min_d_margin_ps": 44.019,
+          "min_x_high_ps": 757.0,
+          "pulses": 15,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 202.5,
+          "max_x_delay_ps": 257.5,
+          "min_d_margin_ps": 31.014,
+          "min_x_high_ps": 516.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.95,
+      "temperature_c": -40,
+      "verdict": "fail",
+      "words_in_flight": 3
+    },
+    "ss": {
+      "area_um2": 2278.4352,
+      "corner": "ss",
+      "d_failures": [],
+      "d_limits": [
+        {
+          "hold": null,
+          "measured": 0,
+          "setup": null,
+          "stage": 0
+        },
+        {
+          "hold": null,
+          "measured": 0,
+          "setup": null,
+          "stage": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "kind": "fast",
+          "pin": "pin_l0_169_fast",
+          "reason": "missing or extra gate crossings",
+          "word": null
+        },
+        {
+          "kind": "fast",
+          "pin": "pin_l0_171_fast",
+          "reason": "missing or extra gate crossings",
+          "word": null
+        },
+        {
+          "kind": "fast",
+          "pin": "pin_l0_172_fast",
+          "reason": "missing or extra gate crossings",
+          "word": null
+        },
+        {
+          "kind": "fast",
+          "pin": "pin_l0_236_fast",
+          "reason": "missing or extra gate crossings",
+          "word": null
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_169_e",
+          "reason": "missing or extra gate crossings",
+          "word": null
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_171_e",
+          "reason": "missing or extra gate crossings",
+          "word": null
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_172_e",
+          "reason": "missing or extra gate crossings",
+          "word": null
+        },
+        {
+          "kind": "e",
+          "pin": "pin_l0_236_e",
+          "reason": "missing or extra gate crossings",
+          "word": null
+        },
+        {
+          "kind": "read",
+          "pin": null,
+          "reason": "no common output read with 20 ps on both sides",
+          "word": null
+        },
+        {
+          "kind": "output",
+          "pin": null,
+          "reason": "expected 60, read 0",
+          "word": 0
+        },
+        {
+          "kind": "output",
+          "pin": null,
+          "reason": "expected 631, read 0",
+          "word": 1
+        },
+        {
+          "kind": "output",
+          "pin": null,
+          "reason": "expected 631, read 0",
+          "word": 2
+        },
+        {
+          "kind": "output",
+          "pin": null,
+          "reason": "expected 646, read 0",
+          "word": 3
+        }
+      ],
+      "energy_fj_per_word": 1865.254,
+      "energy_pj": 7.461016,
+      "errors": {
+        "e": 25,
+        "fast": 25,
+        "output": 4,
+        "read": 1
+      },
+      "expected_words": [
+        60,
+        631,
+        631,
+        646
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1482,
+        "coupling_ff": 181.996813,
+        "ground_caps": 1263,
+        "ground_ff": 572.633559,
+        "internal_nodes": 373,
+        "resistors": 1071
+      },
+      "launches": 4,
+      "leaf_crossings": [
+        {
+          "e": {
+            "leaves": 15,
+            "max_rises": [
+              0,
+              0,
+              0
+            ],
+            "min_rises": [
+              0,
+              0,
+              0
+            ],
+            "peak_v": 0.066022
+          },
+          "fast": {
+            "leaves": 15,
+            "max_rises": [
+              1,
+              1,
+              1
+            ],
+            "min_rises": [
+              1,
+              1,
+              1
+            ],
+            "peak_v": 1.460107
+          }
+        },
+        {
+          "e": {
+            "leaves": 10,
+            "max_rises": [
+              0,
+              0,
+              0
+            ],
+            "min_rises": [
+              0,
+              0,
+              0
+            ],
+            "peak_v": 0.059692
+          },
+          "fast": {
+            "leaves": 10,
+            "max_rises": [
+              1,
+              4,
+              4
+            ],
+            "min_rises": [
+              1,
+              4,
+              4
+            ],
+            "peak_v": 1.419414
+          }
+        }
+      ],
+      "margin_ps": null,
+      "min_margin_ps": null,
+      "observed_words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupied_mw": 1.380539,
+      "occupied_pj": 1.736718,
+      "occupied_start": 3,
+      "period_ps": 1258,
+      "read_failures": [
+        {
+          "bit": 2,
+          "expected": 1,
+          "launch": 0,
+          "observed": 0,
+          "pin": "sum2",
+          "word": 4294906129
+        },
+        {
+          "bit": 3,
+          "expected": 1,
+          "launch": 0,
+          "observed": 0,
+          "pin": "sum3",
+          "word": 4294906129
+        },
+        {
+          "bit": 4,
+          "expected": 1,
+          "launch": 0,
+          "observed": 0,
+          "pin": "sum4",
+          "word": 4294906129
+        },
+        {
+          "bit": 5,
+          "expected": 1,
+          "launch": 0,
+          "observed": 0,
+          "pin": "sum5",
+          "word": 4294906129
+        },
+        {
+          "bit": 0,
+          "expected": 1,
+          "launch": 1,
+          "observed": 0,
+          "pin": "sum0",
+          "word": 536813294
+        },
+        {
+          "bit": 1,
+          "expected": 1,
+          "launch": 1,
+          "observed": 0,
+          "pin": "sum1",
+          "word": 536813294
+        },
+        {
+          "bit": 2,
+          "expected": 1,
+          "launch": 1,
+          "observed": 0,
+          "pin": "sum2",
+          "word": 536813294
+        },
+        {
+          "bit": 4,
+          "expected": 1,
+          "launch": 1,
+          "observed": 0,
+          "pin": "sum4",
+          "word": 536813294
+        },
+        {
+          "bit": 5,
+          "expected": 1,
+          "launch": 1,
+          "observed": 0,
+          "pin": "sum5",
+          "word": 536813294
+        },
+        {
+          "bit": 6,
+          "expected": 1,
+          "launch": 1,
+          "observed": 0,
+          "pin": "sum6",
+          "word": 536813294
+        },
+        {
+          "bit": 9,
+          "expected": 1,
+          "launch": 1,
+          "observed": 0,
+          "pin": "sum9",
+          "word": 536813294
+        },
+        {
+          "bit": 0,
+          "expected": 1,
+          "launch": 2,
+          "observed": 0,
+          "pin": "sum0",
+          "word": 536813294
+        },
+        {
+          "bit": 1,
+          "expected": 1,
+          "launch": 2,
+          "observed": 0,
+          "pin": "sum1",
+          "word": 536813294
+        },
+        {
+          "bit": 2,
+          "expected": 1,
+          "launch": 2,
+          "observed": 0,
+          "pin": "sum2",
+          "word": 536813294
+        },
+        {
+          "bit": 4,
+          "expected": 1,
+          "launch": 2,
+          "observed": 0,
+          "pin": "sum4",
+          "word": 536813294
+        },
+        {
+          "bit": 5,
+          "expected": 1,
+          "launch": 2,
+          "observed": 0,
+          "pin": "sum5",
+          "word": 536813294
+        },
+        {
+          "bit": 6,
+          "expected": 1,
+          "launch": 2,
+          "observed": 0,
+          "pin": "sum6",
+          "word": 536813294
+        },
+        {
+          "bit": 9,
+          "expected": 1,
+          "launch": 2,
+          "observed": 0,
+          "pin": "sum9",
+          "word": 536813294
+        },
+        {
+          "bit": 1,
+          "expected": 1,
+          "launch": 3,
+          "observed": 0,
+          "pin": "sum1",
+          "word": 536813295
+        },
+        {
+          "bit": 2,
+          "expected": 1,
+          "launch": 3,
+          "observed": 0,
+          "pin": "sum2",
+          "word": 536813295
+        },
+        {
+          "bit": 7,
+          "expected": 1,
+          "launch": 3,
+          "observed": 0,
+          "pin": "sum7",
+          "word": 536813295
+        },
+        {
+          "bit": 9,
+          "expected": 1,
+          "launch": 3,
+          "observed": 0,
+          "pin": "sum9",
+          "word": 536813295
+        }
+      ],
+      "read_guard_ps": 20,
+      "read_ps": 2899.492,
+      "samples": 2054,
+      "samples_sha256": "0cb38537ec031ce252092d4a684d23799f25c148348e2c8af29d2816b92aaa41",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "6f5a8802f7c69e01eec0bb086d19240233ab162217742288a485ef33fae539a4",
+        "models.spice": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "18e4ed78714abd7ee303776b940e7561c4ee3d4faaa3d7fd80f942c6cef66df8"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": null,
+          "max_x_delay_ps": null,
+          "min_d_margin_ps": null,
+          "min_x_high_ps": null,
+          "pulses": 15,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": null,
+          "max_x_delay_ps": null,
+          "min_d_margin_ps": null,
+          "min_x_high_ps": null,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.4,
+      "temperature_c": -40,
+      "verdict": "fail",
+      "words_in_flight": 3
+    },
+    "tt": {
+      "area_um2": 2278.4352,
+      "corner": "tt",
+      "d_failures": [],
+      "d_limits": [
+        {
+          "hold": {
+            "expected": 1,
+            "hold_ps": 205.735,
+            "launch": 2,
+            "pin": "pin_l0_34_d",
+            "setup_ps": 1982.726,
+            "stage": 0,
+            "word": 536813294
+          },
+          "measured": 60,
+          "setup": {
+            "expected": 0,
+            "hold_ps": 4961.311,
+            "launch": 1,
+            "pin": "pin_l0_268_d",
+            "setup_ps": 194.557,
+            "stage": 0,
+            "word": 536813294
+          },
+          "stage": 0
+        },
+        {
+          "hold": {
+            "expected": 1,
+            "hold_ps": 122.265,
+            "launch": 0,
+            "pin": "pin_l1_36_d",
+            "setup_ps": 533.245,
+            "stage": 1,
+            "word": 4294906129
+          },
+          "measured": 40,
+          "setup": {
+            "expected": 1,
+            "hold_ps": 1598.649,
+            "launch": 3,
+            "pin": "pin_l1_41_d",
+            "setup_ps": 75.514,
+            "stage": 1,
+            "word": 536813295
+          },
+          "stage": 1
+        }
+      ],
+      "diagnostics": [],
+      "energy_fj_per_word": 4611.2505,
+      "energy_pj": 18.445002,
+      "errors": {},
+      "expected_words": [
+        60,
+        631,
+        631,
+        646
+      ],
+      "fixed_read": true,
+      "guard_ps": 30,
+      "interconnect": {
+        "coupling_caps": 1482,
+        "coupling_ff": 181.996813,
+        "ground_caps": 1263,
+        "ground_ff": 572.633559,
+        "internal_nodes": 373,
+        "resistors": 1071
+      },
+      "launches": 4,
+      "leaf_crossings": [
+        {
+          "e": {
+            "leaves": 15,
+            "max_rises": [
+              4,
+              4,
+              4
+            ],
+            "min_rises": [
+              4,
+              4,
+              4
+            ],
+            "peak_v": 1.890747
+          },
+          "fast": {
+            "leaves": 15,
+            "max_rises": [
+              4,
+              4,
+              4
+            ],
+            "min_rises": [
+              4,
+              4,
+              4
+            ],
+            "peak_v": 1.868149
+          }
+        },
+        {
+          "e": {
+            "leaves": 10,
+            "max_rises": [
+              4,
+              4,
+              4
+            ],
+            "min_rises": [
+              4,
+              4,
+              4
+            ],
+            "peak_v": 1.889635
+          },
+          "fast": {
+            "leaves": 10,
+            "max_rises": [
+              4,
+              4,
+              4
+            ],
+            "min_rises": [
+              4,
+              4,
+              4
+            ],
+            "peak_v": 1.861009
+          }
+        }
+      ],
+      "margin_ps": [
+        169.492,
+        171.717
+      ],
+      "min_margin_ps": 169.492,
+      "observed_words": [
+        60,
+        631,
+        631,
+        646
+      ],
+      "occupied_mw": 3.452221,
+      "occupied_pj": 4.342894,
+      "occupied_start": 3,
+      "period_ps": 1258,
+      "read_failures": [],
+      "read_guard_ps": 20,
+      "read_ps": 2899.492,
+      "samples": 2054,
+      "samples_sha256": "ffd6bd1759ab2049155b6c054756a68b35bbcac247a5eb1e655d2d57863c4d3b",
+      "sha256": {
+        "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "hd.spice": "ac057d940bcd1dd2ad41ad2e316d98e1fb7c183f35bfe6811960978e93dd68dd",
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+        "run.sp": "7bc7e8d130706489e91c2ecbb883c530139205b5f358dff458699c5d659ddb5a"
+      },
+      "stages": [
+        {
+          "max_reset_delay_ps": 295.5,
+          "max_x_delay_ps": 403.5,
+          "min_d_margin_ps": 194.557,
+          "min_x_high_ps": 697.0,
+          "pulses": 15,
+          "stage": 0
+        },
+        {
+          "max_reset_delay_ps": 297.5,
+          "max_x_delay_ps": 378.5,
+          "min_d_margin_ps": 75.514,
+          "min_x_high_ps": 475.0,
+          "pulses": 10,
+          "stage": 1
+        }
+      ],
+      "step_ps": 5,
+      "supply_v": 1.8,
+      "temperature_c": 25,
+      "verdict": "pass",
+      "words_in_flight": 3
+    }
+  },
+  "model": {
+    "guard_ps": 30,
+    "jitter_model": "independent edge errors including launch and read",
+    "jitter_ps": 10,
+    "leaf_width_loss_limit_ps": 20,
+    "period_model": "lower bound before leaf width policy",
+    "probe_eval_ps": 200,
+    "probe_fast_lead_ps": 50,
+    "read_guard_ps": 20,
+    "relay": "15 fF TT probe scaled by 10 fF clkbuf_4 delays",
+    "variation": 0.05,
+    "variation_model": "scale early and late arrivals by 1 minus and plus variation",
+    "wire_rc": [
+      0.8,
+      1,
+      1.2
+    ]
+  },
+  "probe_sha256": "88a09252066bafafdbd6796a06cc6b3aca465c061daf4525797c2b410969396e",
+  "route_sha256": {
+    "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cells.tsv": "b77d9e85f4747208a511fbd6dfd111ebf598d04ae0d9fb2333d1b959ebe471ed",
+    "design.def": "beab44f11b3ef6c00cd58a05aaf264281fd31ea7605de9d88615d8ea47b5422e",
+    "design.json": "1318fb46c945447fe8a719ef04c7b6d462e49e6f690b23a5f8c48d5a61e83a49",
+    "design.odb": "c02933a0cf448a433af4dbd4068526c5a8383a8e6113e93d9fc77b019746c381",
+    "design.spef": "dff280e05826d9271166640131b1055dcb8cd3c15435733d65ceecd4753ae1f8",
+    "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+    "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+    "layout.tsv": "f161d341bd50adbd0c3b3b029449b6bac01816776a57f58ba1014434803ea495",
+    "mapped.v": "fce8a0f2cae11547eb02b60843fb13ba18c20715a7aafc7c78b50d32a4fa0f45",
+    "nets.json": "7790fc78e2fec1786f703a02bae045242f0b03e26d7f8560adb87e46528ef564",
+    "pins.tsv": "c8ed8d9eec71a575aacc69620646baaa372288d6a604d4cb3b069dbff569b355",
+    "placed.def": "b8dea810dd03a8dcc69e3da216c667dec065f89bdc9bfd324cc9c814be7bfd68",
+    "placement.json": "b99abbb7a4a0e87ccb8d29231fb69c85faa204f0dc462108956f19ccf9555d83",
+    "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+    "rc.json": "5631132749e1370d611c46b17756a70bd47416085b27179483c83c8796937c8b",
+    "route.guide": "76610b7a48cd6e33013fbaaf9bc1ff077fb31af2a8d06a947995a62c0254f146",
+    "route.log": "d0b87f9b882631d8e4e4122d5061841e43117e84a3d0f067ddb76340ff01a788",
+    "route.tcl": "1e268f9397333080bccd5b63aad1b7646353d2884f5610e7ecd1af85c4715b91"
+  },
+  "sta": "2.7.0",
+  "words": [
+    4294906129,
+    536813294,
+    536813294,
+    536813295
+  ]
+}

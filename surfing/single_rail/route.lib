@@ -1,0 +1,22 @@
+/* Pin directions for routing. The transistor model supplies pulse timing. */
+library (pulse_relay_route) {
+    time_unit : "1ns";
+    voltage_unit : "1V";
+    current_unit : "1mA";
+    capacitive_load_unit (1, pf);
+    delay_model : table_lookup;
+    input_threshold_pct_rise : 50;
+    input_threshold_pct_fall : 50;
+    output_threshold_pct_rise : 50;
+    output_threshold_pct_fall : 50;
+    slew_lower_threshold_pct_rise : 20;
+    slew_upper_threshold_pct_rise : 80;
+    slew_lower_threshold_pct_fall : 20;
+    slew_upper_threshold_pct_fall : 80;
+    cell (pulse_relay) {
+        pin (D) { direction : input; }
+        pin (E) { direction : input; }
+        pin (FAST) { direction : input; }
+        pin (X) { direction : output; }
+    }
+}

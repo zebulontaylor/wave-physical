@@ -1,0 +1,736 @@
+{
+  "baseline_ps": 1040,
+  "target_ps": 1281,
+  "proposals": [],
+  "rejected": [],
+  "calibration": {
+    "period_ps": 1281,
+    "reserve_ps": 10,
+    "guard_ps": 30,
+    "eval_width_ps": 122,
+    "banks": [
+      {
+        "stage": 0,
+        "budget_ps": 1281,
+        "recovery_ps": 0,
+        "lower_ps": 981.855,
+        "upper_ps": 1321.854,
+        "center_ps": 1151.8545,
+        "deficit_ps": 0,
+        "branches": {
+          "pulse_net_0": {
+            "relays": [
+              "l0_105",
+              "l0_107",
+              "l0_43",
+              "l0_60",
+              "l0_78",
+              "l0_98",
+              "l0_99"
+            ],
+            "lower_ps": 956.769,
+            "upper_ps": 1353.445,
+            "center_ps": 1155.107,
+            "min_shift_ps": -195.0855,
+            "max_shift_ps": 201.5905,
+            "shift_ps": 0.0
+          },
+          "pulse_net_2": {
+            "relays": [
+              "l0_108",
+              "l0_80",
+              "l0_81"
+            ],
+            "lower_ps": 981.855,
+            "upper_ps": 1321.854,
+            "center_ps": 1151.8545,
+            "min_shift_ps": -169.9995,
+            "max_shift_ps": 169.9995,
+            "shift_ps": 0.0
+          }
+        }
+      },
+      {
+        "stage": 1,
+        "budget_ps": 989.02,
+        "recovery_ps": 291.98,
+        "lower_ps": 661.445,
+        "upper_ps": 903.474,
+        "center_ps": 782.4595,
+        "deficit_ps": 0,
+        "branches": {
+          "pulse_net_3": {
+            "relays": [
+              "l1_101",
+              "l1_110",
+              "l1_43",
+              "l1_60",
+              "l1_80"
+            ],
+            "lower_ps": 661.445,
+            "upper_ps": 903.474,
+            "center_ps": 782.4595,
+            "min_shift_ps": -121.0145,
+            "max_shift_ps": 121.0145,
+            "shift_ps": 0.0
+          },
+          "pulse_net_5": {
+            "relays": [
+              "l1_113",
+              "l1_114"
+            ],
+            "lower_ps": 501.762,
+            "upper_ps": 940.326,
+            "center_ps": 721.044,
+            "min_shift_ps": -280.6975,
+            "max_shift_ps": 157.8665,
+            "shift_ps": 0.0
+          }
+        }
+      }
+    ],
+    "relays": {
+      "l0_105": {
+        "stage": 0,
+        "setup_ps": 817.027,
+        "hold_ps": -75.502,
+        "e_net": "pulse_net_0",
+        "lower_ps": 817.027,
+        "upper_ps": 1356.502,
+        "center_ps": 1086.7645,
+        "min_shift_ps": -334.8275,
+        "max_shift_ps": 204.6475,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 77.37,
+        "eval_closing_ps": 139.54,
+        "min_eval_leaf_ps": 123.29,
+        "min_eval_high_90_ps": 34.021
+      },
+      "l0_43": {
+        "stage": 0,
+        "setup_ps": 811.755,
+        "hold_ps": -332.655,
+        "e_net": "pulse_net_0",
+        "lower_ps": 811.755,
+        "upper_ps": 1613.655,
+        "center_ps": 1212.705,
+        "min_shift_ps": -340.0995,
+        "max_shift_ps": 461.8005,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 77.607,
+        "eval_closing_ps": 139.841,
+        "min_eval_leaf_ps": 123.317,
+        "min_eval_high_90_ps": 33.741
+      },
+      "l0_78": {
+        "stage": 0,
+        "setup_ps": 741.816,
+        "hold_ps": -136.479,
+        "e_net": "pulse_net_0",
+        "lower_ps": 741.816,
+        "upper_ps": 1417.479,
+        "center_ps": 1079.6475,
+        "min_shift_ps": -410.0385,
+        "max_shift_ps": 265.6245,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 77.573,
+        "eval_closing_ps": 139.8,
+        "min_eval_leaf_ps": 123.313,
+        "min_eval_high_90_ps": 33.797
+      },
+      "l0_108": {
+        "stage": 0,
+        "setup_ps": 567.949,
+        "hold_ps": -40.854,
+        "e_net": "pulse_net_2",
+        "lower_ps": 567.949,
+        "upper_ps": 1321.854,
+        "center_ps": 944.9015,
+        "min_shift_ps": -583.9055,
+        "max_shift_ps": 169.9995,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 159.486,
+        "eval_closing_ps": 224.201,
+        "min_eval_leaf_ps": 140.628,
+        "min_eval_high_90_ps": 83.646
+      },
+      "l0_107": {
+        "stage": 0,
+        "setup_ps": 851.949,
+        "hold_ps": -72.445,
+        "e_net": "pulse_net_0",
+        "lower_ps": 851.949,
+        "upper_ps": 1353.445,
+        "center_ps": 1102.697,
+        "min_shift_ps": -299.9055,
+        "max_shift_ps": 201.5905,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 77.441,
+        "eval_closing_ps": 139.629,
+        "min_eval_leaf_ps": 123.298,
+        "min_eval_high_90_ps": 33.923
+      },
+      "l0_60": {
+        "stage": 0,
+        "setup_ps": 956.769,
+        "hold_ps": -342.0,
+        "e_net": "pulse_net_0",
+        "lower_ps": 956.769,
+        "upper_ps": 1623.0,
+        "center_ps": 1289.8845,
+        "min_shift_ps": -195.0855,
+        "max_shift_ps": 471.1455,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 77.626,
+        "eval_closing_ps": 139.864,
+        "min_eval_leaf_ps": 123.319,
+        "min_eval_high_90_ps": 33.707
+      },
+      "l0_98": {
+        "stage": 0,
+        "setup_ps": 906.895,
+        "hold_ps": -172.295,
+        "e_net": "pulse_net_0",
+        "lower_ps": 906.895,
+        "upper_ps": 1453.295,
+        "center_ps": 1180.095,
+        "min_shift_ps": -244.9595,
+        "max_shift_ps": 301.4405,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 77.605,
+        "eval_closing_ps": 139.84,
+        "min_eval_leaf_ps": 123.317,
+        "min_eval_high_90_ps": 33.759
+      },
+      "l0_99": {
+        "stage": 0,
+        "setup_ps": 821.81,
+        "hold_ps": -212.6,
+        "e_net": "pulse_net_0",
+        "lower_ps": 821.81,
+        "upper_ps": 1493.6,
+        "center_ps": 1157.705,
+        "min_shift_ps": -330.0445,
+        "max_shift_ps": 341.7455,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 77.478,
+        "eval_closing_ps": 139.678,
+        "min_eval_leaf_ps": 123.302,
+        "min_eval_high_90_ps": 33.885
+      },
+      "l0_81": {
+        "stage": 0,
+        "setup_ps": 689.833,
+        "hold_ps": -247.221,
+        "e_net": "pulse_net_2",
+        "lower_ps": 689.833,
+        "upper_ps": 1528.221,
+        "center_ps": 1109.027,
+        "min_shift_ps": -462.0215,
+        "max_shift_ps": 376.3665,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 159.625,
+        "eval_closing_ps": 224.377,
+        "min_eval_leaf_ps": 140.628,
+        "min_eval_high_90_ps": 83.58
+      },
+      "l0_80": {
+        "stage": 0,
+        "setup_ps": 981.855,
+        "hold_ps": -106.234,
+        "e_net": "pulse_net_2",
+        "lower_ps": 981.855,
+        "upper_ps": 1387.234,
+        "center_ps": 1184.5445,
+        "min_shift_ps": -169.9995,
+        "max_shift_ps": 235.3795,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 159.614,
+        "eval_closing_ps": 224.365,
+        "min_eval_leaf_ps": 140.629,
+        "min_eval_high_90_ps": 83.587
+      },
+      "l1_43": {
+        "stage": 1,
+        "setup_ps": 206.304,
+        "hold_ps": 85.546,
+        "e_net": "pulse_net_3",
+        "lower_ps": 206.304,
+        "upper_ps": 903.474,
+        "center_ps": 554.889,
+        "min_shift_ps": -576.1555,
+        "max_shift_ps": 121.0145,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 74.099,
+        "eval_closing_ps": 129.564,
+        "min_eval_leaf_ps": 128.691,
+        "min_eval_high_90_ps": 69.129
+      },
+      "l1_60": {
+        "stage": 1,
+        "setup_ps": 246.36,
+        "hold_ps": 80.507,
+        "e_net": "pulse_net_3",
+        "lower_ps": 246.36,
+        "upper_ps": 908.513,
+        "center_ps": 577.4365,
+        "min_shift_ps": -536.0995,
+        "max_shift_ps": 126.0535,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 74.066,
+        "eval_closing_ps": 129.526,
+        "min_eval_leaf_ps": 128.693,
+        "min_eval_high_90_ps": 69.14
+      },
+      "l1_80": {
+        "stage": 1,
+        "setup_ps": 256.365,
+        "hold_ps": 85.534,
+        "e_net": "pulse_net_3",
+        "lower_ps": 256.365,
+        "upper_ps": 903.486,
+        "center_ps": 579.9255,
+        "min_shift_ps": -526.0945,
+        "max_shift_ps": 121.0265,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 74.088,
+        "eval_closing_ps": 129.552,
+        "min_eval_leaf_ps": 128.692,
+        "min_eval_high_90_ps": 69.132
+      },
+      "l1_101": {
+        "stage": 1,
+        "setup_ps": 556.324,
+        "hold_ps": -20.989,
+        "e_net": "pulse_net_3",
+        "lower_ps": 556.324,
+        "upper_ps": 1010.009,
+        "center_ps": 783.1665,
+        "min_shift_ps": -226.1355,
+        "max_shift_ps": 227.5495,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 74.103,
+        "eval_closing_ps": 129.568,
+        "min_eval_leaf_ps": 128.691,
+        "min_eval_high_90_ps": 69.13
+      },
+      "l1_110": {
+        "stage": 1,
+        "setup_ps": 661.445,
+        "hold_ps": -166.514,
+        "e_net": "pulse_net_3",
+        "lower_ps": 661.445,
+        "upper_ps": 1155.534,
+        "center_ps": 908.4895,
+        "min_shift_ps": -121.0145,
+        "max_shift_ps": 373.0745,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 74.049,
+        "eval_closing_ps": 129.507,
+        "min_eval_leaf_ps": 128.695,
+        "min_eval_high_90_ps": 69.146
+      },
+      "l1_113": {
+        "stage": 1,
+        "setup_ps": 501.762,
+        "hold_ps": -83.308,
+        "e_net": "pulse_net_5",
+        "lower_ps": 501.762,
+        "upper_ps": 1072.328,
+        "center_ps": 787.045,
+        "min_shift_ps": -280.6975,
+        "max_shift_ps": 289.8685,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 161.674,
+        "eval_closing_ps": 218.104,
+        "min_eval_leaf_ps": 142.004,
+        "min_eval_high_90_ps": 98.324
+      },
+      "l1_114": {
+        "stage": 1,
+        "setup_ps": 308.798,
+        "hold_ps": 48.694,
+        "e_net": "pulse_net_5",
+        "lower_ps": 308.798,
+        "upper_ps": 940.326,
+        "center_ps": 624.562,
+        "min_shift_ps": -473.6615,
+        "max_shift_ps": 157.8665,
+        "shift_ps": 0.0,
+        "eval_opening_ps": 161.672,
+        "eval_closing_ps": 218.101,
+        "min_eval_leaf_ps": 142.004,
+        "min_eval_high_90_ps": 98.326
+      }
+    },
+    "fitted": {
+      "period_ps": 1040,
+      "min_period_ps": 1040,
+      "eval_width_ps": 122,
+      "phases_ps": [
+        990,
+        1641
+      ],
+      "eval_ps": [
+        1031,
+        1693
+      ],
+      "widths_ps": [
+        789,
+        575
+      ],
+      "stages": [
+        {
+          "relays": {
+            "l0_105": [
+              817.027,
+              -75.502
+            ],
+            "l0_43": [
+              811.755,
+              -332.655
+            ],
+            "l0_78": [
+              741.816,
+              -136.479
+            ],
+            "l0_108": [
+              567.949,
+              -40.854
+            ],
+            "l0_107": [
+              851.949,
+              -72.445
+            ],
+            "l0_60": [
+              956.769,
+              -342.0
+            ],
+            "l0_98": [
+              906.895,
+              -172.295
+            ],
+            "l0_99": [
+              821.81,
+              -212.6
+            ],
+            "l0_81": [
+              689.833,
+              -247.221
+            ],
+            "l0_80": [
+              981.855,
+              -106.234
+            ]
+          },
+          "advance_ps": 41,
+          "measured_d_margin_ps": 114.145,
+          "measured_min_lead_ps": 30.205,
+          "measured_min_e_peak_v": 1.65029,
+          "measured_min_e_high_90_ps": 33.707,
+          "measured_max_x_ps": 400.5,
+          "measured_max_reset_ps": 288.5,
+          "lead_floor_ps": 30.795,
+          "trail_ps": 220.481,
+          "fall_ps": 123.506,
+          "last_fast_fall_ps": 133.646,
+          "last_eval_open_ps": 159.724,
+          "fast_opening_ps": 79.02,
+          "fast_closing_ps": 167.894,
+          "eval_opening_ps": 77.37,
+          "eval_closing_ps": 224.377,
+          "fast_width_delta_ps": 9.412,
+          "eval_width_delta_ps": 1.29,
+          "x_estimate_ps": 410.5,
+          "reset_estimate_ps": 298.5,
+          "min_eval_ps": 102,
+          "x_late_ps": 415,
+          "reset_late_ps": 300,
+          "min_tail_ps": 321.494,
+          "recovery_ps": 291.98,
+          "min_leaf_ps": 769
+        },
+        {
+          "relays": {
+            "l1_43": [
+              206.304,
+              85.546
+            ],
+            "l1_60": [
+              246.36,
+              80.507
+            ],
+            "l1_80": [
+              256.365,
+              85.534
+            ],
+            "l1_101": [
+              556.324,
+              -20.989
+            ],
+            "l1_110": [
+              661.445,
+              -166.514
+            ],
+            "l1_113": [
+              501.762,
+              -83.308
+            ],
+            "l1_114": [
+              308.798,
+              48.694
+            ]
+          },
+          "advance_ps": 52,
+          "measured_d_margin_ps": 53.454,
+          "measured_min_lead_ps": 30.707,
+          "measured_min_e_peak_v": 1.79613,
+          "measured_min_e_high_90_ps": 69.129,
+          "measured_max_x_ps": 354.5,
+          "measured_max_reset_ps": 287.5,
+          "lead_floor_ps": 41.293,
+          "trail_ps": 215.788,
+          "fall_ps": 127.396,
+          "last_fast_fall_ps": 134.801,
+          "last_eval_open_ps": 161.743,
+          "fast_opening_ps": 80.58,
+          "fast_closing_ps": 169.774,
+          "eval_opening_ps": 74.049,
+          "eval_closing_ps": 218.104,
+          "fast_width_delta_ps": 8.297,
+          "eval_width_delta_ps": 6.691,
+          "x_estimate_ps": 364.5,
+          "reset_estimate_ps": 297.5,
+          "min_eval_ps": 102,
+          "x_late_ps": 365,
+          "reset_late_ps": 300,
+          "min_tail_ps": 307.604,
+          "recovery_ps": 301.42,
+          "min_leaf_ps": 555
+        }
+      ],
+      "guard_ps": 30,
+      "calibration": {
+        "method": "routed relay windows",
+        "source": "fit1",
+        "traces": {
+          "training": {
+            "samples_sha256": "0663429a105155a17be8467798ede7b070f782888effbb5721cc76fab0cc49fd",
+            "words": 8,
+            "errors": {}
+          },
+          "fresh": {
+            "samples_sha256": "85fb572d17a209a2b72bd660667b23e4005bf74674bc3adc4dea58eefe90b1c6",
+            "words": 8,
+            "errors": {}
+          }
+        },
+        "source_period_ps": 1114,
+        "source_read_ps": 2302.947,
+        "source_eval_width_ps": 122,
+        "source_leads_ps": [
+          41,
+          52
+        ],
+        "step_ps": 5,
+        "corner": "tt",
+        "supply_v": 1.8,
+        "route_sha256": {
+          "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "cells.tsv": "de137fb58f46407d2c42cbb6f40235921d4b2f6e9a13e3dd8f28ef9efa95f197",
+          "design.def": "316ad3b8a215259dc231475d7f090afc4148e37b13ad493417773d008dcc2ed8",
+          "design.json": "f298126a80974eb61ab14ee5c6aa4dbfafd8a4be3ea9a23a3c2e92a13985b51b",
+          "design.odb": "c7163fec863934ffa51ca0fa15dff31882c2a685703e24f4abed35b4f8c7fb3c",
+          "design.spef": "7077d4060165074f296eead16e517492e0c0c325eec6c182bfc3a6c599af88f0",
+          "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+          "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+          "interface.json": "71429a4a567a5a5416403e6dbeed69183fe23ba3915d088c5d1b93d12c7e92ca",
+          "layout.tsv": "276c84a4cff98b6b70cdf910e83fb78068ef52e112f80df2eb1a1471a1763fc4",
+          "mapped.v": "772286252c7ccc668c4131ddc3aef5a49f2d136144ffcdfae7912544fa0c8047",
+          "nets.json": "56471828573307dc41c01e400a14d278d86e60a63b6f1a20039f8f0b4cc0d652",
+          "pins.tsv": "e85f7a4533b602d19dc0d75a955298a67c8ac9f7a8bcf7ebdc8abbaba2c24309",
+          "placed.def": "d5bc498fbdc06d441988b2b5bde38b3a22888313b7703a144271d5ca41f6b05a",
+          "placement.json": "c5ef8ad340c142c37441e1d410c91d2daf1e9b077485be48ef626482be392075",
+          "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+          "rc.json": "3a3863d8ac372027766e36818b3b652cc54c9200f6af1f2745947a0d1c565f44",
+          "route.guide": "6c2393a8b83baed6253776e20e377094102fb351759f70f4520e7be3ce930156",
+          "route.log": "b62ff7ea88491d96ff80f82afba93837a59ace04dd6c5d22c8fd90d20ac35ab4",
+          "route.tcl": "66713987b330d50f51fe5a701ea933e287ed9fdce1017752b5caea97223b8d9d",
+          "wave_after.tsv": "e2fbafd7c57184e713a49f41ab2855e9492e413eacba9d9389aef133ce732909",
+          "wave_before.tsv": "061675303460dd66063db58bee67c83dd4284580c71eb87ea287dc379e013973",
+          "wave_moves.tsv": "a064c9e6e7d3e8f2b8c066de849563f9b3f3dd365bf8febd72efd20b4c2fc355",
+          "wave_place.json": "4bced4533bfbc859d9c292f524e22103d8d58e07e76c04512a6d86b2e203454d",
+          "wave_place.py": "418d11cf585ff11ff123197230740d75b9d23b4e93c11886354638c6ef2e4b94",
+          "wave_place.tcl": "c0321cd4e5bac26c62db297d800193868e19c1f921d0376caf99128d0f03f267",
+          "wave_place_report.json": "cbaa8b93bee27875bbffa94de455b7d08b8fd2d29759bdddc3a66c80c5a35475",
+          "wave_route.json": "2a66d80e3a5247c4aad395f321dba723082629cf6da53465b0144912a669a450",
+          "wave_route.ndr": "db1cdf559e8541866c71380015efaaf9bd601aaf7745f4140b65c8ec8de582fd",
+          "wave_route.nets": "657a03449cde16f08c20a7d631a4a8da003597bfdac367e36365106ff8203aa1",
+          "wave_route.py": "a663ec9728ef44f0dcf7a01beb9386541b694bc765c5cfca7d5ae1319c59e470",
+          "wave_route.tcl": "8e1fa56e268f4e83e548d319fa38f8b1a72671a5804e4024c76e303b5c88f33c",
+          "wave_route_profile.json": "b06c670d3f4c42c79935e581580069156eec659939ad0aa58ef36d3a85d6a1db",
+          "wave_route_report.json": "f1eb65603a9e0b1de1574c37a9937d6cb6fe9a4cf6898ec1ec4eca0becde091c"
+        },
+        "projected": true,
+        "min_eval_width_ps": 108,
+        "projected_safety_ps": {
+          "eval_recovery": 740.993,
+          "bank0_setup": 49.145,
+          "bank0_hold": 49.854,
+          "bank1_setup": 0.555,
+          "bank1_hold": 0.454,
+          "bank0_tail": 426.506,
+          "bank0_reset": 0.02,
+          "bank1_tail": 215.396,
+          "bank1_reset": 215.58,
+          "bank0_lead": 10.205,
+          "bank1_lead": 10.707
+        },
+        "projected_min_margin_ps": 0.02
+      }
+    },
+    "source": "fit1",
+    "traces": {
+      "training": {
+        "words": 8,
+        "input_words": [
+          1431655765,
+          2863311530,
+          65535,
+          4294901760,
+          2161226351,
+          3682690951,
+          1837300638,
+          3388415102
+        ],
+        "errors": {},
+        "meta_sha256": "c01b8ea4651677e4b0cab1c75e55df92ea655db1d77cc8c924f07a317bbfffc8",
+        "samples_sha256": "0663429a105155a17be8467798ede7b070f782888effbb5721cc76fab0cc49fd",
+        "results_sha256": "f1ff9ce414ba8505563fba099e8b29d5df8bbf3a338a47a573eb45fdab15c043"
+      },
+      "fresh": {
+        "words": 8,
+        "input_words": [
+          0,
+          4294967295,
+          4294967294,
+          1,
+          2147483648,
+          2147483647,
+          3503171192,
+          1713349544
+        ],
+        "errors": {},
+        "meta_sha256": "8cfb2871e13be277e172091adec3fb837d0b4ee29b12411190c122e99fe80e8b",
+        "samples_sha256": "85fb572d17a209a2b72bd660667b23e4005bf74674bc3adc4dea58eefe90b1c6",
+        "results_sha256": "c9d76c5f5762931086ea23bd0c71052cf3e61a877a3ccb4c71d44cb6d4c9c318"
+      }
+    },
+    "schedule_sha256": "14cab5ce8db2b23505cd9e340c7d3c560c8e0c48ef2987eb2e006b08300bc6b9",
+    "route_sha256": {
+      "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cells.tsv": "de137fb58f46407d2c42cbb6f40235921d4b2f6e9a13e3dd8f28ef9efa95f197",
+      "design.def": "316ad3b8a215259dc231475d7f090afc4148e37b13ad493417773d008dcc2ed8",
+      "design.json": "f298126a80974eb61ab14ee5c6aa4dbfafd8a4be3ea9a23a3c2e92a13985b51b",
+      "design.odb": "c7163fec863934ffa51ca0fa15dff31882c2a685703e24f4abed35b4f8c7fb3c",
+      "design.spef": "7077d4060165074f296eead16e517492e0c0c325eec6c182bfc3a6c599af88f0",
+      "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+      "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+      "interface.json": "71429a4a567a5a5416403e6dbeed69183fe23ba3915d088c5d1b93d12c7e92ca",
+      "layout.tsv": "276c84a4cff98b6b70cdf910e83fb78068ef52e112f80df2eb1a1471a1763fc4",
+      "mapped.v": "772286252c7ccc668c4131ddc3aef5a49f2d136144ffcdfae7912544fa0c8047",
+      "nets.json": "56471828573307dc41c01e400a14d278d86e60a63b6f1a20039f8f0b4cc0d652",
+      "pins.tsv": "e85f7a4533b602d19dc0d75a955298a67c8ac9f7a8bcf7ebdc8abbaba2c24309",
+      "placed.def": "d5bc498fbdc06d441988b2b5bde38b3a22888313b7703a144271d5ca41f6b05a",
+      "placement.json": "c5ef8ad340c142c37441e1d410c91d2daf1e9b077485be48ef626482be392075",
+      "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+      "rc.json": "3a3863d8ac372027766e36818b3b652cc54c9200f6af1f2745947a0d1c565f44",
+      "route.guide": "6c2393a8b83baed6253776e20e377094102fb351759f70f4520e7be3ce930156",
+      "route.log": "b62ff7ea88491d96ff80f82afba93837a59ace04dd6c5d22c8fd90d20ac35ab4",
+      "route.tcl": "66713987b330d50f51fe5a701ea933e287ed9fdce1017752b5caea97223b8d9d",
+      "wave_after.tsv": "e2fbafd7c57184e713a49f41ab2855e9492e413eacba9d9389aef133ce732909",
+      "wave_before.tsv": "061675303460dd66063db58bee67c83dd4284580c71eb87ea287dc379e013973",
+      "wave_moves.tsv": "a064c9e6e7d3e8f2b8c066de849563f9b3f3dd365bf8febd72efd20b4c2fc355",
+      "wave_place.json": "4bced4533bfbc859d9c292f524e22103d8d58e07e76c04512a6d86b2e203454d",
+      "wave_place.py": "418d11cf585ff11ff123197230740d75b9d23b4e93c11886354638c6ef2e4b94",
+      "wave_place.tcl": "c0321cd4e5bac26c62db297d800193868e19c1f921d0376caf99128d0f03f267",
+      "wave_place_report.json": "cbaa8b93bee27875bbffa94de455b7d08b8fd2d29759bdddc3a66c80c5a35475",
+      "wave_route.json": "2a66d80e3a5247c4aad395f321dba723082629cf6da53465b0144912a669a450",
+      "wave_route.ndr": "db1cdf559e8541866c71380015efaaf9bd601aaf7745f4140b65c8ec8de582fd",
+      "wave_route.nets": "657a03449cde16f08c20a7d631a4a8da003597bfdac367e36365106ff8203aa1",
+      "wave_route.py": "a663ec9728ef44f0dcf7a01beb9386541b694bc765c5cfca7d5ae1319c59e470",
+      "wave_route.tcl": "8e1fa56e268f4e83e548d319fa38f8b1a72671a5804e4024c76e303b5c88f33c",
+      "wave_route_profile.json": "b06c670d3f4c42c79935e581580069156eec659939ad0aa58ef36d3a85d6a1db",
+      "wave_route_report.json": "f1eb65603a9e0b1de1574c37a9937d6cb6fe9a4cf6898ec1ec4eca0becde091c"
+    },
+    "rejected": {}
+  },
+  "selected": null,
+  "candidate": "attempt_1",
+  "status": "no_proposal",
+  "parent_sha256": "29715e4afddea0e5ac02ea2a3c36165a903c3ca00869f68b3d4dfcb5a795048e",
+  "sources_sha256": {
+    "wave-array/surfing/kernels/manifest.json": "6d4c83740f7e7566f6a5ca13e03be3693dc699c3c1ffe9e35bbdd7235251946f",
+    "wave-array/surfing/kernels/reference.py": "53b774f00015c1cc2f8cd0bf21aff037cc4051c6a4495465f77a69108ee5513f",
+    "wave-eda/balance/__main__.py": "0c43b8e11e1f1ec4ae58fc3379d0e2fbc1ef665dd9444cc6e30c68ba44688cf0",
+    "wave-eda/balance/graph.py": "871f1fe8b2f8cd2b21173c5d234a3e3f80fce9bc869c15535586114081c2ac74",
+    "wave-eda/balance/mixed.py": "caa4c6a00967fdf07521f788cb7e37d056a79bf21eb018584c8aa608a3696072",
+    "wave-eda/balance/physical.py": "6b1c2d7e836657e367ccc87d1dec4e49534afcb33990ae10bb2bfbe30f576541",
+    "wave-physical/surfing/single_rail/balance.py": "a2bd00d1d915160b6ed866a48783e143f066c84739b4abb212f141f8833f8a43",
+    "wave-physical/surfing/single_rail/balance.tcl": "6f8925fa0d6c88652729a8a7332b27cedc70d1a76047ceff0dd427ebbe81948a",
+    "wave-physical/surfing/single_rail/check.py": "d1bff660373d0e6d2375623bf69aee22f110331e79b8d87729fe59388ece1cdc",
+    "wave-physical/surfing/single_rail/closure.py": "40dd1634aa76ac2919a6b383a95c50ff6c6ea4a56e7edb384e24b2273461b15d",
+    "wave-physical/surfing/single_rail/cut_search.py": "28ca0cd5f02bda95acb830bb829dbd7f5b427e628c28e4d82cdedaf9104b38d5",
+    "wave-physical/surfing/single_rail/fit_banks.py": "dad9f5c3ded8a59e31870defbaadf88c50bc03afd84852bcb24f9da573c93ca2",
+    "wave-physical/surfing/single_rail/generic.py": "00cf29415686a0ef606559e7e2cffed7591955e3ae0cfbbf4380d5816472a299",
+    "wave-physical/surfing/single_rail/generic_arithmetic.py": "b57a1b9ffc641262cff5056a39ba1ba9d14df9bc3f4cd26f794218f76d725498",
+    "wave-physical/surfing/single_rail/generic_balance.py": "2ef09ec13215346c0e0fba9044c636bee0c268779fe8be25e3f17d0ad89fe199",
+    "wave-physical/surfing/single_rail/generic_bench.py": "cfb0947b1aaf9c75796ed4d1072c1b9dd7c6b544205ea12975d62f65cad43c16",
+    "wave-physical/surfing/single_rail/generic_cost.py": "320f79e55f6c1c4d099db48285c3b074866e11ad2fc6220d8b47716a196a0dac",
+    "wave-physical/surfing/single_rail/generic_cutgen.py": "529abf24e8c5bbf7fe76ed4d5a081b4155bce2a4117c704048fe2d0763dacecc",
+    "wave-physical/surfing/single_rail/generic_exhaustive.py": "e28c1f6c90ddd797dbfbe1c665b520a10686f7bae68083e0e25f5ed7a68794d5",
+    "wave-physical/surfing/single_rail/generic_frontend.py": "8b909f6154370550fcf1eeb6c49db09d33570dffde9ae230b6cadab14979e013",
+    "wave-physical/surfing/single_rail/generic_hazards.py": "94428852a3e415b799ff9bb3dda0fa4d92caeb3725bbc8d37d0c2500b22f475a",
+    "wave-physical/surfing/single_rail/generic_physical.py": "d2d461ed9be09a7b3dc1d7ae00d81782acf5e07697e07950a46d62388d927cf7",
+    "wave-physical/surfing/single_rail/generic_proof.py": "526d1601d2127bce2073fd74da267adcb021dca740c52b37254f723fda18fcf6",
+    "wave-physical/surfing/single_rail/generic_rewrite.py": "6c5ee44a3885120e71c5c6206d861f7e634c9ac5b26c42a1753431fb59da5f5a",
+    "wave-physical/surfing/single_rail/generic_schedule.py": "314b4a7957f1ba0d322afbf838858386adb4b77418d1e098c3e32e67ad99bd25",
+    "wave-physical/surfing/single_rail/generic_structural.py": "c102d86ead542aa0553b482fa3933904de214957abb716bae86ef0967f36db1e",
+    "wave-physical/surfing/single_rail/generic_transient.py": "e18adc938c02274fca017af78e2cd7445e5449887ac3d2a0386e8dd400570ed1",
+    "wave-physical/surfing/single_rail/generic_tree.py": "56711412d24ef067a6f1380155ed6d3acfbfa9280e6316d0849a2cc901808c6f",
+    "wave-physical/surfing/single_rail/generic_tune.py": "bf487ea9b54cceb95b306583104aacdbf6bef294bad7c79931a7694985600752",
+    "wave-physical/surfing/single_rail/generic_vectors.py": "f104cef4ccb3bfa737f0f4456db5853c736569f378d8d632a84f4a8026483648",
+    "wave-physical/surfing/single_rail/map.py": "ca6648085a38f90cd4cdc17a259b9535990b13b4edacb64dbe6f60149bfce287",
+    "wave-physical/surfing/single_rail/moves.py": "4d181b2f526df02d42d99b638027b392495e9f34724d2f43129540c847590061",
+    "wave-physical/surfing/single_rail/predict.py": "4f5a067193a47b6fe9ee3f98acac0ef09f255217aae23637b48548a13c992ef9",
+    "wave-physical/surfing/single_rail/pulse_cell/probe.json": "88a09252066bafafdbd6796a06cc6b3aca465c061daf4525797c2b410969396e",
+    "wave-physical/surfing/single_rail/pulse_cell/pulse_relay.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+    "wave-physical/surfing/single_rail/pulse_cell/pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+    "wave-physical/surfing/single_rail/pulse_check.py": "bce6807b44ec71e99f177a5403ec1154d2a0f9edfec85ee17bed1d352c445105",
+    "wave-physical/surfing/single_rail/pulse_groups.py": "97a11e0cb65a85c1038c2c79e6159a414584521a5b5d4e29e821b8dde0e8a962",
+    "wave-physical/surfing/single_rail/pulse_schedule.py": "d81076342dc3929a6aac3fe34f997efc69581fe0164f7a2eab24bbb234769594",
+    "wave-physical/surfing/single_rail/pulse_schedule.tcl": "26cb6fcd54eb698f1e549d3eb4b39ee45e818b652dde3f44dddf17baa2d33e57",
+    "wave-physical/surfing/single_rail/retime.py": "59444786002b36b6f7f0d945bea0f2b0cbb7335f3d201c12cbef67593d6ab174",
+    "wave-physical/surfing/single_rail/rewrite.py": "290cdf9248c78b8f149c838676229be2a002a3fafc67d1582da427c191a6ccc2",
+    "wave-physical/surfing/single_rail/route.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+    "wave-physical/surfing/single_rail/route.py": "25eba267fd3d3260a5872eece5dd28685aaa8ca2ef2a724a1f1f049565afd11d",
+    "wave-physical/surfing/single_rail/route.tcl": "66713987b330d50f51fe5a701ea933e287ed9fdce1017752b5caea97223b8d9d",
+    "wave-physical/surfing/single_rail/screen.py": "eac00b8fedb51c3e139e9102b7b914c7fff9271f2b6569f91c1e801a2f5ab382",
+    "wave-physical/surfing/single_rail/sizes.py": "f4c6225110df6c2dca7c700b731cdef045c453c8e3c34528bcfa042fa21a2f6c",
+    "wave-physical/surfing/single_rail/spice.py": "daa92d91f510176be2779812b9e967bd8f71ce45389a76c11e3829aed45a3084",
+    "wave-physical/surfing/single_rail/wave_place.py": "418d11cf585ff11ff123197230740d75b9d23b4e93c11886354638c6ef2e4b94",
+    "wave-physical/surfing/single_rail/wave_place.tcl": "c0321cd4e5bac26c62db297d800193868e19c1f921d0376caf99128d0f03f267",
+    "wave-physical/surfing/single_rail/wave_route.py": "a663ec9728ef44f0dcf7a01beb9386541b694bc765c5cfca7d5ae1319c59e470",
+    "wave-physical/surfing/single_rail/wave_route.tcl": "8e1fa56e268f4e83e548d319fa38f8b1a72671a5804e4024c76e303b5c88f33c",
+    "wave-physical/surfing/single_rail/window_fit.py": "b27b4ab893480291cedbe6369aa25b74ff879be9c1b2a38803f13441972912e7",
+    "wave-physical/surfing/single_rail/generic_repair_windows.py": "a3a79e68cfaa000a6ce78bd341e0d655c20067d7541f9a8bd14c6d94fa934f31",
+    "wave-physical/surfing/single_rail/generic_repair_data.py": "65f5b8e43c630cef34ebfd68b0daf560faba5ab7b2a46290a74110993e6adb18",
+    "wave-physical/surfing/single_rail/generic_repair_tree.py": "c908b4df5c923e90e2003bcb8612c48ef1d506867a9f2d1d5b60a1dd4fc5fe83",
+    "wave-physical/surfing/single_rail/generic_repair_bench.py": "166fc22aefb41dd427ead152b966c411d18f5b2901d941ccfc072b2d9b763c05",
+    "wave-physical/surfing/single_rail/generic_repair.py": "4bdf825047d6d5b2537db8bdabdfce4a351e565006d75d90a36eaffa51a21dca"
+  },
+  "repair_sha256": "d0ecb3f105bdb19e1ce336bde2c4db3727c3a562760cde8c3d3e117af9871fcf",
+  "manifest_sha256": "cd2be5f3861f9e2309b08f3d0dd4cca24e5cad091a06eb45902ccb36f8d905fc"
+}

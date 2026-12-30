@@ -1,0 +1,584 @@
+{
+  "archive": "rapid.tar.xz",
+  "archive_sha256": "6586e15e8eb51927cf82346e536b0b5dfa49e9c6198a9b9b58a0ae9e36fda46b",
+  "balance": {
+    "allowance_ps": 100,
+    "base_sha256": "a552c615e024aaa9ec7b2b9b6615b9bf97f323217c5b4d963201f976ede4e4d5",
+    "carry_or": 239,
+    "clock_rewire": {
+      "direct0": [
+        [
+          171,
+          172,
+          237,
+          259,
+          272
+        ],
+        [
+          260,
+          265,
+          267,
+          268
+        ],
+        [
+          34,
+          35,
+          36,
+          37,
+          169
+        ]
+      ],
+      "direct1": [
+        [
+          38,
+          39,
+          40,
+          41
+        ],
+        [
+          34,
+          35,
+          36,
+          37
+        ]
+      ],
+      "fast_a": [
+        34,
+        35,
+        36,
+        37,
+        169,
+        172,
+        272
+      ],
+      "late0": [
+        236
+      ],
+      "late1": [
+        42,
+        43
+      ]
+    },
+    "delay_area_um2": 140.1344,
+    "edits": [
+      {
+        "cell": "sky130_fd_sc_hd__dlygate4sd3_1",
+        "count": 1,
+        "sink": "l0_265/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__dlygate4sd3_1",
+        "count": 1,
+        "sink": "l0_34/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__dlygate4sd3_1",
+        "count": 1,
+        "sink": "l0_35/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "g43/A1"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "g43/A2"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "l1_34/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "l1_35/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "l1_36/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "l1_37/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "l1_38/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "l0_36/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "l0_268/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "l0_171/D"
+      },
+      {
+        "cell": "sky130_fd_sc_hd__clkdlybuf4s25_1",
+        "count": 1,
+        "sink": "g105/A1"
+      }
+    ],
+    "generate": 237,
+    "inverted_pair": [
+      204,
+      205
+    ],
+    "load_ff": 1.8,
+    "majority_carries": [
+      61,
+      67,
+      117,
+      137,
+      143
+    ],
+    "mapped_sha256": "64003f274e814d3fa0a9ba5a5619000499e4c88fae112c180463b7d44a8d2081",
+    "pin_swaps": [
+      [
+        "g120",
+        "AB"
+      ],
+      [
+        "g125",
+        "B"
+      ],
+      [
+        "g201",
+        "B"
+      ],
+      [
+        "g230",
+        "AB"
+      ],
+      [
+        "g262",
+        "B"
+      ],
+      [
+        "g207",
+        "AB"
+      ],
+      [
+        "g204",
+        "AB"
+      ]
+    ],
+    "skip_first": false,
+    "source_sha256": "fce8a0f2cae11547eb02b60843fb13ba18c20715a7aafc7c78b50d32a4fa0f45",
+    "split_carry": 174,
+    "stages": [
+      {
+        "after": {
+          "early_ps": 625,
+          "late_ps": 1815,
+          "spread_ps": 1190
+        },
+        "before": {
+          "early_ps": 269,
+          "late_ps": 1815,
+          "spread_ps": 1546
+        },
+        "stage": 0,
+        "target_ps": 1190
+      },
+      {
+        "after": {
+          "early_ps": 189,
+          "late_ps": 848,
+          "spread_ps": 659
+        },
+        "before": {
+          "early_ps": 0,
+          "late_ps": 848,
+          "spread_ps": 848
+        },
+        "stage": 1,
+        "target_ps": 659
+      }
+    ]
+  },
+  "banks": [
+    {
+      "depth": 10,
+      "relays": 15
+    },
+    {
+      "depth": 6,
+      "relays": 10
+    }
+  ],
+  "failed_role": "training",
+  "leaf_measurements": {
+    "training": [
+      {
+        "min_e_above_90_ps": 76.82,
+        "min_e_leaf_ps": 139.416,
+        "min_e_peak_v": 1.827541,
+        "min_fast_lead_ps": 37.417,
+        "min_fast_leaf_ps": 912.394,
+        "min_fast_trail_ps": 620.558,
+        "min_reset_reserve_ps": 16.447
+      },
+      {
+        "min_e_above_90_ps": 79.26,
+        "min_e_leaf_ps": 139.788,
+        "min_e_peak_v": 1.821221,
+        "min_fast_lead_ps": 52.987,
+        "min_fast_leaf_ps": 712.521,
+        "min_fast_trail_ps": 409.566,
+        "min_reset_reserve_ps": 215.066
+      }
+    ]
+  },
+  "manifest_sha256": "1c3d19b49c33040b2ad415925e37385b7208f7abe87166b947e8ec3243184c67",
+  "name": "p1180e132",
+  "overall_verdict": "fail",
+  "parts": {
+    "clock": {
+      "area_um2": 75.072,
+      "cells": 10
+    },
+    "logic": {
+      "area_um2": 1707.8880000000001,
+      "cells": 243
+    },
+    "padding": {
+      "area_um2": 140.1344,
+      "cells": 14
+    },
+    "pulse": {
+      "area_um2": 344.08,
+      "cells": 25
+    }
+  },
+  "read_ps": 2833.559,
+  "route": {
+    "antennas": 0,
+    "cell_area_um2": 2267.1744,
+    "cell_counts": {
+      "a22oi_1": 23,
+      "and2_1": 17,
+      "clkbuf_4": 10,
+      "clkdlybuf4s25_1": 11,
+      "dlygate4sd3_1": 3,
+      "inv_1": 2,
+      "maj3_1": 5,
+      "nand2_1": 51,
+      "nor2_1": 5,
+      "o22ai_1": 26,
+      "pulse_relay": 25,
+      "xnor2_1": 57,
+      "xor2_1": 57
+    },
+    "cells": 292,
+    "command": [
+      "/home/zeb/Desktop/AccumulatorEvaluation/OpenROAD/build/bin/openroad",
+      "-no_init",
+      "-threads",
+      "4",
+      "-exit",
+      "route.tcl"
+    ],
+    "core_area_um2": 4660.72,
+    "coupling_ff": 180.533517,
+    "die_area_um2": 7921.0,
+    "drc": 0,
+    "nets": 328,
+    "occupied_area_um2": 4660.72,
+    "physical_cells": {
+      "sky130_fd_sc_hd__fill_1": 123,
+      "sky130_fd_sc_hd__fill_2": 240,
+      "sky130_fd_sc_hd__fill_4": 146,
+      "sky130_fd_sc_hd__fill_8": 84,
+      "sky130_fd_sc_hd__tapvpwrvgnd_1": 54
+    },
+    "platform_sha256": {
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "sky130hd.pdn.tcl": "b195cd440b8ec849b54a5e40e2f82b1eb5209afed011b72b5e47300245ffbc67",
+      "sky130hd.rcx_rules": "d5bd9b1077ceac9929416abca272a6d52e51cd9a575453a31d129817bb286476",
+      "sky130hd.tlef": "c8351e320a3d89640a1aae4cc0991d41646553362007fb45f40d3882d3b1688f",
+      "sky130hd.tracks": "b4b280f0d5f3d52007e2531d2abd74d7f4aa600ceb9fffdf3041c781fe82ad8c",
+      "sky130hd.vars": "361ef88b1af5c3cd438ed3a6d90f0c3d7952f4e3a7b3e3bf8e8ec49b1f2f342a",
+      "sky130hd_std_cell.lef": "41edf421b336e163cdfab97aca8d11e96f4563ceae857f0618d402aef063e980"
+    },
+    "rail_pins": 1878,
+    "routed": true,
+    "sha256": {
+      "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cells.tsv": "d32dd446a9b49363c6b4a5218d4e778a570898a0c2afa51a8a787309d3b11b04",
+      "design.def": "97c97e03522b7d4203bd8fe9b431ad0082d9ff03a851f2bcabb1b8167a927f82",
+      "design.json": "fc6e4c41d54a6a85f690cfca919f03e9d23bb589913057cddbe1d263d8b68f41",
+      "design.odb": "193a81faf38c01d64690b36f2da65dc41bdb3bbe4310b6f1f479637b66fdd94a",
+      "design.spef": "a959aa5c9481cc373f12f20dacf4e0afd3af18f753258e069cc252614e133557",
+      "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+      "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+      "layout.tsv": "44e9114b0e33f6d6062b2390e742ab6088ad1fff7367c924f1c80601bee4400d",
+      "mapped.v": "64003f274e814d3fa0a9ba5a5619000499e4c88fae112c180463b7d44a8d2081",
+      "nets.json": "f8e3e898522f0e2655933523e3bf77eeafb851d8e624543005bb616217c4d88c",
+      "pins.tsv": "f352893bd5bcba785a05762837d95244556969af1db344fdc98e2e13abd9b067",
+      "placed.def": "ae5fb7aa22d55be57782a0a04a7f333eeccbd5cecfdf760675f6619ebff68739",
+      "placement.json": "3e8120cab19b2f516e7262d2f8c139b1e61328603cd0f658d075e7faa8f79b4c",
+      "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+      "rc.json": "d4d5dd64a2d5d7dd870ac7752d84e0dd44b2470a71c4337e5156e42513da5ddc",
+      "route.guide": "4383d13f2f90a2f3d1cb5bf11886627fa9a0684ce7fa4a4f6b1bac63bbda5c36",
+      "route.log": "f77e6ab5a4624982fd52ad0c82e7134fab83f6fa96a56873fa5bc65c2948e8b0",
+      "route.tcl": "0f963b182ba4386ecbba9b281e99d86296b6e7e5e9427654f280a02566f8a64e"
+    },
+    "signal_pins": 1024,
+    "target_utilization": 0.47826086956521746,
+    "top": "dot4_sr",
+    "utilization": 0.4864429530201342
+  },
+  "schedule": {
+    "calibration": {
+      "method": "Routed split carry timing adjusted for lighter E branches and shorter product paths.",
+      "route_sha256": {
+        "antenna.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "cells.tsv": "d32dd446a9b49363c6b4a5218d4e778a570898a0c2afa51a8a787309d3b11b04",
+        "design.def": "97c97e03522b7d4203bd8fe9b431ad0082d9ff03a851f2bcabb1b8167a927f82",
+        "design.json": "fc6e4c41d54a6a85f690cfca919f03e9d23bb589913057cddbe1d263d8b68f41",
+        "design.odb": "193a81faf38c01d64690b36f2da65dc41bdb3bbe4310b6f1f479637b66fdd94a",
+        "design.spef": "a959aa5c9481cc373f12f20dacf4e0afd3af18f753258e069cc252614e133557",
+        "drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "fast.lef": "2bf382e8f22e755697e5b19a547090102e200a95607b6cf9b98ffb0a88c980d1",
+        "fast.lib": "11c39d3c10270d8308643860abebf5d52e38846f6764cecda63ef613f9d7f0c2",
+        "layout.tsv": "44e9114b0e33f6d6062b2390e742ab6088ad1fff7367c924f1c80601bee4400d",
+        "mapped.v": "64003f274e814d3fa0a9ba5a5619000499e4c88fae112c180463b7d44a8d2081",
+        "nets.json": "f8e3e898522f0e2655933523e3bf77eeafb851d8e624543005bb616217c4d88c",
+        "pins.tsv": "f352893bd5bcba785a05762837d95244556969af1db344fdc98e2e13abd9b067",
+        "placed.def": "ae5fb7aa22d55be57782a0a04a7f333eeccbd5cecfdf760675f6619ebff68739",
+        "placement.json": "3e8120cab19b2f516e7262d2f8c139b1e61328603cd0f658d075e7faa8f79b4c",
+        "pulse_relay.spice": "cd0d92f540ee82b8652a9597d80afd60f10db84c5a963db2706a96e2c5922402",
+        "rc.json": "d4d5dd64a2d5d7dd870ac7752d84e0dd44b2470a71c4337e5156e42513da5ddc",
+        "route.guide": "4383d13f2f90a2f3d1cb5bf11886627fa9a0684ce7fa4a4f6b1bac63bbda5c36",
+        "route.log": "f77e6ab5a4624982fd52ad0c82e7134fab83f6fa96a56873fa5bc65c2948e8b0",
+        "route.tcl": "0f963b182ba4386ecbba9b281e99d86296b6e7e5e9427654f280a02566f8a64e"
+      }
+    },
+    "eval_ps": [
+      1410,
+      2241
+    ],
+    "eval_width_ps": 132,
+    "guard_ps": 30,
+    "period_ps": 1180,
+    "phases_ps": [
+      1336,
+      2143
+    ],
+    "stages": [
+      {
+        "advance_ps": 74,
+        "min_eval_ps": 112,
+        "min_leaf_ps": 884,
+        "reset_late_ps": 310,
+        "x_late_ps": 425
+      },
+      {
+        "advance_ps": 98,
+        "min_eval_ps": 112,
+        "min_leaf_ps": 691,
+        "reset_late_ps": 310,
+        "x_late_ps": 400
+      }
+    ],
+    "widths_ps": [
+      904,
+      711
+    ]
+  },
+  "stress": {},
+  "stress_verdict": "untested",
+  "training": {
+    "area_um2": 2267.1744,
+    "before_first_edge_pj": 2.7e-05,
+    "corner": "tt",
+    "d_failures": [
+      {
+        "expected": 1,
+        "hold_ps": 2264.872,
+        "launch": 7,
+        "pin": "pin_l0_236_d",
+        "setup_ps": -10.298,
+        "stage": 0,
+        "word": 65447077
+      }
+    ],
+    "d_limits": [
+      {
+        "hold": {
+          "expected": 1,
+          "hold_ps": 112.517,
+          "launch": 4,
+          "pin": "pin_l0_236_d",
+          "setup_ps": 108.007,
+          "stage": 0,
+          "word": 4244293757
+        },
+        "measured": 120,
+        "setup": {
+          "expected": 1,
+          "hold_ps": 2264.872,
+          "launch": 7,
+          "pin": "pin_l0_236_d",
+          "setup_ps": -10.298,
+          "stage": 0,
+          "word": 65447077
+        },
+        "stage": 0
+      },
+      {
+        "hold": {
+          "expected": 1,
+          "hold_ps": 83.075,
+          "launch": 4,
+          "pin": "pin_l1_39_d",
+          "setup_ps": 254.264,
+          "stage": 1,
+          "word": 4244293757
+        },
+        "measured": 80,
+        "setup": {
+          "expected": 1,
+          "hold_ps": 390.611,
+          "launch": 1,
+          "pin": "pin_l1_43_d",
+          "setup_ps": 34.002,
+          "stage": 1,
+          "word": 1962932459
+        },
+        "stage": 1
+      }
+    ],
+    "data_slew_ps": 30,
+    "diagnostics": [
+      {
+        "kind": "d",
+        "pin": "pin_l0_236_d",
+        "reason": "expected 1 from 10999.202 to 11239.128 ps",
+        "word": 7
+      }
+    ],
+    "energy_fj_per_word": 5825.8615,
+    "energy_pj": 46.606892,
+    "errors": {
+      "d": 1
+    },
+    "expected_words": [
+      437,
+      512,
+      511,
+      246,
+      511,
+      512,
+      165,
+      182
+    ],
+    "fixed_read": false,
+    "guard_ps": 30,
+    "hd_revision": "9cb2d7cb8ed4619094263614039a61b6b2d22a88",
+    "input_words": [
+      "fd8beb54",
+      "74fff8eb",
+      "dfdb5cca",
+      "62c48bd5",
+      "fcfac87d",
+      "1bfd5ccf",
+      "53e70d74",
+      "03e6a4a5"
+    ],
+    "interconnect": {
+      "coupling_caps": 1423,
+      "coupling_ff": 180.533519,
+      "ground_caps": 1242,
+      "ground_ff": 568.138281,
+      "internal_nodes": 365,
+      "resistors": 1061
+    },
+    "intervals_pj": [
+      -0.031302,
+      5.434598,
+      6.765137,
+      5.941901,
+      5.85251,
+      6.171795,
+      6.313226,
+      5.514363,
+      4.644637
+    ],
+    "launches": 8,
+    "margin_ps": [
+      162.559,
+      162.56
+    ],
+    "meta_sha256": "b0a4529e30e3b3584634c0670ff17836c13d965d2d88b1546ab40039648361a2",
+    "min_margin_ps": 162.559,
+    "ngspice": "ngspice-45.2",
+    "observed_words": [
+      437,
+      512,
+      511,
+      246,
+      511,
+      512,
+      165,
+      182
+    ],
+    "occupied_mw": 5.049796,
+    "occupied_pj": 5.958759,
+    "occupied_start": 3,
+    "output_load_ff": 6,
+    "period_ps": 1180,
+    "phase_slew_ps": 40,
+    "read_failures": [],
+    "read_guard_ps": 20,
+    "read_ps": 2833.559,
+    "samples": 3176,
+    "samples_sha256": "2faa8c2d55d8307815b4a9b34b3fe665df270267b7e2f783d1b1acae9acb7ea3",
+    "sha256": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "hd.spice": "766dab6c3566217e212e532fe45c455fa38d76008f0ed232e2d127a879dcb3dc",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "pulse_relay.spice": "a12d0d8e76655832c9c1c98de20e211e65ce2efb0bd1ee6853dfc42cfc84877f",
+      "run.sp": "86b2d7493bcf60c052b751a9c353f288aa48a369cf3e18f260f026a13a0509e0"
+    },
+    "stages": [
+      {
+        "max_reset_delay_ps": 290.5,
+        "max_x_delay_ps": 386.5,
+        "min_d_margin_ps": 48.226,
+        "min_x_high_ps": 659.0,
+        "pulses": 15,
+        "stage": 0
+      },
+      {
+        "max_reset_delay_ps": 302.5,
+        "max_x_delay_ps": 356.5,
+        "min_d_margin_ps": 34.002,
+        "min_x_high_ps": 479.0,
+        "pulses": 10,
+        "stage": 1
+      }
+    ],
+    "step_ps": 5,
+    "supply_v": 1.8,
+    "temperature_c": 25,
+    "verdict": "fail",
+    "words_in_flight": 3
+  },
+  "verdict": "fail"
+}
