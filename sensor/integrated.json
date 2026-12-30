@@ -1,0 +1,503 @@
+{
+  "top": "monitor_control_wave",
+  "tools": {
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "sta": "OpenSTA 2.7.0 9c9b5659d6"
+  },
+  "reference_ps": 10000,
+  "uncertainty_ps": 20,
+  "period_error_ps": 15,
+  "half_error_ps": 10,
+  "core_um": 100,
+  "area_um2": 1289.0,
+  "threads": 4,
+  "or_seed": -1,
+  "clock_sinks": 25,
+  "one_cycle_endpoints": 21,
+  "sha256": {
+    "wave_clock.sv": "e56451f34a61e257c293a73f0b237c7dea7cf3958cd1cbe5095a81db554e9646",
+    "delay_sensor_wave.v": "3b0fb0aa12ad1be5006ebd9d51c7c6ae26655851474d8875d0d61eec434f0ccb",
+    "monitor_control_wave.v": "2263c38c3c70292368af86d079e6cc55026458b6a1f6df2cb906c6c66cdd94cc",
+    "mapped.v": "6c4f5cca33cd147644da7b546a484b1e39b500dc66e9eba9332f6ef1d97545b3",
+    "routed.v": "d7a93019cc043a5d76234aceafaeadff048bf85097b7bc368fbae5ade47e1aab",
+    "routed.spef": "6f5059574238fc9c4e4ff090dc23072b22f27ff97ecf4108d707e770f592dfcc",
+    "route.tcl": "7356f151988e129884ddceca46685a2a95ce573830c123cc386b8406937e79dc",
+    "equivalence.json": "3610638e9cdf29299d222372327b475b18d2ca8df3da4e14acd680f94d47273b",
+    "interface.tcl": "97abb32accbd6b4cd4cc88caa5eaac95e90aa8429cd1024754901d095f6288cf",
+    "measure.tcl": "9493e74f8bb7b89bb2c79268c17247d3d61cefecce5ecb88803acf507c40b6a5",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46"
+  },
+  "corners": {
+    "tt": {
+      "0": {
+        "controller": {
+          "setup_ps": 8194,
+          "hold_ps": 324
+        },
+        "probe": {
+          "setup_ps": 9512,
+          "hold_ps": 376
+        },
+        "taps": {
+          "setup_ps": 9563,
+          "hold_ps": 324
+        },
+        "sensor": {
+          "code": 1,
+          "capture_cycles": [
+            1,
+            2
+          ],
+          "min_reference_ps": 5940,
+          "max_reference_ps": 11782,
+          "margin_ps": 1782,
+          "pulse_min_period_ps": 805,
+          "guarded_margin_ps": 1767
+        },
+        "tap_bounds_ps": {
+          "sample0/D:rise": [
+            3677,
+            3700
+          ],
+          "sample0/D:fall": [
+            3666,
+            3723
+          ],
+          "sample1/D:rise": [
+            11829,
+            11851
+          ],
+          "sample1/D:fall": [
+            11802,
+            11859
+          ]
+        },
+        "pulse_checks": 50,
+        "inputs": {
+          "rst": {
+            "hold_ps": 320,
+            "setup_ps": 306
+          },
+          "recalibrate": {
+            "hold_ps": -13,
+            "setup_ps": 409
+          }
+        },
+        "outputs": {
+          "clk_code[0]": {
+            "early_ps": 737,
+            "late_ps": 776
+          },
+          "clk_code[1]": {
+            "early_ps": 742,
+            "late_ps": 785
+          },
+          "clk_req": {
+            "early_ps": 730,
+            "late_ps": 763
+          },
+          "fault": {
+            "early_ps": 734,
+            "late_ps": 766
+          },
+          "run": {
+            "early_ps": 722,
+            "late_ps": 745
+          }
+        }
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 8087,
+          "hold_ps": 307
+        },
+        "probe": {
+          "setup_ps": 9493,
+          "hold_ps": 358
+        },
+        "taps": {
+          "setup_ps": 9547,
+          "hold_ps": 307
+        },
+        "sensor": {
+          "code": 1,
+          "capture_cycles": [
+            1,
+            2
+          ],
+          "min_reference_ps": 6234,
+          "max_reference_ps": 11192,
+          "margin_ps": 1192,
+          "pulse_min_period_ps": 805,
+          "guarded_margin_ps": 1177
+        },
+        "tap_bounds_ps": {
+          "sample0/D:rise": [
+            3494,
+            3883
+          ],
+          "sample0/D:fall": [
+            3483,
+            3905
+          ],
+          "sample1/D:rise": [
+            11238,
+            12442
+          ],
+          "sample1/D:fall": [
+            11212,
+            12448
+          ]
+        },
+        "pulse_checks": 50,
+        "inputs": {
+          "rst": {
+            "hold_ps": 341,
+            "setup_ps": 354
+          },
+          "recalibrate": {
+            "hold_ps": 24,
+            "setup_ps": 462
+          }
+        },
+        "outputs": {
+          "clk_code[0]": {
+            "early_ps": 700,
+            "late_ps": 815
+          },
+          "clk_code[1]": {
+            "early_ps": 705,
+            "late_ps": 825
+          },
+          "clk_req": {
+            "early_ps": 693,
+            "late_ps": 801
+          },
+          "fault": {
+            "early_ps": 697,
+            "late_ps": 804
+          },
+          "run": {
+            "early_ps": 685,
+            "late_ps": 782
+          }
+        }
+      }
+    },
+    "ff": {
+      "0": {
+        "controller": {
+          "setup_ps": 8979,
+          "hold_ps": 199
+        },
+        "probe": {
+          "setup_ps": 9668,
+          "hold_ps": 246
+        },
+        "taps": {
+          "setup_ps": 9703,
+          "hold_ps": 199
+        },
+        "sensor": {
+          "code": 3,
+          "capture_cycles": [
+            1,
+            1
+          ],
+          "min_reference_ps": 8042,
+          "max_reference_ps": null,
+          "margin_ps": 1958,
+          "pulse_min_period_ps": 545,
+          "guarded_margin_ps": 1943
+        },
+        "tap_bounds_ps": {
+          "sample0/D:rise": [
+            2471,
+            2483
+          ],
+          "sample0/D:fall": [
+            2478,
+            2509
+          ],
+          "sample1/D:rise": [
+            7976,
+            7988
+          ],
+          "sample1/D:fall": [
+            7991,
+            8022
+          ]
+        },
+        "pulse_checks": 50,
+        "inputs": {
+          "rst": {
+            "hold_ps": 227,
+            "setup_ps": 101
+          },
+          "recalibrate": {
+            "hold_ps": 13,
+            "setup_ps": 167
+          }
+        },
+        "outputs": {
+          "clk_code[0]": {
+            "early_ps": 494,
+            "late_ps": 518
+          },
+          "clk_code[1]": {
+            "early_ps": 497,
+            "late_ps": 525
+          },
+          "clk_req": {
+            "early_ps": 488,
+            "late_ps": 508
+          },
+          "fault": {
+            "early_ps": 491,
+            "late_ps": 509
+          },
+          "run": {
+            "early_ps": 482,
+            "late_ps": 493
+          }
+        }
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 8916,
+          "hold_ps": 188
+        },
+        "probe": {
+          "setup_ps": 9656,
+          "hold_ps": 234
+        },
+        "taps": {
+          "setup_ps": 9692,
+          "hold_ps": 188
+        },
+        "sensor": {
+          "code": 3,
+          "capture_cycles": [
+            1,
+            1
+          ],
+          "min_reference_ps": 8441,
+          "max_reference_ps": null,
+          "margin_ps": 1559,
+          "pulse_min_period_ps": 545,
+          "guarded_margin_ps": 1544
+        },
+        "tap_bounds_ps": {
+          "sample0/D:rise": [
+            2348,
+            2606
+          ],
+          "sample0/D:fall": [
+            2355,
+            2631
+          ],
+          "sample1/D:rise": [
+            7578,
+            8387
+          ],
+          "sample1/D:fall": [
+            7593,
+            8421
+          ]
+        },
+        "pulse_checks": 50,
+        "inputs": {
+          "rst": {
+            "hold_ps": 241,
+            "setup_ps": 129
+          },
+          "recalibrate": {
+            "hold_ps": 39,
+            "setup_ps": 198
+          }
+        },
+        "outputs": {
+          "clk_code[0]": {
+            "early_ps": 469,
+            "late_ps": 544
+          },
+          "clk_code[1]": {
+            "early_ps": 472,
+            "late_ps": 551
+          },
+          "clk_req": {
+            "early_ps": 464,
+            "late_ps": 533
+          },
+          "fault": {
+            "early_ps": 466,
+            "late_ps": 534
+          },
+          "run": {
+            "early_ps": 457,
+            "late_ps": 518
+          }
+        }
+      }
+    },
+    "ss": {
+      "0": {
+        "controller": {
+          "setup_ps": 2445,
+          "hold_ps": 1213
+        },
+        "probe": {
+          "setup_ps": 8063,
+          "hold_ps": 1328
+        },
+        "taps": {
+          "setup_ps": 8178,
+          "hold_ps": 1213
+        },
+        "sensor": {
+          "code": 0,
+          "capture_cycles": [
+            2,
+            5
+          ],
+          "min_reference_ps": 8906,
+          "max_reference_ps": 10973,
+          "margin_ps": 3555,
+          "pulse_min_period_ps": 3217,
+          "guarded_margin_ps": 3540
+        },
+        "tap_bounds_ps": {
+          "sample0/D:rise": [
+            13821,
+            13955
+          ],
+          "sample0/D:fall": [
+            13575,
+            14126
+          ],
+          "sample1/D:rise": [
+            44375,
+            44507
+          ],
+          "sample1/D:fall": [
+            43915,
+            44466
+          ]
+        },
+        "pulse_checks": 50,
+        "inputs": {
+          "rst": {
+            "hold_ps": 989,
+            "setup_ps": 1763
+          },
+          "recalibrate": {
+            "hold_ps": -210,
+            "setup_ps": 2213
+          }
+        },
+        "outputs": {
+          "clk_code[0]": {
+            "early_ps": 2345,
+            "late_ps": 2765
+          },
+          "clk_code[1]": {
+            "early_ps": 2353,
+            "late_ps": 2790
+          },
+          "clk_req": {
+            "early_ps": 2333,
+            "late_ps": 2726
+          },
+          "fault": {
+            "early_ps": 2366,
+            "late_ps": 2749
+          },
+          "run": {
+            "early_ps": 2342,
+            "late_ps": 2677
+          }
+        }
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 2015,
+          "hold_ps": 1152
+        },
+        "probe": {
+          "setup_ps": 7999,
+          "hold_ps": 1263
+        },
+        "taps": {
+          "setup_ps": 8117,
+          "hold_ps": 1152
+        },
+        "sensor": {
+          "code": 0,
+          "capture_cycles": [
+            2,
+            5
+          ],
+          "min_reference_ps": 9350,
+          "max_reference_ps": 10425,
+          "margin_ps": 1700,
+          "pulse_min_period_ps": 3221,
+          "guarded_margin_ps": 1640
+        },
+        "tap_bounds_ps": {
+          "sample0/D:rise": [
+            13128,
+            14648
+          ],
+          "sample0/D:fall": [
+            12897,
+            14804
+          ],
+          "sample1/D:rise": [
+            42154,
+            46729
+          ],
+          "sample1/D:fall": [
+            41720,
+            46661
+          ]
+        },
+        "pulse_checks": 50,
+        "inputs": {
+          "rst": {
+            "hold_ps": 1047,
+            "setup_ps": 1942
+          },
+          "recalibrate": {
+            "hold_ps": -93,
+            "setup_ps": 2413
+          }
+        },
+        "outputs": {
+          "clk_code[0]": {
+            "early_ps": 2228,
+            "late_ps": 2904
+          },
+          "clk_code[1]": {
+            "early_ps": 2235,
+            "late_ps": 2929
+          },
+          "clk_req": {
+            "early_ps": 2216,
+            "late_ps": 2863
+          },
+          "fault": {
+            "early_ps": 2248,
+            "late_ps": 2886
+          },
+          "run": {
+            "early_ps": 2225,
+            "late_ps": 2810
+          }
+        }
+      }
+    }
+  }
+}

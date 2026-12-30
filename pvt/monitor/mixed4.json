@@ -1,0 +1,2262 @@
+{
+  "reference_ps": 10000,
+  "period_error_ps": 15,
+  "half_error_ps": 10,
+  "uncertainty_ps": 20,
+  "hold_cycles": 13,
+  "lib_manifest_sha256": "30101c2c956bf2b6ace2dd0ca8e0f5e40e62effa6e1d12bc1bf42c71a5d45fed",
+  "top": "pvt_sensor_wave",
+  "source": "mixed.v",
+  "proof": {
+    "top": "pvt_sensor_wave",
+    "base_sha256": "d7457dcca52b79674d2c63822f1e527383219cf22e0f960dac1eb32fd2c3a6b7",
+    "edited_sha256": "a2b31ad87ef5e2377662f4a1667c2c27492d4538018b0ecdca1c72a861f2d885",
+    "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+    "routed": true,
+    "equivalent": true,
+    "registers": 5,
+    "output_bits": 4
+  },
+  "core_um": 55,
+  "area_um2": 651.0,
+  "mapped_area_um2": 620.5952,
+  "mapped_cells": {
+    "sky130_fd_sc_hd__dfxtp_1": 5,
+    "sky130_fd_sc_hd__dlygate4sd1_1": 32,
+    "sky130_fd_sc_hd__dlygate4sd3_1": 6,
+    "sky130_fd_sc_hd__dlymetal6s6s_1": 12,
+    "sky130_fd_sc_hd__inv_1": 8
+  },
+  "clock_sinks": 5,
+  "clock_buffers": 3,
+  "clock_dummy_loads": 1,
+  "threads": 4,
+  "or_seed": -1,
+  "corners": {
+    "ff_100C_1v65": {
+      "lib_sha256": "913e67fc551be7e4e97fc031f3e72e5ef3251438ceeb44753f73b68df58f5650",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 8611,
+          "late_ps": 8612,
+          "setup_ps": 45,
+          "hold_ps": -25
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 8603,
+          "late_ps": 8604,
+          "setup_ps": 76,
+          "hold_ps": -31
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 9681,
+          "late_ps": 9682,
+          "setup_ps": 46,
+          "hold_ps": -26
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 9668,
+          "late_ps": 9669,
+          "setup_ps": 78,
+          "hold_ps": -32
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 10560,
+          "late_ps": 10561,
+          "setup_ps": 45,
+          "hold_ps": -25
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 10541,
+          "late_ps": 10542,
+          "setup_ps": 76,
+          "hold_ps": -31
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 11609,
+          "late_ps": 11610,
+          "setup_ps": 43,
+          "hold_ps": -23
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 11590,
+          "late_ps": 11591,
+          "setup_ps": 74,
+          "hold_ps": -29
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 365,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 158.104,
+        "actual_ps": 4995.9741,
+        "slack_ps": 4837.8696
+      },
+      "io": {
+        "probe_min_ps": 226,
+        "probe_max_ps": 10120,
+        "taps_early_ps": 476,
+        "taps_late_ps": 486
+      },
+      "sdf_sha256": "f2f374435fb240b1a7c54c36a050b661e37dc84d8cdadd50b48056c183ac41bf",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "f2f374435fb240b1a7c54c36a050b661e37dc84d8cdadd50b48056c183ac41bf",
+        "raw_sdf_sha256": "f2dfeae98a6a044163e3fa688872b84318f1e1ca6009e40f3c1388e7e0ea52d8"
+      },
+      "capture_cycles": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          8636,
+          8657
+        ],
+        "sample0/D:fall": [
+          8634,
+          8680
+        ],
+        "sample1/D:rise": [
+          9707,
+          9728
+        ],
+        "sample1/D:fall": [
+          9700,
+          9747
+        ],
+        "sample2/D:rise": [
+          10585,
+          10606
+        ],
+        "sample2/D:fall": [
+          10572,
+          10618
+        ],
+        "sample3/D:rise": [
+          11632,
+          11653
+        ],
+        "sample3/D:fall": [
+          11619,
+          11665
+        ]
+      },
+      "guarded_margin_ps": 218,
+      "limiting": [
+        "sample1/D:fall",
+        "setup"
+      ],
+      "margin_1pct_fs": 121310,
+      "limiting_1pct": [
+        "sample1/D:fall",
+        "setup"
+      ],
+      "max_shift_ppm": 22546
+    },
+    "ff_100C_1v95": {
+      "lib_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 6886,
+          "late_ps": 6887,
+          "setup_ps": 33,
+          "hold_ps": -18
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 6885,
+          "late_ps": 6886,
+          "setup_ps": 57,
+          "hold_ps": -26
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 7711,
+          "late_ps": 7712,
+          "setup_ps": 34,
+          "hold_ps": -18
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 7706,
+          "late_ps": 7707,
+          "setup_ps": 58,
+          "hold_ps": -27
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 8419,
+          "late_ps": 8420,
+          "setup_ps": 33,
+          "hold_ps": -18
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 8411,
+          "late_ps": 8412,
+          "setup_ps": 57,
+          "hold_ps": -26
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 9225,
+          "late_ps": 9226,
+          "setup_ps": 32,
+          "hold_ps": -17
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 9217,
+          "late_ps": 9218,
+          "setup_ps": 55,
+          "hold_ps": -24
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 296,
+        "limiting_pin": "launch/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 127.4917,
+        "actual_ps": 4999.5651,
+        "slack_ps": 4872.0737
+      },
+      "io": {
+        "probe_min_ps": 196,
+        "probe_max_ps": 10101,
+        "taps_early_ps": 387,
+        "taps_late_ps": 396
+      },
+      "sdf_sha256": "2b9d483d36ebb0ffa947d2f91957b8180ee70bc9812e1a1dc11c10f0610d72fa",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "2b9d483d36ebb0ffa947d2f91957b8180ee70bc9812e1a1dc11c10f0610d72fa",
+        "raw_sdf_sha256": "183b55c0a89610099d0cf3f00068ce93dcca44ece6a5f5fe784b49fc3e811d56"
+      },
+      "capture_cycles": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          6904,
+          6920
+        ],
+        "sample0/D:fall": [
+          6911,
+          6943
+        ],
+        "sample1/D:rise": [
+          7729,
+          7746
+        ],
+        "sample1/D:fall": [
+          7733,
+          7765
+        ],
+        "sample2/D:rise": [
+          8437,
+          8453
+        ],
+        "sample2/D:fall": [
+          8437,
+          8469
+        ],
+        "sample3/D:rise": [
+          9242,
+          9258
+        ],
+        "sample3/D:fall": [
+          9241,
+          9273
+        ]
+      },
+      "guarded_margin_ps": 692,
+      "limiting": [
+        "sample3/D:fall",
+        "setup"
+      ],
+      "margin_1pct_fs": 599820,
+      "limiting_1pct": [
+        "sample3/D:fall",
+        "setup"
+      ],
+      "max_shift_ppm": 75070
+    },
+    "ff_n40C_1v56": {
+      "lib_sha256": "d64f38f3e67f8adab818531901385dbd29c6a4805e6166f7166bcc3e9370ef88",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 10185,
+          "late_ps": 10186,
+          "setup_ps": 51,
+          "hold_ps": -27
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 10143,
+          "late_ps": 10144,
+          "setup_ps": 120,
+          "hold_ps": -51
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 11557,
+          "late_ps": 11558,
+          "setup_ps": 53,
+          "hold_ps": -28
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 11503,
+          "late_ps": 11504,
+          "setup_ps": 122,
+          "hold_ps": -52
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 12585,
+          "late_ps": 12586,
+          "setup_ps": 52,
+          "hold_ps": -27
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 12514,
+          "late_ps": 12515,
+          "setup_ps": 120,
+          "hold_ps": -51
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 13932,
+          "late_ps": 13933,
+          "setup_ps": 46,
+          "hold_ps": -22
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 13857,
+          "late_ps": 13858,
+          "setup_ps": 117,
+          "hold_ps": -48
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 487,
+        "limiting_pin": "launch/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 181.3057,
+        "actual_ps": 4957.9325,
+        "slack_ps": 4776.6266
+      },
+      "io": {
+        "probe_min_ps": 244,
+        "probe_max_ps": 10085,
+        "taps_early_ps": 532,
+        "taps_late_ps": 551
+      },
+      "sdf_sha256": "cffef5dd7171da20d6ba0d95b531fefd0fa05e2722295311ef666ac397ebfc3f",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "cffef5dd7171da20d6ba0d95b531fefd0fa05e2722295311ef666ac397ebfc3f",
+        "raw_sdf_sha256": "2272c17268303c14c86f79cd9b7cc6c6a32c00cd7d3cc63fae39eff5a624bd77"
+      },
+      "capture_cycles": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          10212,
+          10237
+        ],
+        "sample0/D:fall": [
+          10194,
+          10264
+        ],
+        "sample1/D:rise": [
+          11585,
+          11611
+        ],
+        "sample1/D:fall": [
+          11555,
+          11626
+        ],
+        "sample2/D:rise": [
+          12612,
+          12638
+        ],
+        "sample2/D:fall": [
+          12565,
+          12635
+        ],
+        "sample3/D:rise": [
+          13954,
+          13979
+        ],
+        "sample3/D:fall": [
+          13905,
+          13975
+        ]
+      },
+      "guarded_margin_ps": 159,
+      "limiting": [
+        "sample0/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 57570,
+      "limiting_1pct": [
+        "sample0/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 15675
+    },
+    "ff_n40C_1v65": {
+      "lib_sha256": "dd777cb159bf2fc853773d74a3c3e8269b73869d25aae49d0f80f117df9631ee",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 9004,
+          "late_ps": 9005,
+          "setup_ps": 44,
+          "hold_ps": -23
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 8973,
+          "late_ps": 8974,
+          "setup_ps": 101,
+          "hold_ps": -47
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 10170,
+          "late_ps": 10171,
+          "setup_ps": 45,
+          "hold_ps": -24
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 10128,
+          "late_ps": 10129,
+          "setup_ps": 102,
+          "hold_ps": -48
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 11086,
+          "late_ps": 11087,
+          "setup_ps": 44,
+          "hold_ps": -23
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 11030,
+          "late_ps": 11031,
+          "setup_ps": 101,
+          "hold_ps": -47
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 12229,
+          "late_ps": 12230,
+          "setup_ps": 40,
+          "hold_ps": -20
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 12170,
+          "late_ps": 12171,
+          "setup_ps": 98,
+          "hold_ps": -44
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 431,
+        "limiting_pin": "launch/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 161.0094,
+        "actual_ps": 4965.6243,
+        "slack_ps": 4804.615
+      },
+      "io": {
+        "probe_min_ps": 225,
+        "probe_max_ps": 10082,
+        "taps_early_ps": 478,
+        "taps_late_ps": 491
+      },
+      "sdf_sha256": "c61f4be3a83cf002610e25b35d488f3f1a049d0b5b68eaadf966865f8b490950",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "c61f4be3a83cf002610e25b35d488f3f1a049d0b5b68eaadf966865f8b490950",
+        "raw_sdf_sha256": "d1544ca3a568f0fa461f28efd2e8be82c7349e8884bc281561cd6ec912772bb6"
+      },
+      "capture_cycles": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          9027,
+          9049
+        ],
+        "sample0/D:fall": [
+          9020,
+          9075
+        ],
+        "sample1/D:rise": [
+          10194,
+          10216
+        ],
+        "sample1/D:fall": [
+          10176,
+          10231
+        ],
+        "sample2/D:rise": [
+          11109,
+          11131
+        ],
+        "sample2/D:fall": [
+          11077,
+          11132
+        ],
+        "sample3/D:rise": [
+          12249,
+          12270
+        ],
+        "sample3/D:fall": [
+          12214,
+          12269
+        ]
+      },
+      "guarded_margin_ps": 141,
+      "limiting": [
+        "sample1/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 39720,
+      "limiting_1pct": [
+        "sample1/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 13921
+    },
+    "ff_n40C_1v76": {
+      "lib_sha256": "0f5b7ceef23114c3834870f86c2f90ea24d597622fcd5abd2916b1fb604e8a26",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 7944,
+          "late_ps": 7945,
+          "setup_ps": 38,
+          "hold_ps": -21
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 7922,
+          "late_ps": 7923,
+          "setup_ps": 84,
+          "hold_ps": -42
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 8935,
+          "late_ps": 8936,
+          "setup_ps": 38,
+          "hold_ps": -22
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 8904,
+          "late_ps": 8905,
+          "setup_ps": 86,
+          "hold_ps": -44
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 9748,
+          "late_ps": 9749,
+          "setup_ps": 38,
+          "hold_ps": -21
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 9706,
+          "late_ps": 9707,
+          "setup_ps": 84,
+          "hold_ps": -42
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 10718,
+          "late_ps": 10719,
+          "setup_ps": 35,
+          "hold_ps": -19
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 10675,
+          "late_ps": 10676,
+          "setup_ps": 82,
+          "hold_ps": -40
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 379,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 141.6697,
+        "actual_ps": 4972.4588,
+        "slack_ps": 4830.7891
+      },
+      "io": {
+        "probe_min_ps": 207,
+        "probe_max_ps": 10079,
+        "taps_early_ps": 429,
+        "taps_late_ps": 438
+      },
+      "sdf_sha256": "c01682e2ff5d360d57db834fbc822d9fbc70f4bcee42802ec1c70ec062d8e373",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "c01682e2ff5d360d57db834fbc822d9fbc70f4bcee42802ec1c70ec062d8e373",
+        "raw_sdf_sha256": "d7d316af6acc300b366747ec154db6c57a745831c56578ac41b4aa76d9c52931"
+      },
+      "capture_cycles": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          7965,
+          7983
+        ],
+        "sample0/D:fall": [
+          7964,
+          8007
+        ],
+        "sample1/D:rise": [
+          8957,
+          8974
+        ],
+        "sample1/D:fall": [
+          8948,
+          8991
+        ],
+        "sample2/D:rise": [
+          9769,
+          9787
+        ],
+        "sample2/D:fall": [
+          9748,
+          9791
+        ],
+        "sample3/D:rise": [
+          10737,
+          10754
+        ],
+        "sample3/D:fall": [
+          10715,
+          10758
+        ]
+      },
+      "guarded_margin_ps": 174,
+      "limiting": [
+        "sample2/D:fall",
+        "setup"
+      ],
+      "margin_1pct_fs": 76930,
+      "limiting_1pct": [
+        "sample2/D:fall",
+        "setup"
+      ],
+      "max_shift_ppm": 17925
+    },
+    "ff_n40C_1v95": {
+      "lib_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 6702,
+          "late_ps": 6703,
+          "setup_ps": 30,
+          "hold_ps": -17
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 6688,
+          "late_ps": 6689,
+          "setup_ps": 66,
+          "hold_ps": -36
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 7499,
+          "late_ps": 7500,
+          "setup_ps": 30,
+          "hold_ps": -18
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 7480,
+          "late_ps": 7481,
+          "setup_ps": 68,
+          "hold_ps": -37
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 8190,
+          "late_ps": 8191,
+          "setup_ps": 30,
+          "hold_ps": -17
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 8163,
+          "late_ps": 8164,
+          "setup_ps": 66,
+          "hold_ps": -36
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 8969,
+          "late_ps": 8970,
+          "setup_ps": 29,
+          "hold_ps": -16
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 8942,
+          "late_ps": 8943,
+          "setup_ps": 65,
+          "hold_ps": -34
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 325,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 121.2363,
+        "actual_ps": 4978.7617,
+        "slack_ps": 4857.5253
+      },
+      "io": {
+        "probe_min_ps": 186,
+        "probe_max_ps": 10072,
+        "taps_early_ps": 368,
+        "taps_late_ps": 373
+      },
+      "sdf_sha256": "4a63d9cfc5aeebef50b2897e4cd7614adb592da352477d418ef431d543d8e022",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "4a63d9cfc5aeebef50b2897e4cd7614adb592da352477d418ef431d543d8e022",
+        "raw_sdf_sha256": "f4988069e97bc2e92fe1f5b313b32901d574307f34b1d2598e047e46bfce93af"
+      },
+      "capture_cycles": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          6719,
+          6733
+        ],
+        "sample0/D:fall": [
+          6724,
+          6755
+        ],
+        "sample1/D:rise": [
+          7517,
+          7530
+        ],
+        "sample1/D:fall": [
+          7517,
+          7549
+        ],
+        "sample2/D:rise": [
+          8207,
+          8221
+        ],
+        "sample2/D:fall": [
+          8199,
+          8230
+        ],
+        "sample3/D:rise": [
+          8985,
+          8999
+        ],
+        "sample3/D:fall": [
+          8976,
+          9008
+        ]
+      },
+      "guarded_margin_ps": 957,
+      "limiting": [
+        "sample3/D:fall",
+        "setup"
+      ],
+      "margin_1pct_fs": 867570,
+      "limiting_1pct": [
+        "sample3/D:fall",
+        "setup"
+      ],
+      "max_shift_ppm": 107011
+    },
+    "ss_100C_1v40": {
+      "lib_sha256": "88c8ce95b6a7f333bd9e618fc765c3005fbeccfca2727226bd821c0d16fcaac8",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 30591,
+          "late_ps": 30592,
+          "setup_ps": 196,
+          "hold_ps": -102
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 30450,
+          "late_ps": 30451,
+          "setup_ps": 450,
+          "hold_ps": -134
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 34049,
+          "late_ps": 34050,
+          "setup_ps": 201,
+          "hold_ps": -107
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 33895,
+          "late_ps": 33896,
+          "setup_ps": 454,
+          "hold_ps": -137
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 37143,
+          "late_ps": 37144,
+          "setup_ps": 196,
+          "hold_ps": -103
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 36968,
+          "late_ps": 36969,
+          "setup_ps": 450,
+          "hold_ps": -134
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 40548,
+          "late_ps": 40549,
+          "setup_ps": 186,
+          "hold_ps": -93
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 40372,
+          "late_ps": 40373,
+          "setup_ps": 438,
+          "hold_ps": -123
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 1765,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 828.4729,
+        "actual_ps": 4966.4183,
+        "slack_ps": 4137.9452
+      },
+      "io": {
+        "probe_min_ps": 568,
+        "probe_max_ps": 10168,
+        "taps_early_ps": 1451,
+        "taps_late_ps": 1577
+      },
+      "sdf_sha256": "4c0b6adb2f7cc5eb5604647e05eaa13afdf7b137b251e4668619762585ac9874",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "4c0b6adb2f7cc5eb5604647e05eaa13afdf7b137b251e4668619762585ac9874",
+        "raw_sdf_sha256": "a6975e9910a1d6ef265e833935ac02ea45cc1abeebbceccb61796b96c1e44919"
+      },
+      "capture_cycles": [
+        4,
+        4,
+        4,
+        5
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          30693,
+          30788
+        ],
+        "sample0/D:fall": [
+          30584,
+          30901
+        ],
+        "sample1/D:rise": [
+          34156,
+          34251
+        ],
+        "sample1/D:fall": [
+          34032,
+          34350
+        ],
+        "sample2/D:rise": [
+          37246,
+          37340
+        ],
+        "sample2/D:fall": [
+          37102,
+          37419
+        ],
+        "sample3/D:rise": [
+          40641,
+          40735
+        ],
+        "sample3/D:fall": [
+          40495,
+          40811
+        ]
+      },
+      "guarded_margin_ps": 415,
+      "limiting": [
+        "sample3/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 11280,
+      "limiting_1pct": [
+        "sample3/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 10279
+    },
+    "ss_100C_1v60": {
+      "lib_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 21122,
+          "late_ps": 21123,
+          "setup_ps": 130,
+          "hold_ps": -72
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 21050,
+          "late_ps": 21051,
+          "setup_ps": 262,
+          "hold_ps": -98
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 23464,
+          "late_ps": 23465,
+          "setup_ps": 132,
+          "hold_ps": -75
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 23383,
+          "late_ps": 23384,
+          "setup_ps": 264,
+          "hold_ps": -100
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 25618,
+          "late_ps": 25619,
+          "setup_ps": 130,
+          "hold_ps": -72
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 25524,
+          "late_ps": 25525,
+          "setup_ps": 262,
+          "hold_ps": -98
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 27922,
+          "late_ps": 27923,
+          "setup_ps": 123,
+          "hold_ps": -67
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 27826,
+          "late_ps": 27827,
+          "setup_ps": 255,
+          "hold_ps": -91
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 1136,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 527.9968,
+        "actual_ps": 4980.0448,
+        "slack_ps": 4452.0483
+      },
+      "io": {
+        "probe_min_ps": 421,
+        "probe_max_ps": 10178,
+        "taps_early_ps": 1044,
+        "taps_late_ps": 1107
+      },
+      "sdf_sha256": "fcce3182f663754a2b14a1ee41be7c0a3c5bdefd25112e7712f7cf6885fff5dd",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "fcce3182f663754a2b14a1ee41be7c0a3c5bdefd25112e7712f7cf6885fff5dd",
+        "raw_sdf_sha256": "34abf0a500309b0cccb3af713fa6486d13cc80fbc43acaf7729bde062ff9557b"
+      },
+      "capture_cycles": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          21194,
+          21253
+        ],
+        "sample0/D:fall": [
+          21148,
+          21313
+        ],
+        "sample1/D:rise": [
+          23539,
+          23597
+        ],
+        "sample1/D:fall": [
+          23483,
+          23648
+        ],
+        "sample2/D:rise": [
+          25690,
+          25749
+        ],
+        "sample2/D:fall": [
+          25622,
+          25787
+        ],
+        "sample3/D:rise": [
+          27989,
+          28046
+        ],
+        "sample3/D:fall": [
+          27917,
+          28082
+        ]
+      },
+      "guarded_margin_ps": 1098,
+      "limiting": [
+        "sample0/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 887500,
+      "limiting_1pct": [
+        "sample0/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 52161
+    },
+    "ss_n40C_1v28": {
+      "lib_sha256": "afd8201328f73996b7c80bf13909674ba7b483ec413dea3fca74831cec712578",
+      "in_range": false,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 64354,
+          "late_ps": 64355,
+          "setup_ps": 356,
+          "hold_ps": -122
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 63488,
+          "late_ps": 63489,
+          "setup_ps": 1504,
+          "hold_ps": -289
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 72327,
+          "late_ps": 72328,
+          "setup_ps": 370,
+          "hold_ps": -135
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 71353,
+          "late_ps": 71354,
+          "setup_ps": 1509,
+          "hold_ps": -294
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 78700,
+          "late_ps": 78701,
+          "setup_ps": 361,
+          "hold_ps": -126
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 77605,
+          "late_ps": 77606,
+          "setup_ps": 1504,
+          "hold_ps": -289
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 86553,
+          "late_ps": 86554,
+          "setup_ps": 299,
+          "hold_ps": -67
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 85419,
+          "late_ps": 85420,
+          "setup_ps": 1471,
+          "hold_ps": -262
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 5439,
+        "limiting_pin": "sample0/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 2209.8887,
+        "actual_ps": 4510.4923,
+        "slack_ps": 2300.6039
+      },
+      "io": {
+        "probe_min_ps": 1070,
+        "probe_max_ps": 9576,
+        "taps_early_ps": 2669,
+        "taps_late_ps": 3373
+      },
+      "sdf_sha256": "3bbfbb0575fc8a9817a5e747f8b61c9ce43406fd42a018362ea00b7f5040c91f",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "3bbfbb0575fc8a9817a5e747f8b61c9ce43406fd42a018362ea00b7f5040c91f",
+        "raw_sdf_sha256": "efc7ac5ee93a707242a7b61c1497c34362d5a8b9596adcd95c27f38c46c437da"
+      },
+      "capture_cycles": [
+        7,
+        8,
+        8,
+        9
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          64476,
+          64711
+        ],
+        "sample0/D:fall": [
+          63777,
+          64993
+        ],
+        "sample1/D:rise": [
+          72462,
+          72698
+        ],
+        "sample1/D:fall": [
+          71647,
+          72863
+        ],
+        "sample2/D:rise": [
+          78826,
+          79062
+        ],
+        "sample2/D:fall": [
+          77894,
+          79110
+        ],
+        "sample3/D:rise": [
+          86620,
+          86853
+        ],
+        "sample3/D:fall": [
+          85681,
+          86891
+        ]
+      },
+      "guarded_margin_ps": 750,
+      "limiting": [
+        "sample2/D:fall",
+        "setup"
+      ],
+      "margin_1pct_fs": -26060,
+      "limiting_1pct": [
+        "sample2/D:fall",
+        "setup"
+      ],
+      "max_shift_ppm": 9664
+    },
+    "ss_n40C_1v35": {
+      "lib_sha256": "8fd5aefd2053feef0a9bd3a5a972680dd77ddb8dda744836611656f37f969855",
+      "in_range": false,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 46601,
+          "late_ps": 46602,
+          "setup_ps": 269,
+          "hold_ps": -101
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 46069,
+          "late_ps": 46070,
+          "setup_ps": 983,
+          "hold_ps": -213
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 52033,
+          "late_ps": 52034,
+          "setup_ps": 277,
+          "hold_ps": -108
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 51420,
+          "late_ps": 51421,
+          "setup_ps": 988,
+          "hold_ps": -217
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 56706,
+          "late_ps": 56707,
+          "setup_ps": 270,
+          "hold_ps": -102
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 56008,
+          "late_ps": 56009,
+          "setup_ps": 983,
+          "hold_ps": -213
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 62043,
+          "late_ps": 62044,
+          "setup_ps": 235,
+          "hold_ps": -70
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 61320,
+          "late_ps": 61321,
+          "setup_ps": 964,
+          "hold_ps": -196
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 3730,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 1532.6263,
+        "actual_ps": 4688.0593,
+        "slack_ps": 3155.4332
+      },
+      "io": {
+        "probe_min_ps": 800,
+        "probe_max_ps": 9829,
+        "taps_early_ps": 2013,
+        "taps_late_ps": 2419
+      },
+      "sdf_sha256": "788d611981e3c9617e17c43ab1a80bdb26672d34c16fe350b83dfa27fc14be13",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "788d611981e3c9617e17c43ab1a80bdb26672d34c16fe350b83dfa27fc14be13",
+        "raw_sdf_sha256": "7a7e7288c62379d55b2f40cbe8f7049e25d12bc0869204dbbd9b4aff88766bfe"
+      },
+      "capture_cycles": [
+        5,
+        6,
+        6,
+        7
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          46702,
+          46871
+        ],
+        "sample0/D:fall": [
+          46282,
+          47053
+        ],
+        "sample1/D:rise": [
+          52141,
+          52311
+        ],
+        "sample1/D:fall": [
+          51637,
+          52409
+        ],
+        "sample2/D:rise": [
+          56808,
+          56977
+        ],
+        "sample2/D:fall": [
+          56221,
+          56992
+        ],
+        "sample3/D:rise": [
+          62113,
+          62279
+        ],
+        "sample3/D:fall": [
+          61516,
+          62285
+        ]
+      },
+      "guarded_margin_ps": 1406,
+      "limiting": [
+        "sample3/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 792800,
+      "limiting_1pct": [
+        "sample3/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 22928
+    },
+    "ss_n40C_1v40": {
+      "lib_sha256": "2c6c61b165c313a6eb18d805431f981cebf9cf138cec39a67d01ea99f63a4717",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 38509,
+          "late_ps": 38510,
+          "setup_ps": 224,
+          "hold_ps": -91
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 38114,
+          "late_ps": 38115,
+          "setup_ps": 758,
+          "hold_ps": -175
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 42860,
+          "late_ps": 42861,
+          "setup_ps": 230,
+          "hold_ps": -97
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 42398,
+          "late_ps": 42399,
+          "setup_ps": 762,
+          "hold_ps": -178
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 46751,
+          "late_ps": 46752,
+          "setup_ps": 225,
+          "hold_ps": -92
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 46219,
+          "late_ps": 46220,
+          "setup_ps": 757,
+          "hold_ps": -174
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 51021,
+          "late_ps": 51022,
+          "setup_ps": 198,
+          "hold_ps": -67
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 50469,
+          "late_ps": 50470,
+          "setup_ps": 742,
+          "hold_ps": -161
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 2952,
+        "limiting_pin": "launch/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 1216.2392,
+        "actual_ps": 4760.4361,
+        "slack_ps": 3544.1971
+      },
+      "io": {
+        "probe_min_ps": 681,
+        "probe_max_ps": 9932,
+        "taps_early_ps": 1707,
+        "taps_late_ps": 2000
+      },
+      "sdf_sha256": "9d4900dd6579f5eb9be1e944740dfd17a57f9095e1f511bf1ad38d893a5da42a",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "9d4900dd6579f5eb9be1e944740dfd17a57f9095e1f511bf1ad38d893a5da42a",
+        "raw_sdf_sha256": "9bfb591550cef94851cf5ad9e8e4e00d6a35297424c7c2858eaae5e380c8c501"
+      },
+      "capture_cycles": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          38600,
+          38734
+        ],
+        "sample0/D:fall": [
+          38289,
+          38873
+        ],
+        "sample1/D:rise": [
+          42957,
+          43091
+        ],
+        "sample1/D:fall": [
+          42576,
+          43161
+        ],
+        "sample2/D:rise": [
+          46843,
+          46977
+        ],
+        "sample2/D:fall": [
+          46393,
+          46977
+        ],
+        "sample3/D:rise": [
+          51088,
+          51220
+        ],
+        "sample3/D:fall": [
+          50630,
+          51212
+        ]
+      },
+      "guarded_margin_ps": 535,
+      "limiting": [
+        "sample3/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 30310,
+      "limiting_1pct": [
+        "sample3/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 10600
+    },
+    "ss_n40C_1v44": {
+      "lib_sha256": "88814187f8226bb6e7ad394a1afef161eb1c4006ed1f095cc31ab0da7dae1f0f",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 33611,
+          "late_ps": 33612,
+          "setup_ps": 199,
+          "hold_ps": -87
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 33293,
+          "late_ps": 33294,
+          "setup_ps": 624,
+          "hold_ps": -155
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 37347,
+          "late_ps": 37348,
+          "setup_ps": 204,
+          "hold_ps": -93
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 36971,
+          "late_ps": 36972,
+          "setup_ps": 627,
+          "hold_ps": -159
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 40770,
+          "late_ps": 40771,
+          "setup_ps": 199,
+          "hold_ps": -88
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 40332,
+          "late_ps": 40333,
+          "setup_ps": 624,
+          "hold_ps": -155
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 44433,
+          "late_ps": 44434,
+          "setup_ps": 173,
+          "hold_ps": -63
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 43977,
+          "late_ps": 43978,
+          "setup_ps": 609,
+          "hold_ps": -142
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 2478,
+        "limiting_pin": "launch/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 1019.8051,
+        "actual_ps": 4800.9758,
+        "slack_ps": 3781.1706
+      },
+      "io": {
+        "probe_min_ps": 605,
+        "probe_max_ps": 9988,
+        "taps_early_ps": 1516,
+        "taps_late_ps": 1747
+      },
+      "sdf_sha256": "db7f01fc48915c4612af5b7c48aae75103cc8d27c277e7de9063a8dc245744bd",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "db7f01fc48915c4612af5b7c48aae75103cc8d27c277e7de9063a8dc245744bd",
+        "raw_sdf_sha256": "a7c281760690711b80d6e98b657afc49d164fc0388fcbc844cee1cfc9605ed62"
+      },
+      "capture_cycles": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          33698,
+          33811
+        ],
+        "sample0/D:fall": [
+          33448,
+          33918
+        ],
+        "sample1/D:rise": [
+          37440,
+          37552
+        ],
+        "sample1/D:fall": [
+          37130,
+          37599
+        ],
+        "sample2/D:rise": [
+          40858,
+          40970
+        ],
+        "sample2/D:fall": [
+          40487,
+          40957
+        ],
+        "sample3/D:rise": [
+          44496,
+          44607
+        ],
+        "sample3/D:fall": [
+          44119,
+          44587
+        ]
+      },
+      "guarded_margin_ps": 407,
+      "limiting": [
+        "sample2/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 3680,
+      "limiting_1pct": [
+        "sample2/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 10091
+    },
+    "ss_n40C_1v60": {
+      "lib_sha256": "23cba893b985a950a7951e3f29ae66ae6a639aaef75c1478e2306fb68d4a7ee5",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 21994,
+          "late_ps": 21995,
+          "setup_ps": 128,
+          "hold_ps": -64
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 21835,
+          "late_ps": 21836,
+          "setup_ps": 341,
+          "hold_ps": -102
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 24289,
+          "late_ps": 24290,
+          "setup_ps": 131,
+          "hold_ps": -67
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 24093,
+          "late_ps": 24094,
+          "setup_ps": 343,
+          "hold_ps": -104
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 26557,
+          "late_ps": 26558,
+          "setup_ps": 128,
+          "hold_ps": -64
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 26322,
+          "late_ps": 26323,
+          "setup_ps": 341,
+          "hold_ps": -102
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 28803,
+          "late_ps": 28804,
+          "setup_ps": 115,
+          "hold_ps": -52
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 28557,
+          "late_ps": 28558,
+          "setup_ps": 333,
+          "hold_ps": -95
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 1472,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 606.4972,
+        "actual_ps": 4890.5401,
+        "slack_ps": 4284.0428
+      },
+      "io": {
+        "probe_min_ps": 431,
+        "probe_max_ps": 10083,
+        "taps_early_ps": 1056,
+        "taps_late_ps": 1162
+      },
+      "sdf_sha256": "2102b091ad30d8802c29b9ec274809157532b5d5f6c9f8d2ae4811d0e9cbd239",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "2102b091ad30d8802c29b9ec274809157532b5d5f6c9f8d2ae4811d0e9cbd239",
+        "raw_sdf_sha256": "00e101bacfa036248c6cc8c2e7c4481d9714965601ad7f817a9718aa2d27ad56"
+      },
+      "capture_cycles": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          22058,
+          22123
+        ],
+        "sample0/D:fall": [
+          21937,
+          22177
+        ],
+        "sample1/D:rise": [
+          24356,
+          24421
+        ],
+        "sample1/D:fall": [
+          24197,
+          24437
+        ],
+        "sample2/D:rise": [
+          26621,
+          26686
+        ],
+        "sample2/D:fall": [
+          26424,
+          26664
+        ],
+        "sample3/D:rise": [
+          28855,
+          28919
+        ],
+        "sample3/D:fall": [
+          28652,
+          28891
+        ]
+      },
+      "guarded_margin_ps": 1016,
+      "limiting": [
+        "sample3/D:rise",
+        "setup"
+      ],
+      "margin_1pct_fs": 727960,
+      "limiting_1pct": [
+        "sample3/D:rise",
+        "setup"
+      ],
+      "max_shift_ppm": 35272
+    },
+    "ss_n40C_1v76": {
+      "lib_sha256": "f4f16d4f7040623afb60d0480a035e4128c5c1212361ae3bd13c3a52d9692a84",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 16173,
+          "late_ps": 16174,
+          "setup_ps": 95,
+          "hold_ps": -53
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 16084,
+          "late_ps": 16085,
+          "setup_ps": 211,
+          "hold_ps": -77
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 17797,
+          "late_ps": 17798,
+          "setup_ps": 98,
+          "hold_ps": -55
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 17682,
+          "late_ps": 17683,
+          "setup_ps": 213,
+          "hold_ps": -79
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 19481,
+          "late_ps": 19482,
+          "setup_ps": 95,
+          "hold_ps": -53
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 19341,
+          "late_ps": 19342,
+          "setup_ps": 211,
+          "hold_ps": -76
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 21069,
+          "late_ps": 21070,
+          "setup_ps": 84,
+          "hold_ps": -42
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 20921,
+          "late_ps": 20922,
+          "setup_ps": 205,
+          "hold_ps": -71
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 982,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 399.4254,
+        "actual_ps": 4928.5579,
+        "slack_ps": 4529.1324
+      },
+      "io": {
+        "probe_min_ps": 336,
+        "probe_max_ps": 10112,
+        "taps_early_ps": 815,
+        "taps_late_ps": 872
+      },
+      "sdf_sha256": "1bf24e088998bf796daddae26ee14a1a59421e6f96574e4c1abd330c5cad8df6",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "1bf24e088998bf796daddae26ee14a1a59421e6f96574e4c1abd330c5cad8df6",
+        "raw_sdf_sha256": "06a84d1b4759710f3b9d4610a1834abd7de900e15736bb49bdf38db53421d1cd"
+      },
+      "capture_cycles": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          16226,
+          16269
+        ],
+        "sample0/D:fall": [
+          16161,
+          16296
+        ],
+        "sample1/D:rise": [
+          17852,
+          17896
+        ],
+        "sample1/D:fall": [
+          17761,
+          17896
+        ],
+        "sample2/D:rise": [
+          19534,
+          19577
+        ],
+        "sample2/D:fall": [
+          19417,
+          19553
+        ],
+        "sample3/D:rise": [
+          21111,
+          21154
+        ],
+        "sample3/D:fall": [
+          20992,
+          21127
+        ]
+      },
+      "guarded_margin_ps": 373,
+      "limiting": [
+        "sample2/D:rise",
+        "setup"
+      ],
+      "margin_1pct_fs": 178180,
+      "limiting_1pct": [
+        "sample2/D:rise",
+        "setup"
+      ],
+      "max_shift_ppm": 19145
+    },
+    "tt_025C_1v80": {
+      "lib_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 10341,
+          "late_ps": 10342,
+          "setup_ps": 56,
+          "hold_ps": -32
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 10315,
+          "late_ps": 10316,
+          "setup_ps": 104,
+          "hold_ps": -47
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 11521,
+          "late_ps": 11522,
+          "setup_ps": 57,
+          "hold_ps": -33
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 11486,
+          "late_ps": 11487,
+          "setup_ps": 106,
+          "hold_ps": -48
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 12590,
+          "late_ps": 12591,
+          "setup_ps": 56,
+          "hold_ps": -32
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 12544,
+          "late_ps": 12545,
+          "setup_ps": 104,
+          "hold_ps": -47
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 13747,
+          "late_ps": 13748,
+          "setup_ps": 51,
+          "hold_ps": -28
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 13698,
+          "late_ps": 13699,
+          "setup_ps": 101,
+          "hold_ps": -43
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 561,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 239.8066,
+        "actual_ps": 4979.7978,
+        "slack_ps": 4739.9907
+      },
+      "io": {
+        "probe_min_ps": 251,
+        "probe_max_ps": 10118,
+        "taps_early_ps": 558,
+        "taps_late_ps": 574
+      },
+      "sdf_sha256": "f4d1b8f1d089e1733d1358497f41d771606bf36b1646508658b3c8acfac4b3ae",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "f4d1b8f1d089e1733d1358497f41d771606bf36b1646508658b3c8acfac4b3ae",
+        "raw_sdf_sha256": "fe3ef56c48f9c27eda601bdb02442dae32e763a26147d05426e01e1692bcfd16"
+      },
+      "capture_cycles": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          10373,
+          10398
+        ],
+        "sample0/D:fall": [
+          10362,
+          10420
+        ],
+        "sample1/D:rise": [
+          11554,
+          11579
+        ],
+        "sample1/D:fall": [
+          11534,
+          11593
+        ],
+        "sample2/D:rise": [
+          12622,
+          12647
+        ],
+        "sample2/D:fall": [
+          12591,
+          12649
+        ],
+        "sample3/D:rise": [
+          13775,
+          13799
+        ],
+        "sample3/D:fall": [
+          13741,
+          13800
+        ]
+      },
+      "guarded_margin_ps": 327,
+      "limiting": [
+        "sample0/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 223850,
+      "limiting_1pct": [
+        "sample0/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 31701
+    },
+    "tt_100C_1v80": {
+      "lib_sha256": "7c6b9fc62d7e83b8317cdca883d79107d8f2ff1061b04519fda7d3088560015b",
+      "in_range": true,
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 10413,
+          "late_ps": 10414,
+          "setup_ps": 57,
+          "hold_ps": -33
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 10397,
+          "late_ps": 10398,
+          "setup_ps": 95,
+          "hold_ps": -40
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 11624,
+          "late_ps": 11625,
+          "setup_ps": 58,
+          "hold_ps": -35
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 11603,
+          "late_ps": 11604,
+          "setup_ps": 97,
+          "hold_ps": -41
+        },
+        {
+          "name": "sample2/D:rise",
+          "early_ps": 12696,
+          "late_ps": 12697,
+          "setup_ps": 57,
+          "hold_ps": -34
+        },
+        {
+          "name": "sample2/D:fall",
+          "early_ps": 12669,
+          "late_ps": 12670,
+          "setup_ps": 95,
+          "hold_ps": -40
+        },
+        {
+          "name": "sample3/D:rise",
+          "early_ps": 13884,
+          "late_ps": 13885,
+          "setup_ps": 54,
+          "hold_ps": -30
+        },
+        {
+          "name": "sample3/D:fall",
+          "early_ps": 13856,
+          "late_ps": 13857,
+          "setup_ps": 92,
+          "hold_ps": -37
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 526,
+        "limiting_pin": "sample3/CLK",
+        "polarity": "low",
+        "checks": 10,
+        "required_ps": 237.8416,
+        "actual_ps": 4994.8802,
+        "slack_ps": 4757.0386
+      },
+      "io": {
+        "probe_min_ps": 255,
+        "probe_max_ps": 10137,
+        "taps_early_ps": 569,
+        "taps_late_ps": 581
+      },
+      "sdf_sha256": "ffff8ffc903a953b61a07908d1d33a8779bdf7e510a46571f85a0d68b9ad83ad",
+      "annotation": {
+        "cell_arcs": 67,
+        "conditional_arcs": 0,
+        "wires": 72,
+        "flops": 5,
+        "sdf_sha256": "ffff8ffc903a953b61a07908d1d33a8779bdf7e510a46571f85a0d68b9ad83ad",
+        "raw_sdf_sha256": "77d82149ecb92b6f0fd17ceb6c38710a89bfa39daa1d782fa12ad58e2928c051"
+      },
+      "capture_cycles": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          10446,
+          10471
+        ],
+        "sample0/D:fall": [
+          10437,
+          10493
+        ],
+        "sample1/D:rise": [
+          11659,
+          11683
+        ],
+        "sample1/D:fall": [
+          11644,
+          11701
+        ],
+        "sample2/D:rise": [
+          12730,
+          12754
+        ],
+        "sample2/D:fall": [
+          12709,
+          12765
+        ],
+        "sample3/D:rise": [
+          13914,
+          13939
+        ],
+        "sample3/D:fall": [
+          13893,
+          13949
+        ]
+      },
+      "guarded_margin_ps": 402,
+      "limiting": [
+        "sample0/D:fall",
+        "hold"
+      ],
+      "margin_1pct_fs": 298030,
+      "limiting_1pct": [
+        "sample0/D:fall",
+        "hold"
+      ],
+      "max_shift_ppm": 38664
+    }
+  },
+  "sha256": {
+    "mapped.v": "d7457dcca52b79674d2c63822f1e527383219cf22e0f960dac1eb32fd2c3a6b7",
+    "routed.v": "a2b31ad87ef5e2377662f4a1667c2c27492d4538018b0ecdca1c72a861f2d885",
+    "routed.spef": "a0172b0d1de937fffd54bdb85f6c1fe8f5dd2f498fa40433cd5444c804f0d913",
+    "route.tcl": "77daf8b71702fbdc4029ac41edfbc768236a60314f80013e6645b1e44b7b21ab",
+    "pvt/monitor/measure.tcl": "26e9ca8d65131edbc75669e735b2ebbc2f89d63a36a38a2db301f43fe1017a2c",
+    "scripts/measure.tcl": "de92ed59a5ebef116b20aacde29b2b202372ad9b436ccbdaee4cd40e03a300d7",
+    "export.tcl": "703ce25e207fd6adc5c60ec2c13311ac747eee989d4ba7cb98d6484f8d137d3e",
+    "sky130_fd_sc_hd__ff_100C_1v65.lib": "913e67fc551be7e4e97fc031f3e72e5ef3251438ceeb44753f73b68df58f5650",
+    "sky130_fd_sc_hd__ff_100C_1v95.lib": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "sky130_fd_sc_hd__ff_n40C_1v56.lib": "d64f38f3e67f8adab818531901385dbd29c6a4805e6166f7166bcc3e9370ef88",
+    "sky130_fd_sc_hd__ff_n40C_1v65.lib": "dd777cb159bf2fc853773d74a3c3e8269b73869d25aae49d0f80f117df9631ee",
+    "sky130_fd_sc_hd__ff_n40C_1v76.lib": "0f5b7ceef23114c3834870f86c2f90ea24d597622fcd5abd2916b1fb604e8a26",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "sky130_fd_sc_hd__ss_100C_1v40.lib": "88c8ce95b6a7f333bd9e618fc765c3005fbeccfca2727226bd821c0d16fcaac8",
+    "sky130_fd_sc_hd__ss_100C_1v60.lib": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "sky130_fd_sc_hd__ss_n40C_1v28.lib": "afd8201328f73996b7c80bf13909674ba7b483ec413dea3fca74831cec712578",
+    "sky130_fd_sc_hd__ss_n40C_1v35.lib": "8fd5aefd2053feef0a9bd3a5a972680dd77ddb8dda744836611656f37f969855",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "2c6c61b165c313a6eb18d805431f981cebf9cf138cec39a67d01ea99f63a4717",
+    "sky130_fd_sc_hd__ss_n40C_1v44.lib": "88814187f8226bb6e7ad394a1afef161eb1c4006ed1f095cc31ab0da7dae1f0f",
+    "sky130_fd_sc_hd__ss_n40C_1v60.lib": "23cba893b985a950a7951e3f29ae66ae6a639aaef75c1478e2306fb68d4a7ee5",
+    "sky130_fd_sc_hd__ss_n40C_1v76.lib": "f4f16d4f7040623afb60d0480a035e4128c5c1212361ae3bd13c3a52d9692a84",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "sky130_fd_sc_hd__tt_100C_1v80.lib": "7c6b9fc62d7e83b8317cdca883d79107d8f2ff1061b04519fda7d3088560015b",
+    "timing.json": "2476a9f1e0317c1af73d729b44a20d953aedc83f0d0c6d897295739ff7c59279",
+    "cells.v": "bc934a1a3c858e4087a28efad9ad7bc8853160df69f1347e1b638f855b39d257"
+  },
+  "tools": {
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "sta": "OpenSTA 2.7.0 9c9b5659d6"
+  }
+}

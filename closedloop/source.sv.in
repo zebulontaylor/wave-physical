@@ -1,0 +1,104 @@
+    localparam int RefPs = @REFERENCE_PS@;
+    bit ref_clk, raw_clk, locked, recalibrate, sensor_input, pass_clock;
+    bit rst = 1;
+    wire [1:0] taps, clk_code;
+    wire probe, clk_req, run, fault, launch_enable, drained;
+    int cal_log, q_log;
+
+    delay_sensor_wave sensor (.clk(ref_clk), .probe(sensor_input), .taps);
+    wave_clock control (.ref_clk, .rst, .recalibrate, .taps, .clk_locked(locked),
+                        .drained, .probe, .clk_code, .clk_req, .run, .fault);
+    wave_clock_bridge bridge (.tile_clk(raw_clk), .rst, .run, .launch_enable, .drained);
+
+    always #(RefPs / 2.0) ref_clk = ~ref_clk;
+    // Move the RTL driver into the middle of the cycle so a zero-delay
+    // change cannot overtake the routed sensor's launch clock.
+    always @(negedge ref_clk) sensor_input <= probe;
+
+    initial begin
+        repeat (3) @(negedge ref_clk);
+        rst = 0;
+        $fdisplay(cal_log, "RESET %0d", now_fs());
+    end
+
+    // The external source decodes only the request pins. Wait four full
+    // reference cycles for lock, releasing away from a reference edge.
+    initial begin
+        logic [1:0] code;
+        repeat (2) begin
+            #(RefPs / 2.0) raw_clk = 1;
+            #(RefPs / 2.0) raw_clk = 0;
+        end
+        forever begin
+            @(posedge clk_req);
+            code = clk_code;
+            case (code)
+@PERIOD_CODES@
+                default: $fatal(1, "Invalid source code %b", code);
+            endcase
+            $fdisplay(cal_log, "REQUEST %0d %0d %0d", now_fs(), code, period_ps);
+            #(4*RefPs + 137);
+            if (clk_req !== 1 || clk_code !== code) $fatal(1, "Unstable request");
+            locked = 1;
+            $fdisplay(cal_log, "LOCK %0d", now_fs());
+            while (clk_req) begin
+                #(period_ps / 2.0);
+                if (clk_req) begin
+                    if (clk_code !== code) $fatal(1, "Live source code changed");
+                    raw_clk = 1;
+                    #(period_ps / 2.0);
+                    raw_clk = 0;
+                end
+            end
+            locked = 0;
+            $fdisplay(cal_log, "UNLOCK %0d", now_fs());
+        end
+    end
+
+    // Keep the bridge running through lock and drain. Admit full pulses
+    // to the data path only, starting with the first enabled launch.
+    always @(negedge raw_clk) pass_clock <= !rst && (launch_enable || !drained);
+    assign clk = raw_clk && pass_clock;
+    always @(clk) if (now_fs() > 0) begin
+        if (!locked || !clk_req) $fatal(1, "Unrequested tile pulse");
+        $fdisplay(cal_log, "CLK %0d %b %b", now_fs(), clk, launch_enable);
+    end
+    always @(posedge fault) $fatal(1, "Calibration fault");
+    always @(posedge run) begin
+        if (!locked || !clk_req) $fatal(1, "Run without lock");
+        $fdisplay(cal_log, "RUN %0d", now_fs());
+    end
+    always @(posedge drained) if (!rst) $fdisplay(cal_log, "DRAIN %0d", now_fs());
+    always @(negedge clk_req) if (!rst) begin
+        if (drained !== 1 || run !== 0) $fatal(1, "Clock released before drain");
+        $fdisplay(cal_log, "STOP %0d", now_fs());
+    end
+
+    // Observe actual cell pins and the value seen by the control register.
+    always @(posedge ref_clk) $fdisplay(cal_log, "R %0d %b %b", now_fs(), sensor_input, taps);
+    always @(posedge sensor.launch.CLK) $fdisplay(cal_log, "L %0d %b", now_fs(), sensor.launch.D);
+    wire [1:0] tap_clk = {sensor.sample1.CLK, sensor.sample0.CLK};
+    wire [1:0] tap_d = {sensor.sample1.D, sensor.sample0.D};
+    for (genvar b = 0; b < 2; b++) begin : tap_monitor
+        always @(posedge tap_clk[b]) $fdisplay(cal_log, "C %0d %0d %b", now_fs(), b, tap_d[b]);
+        always @(tap_d[b]) if (cal_log) $fdisplay(cal_log, "D %0d %0d %b", now_fs(), b, tap_d[b]);
+    end
+
+    bit restarting;
+    bit [M-1:0] resumed;
+    for (genvar b = 0; b < M; b++) begin : restart_check
+        always @(result[b]) if (q_log) $fdisplay(q_log, "Q %0d %0d %b", now_fs(), b, result[b]);
+        initial begin
+            wait (restarting);
+            repeat (2) @(posedge capture_clk[b]);
+            for (int i = 0; i < 4; i++) begin
+                @(posedge capture_clk[b]);
+                if (capture_d[b] !== answers[i][b])
+                    $fatal(1, "Wrong restart capture %0d bit %0d", i, b);
+                #(0.9 * period_ps);
+                if (result[b] !== answers[i][b])
+                    $fatal(1, "Wrong restart output %0d bit %0d", i, b);
+            end
+            resumed[b] = 1;
+        end
+    end

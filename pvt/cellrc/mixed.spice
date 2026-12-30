@@ -1,0 +1,59 @@
+* Copyright 2020 The SkyWater PDK Authors
+*
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*     https://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+*
+* SPDX-License-Identifier: Apache-2.0
+
+.subckt dlygate4sd1_1 A VGND VNB VPB VPWR X
+M0 X a_299_93# VGND VNB sky130_fd_pr__nfet_01v8__model l=0.15 w=0.65 as=0.10025 ps=0.985 ad=0.169 pd=1.82 nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+M1 VPWR a_193_47# a_299_93# VPB sky130_fd_pr__pfet_01v8_hvt__model l=0.15 w=0.42 as=0.1092 ps=1.36 ad=0.14075 pd=1.325 nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+M2 VPWR A a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt__model l=0.15 w=0.42 as=0.1092 ps=1.36 ad=0.0567 pd=0.69 nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+M3 a_193_47# a_27_47# VGND VNB sky130_fd_pr__nfet_01v8__model l=0.15 w=0.42 as=0.0567 ps=0.69 ad=0.1092 pd=1.36 nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+M4 a_193_47# a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt__model l=0.15 w=0.42 as=0.0567 ps=0.69 ad=0.1092 pd=1.36 nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+M5 VGND a_193_47# a_299_93# VNB sky130_fd_pr__nfet_01v8__model l=0.15 w=0.42 as=0.1092 ps=1.36 ad=0.10025 pd=0.985 nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+M6 X a_299_93# VPWR VPB sky130_fd_pr__pfet_01v8_hvt__model l=0.15 w=1 as=0.14075 ps=1.325 ad=0.26 pd=2.52 nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+M7 VGND A a_27_47# VNB sky130_fd_pr__nfet_01v8__model l=0.15 w=0.42 as=0.1092 ps=1.36 ad=0.0567 pd=0.69 nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+C0 a_27_47# a_193_47# 0.14071f
+C1 a_27_47# a_299_93# 0.00257f
+C2 a_27_47# VPB 0.08719f
+C3 a_27_47# A 0.26184f
+C4 a_27_47# VPWR 0.1146f
+C6 a_27_47# VGND 0.11286f
+C7 a_193_47# a_299_93# 0.29125f
+C8 a_193_47# VPB 0.11008f
+C9 a_193_47# A 0.00105f
+C10 a_193_47# VPWR 0.10334f
+C11 a_193_47# X 0.00367f
+C12 a_193_47# VGND 0.10042f
+C13 a_299_93# VPB 0.04317f
+C14 a_299_93# VPWR 0.13701f
+C15 a_299_93# X 0.10213f
+C16 a_299_93# VGND 0.1219f
+C17 VPB A 0.06973f
+C18 VPB VPWR 0.09176f
+C19 VPB X 0.01908f
+C20 VPB VGND 0.01474f
+C21 A VPWR 0.01602f
+C22 A VGND 0.01678f
+C23 VPWR X 0.08923f
+C24 VPWR VGND 0.06641f
+C25 X VGND 0.06987f
+C26 VGND VNB 0.36184f
+C27 X VNB 0.07162f
+C28 VPWR VNB 0.28675f
+C29 A VNB 0.13055f
+C30 VPB VNB 0.69336f
+C31 a_299_93# VNB 0.08294f
+C32 a_193_47# VNB 0.12279f
+C33 a_27_47# VNB 0.13744f
+.ends

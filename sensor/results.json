@@ -1,0 +1,692 @@
+{
+  "top": "delay_sensor_wave",
+  "reference_ps": 10000,
+  "uncertainty_ps": 20,
+  "hold_cycles": 8,
+  "tools": {
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "sta": "OpenSTA 2.7.0 9c9b5659d6"
+  },
+  "core_um": 45,
+  "or_seed": -1,
+  "threads": 4,
+  "area_um2": 315.0,
+  "mapped_area_um2": 285.2736,
+  "clock_sinks": 3,
+  "clock_buffers": 3,
+  "clock_dummy_loads": 1,
+  "delay_cells": 21,
+  "inverters": 4,
+  "sha256": {
+    "delay_sensor_wave.v": "3b0fb0aa12ad1be5006ebd9d51c7c6ae26655851474d8875d0d61eec434f0ccb",
+    "io.tcl": "ddf4bb9cb8eda3ad8eb5286ac59805ae556a4306f6ae5b2ce9d7d755257a4d6e",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "routed.v": "f27b241731bd44cbcc8d55237a578def86e45f9faa9a0fc26b721ab02db8e40b",
+    "mapped.v": "3b0fb0aa12ad1be5006ebd9d51c7c6ae26655851474d8875d0d61eec434f0ccb",
+    "routed.spef": "0a43f7632123a0e4ab8050d1bde549c17932496480177019512da696f1c5755b",
+    "timing.json": "1048a78295170bc57ed9088e19bc66bee7fe422c6727762976bf2ba8e7a6f054",
+    "cells.v": "e5a0814d98c3940202a3e6e274f307f8fdfd9f83e74b5269b9da7513c2b97af6",
+    "tt.sdf": "d13ff39f5f113c6443904ffec76ffba166e134102a0d9efb6abd9c538998bbd6",
+    "ff.sdf": "45abd64b8d287e96fcd926649c4b795d0868b380a43ba5f6dead819486eb803a",
+    "ss.sdf": "83998c6745eafcb34cf4f7c90416c4df7ac4dbf542638f0af5e2f1754f850070",
+    "route.tcl": "0246dfe4c30b6234f2f71492b4a1628919f1fa186a19b1733ff42a504dd87f27"
+  },
+  "annotation": {
+    "tt": {
+      "cell_arcs": 32,
+      "conditional_arcs": 0,
+      "wires": 35,
+      "flops": 3,
+      "sdf_sha256": "d13ff39f5f113c6443904ffec76ffba166e134102a0d9efb6abd9c538998bbd6",
+      "raw_sdf_sha256": "72a347d520bff84210afb16c484209c5a40094a9dec9e56430346698fa3dd874"
+    },
+    "ff": {
+      "cell_arcs": 32,
+      "conditional_arcs": 0,
+      "wires": 35,
+      "flops": 3,
+      "sdf_sha256": "45abd64b8d287e96fcd926649c4b795d0868b380a43ba5f6dead819486eb803a",
+      "raw_sdf_sha256": "a838d27c8da5623868ec756b69cbcdf89467bdb6e256d6e5f54c5046994bcd29"
+    },
+    "ss": {
+      "cell_arcs": 32,
+      "conditional_arcs": 0,
+      "wires": 35,
+      "flops": 3,
+      "sdf_sha256": "83998c6745eafcb34cf4f7c90416c4df7ac4dbf542638f0af5e2f1754f850070",
+      "raw_sdf_sha256": "1b9c1668056f307970577e65e7b0c539ca2bd345283ecffb88159837e61a2ff0"
+    }
+  },
+  "corners": {
+    "tt": {
+      "code": 1,
+      "capture_cycles": [
+        1,
+        2
+      ],
+      "min_reference_ps": 5969,
+      "max_reference_ps": 11839,
+      "margin_ps": 1839,
+      "pulse_min_period_ps": 551,
+      "pulse": {
+        "min_period_ps": 551,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 234.0275,
+        "actual_ps": 4978.5886,
+        "slack_ps": 4744.5612
+      },
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 3675,
+          "late_ps": 3676,
+          "setup_ps": 58,
+          "hold_ps": -34
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 3660,
+          "late_ps": 3661,
+          "setup_ps": 107,
+          "hold_ps": -49
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 11840,
+          "late_ps": 11841,
+          "setup_ps": 53,
+          "hold_ps": -30
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 11813,
+          "late_ps": 11814,
+          "setup_ps": 104,
+          "hold_ps": -46
+        }
+      ],
+      "internal": [
+        {
+          "name": "d01/X",
+          "early_ps": 1098,
+          "late_ps": 1103,
+          "guard_ps": 20
+        },
+        {
+          "name": "d02/X",
+          "early_ps": 1633,
+          "late_ps": 1642,
+          "guard_ps": 20
+        },
+        {
+          "name": "d03/X",
+          "early_ps": 2182,
+          "late_ps": 2203,
+          "guard_ps": 20
+        },
+        {
+          "name": "d04/X",
+          "early_ps": 2771,
+          "late_ps": 2801,
+          "guard_ps": 20
+        },
+        {
+          "name": "d05/X",
+          "early_ps": 3320,
+          "late_ps": 3337,
+          "guard_ps": 20
+        },
+        {
+          "name": "d06/X",
+          "early_ps": 3874,
+          "late_ps": 3880,
+          "guard_ps": 20
+        },
+        {
+          "name": "d07/X",
+          "early_ps": 4460,
+          "late_ps": 4471,
+          "guard_ps": 20
+        },
+        {
+          "name": "d08/X",
+          "early_ps": 4999,
+          "late_ps": 5002,
+          "guard_ps": 20
+        },
+        {
+          "name": "d09/X",
+          "early_ps": 5527,
+          "late_ps": 5543,
+          "guard_ps": 20
+        },
+        {
+          "name": "d10/X",
+          "early_ps": 6057,
+          "late_ps": 6086,
+          "guard_ps": 20
+        },
+        {
+          "name": "d11/X",
+          "early_ps": 6585,
+          "late_ps": 6627,
+          "guard_ps": 20
+        },
+        {
+          "name": "d12/X",
+          "early_ps": 7114,
+          "late_ps": 7168,
+          "guard_ps": 20
+        },
+        {
+          "name": "d13/X",
+          "early_ps": 7655,
+          "late_ps": 7721,
+          "guard_ps": 20
+        },
+        {
+          "name": "d14/X",
+          "early_ps": 8227,
+          "late_ps": 8302,
+          "guard_ps": 20
+        },
+        {
+          "name": "d15/X",
+          "early_ps": 8771,
+          "late_ps": 8834,
+          "guard_ps": 20
+        },
+        {
+          "name": "d16/X",
+          "early_ps": 9314,
+          "late_ps": 9364,
+          "guard_ps": 20
+        },
+        {
+          "name": "d17/X",
+          "early_ps": 9857,
+          "late_ps": 9894,
+          "guard_ps": 20
+        },
+        {
+          "name": "d18/X",
+          "early_ps": 10400,
+          "late_ps": 10425,
+          "guard_ps": 20
+        },
+        {
+          "name": "d19/X",
+          "early_ps": 10946,
+          "late_ps": 10959,
+          "guard_ps": 20
+        },
+        {
+          "name": "d20/X",
+          "early_ps": 11496,
+          "late_ps": 11498,
+          "guard_ps": 20
+        },
+        {
+          "name": "d21/X",
+          "early_ps": 12041,
+          "late_ps": 12055,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv0/Y",
+          "early_ps": 2225,
+          "late_ps": 2262,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv1/Y",
+          "early_ps": 3927,
+          "late_ps": 3943,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv2/Y",
+          "early_ps": 7693,
+          "late_ps": 7775,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv3/Y",
+          "early_ps": 12080,
+          "late_ps": 12108,
+          "guard_ps": 20
+        }
+      ],
+      "io": {
+        "probe_min_ps": 243,
+        "probe_max_ps": 10109,
+        "taps_early_ps": 563,
+        "taps_late_ps": 578
+      },
+      "slew_or_cap_violations": false
+    },
+    "ff": {
+      "code": 3,
+      "capture_cycles": [
+        1,
+        1
+      ],
+      "min_reference_ps": 8076,
+      "max_reference_ps": null,
+      "margin_ps": 1924,
+      "pulse_min_period_ps": 317,
+      "pulse": {
+        "min_period_ps": 317,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 116.3214,
+        "actual_ps": 4977.9782,
+        "slack_ps": 4861.6567
+      },
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 2469,
+          "late_ps": 2470,
+          "setup_ps": 30,
+          "hold_ps": -18
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 2464,
+          "late_ps": 2465,
+          "setup_ps": 68,
+          "hold_ps": -37
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 7983,
+          "late_ps": 7984,
+          "setup_ps": 29,
+          "hold_ps": -17
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 7989,
+          "late_ps": 7990,
+          "setup_ps": 66,
+          "hold_ps": -35
+        }
+      ],
+      "internal": [
+        {
+          "name": "d01/X",
+          "early_ps": 724,
+          "late_ps": 742,
+          "guard_ps": 20
+        },
+        {
+          "name": "d02/X",
+          "early_ps": 1082,
+          "late_ps": 1110,
+          "guard_ps": 20
+        },
+        {
+          "name": "d03/X",
+          "early_ps": 1452,
+          "late_ps": 1492,
+          "guard_ps": 20
+        },
+        {
+          "name": "d04/X",
+          "early_ps": 1870,
+          "late_ps": 1877,
+          "guard_ps": 20
+        },
+        {
+          "name": "d05/X",
+          "early_ps": 2238,
+          "late_ps": 2243,
+          "guard_ps": 20
+        },
+        {
+          "name": "d06/X",
+          "early_ps": 2603,
+          "late_ps": 2619,
+          "guard_ps": 20
+        },
+        {
+          "name": "d07/X",
+          "early_ps": 2998,
+          "late_ps": 3020,
+          "guard_ps": 20
+        },
+        {
+          "name": "d08/X",
+          "early_ps": 3355,
+          "late_ps": 3388,
+          "guard_ps": 20
+        },
+        {
+          "name": "d09/X",
+          "early_ps": 3712,
+          "late_ps": 3755,
+          "guard_ps": 20
+        },
+        {
+          "name": "d10/X",
+          "early_ps": 4070,
+          "late_ps": 4123,
+          "guard_ps": 20
+        },
+        {
+          "name": "d11/X",
+          "early_ps": 4426,
+          "late_ps": 4490,
+          "guard_ps": 20
+        },
+        {
+          "name": "d12/X",
+          "early_ps": 4782,
+          "late_ps": 4857,
+          "guard_ps": 20
+        },
+        {
+          "name": "d13/X",
+          "early_ps": 5147,
+          "late_ps": 5233,
+          "guard_ps": 20
+        },
+        {
+          "name": "d14/X",
+          "early_ps": 5553,
+          "late_ps": 5607,
+          "guard_ps": 20
+        },
+        {
+          "name": "d15/X",
+          "early_ps": 5922,
+          "late_ps": 5965,
+          "guard_ps": 20
+        },
+        {
+          "name": "d16/X",
+          "early_ps": 6290,
+          "late_ps": 6323,
+          "guard_ps": 20
+        },
+        {
+          "name": "d17/X",
+          "early_ps": 6659,
+          "late_ps": 6681,
+          "guard_ps": 20
+        },
+        {
+          "name": "d18/X",
+          "early_ps": 7027,
+          "late_ps": 7039,
+          "guard_ps": 20
+        },
+        {
+          "name": "d19/X",
+          "early_ps": 7398,
+          "late_ps": 7399,
+          "guard_ps": 20
+        },
+        {
+          "name": "d20/X",
+          "early_ps": 7761,
+          "late_ps": 7773,
+          "guard_ps": 20
+        },
+        {
+          "name": "d21/X",
+          "early_ps": 8128,
+          "late_ps": 8151,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv0/Y",
+          "early_ps": 1493,
+          "late_ps": 1517,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv1/Y",
+          "early_ps": 2647,
+          "late_ps": 2652,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv2/Y",
+          "early_ps": 5184,
+          "late_ps": 5254,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv3/Y",
+          "early_ps": 8166,
+          "late_ps": 8173,
+          "guard_ps": 20
+        }
+      ],
+      "io": {
+        "probe_min_ps": 181,
+        "probe_max_ps": 10067,
+        "taps_early_ps": 372,
+        "taps_late_ps": 377
+      },
+      "slew_or_cap_violations": false
+    },
+    "ss": {
+      "code": 0,
+      "capture_cycles": [
+        2,
+        5
+      ],
+      "min_reference_ps": 8936,
+      "max_reference_ps": 11013,
+      "margin_ps": 3659,
+      "pulse_min_period_ps": 2935,
+      "pulse": {
+        "min_period_ps": 2935,
+        "limiting_pin": "sample0/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 1200.1655,
+        "actual_ps": 4752.9345,
+        "slack_ps": 3552.7692
+      },
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 13783,
+          "late_ps": 13784,
+          "setup_ps": 234,
+          "hold_ps": -100
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 13495,
+          "late_ps": 13496,
+          "setup_ps": 768,
+          "hold_ps": -184
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 44367,
+          "late_ps": 44368,
+          "setup_ps": 211,
+          "hold_ps": -80
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 43900,
+          "late_ps": 43901,
+          "setup_ps": 758,
+          "hold_ps": -174
+        }
+      ],
+      "internal": [
+        {
+          "name": "d01/X",
+          "early_ps": 3768,
+          "late_ps": 3901,
+          "guard_ps": 20
+        },
+        {
+          "name": "d02/X",
+          "early_ps": 5825,
+          "late_ps": 5877,
+          "guard_ps": 20
+        },
+        {
+          "name": "d03/X",
+          "early_ps": 7796,
+          "late_ps": 8033,
+          "guard_ps": 20
+        },
+        {
+          "name": "d04/X",
+          "early_ps": 10012,
+          "late_ps": 10185,
+          "guard_ps": 20
+        },
+        {
+          "name": "d05/X",
+          "early_ps": 12124,
+          "late_ps": 12134,
+          "guard_ps": 20
+        },
+        {
+          "name": "d06/X",
+          "early_ps": 14072,
+          "late_ps": 14268,
+          "guard_ps": 20
+        },
+        {
+          "name": "d07/X",
+          "early_ps": 16253,
+          "late_ps": 16417,
+          "guard_ps": 20
+        },
+        {
+          "name": "d08/X",
+          "early_ps": 18327,
+          "late_ps": 18356,
+          "guard_ps": 20
+        },
+        {
+          "name": "d09/X",
+          "early_ps": 20238,
+          "late_ps": 20459,
+          "guard_ps": 20
+        },
+        {
+          "name": "d10/X",
+          "early_ps": 22154,
+          "late_ps": 22565,
+          "guard_ps": 20
+        },
+        {
+          "name": "d11/X",
+          "early_ps": 24063,
+          "late_ps": 24666,
+          "guard_ps": 20
+        },
+        {
+          "name": "d12/X",
+          "early_ps": 25974,
+          "late_ps": 26768,
+          "guard_ps": 20
+        },
+        {
+          "name": "d13/X",
+          "early_ps": 27916,
+          "late_ps": 28899,
+          "guard_ps": 20
+        },
+        {
+          "name": "d14/X",
+          "early_ps": 30082,
+          "late_ps": 30999,
+          "guard_ps": 20
+        },
+        {
+          "name": "d15/X",
+          "early_ps": 32191,
+          "late_ps": 32919,
+          "guard_ps": 20
+        },
+        {
+          "name": "d16/X",
+          "early_ps": 34298,
+          "late_ps": 34836,
+          "guard_ps": 20
+        },
+        {
+          "name": "d17/X",
+          "early_ps": 36405,
+          "late_ps": 36753,
+          "guard_ps": 20
+        },
+        {
+          "name": "d18/X",
+          "early_ps": 38512,
+          "late_ps": 38670,
+          "guard_ps": 20
+        },
+        {
+          "name": "d19/X",
+          "early_ps": 40596,
+          "late_ps": 40629,
+          "guard_ps": 20
+        },
+        {
+          "name": "d20/X",
+          "early_ps": 42536,
+          "late_ps": 42755,
+          "guard_ps": 20
+        },
+        {
+          "name": "d21/X",
+          "early_ps": 44495,
+          "late_ps": 44895,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv0/Y",
+          "early_ps": 7936,
+          "late_ps": 8240,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv1/Y",
+          "early_ps": 14208,
+          "late_ps": 14497,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv2/Y",
+          "early_ps": 28035,
+          "late_ps": 29089,
+          "guard_ps": 20
+        },
+        {
+          "name": "inv3/Y",
+          "early_ps": 44617,
+          "late_ps": 45085,
+          "guard_ps": 20
+        }
+      ],
+      "io": {
+        "probe_min_ps": 652,
+        "probe_max_ps": 9898,
+        "taps_early_ps": 1716,
+        "taps_late_ps": 2013
+      },
+      "slew_or_cap_violations": false
+    }
+  }
+}

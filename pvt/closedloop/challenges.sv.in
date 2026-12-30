@@ -1,0 +1,61 @@
+    // These controllers run beside the measured path. One accepts an
+    // unmodified sequence, so a timing error in the driver cannot make
+    // every rejection test pass.
+    localparam logic [15:0] Valid = 16'h@VALID@, Other = 16'h@OTHER@, Unused = 16'h@UNUSED@;
+    bit [5:0] tested;
+    for (genvar test = 0; test < 6; test++) begin : challenge
+        logic [3:0] injected = 0;
+        wire requested, active, failed;
+        wire [3:0] selected;
+        wave_clock_pvt replica (.ref_clk, .rst, .recalibrate(1'b0), .taps(injected),
+            .clk_locked(1'b0), .drained(1'b1), .probe(), .clk_code(selected),
+            .clk_req(requested), .run(active), .fault(failed));
+
+        always @(posedge requested or posedge active)
+            if (!rst && test != 0) $fatal(1, "Unsafe request for challenge %0d", test);
+
+        initial begin
+            logic [15:0] counts;
+            @(negedge rst);
+            repeat (15) @(negedge ref_clk);
+            for (int segment = 0; segment < 4; segment++) begin
+                counts = Valid;
+                if (test == 1) counts = Unused;
+                if (test == 2 && segment == 1) counts = Other; // polarity mismatch
+                if (test == 3 && segment >= 2) counts = Other; // repeat mismatch
+                for (int j = 0; j < 13; j++) begin
+                    // Sensor launch is one edge after the probe. The first
+                    // capture reaches the controller on the third edge.
+                    for (int b = 0; b < 4; b++)
+                        injected[b] = (j >= counts[15-4*b -: 4] + 1) ^ segment[0];
+                    if (test == 4 && segment == 0 && j == 2) injected[0] = 1'bx;
+                    if (test == 5 && segment == 3 && j == 11) injected[3] = 1'b1;
+                    @(negedge ref_clk);
+                end
+            end
+            repeat (4) @(negedge ref_clk);
+            if (test == 0) begin
+                if ({failed, requested, selected} !== {2'b01, 4'd@CODE@})
+                    $fatal(1, "Valid training sequence rejected");
+            end else if ({failed, requested, active} !== 3'b100)
+                $fatal(1, "Bad rejection for challenge %0d", test);
+            tested[test] = 1;
+            $fdisplay(cal_log, "TEST %0d %0d %b %b", now_fs(), test, requested, failed);
+        end
+    end
+
+    // An unrecognized measured sequence must leave the source parked.
+    // The launcher permits this marker only on designated rejection cases.
+    initial begin
+        @(posedge fault);
+        $fdisplay(cal_log, "FAULT %0d", now_fs());
+        wait (&tested);
+        repeat (15) begin
+            @(negedge ref_clk);
+            if ({fault, clk_req, run, locked, clk} !== 5'b10000)
+                $fatal(1, "Source left the parked state");
+        end
+        $fdisplay(cal_log, "PARKED %0d", now_fs());
+        $display("PASS gate_tb safe_stop=1 checked=0");
+        $finish;
+    end

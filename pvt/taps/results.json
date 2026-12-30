@@ -1,0 +1,2371 @@
+{
+  "reference_ps": 10000,
+  "uncertainty_ps": 20,
+  "period_error_ps": 15,
+  "half_error_ps": 10,
+  "hold_cycles": 8,
+  "lib_manifest_sha256": "30101c2c956bf2b6ace2dd0ca8e0f5e40e62effa6e1d12bc1bf42c71a5d45fed",
+  "control_sha256": "e595d82680bc795f43a0b149c00b5864717bd9d232f7052a66445fb2f865e17a",
+  "integrated_sha256": "c40164e752df6b1deb69ed5012248309edf8d2a5c74ead4a0bcaec986855a11a",
+  "sha256": {
+    "mapped.v": "3b0fb0aa12ad1be5006ebd9d51c7c6ae26655851474d8875d0d61eec434f0ccb",
+    "routed.v": "f27b241731bd44cbcc8d55237a578def86e45f9faa9a0fc26b721ab02db8e40b",
+    "routed.spef": "0a43f7632123a0e4ab8050d1bde549c17932496480177019512da696f1c5755b",
+    "cells.v": "e5a0814d98c3940202a3e6e274f307f8fdfd9f83e74b5269b9da7513c2b97af6",
+    "wave_clock.sv": "e56451f34a61e257c293a73f0b237c7dea7cf3958cd1cbe5095a81db554e9646"
+  },
+  "corners": {
+    "tt_025C_1v80": {
+      "lib_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+      "sdf_sha256": "d13ff39f5f113c6443904ffec76ffba166e134102a0d9efb6abd9c538998bbd6",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 3675,
+          "late_ps": 3676,
+          "setup_ps": 58,
+          "hold_ps": -34
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 3660,
+          "late_ps": 3661,
+          "setup_ps": 107,
+          "hold_ps": -49
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 11840,
+          "late_ps": 11841,
+          "setup_ps": 53,
+          "hold_ps": -30
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 11813,
+          "late_ps": 11814,
+          "setup_ps": 104,
+          "hold_ps": -46
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 551,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 234.0275,
+        "actual_ps": 4978.5886,
+        "slack_ps": 4744.5612
+      },
+      "io": {
+        "probe_min_ps": 243,
+        "probe_max_ps": 10109,
+        "taps_early_ps": 563,
+        "taps_late_ps": 578
+      },
+      "nominal_rise": 1,
+      "nominal_fall": 2,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          3709,
+          3734
+        ],
+        "sample0/D:fall": [
+          3709,
+          3768
+        ],
+        "sample1/D:rise": [
+          11870,
+          11894
+        ],
+        "sample1/D:fall": [
+          11859,
+          11918
+        ]
+      },
+      "rise": 1,
+      "fall": 2,
+      "first_margin_ps": 1824,
+      "interior_margin_ps": 8032,
+      "settled_margin_ps": 37987,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 2,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 8194,
+            "hold_ps": 324
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 805,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3677,
+              3700
+            ],
+            "sample0/D:fall": [
+              3666,
+              3723
+            ],
+            "sample1/D:rise": [
+              11829,
+              11851
+            ],
+            "sample1/D:fall": [
+              11802,
+              11859
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 1767,
+          "interior_margin_ps": 8091,
+          "settled_margin_ps": 38046,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 8087,
+            "hold_ps": 307
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 805,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3494,
+              3883
+            ],
+            "sample0/D:fall": [
+              3483,
+              3905
+            ],
+            "sample1/D:rise": [
+              11238,
+              12442
+            ],
+            "sample1/D:fall": [
+              11212,
+              12448
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 1177,
+          "interior_margin_ps": 7502,
+          "settled_margin_ps": 37457,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        }
+      }
+    },
+    "ff_n40C_1v95": {
+      "lib_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+      "sdf_sha256": "45abd64b8d287e96fcd926649c4b795d0868b380a43ba5f6dead819486eb803a",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 2469,
+          "late_ps": 2470,
+          "setup_ps": 30,
+          "hold_ps": -18
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 2464,
+          "late_ps": 2465,
+          "setup_ps": 68,
+          "hold_ps": -37
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 7983,
+          "late_ps": 7984,
+          "setup_ps": 29,
+          "hold_ps": -17
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 7989,
+          "late_ps": 7990,
+          "setup_ps": 66,
+          "hold_ps": -35
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 317,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 116.3214,
+        "actual_ps": 4977.9782,
+        "slack_ps": 4861.6567
+      },
+      "io": {
+        "probe_min_ps": 181,
+        "probe_max_ps": 10067,
+        "taps_early_ps": 372,
+        "taps_late_ps": 377
+      },
+      "nominal_rise": 3,
+      "nominal_fall": 0,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          2487,
+          2500
+        ],
+        "sample0/D:fall": [
+          2501,
+          2533
+        ],
+        "sample1/D:rise": [
+          8000,
+          8013
+        ],
+        "sample1/D:fall": [
+          8024,
+          8056
+        ]
+      },
+      "rise": 3,
+      "fall": 0,
+      "first_margin_ps": 1909,
+      "interior_margin_ps": 11894,
+      "settled_margin_ps": 41849,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 1,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 8979,
+            "hold_ps": 199
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 545,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              2471,
+              2483
+            ],
+            "sample0/D:fall": [
+              2478,
+              2509
+            ],
+            "sample1/D:rise": [
+              7976,
+              7988
+            ],
+            "sample1/D:fall": [
+              7991,
+              8022
+            ]
+          },
+          "rise": 3,
+          "fall": 0,
+          "first_margin_ps": 1943,
+          "interior_margin_ps": 11928,
+          "settled_margin_ps": 41883,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 1
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 8916,
+            "hold_ps": 188
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 545,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              2348,
+              2606
+            ],
+            "sample0/D:fall": [
+              2355,
+              2631
+            ],
+            "sample1/D:rise": [
+              7578,
+              8387
+            ],
+            "sample1/D:fall": [
+              7593,
+              8421
+            ]
+          },
+          "rise": 3,
+          "fall": 0,
+          "first_margin_ps": 1544,
+          "interior_margin_ps": 11529,
+          "settled_margin_ps": 41484,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 1
+        }
+      }
+    },
+    "ss_n40C_1v40": {
+      "lib_sha256": "2c6c61b165c313a6eb18d805431f981cebf9cf138cec39a67d01ea99f63a4717",
+      "sdf_sha256": "83998c6745eafcb34cf4f7c90416c4df7ac4dbf542638f0af5e2f1754f850070",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 13783,
+          "late_ps": 13784,
+          "setup_ps": 234,
+          "hold_ps": -100
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 13495,
+          "late_ps": 13496,
+          "setup_ps": 768,
+          "hold_ps": -184
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 44367,
+          "late_ps": 44368,
+          "setup_ps": 211,
+          "hold_ps": -80
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 43900,
+          "late_ps": 43901,
+          "setup_ps": 758,
+          "hold_ps": -174
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 2935,
+        "limiting_pin": "sample0/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 1200.1655,
+        "actual_ps": 4752.9345,
+        "slack_ps": 3552.7692
+      },
+      "io": {
+        "probe_min_ps": 652,
+        "probe_max_ps": 9898,
+        "taps_early_ps": 1716,
+        "taps_late_ps": 2013
+      },
+      "nominal_rise": 0,
+      "nominal_fall": 3,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          13883,
+          14018
+        ],
+        "sample0/D:fall": [
+          13679,
+          14264
+        ],
+        "sample1/D:rise": [
+          44447,
+          44579
+        ],
+        "sample1/D:fall": [
+          44074,
+          44659
+        ]
+      },
+      "rise": 0,
+      "fall": 3,
+      "first_margin_ps": 3644,
+      "interior_margin_ps": 3994,
+      "settled_margin_ps": 5246,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 3,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 2445,
+            "hold_ps": 1213
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 3217,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              13821,
+              13955
+            ],
+            "sample0/D:fall": [
+              13575,
+              14126
+            ],
+            "sample1/D:rise": [
+              44375,
+              44507
+            ],
+            "sample1/D:fall": [
+              43915,
+              44466
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 3540,
+          "interior_margin_ps": 3835,
+          "settled_margin_ps": 5398,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 3
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 2015,
+            "hold_ps": 1152
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 3221,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              13128,
+              14648
+            ],
+            "sample0/D:fall": [
+              12897,
+              14804
+            ],
+            "sample1/D:rise": [
+              42154,
+              46729
+            ],
+            "sample1/D:fall": [
+              41720,
+              46661
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 2862,
+          "interior_margin_ps": 1640,
+          "settled_margin_ps": 3176,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 3
+        }
+      }
+    },
+    "ff_100C_1v65": {
+      "lib_sha256": "913e67fc551be7e4e97fc031f3e72e5ef3251438ceeb44753f73b68df58f5650",
+      "sdf_sha256": "aa27ae914fecb1948b2aeac4c47ed62df6983f1a8b25f6508825355feb4f654e",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 3317,
+          "late_ps": 3318,
+          "setup_ps": 47,
+          "hold_ps": -26
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 3317,
+          "late_ps": 3318,
+          "setup_ps": 79,
+          "hold_ps": -33
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 10764,
+          "late_ps": 10765,
+          "setup_ps": 44,
+          "hold_ps": -24
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 10770,
+          "late_ps": 10771,
+          "setup_ps": 76,
+          "hold_ps": -31
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 353,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 151.5157,
+        "actual_ps": 4995.3008,
+        "slack_ps": 4843.7853
+      },
+      "io": {
+        "probe_min_ps": 220,
+        "probe_max_ps": 10113,
+        "taps_early_ps": 484,
+        "taps_late_ps": 487
+      },
+      "nominal_rise": 1,
+      "nominal_fall": 2,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          3343,
+          3365
+        ],
+        "sample0/D:fall": [
+          3350,
+          3397
+        ],
+        "sample1/D:rise": [
+          10788,
+          10809
+        ],
+        "sample1/D:fall": [
+          10801,
+          10847
+        ]
+      },
+      "rise": 1,
+      "fall": 2,
+      "first_margin_ps": 753,
+      "interior_margin_ps": 9103,
+      "settled_margin_ps": 39058,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 2,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 8690,
+            "hold_ps": 260
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 655,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3316,
+              3335
+            ],
+            "sample0/D:fall": [
+              3314,
+              3358
+            ],
+            "sample1/D:rise": [
+              10753,
+              10772
+            ],
+            "sample1/D:fall": [
+              10751,
+              10795
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 716,
+          "interior_margin_ps": 9155,
+          "settled_margin_ps": 39110,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 8610,
+            "hold_ps": 246
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 656,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3151,
+              3500
+            ],
+            "sample0/D:fall": [
+              3148,
+              3523
+            ],
+            "sample1/D:rise": [
+              10216,
+              11309
+            ],
+            "sample1/D:fall": [
+              10214,
+              11333
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 179,
+          "interior_margin_ps": 8617,
+          "settled_margin_ps": 38572,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        }
+      }
+    },
+    "ff_100C_1v95": {
+      "lib_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+      "sdf_sha256": "88a3ed9f3df19ec8ed1590c11d3d022a08bd312966b5cf42a219f77ca8c96cd1",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 2555,
+          "late_ps": 2556,
+          "setup_ps": 34,
+          "hold_ps": -19
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 2556,
+          "late_ps": 2557,
+          "setup_ps": 58,
+          "hold_ps": -27
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 8269,
+          "late_ps": 8270,
+          "setup_ps": 33,
+          "hold_ps": -18
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 8272,
+          "late_ps": 8273,
+          "setup_ps": 56,
+          "hold_ps": -25
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 285,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 121.3197,
+        "actual_ps": 4999.1274,
+        "slack_ps": 4877.8076
+      },
+      "io": {
+        "probe_min_ps": 191,
+        "probe_max_ps": 10095,
+        "taps_early_ps": 393,
+        "taps_late_ps": 397
+      },
+      "nominal_rise": 3,
+      "nominal_fall": 0,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          2574,
+          2590
+        ],
+        "sample0/D:fall": [
+          2583,
+          2615
+        ],
+        "sample1/D:rise": [
+          8287,
+          8303
+        ],
+        "sample1/D:fall": [
+          8297,
+          8329
+        ]
+      },
+      "rise": 3,
+      "fall": 0,
+      "first_margin_ps": 1636,
+      "interior_margin_ps": 11621,
+      "settled_margin_ps": 41576,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 1,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 8971,
+            "hold_ps": 202
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 560,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              2554,
+              2568
+            ],
+            "sample0/D:fall": [
+              2556,
+              2587
+            ],
+            "sample1/D:rise": [
+              8261,
+              8275
+            ],
+            "sample1/D:fall": [
+              8260,
+              8291
+            ]
+          },
+          "rise": 3,
+          "fall": 0,
+          "first_margin_ps": 1674,
+          "interior_margin_ps": 11659,
+          "settled_margin_ps": 41614,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 1
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 8908,
+            "hold_ps": 192
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 560,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              2426,
+              2695
+            ],
+            "sample0/D:fall": [
+              2429,
+              2714
+            ],
+            "sample1/D:rise": [
+              7848,
+              8688
+            ],
+            "sample1/D:fall": [
+              7848,
+              8703
+            ]
+          },
+          "rise": 3,
+          "fall": 0,
+          "first_margin_ps": 1262,
+          "interior_margin_ps": 11247,
+          "settled_margin_ps": 41202,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 1
+        }
+      }
+    },
+    "ff_n40C_1v56": {
+      "lib_sha256": "d64f38f3e67f8adab818531901385dbd29c6a4805e6166f7166bcc3e9370ef88",
+      "sdf_sha256": "afae31f09ba43f2311f1b167452a58f31a337296db96122680d76b305fd95027",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 4241,
+          "late_ps": 4242,
+          "setup_ps": 54,
+          "hold_ps": -29
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 4222,
+          "late_ps": 4223,
+          "setup_ps": 123,
+          "hold_ps": -54
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 13830,
+          "late_ps": 13831,
+          "setup_ps": 48,
+          "hold_ps": -24
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 13838,
+          "late_ps": 13839,
+          "setup_ps": 120,
+          "hold_ps": -51
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 480,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 175.9197,
+        "actual_ps": 4956.0528,
+        "slack_ps": 4780.1328
+      },
+      "io": {
+        "probe_min_ps": 236,
+        "probe_max_ps": 10076,
+        "taps_early_ps": 536,
+        "taps_late_ps": 556
+      },
+      "nominal_rise": 1,
+      "nominal_fall": 2,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          4270,
+          4296
+        ],
+        "sample0/D:fall": [
+          4276,
+          4346
+        ],
+        "sample1/D:rise": [
+          13854,
+          13879
+        ],
+        "sample1/D:fall": [
+          13889,
+          13959
+        ]
+      },
+      "rise": 1,
+      "fall": 2,
+      "first_margin_ps": 3819,
+      "interior_margin_ps": 5991,
+      "settled_margin_ps": 35946,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 2,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 8342,
+            "hold_ps": 311
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 769,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              4240,
+              4264
+            ],
+            "sample0/D:fall": [
+              4234,
+              4300
+            ],
+            "sample1/D:rise": [
+              13813,
+              13836
+            ],
+            "sample1/D:fall": [
+              13833,
+              13899
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 3778,
+          "interior_margin_ps": 6051,
+          "settled_margin_ps": 36006,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 8242,
+            "hold_ps": 295
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 770,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              4028,
+              4476
+            ],
+            "sample0/D:fall": [
+              4023,
+              4511
+            ],
+            "sample1/D:rise": [
+              13122,
+              14527
+            ],
+            "sample1/D:fall": [
+              13142,
+              14590
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 3087,
+          "interior_margin_ps": 5360,
+          "settled_margin_ps": 35315,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        }
+      }
+    },
+    "ff_n40C_1v65": {
+      "lib_sha256": "dd777cb159bf2fc853773d74a3c3e8269b73869d25aae49d0f80f117df9631ee",
+      "sdf_sha256": "1bd3d173ab8d703e9c0b125413e4c3e3d6596230ea525a370a57d84090bcb550",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 3606,
+          "late_ps": 3607,
+          "setup_ps": 45,
+          "hold_ps": -25
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 3592,
+          "late_ps": 3593,
+          "setup_ps": 103,
+          "hold_ps": -49
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 11725,
+          "late_ps": 11726,
+          "setup_ps": 42,
+          "hold_ps": -21
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 11733,
+          "late_ps": 11734,
+          "setup_ps": 101,
+          "hold_ps": -47
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 424,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 155.8134,
+        "actual_ps": 4964.1771,
+        "slack_ps": 4808.3634
+      },
+      "io": {
+        "probe_min_ps": 218,
+        "probe_max_ps": 10075,
+        "taps_early_ps": 482,
+        "taps_late_ps": 496
+      },
+      "nominal_rise": 1,
+      "nominal_fall": 2,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          3631,
+          3652
+        ],
+        "sample0/D:fall": [
+          3641,
+          3696
+        ],
+        "sample1/D:rise": [
+          11746,
+          11768
+        ],
+        "sample1/D:fall": [
+          11780,
+          11835
+        ]
+      },
+      "rise": 1,
+      "fall": 2,
+      "first_margin_ps": 1711,
+      "interior_margin_ps": 8115,
+      "settled_margin_ps": 38070,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 2,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 8560,
+            "hold_ps": 272
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 688,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3605,
+              3625
+            ],
+            "sample0/D:fall": [
+              3604,
+              3657
+            ],
+            "sample1/D:rise": [
+              11712,
+              11732
+            ],
+            "sample1/D:fall": [
+              11730,
+              11783
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 1677,
+          "interior_margin_ps": 8167,
+          "settled_margin_ps": 38122,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 8474,
+            "hold_ps": 258
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 688,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3425,
+              3805
+            ],
+            "sample0/D:fall": [
+              3425,
+              3836
+            ],
+            "sample1/D:rise": [
+              11126,
+              12317
+            ],
+            "sample1/D:fall": [
+              11145,
+              12369
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 1091,
+          "interior_margin_ps": 7581,
+          "settled_margin_ps": 37536,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        }
+      }
+    },
+    "ff_n40C_1v76": {
+      "lib_sha256": "0f5b7ceef23114c3834870f86c2f90ea24d597622fcd5abd2916b1fb604e8a26",
+      "sdf_sha256": "962ceebd4e9c687db039660273c72cb0e4bee20489f471401040aff9b714c6c9",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 3064,
+          "late_ps": 3065,
+          "setup_ps": 39,
+          "hold_ps": -22
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 3055,
+          "late_ps": 3056,
+          "setup_ps": 87,
+          "hold_ps": -45
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 9938,
+          "late_ps": 9939,
+          "setup_ps": 36,
+          "hold_ps": -20
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 9946,
+          "late_ps": 9947,
+          "setup_ps": 84,
+          "hold_ps": -42
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 371,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 136.6278,
+        "actual_ps": 4971.1781,
+        "slack_ps": 4834.5509
+      },
+      "io": {
+        "probe_min_ps": 201,
+        "probe_max_ps": 10072,
+        "taps_early_ps": 432,
+        "taps_late_ps": 442
+      },
+      "nominal_rise": 3,
+      "nominal_fall": 0,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          3086,
+          3104
+        ],
+        "sample0/D:fall": [
+          3100,
+          3143
+        ],
+        "sample1/D:rise": [
+          9958,
+          9975
+        ],
+        "sample1/D:fall": [
+          9988,
+          10031
+        ]
+      },
+      "rise": null,
+      "fall": null,
+      "first_margin_ps": -47,
+      "interior_margin_ps": 9919,
+      "settled_margin_ps": 39874,
+      "decision": "unresolved",
+      "reason": "rise",
+      "clk_code": null,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 8753,
+            "hold_ps": 239
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 628,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3065,
+              3081
+            ],
+            "sample0/D:fall": [
+              3068,
+              3109
+            ],
+            "sample1/D:rise": [
+              9928,
+              9944
+            ],
+            "sample1/D:fall": [
+              9945,
+              9987
+            ]
+          },
+          "rise": 3,
+          "fall": null,
+          "first_margin_ps": -22,
+          "interior_margin_ps": 9963,
+          "settled_margin_ps": 39918,
+          "decision": "unresolved",
+          "reason": "fall",
+          "clk_code": null
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 8677,
+            "hold_ps": 226
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 629,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              2912,
+              3234
+            ],
+            "sample0/D:fall": [
+              2916,
+              3262
+            ],
+            "sample1/D:rise": [
+              9432,
+              10440
+            ],
+            "sample1/D:fall": [
+              9449,
+              10483
+            ]
+          },
+          "rise": null,
+          "fall": null,
+          "first_margin_ps": -518,
+          "interior_margin_ps": 9467,
+          "settled_margin_ps": 39422,
+          "decision": "unresolved",
+          "reason": "rise",
+          "clk_code": null
+        }
+      }
+    },
+    "ss_100C_1v40": {
+      "lib_sha256": "88c8ce95b6a7f333bd9e618fc765c3005fbeccfca2727226bd821c0d16fcaac8",
+      "sdf_sha256": "d050173e6e40c73ee292bb79e113111c96386a13417b413452ed0b64847b1e5f",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 10924,
+          "late_ps": 10925,
+          "setup_ps": 202,
+          "hold_ps": -108
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 10810,
+          "late_ps": 10811,
+          "setup_ps": 457,
+          "hold_ps": -140
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 35343,
+          "late_ps": 35344,
+          "setup_ps": 192,
+          "hold_ps": -99
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 35067,
+          "late_ps": 35068,
+          "setup_ps": 446,
+          "hold_ps": -130
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 1731,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 809.2101,
+        "actual_ps": 4963.881,
+        "slack_ps": 4154.6707
+      },
+      "io": {
+        "probe_min_ps": 548,
+        "probe_max_ps": 10146,
+        "taps_early_ps": 1465,
+        "taps_late_ps": 1583
+      },
+      "nominal_rise": 0,
+      "nominal_fall": 3,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          11032,
+          11127
+        ],
+        "sample0/D:fall": [
+          10950,
+          11268
+        ],
+        "sample1/D:rise": [
+          35442,
+          35536
+        ],
+        "sample1/D:fall": [
+          35197,
+          35514
+        ]
+      },
+      "rise": 0,
+      "fall": 3,
+      "first_margin_ps": 915,
+      "interior_margin_ps": 4384,
+      "settled_margin_ps": 14369,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 3,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 4959,
+            "hold_ps": 963
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 2252,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              10962,
+              11054
+            ],
+            "sample0/D:fall": [
+              10858,
+              11166
+            ],
+            "sample1/D:rise": [
+              35340,
+              35432
+            ],
+            "sample1/D:fall": [
+              35082,
+              35389
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 823,
+          "interior_margin_ps": 4488,
+          "settled_margin_ps": 14473,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 3
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 4668,
+            "hold_ps": 916
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 2253,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              10416,
+              11600
+            ],
+            "sample0/D:fall": [
+              10318,
+              11705
+            ],
+            "sample1/D:rise": [
+              33575,
+              37197
+            ],
+            "sample1/D:fall": [
+              33331,
+              37140
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 283,
+          "interior_margin_ps": 2723,
+          "settled_margin_ps": 12708,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 3
+        }
+      }
+    },
+    "ss_100C_1v60": {
+      "lib_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+      "sdf_sha256": "88721533d7f0b6b5611228dd2e13ec15e0c73e0103b972ac7de12e7e49445ff9",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 7377,
+          "late_ps": 7378,
+          "setup_ps": 133,
+          "hold_ps": -76
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 7321,
+          "late_ps": 7322,
+          "setup_ps": 267,
+          "hold_ps": -102
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 23808,
+          "late_ps": 23809,
+          "setup_ps": 127,
+          "hold_ps": -70
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 23660,
+          "late_ps": 23661,
+          "setup_ps": 260,
+          "hold_ps": -96
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 1111,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 514.2637,
+        "actual_ps": 4978.9391,
+        "slack_ps": 4464.6754
+      },
+      "io": {
+        "probe_min_ps": 407,
+        "probe_max_ps": 10162,
+        "taps_early_ps": 1054,
+        "taps_late_ps": 1112
+      },
+      "nominal_rise": 1,
+      "nominal_fall": 2,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          7453,
+          7511
+        ],
+        "sample0/D:fall": [
+          7423,
+          7589
+        ],
+        "sample1/D:rise": [
+          23878,
+          23936
+        ],
+        "sample1/D:fall": [
+          23756,
+          23921
+        ]
+      },
+      "rise": 1,
+      "fall": 2,
+      "first_margin_ps": 2376,
+      "interior_margin_ps": 3706,
+      "settled_margin_ps": 25969,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 2,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 6544,
+            "hold_ps": 676
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 1559,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              7398,
+              7454
+            ],
+            "sample0/D:fall": [
+              7353,
+              7512
+            ],
+            "sample1/D:rise": [
+              23800,
+              23856
+            ],
+            "sample1/D:fall": [
+              23668,
+              23826
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 2453,
+          "interior_margin_ps": 3618,
+          "settled_margin_ps": 26049,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 6343,
+            "hold_ps": 643
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 1561,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              7031,
+              7822
+            ],
+            "sample0/D:fall": [
+              6988,
+              7877
+            ],
+            "sample1/D:rise": [
+              22612,
+              25044
+            ],
+            "sample1/D:fall": [
+              22487,
+              25007
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 2088,
+          "interior_margin_ps": 2437,
+          "settled_margin_ps": 24861,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        }
+      }
+    },
+    "ss_n40C_1v28": {
+      "lib_sha256": "afd8201328f73996b7c80bf13909674ba7b483ec413dea3fca74831cec712578",
+      "sdf_sha256": "0af969da9488c977a93858d2b609af62179abb53cb0feda49668d2639a63c068",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 25329,
+          "late_ps": 25330,
+          "setup_ps": 378,
+          "hold_ps": -142
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 24629,
+          "late_ps": 24630,
+          "setup_ps": 1523,
+          "hold_ps": -304
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 81867,
+          "late_ps": 81868,
+          "setup_ps": 331,
+          "hold_ps": -98
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 80807,
+          "late_ps": 80808,
+          "setup_ps": 1505,
+          "hold_ps": -287
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 5431,
+        "limiting_pin": "launch/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 2206.0058,
+        "actual_ps": 4510.6087,
+        "slack_ps": 2304.6031
+      },
+      "io": {
+        "probe_min_ps": 1018,
+        "probe_max_ps": 9514,
+        "taps_early_ps": 2682,
+        "taps_late_ps": 3393
+      },
+      "nominal_rise": 0,
+      "nominal_fall": 3,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          25471,
+          25708
+        ],
+        "sample0/D:fall": [
+          24933,
+          26153
+        ],
+        "sample1/D:rise": [
+          81965,
+          82199
+        ],
+        "sample1/D:fall": [
+          81094,
+          82313
+        ]
+      },
+      "rise": 0,
+      "fall": 3,
+      "first_margin_ps": 14898,
+      "interior_margin_ps": 3782,
+      "settled_margin_ps": -32408,
+      "decision": "fault",
+      "reason": "rise_settle",
+      "clk_code": null,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": -3177,
+            "hold_ps": 1956
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 5005,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              25306,
+              25540
+            ],
+            "sample0/D:fall": [
+              24750,
+              25828
+            ],
+            "sample1/D:rise": [
+              81778,
+              82009
+            ],
+            "sample1/D:fall": [
+              80839,
+              81917
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 14715,
+          "interior_margin_ps": 4107,
+          "settled_margin_ps": -32104,
+          "decision": "fault",
+          "reason": "rise_settle",
+          "clk_code": null
+        },
+        "5": {
+          "controller": {
+            "setup_ps": -3920,
+            "hold_ps": 1856
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 5018,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              24032,
+              26814
+            ],
+            "sample0/D:fall": [
+              23512,
+              27067
+            ],
+            "sample1/D:rise": [
+              77678,
+              86108
+            ],
+            "sample1/D:fall": [
+              76796,
+              85961
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 13477,
+          "interior_margin_ps": 2868,
+          "settled_margin_ps": -36203,
+          "decision": "fault",
+          "reason": "rise_settle",
+          "clk_code": null
+        }
+      }
+    },
+    "ss_n40C_1v35": {
+      "lib_sha256": "8fd5aefd2053feef0a9bd3a5a972680dd77ddb8dda744836611656f37f969855",
+      "sdf_sha256": "59cddb6fdda2961b342eb0a733b5c39ef8a40a0d715830bb99a68af45465cb0f",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 17231,
+          "late_ps": 17232,
+          "setup_ps": 281,
+          "hold_ps": -113
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 16832,
+          "late_ps": 16833,
+          "setup_ps": 996,
+          "hold_ps": -224
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 55557,
+          "late_ps": 55558,
+          "setup_ps": 253,
+          "hold_ps": -87
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 54929,
+          "late_ps": 54930,
+          "setup_ps": 984,
+          "hold_ps": -213
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 3714,
+        "limiting_pin": "sample0/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 1515.4566,
+        "actual_ps": 4678.6876,
+        "slack_ps": 3163.2307
+      },
+      "io": {
+        "probe_min_ps": 765,
+        "probe_max_ps": 9788,
+        "taps_early_ps": 2023,
+        "taps_late_ps": 2434
+      },
+      "nominal_rise": 0,
+      "nominal_fall": 3,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          17344,
+          17513
+        ],
+        "sample0/D:fall": [
+          17056,
+          17829
+        ],
+        "sample1/D:rise": [
+          55644,
+          55811
+        ],
+        "sample1/D:fall": [
+          55142,
+          55914
+        ]
+      },
+      "rise": 0,
+      "fall": 3,
+      "first_margin_ps": 7021,
+      "interior_margin_ps": 2121,
+      "settled_margin_ps": -6009,
+      "decision": "fault",
+      "reason": "rise_settle",
+      "clk_code": null,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 706,
+            "hold_ps": 1458
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 3903,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              17265,
+              17434
+            ],
+            "sample0/D:fall": [
+              16931,
+              17652
+            ],
+            "sample1/D:rise": [
+              55553,
+              55721
+            ],
+            "sample1/D:fall": [
+              54952,
+              55672
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 6896,
+          "interior_margin_ps": 2298,
+          "settled_margin_ps": -5816,
+          "decision": "fault",
+          "reason": "rise_settle",
+          "clk_code": null
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 179,
+            "hold_ps": 1385
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 3909,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              16398,
+              18301
+            ],
+            "sample0/D:fall": [
+              16085,
+              18497
+            ],
+            "sample1/D:rise": [
+              52771,
+              58503
+            ],
+            "sample1/D:fall": [
+              52205,
+              58419
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 6050,
+          "interior_margin_ps": 1453,
+          "settled_margin_ps": -8598,
+          "decision": "fault",
+          "reason": "rise_settle",
+          "clk_code": null
+        }
+      }
+    },
+    "ss_n40C_1v44": {
+      "lib_sha256": "88814187f8226bb6e7ad394a1afef161eb1c4006ed1f095cc31ab0da7dae1f0f",
+      "sdf_sha256": "927130ffc191166ef1fee8b4ba096ea8dc7276cac563104cf51cbbbd28c99713",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 11800,
+          "late_ps": 11801,
+          "setup_ps": 207,
+          "hold_ps": -96
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 11567,
+          "late_ps": 11568,
+          "setup_ps": 633,
+          "hold_ps": -163
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 37911,
+          "late_ps": 37912,
+          "setup_ps": 185,
+          "hold_ps": -75
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 37525,
+          "late_ps": 37526,
+          "setup_ps": 623,
+          "hold_ps": -154
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 2466,
+        "limiting_pin": "sample0/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 1007.2104,
+        "actual_ps": 4794.2276,
+        "slack_ps": 3787.0171
+      },
+      "io": {
+        "probe_min_ps": 579,
+        "probe_max_ps": 9958,
+        "taps_early_ps": 1525,
+        "taps_late_ps": 1759
+      },
+      "nominal_rise": 0,
+      "nominal_fall": 3,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          11896,
+          12008
+        ],
+        "sample0/D:fall": [
+          11730,
+          12201
+        ],
+        "sample1/D:rise": [
+          37986,
+          38097
+        ],
+        "sample1/D:fall": [
+          37679,
+          38149
+        ]
+      },
+      "rise": 0,
+      "fall": 3,
+      "first_margin_ps": 1695,
+      "interior_margin_ps": 1771,
+      "settled_margin_ps": 11756,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 3,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 3459,
+            "hold_ps": 1060
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 2639,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              11820,
+              11930
+            ],
+            "sample0/D:fall": [
+              11632,
+              12064
+            ],
+            "sample1/D:rise": [
+              37899,
+              38008
+            ],
+            "sample1/D:fall": [
+              37534,
+              37966
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 1597,
+          "interior_margin_ps": 1912,
+          "settled_margin_ps": 11897,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 3
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 3086,
+            "hold_ps": 1007
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 2643,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              11228,
+              12523
+            ],
+            "sample0/D:fall": [
+              11052,
+              12644
+            ],
+            "sample1/D:rise": [
+              36002,
+              39905
+            ],
+            "sample1/D:fall": [
+              35658,
+              39841
+            ]
+          },
+          "rise": 0,
+          "fall": 3,
+          "first_margin_ps": 1017,
+          "interior_margin_ps": 15,
+          "settled_margin_ps": 10000,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 3
+        }
+      }
+    },
+    "ss_n40C_1v60": {
+      "lib_sha256": "23cba893b985a950a7951e3f29ae66ae6a639aaef75c1478e2306fb68d4a7ee5",
+      "sdf_sha256": "0c4f0d6647cc17b42e524b536817e6614851fb16c50c4af6b4c15d39eb2d0c97",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 7241,
+          "late_ps": 7242,
+          "setup_ps": 133,
+          "hold_ps": -69
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 7139,
+          "late_ps": 7140,
+          "setup_ps": 347,
+          "hold_ps": -107
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 23179,
+          "late_ps": 23180,
+          "setup_ps": 121,
+          "hold_ps": -58
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 22995,
+          "late_ps": 22996,
+          "setup_ps": 341,
+          "hold_ps": -101
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 1457,
+        "limiting_pin": "sample0/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 594.7361,
+        "actual_ps": 4886.6186,
+        "slack_ps": 4291.8825
+      },
+      "io": {
+        "probe_min_ps": 414,
+        "probe_max_ps": 10064,
+        "taps_early_ps": 1063,
+        "taps_late_ps": 1169
+      },
+      "nominal_rise": 1,
+      "nominal_fall": 2,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          7310,
+          7375
+        ],
+        "sample0/D:fall": [
+          7246,
+          7487
+        ],
+        "sample1/D:rise": [
+          23237,
+          23301
+        ],
+        "sample1/D:fall": [
+          23096,
+          23337
+        ]
+      },
+      "rise": 1,
+      "fall": 2,
+      "first_margin_ps": 2478,
+      "interior_margin_ps": 3046,
+      "settled_margin_ps": 26568,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 2,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 5846,
+            "hold_ps": 707
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 1771,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              7272,
+              7335
+            ],
+            "sample0/D:fall": [
+              7178,
+              7405
+            ],
+            "sample1/D:rise": [
+              23193,
+              23255
+            ],
+            "sample1/D:fall": [
+              22995,
+              23222
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 2560,
+          "interior_margin_ps": 2945,
+          "settled_margin_ps": 26650,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 5606,
+            "hold_ps": 672
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 1772,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              6909,
+              7698
+            ],
+            "sample0/D:fall": [
+              6820,
+              7762
+            ],
+            "sample1/D:rise": [
+              22033,
+              24415
+            ],
+            "sample1/D:fall": [
+              21847,
+              24370
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 2203,
+          "interior_margin_ps": 1797,
+          "settled_margin_ps": 25490,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        }
+      }
+    },
+    "ss_n40C_1v76": {
+      "lib_sha256": "f4f16d4f7040623afb60d0480a035e4128c5c1212361ae3bd13c3a52d9692a84",
+      "sdf_sha256": "168ea6c95795c8f850d5743f48df2dadb186c7b62677663713edf7fa8ec2cb45",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 5112,
+          "late_ps": 5113,
+          "setup_ps": 99,
+          "hold_ps": -57
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 5052,
+          "late_ps": 5053,
+          "setup_ps": 217,
+          "hold_ps": -81
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 16293,
+          "late_ps": 16294,
+          "setup_ps": 89,
+          "hold_ps": -47
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 16179,
+          "late_ps": 16180,
+          "setup_ps": 212,
+          "hold_ps": -76
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 977,
+        "limiting_pin": "sample0/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 393.7339,
+        "actual_ps": 4925.7202,
+        "slack_ps": 4531.9862
+      },
+      "io": {
+        "probe_min_ps": 323,
+        "probe_max_ps": 10097,
+        "taps_early_ps": 821,
+        "taps_late_ps": 879
+      },
+      "nominal_rise": 1,
+      "nominal_fall": 2,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          5169,
+          5212
+        ],
+        "sample0/D:fall": [
+          5133,
+          5270
+        ],
+        "sample1/D:rise": [
+          16340,
+          16383
+        ],
+        "sample1/D:fall": [
+          16255,
+          16392
+        ]
+      },
+      "rise": 1,
+      "fall": 2,
+      "first_margin_ps": 4695,
+      "interior_margin_ps": 3558,
+      "settled_margin_ps": 33513,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 2,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 6984,
+            "hold_ps": 513
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 1125,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              5122,
+              5162
+            ],
+            "sample0/D:fall": [
+              5071,
+              5192
+            ],
+            "sample1/D:rise": [
+              16287,
+              16327
+            ],
+            "sample1/D:fall": [
+              16169,
+              16290
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 4773,
+          "interior_margin_ps": 3623,
+          "settled_margin_ps": 33578,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 6809,
+            "hold_ps": 487
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 1126,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              4866,
+              5418
+            ],
+            "sample0/D:fall": [
+              4818,
+              5445
+            ],
+            "sample1/D:rise": [
+              15473,
+              17142
+            ],
+            "sample1/D:fall": [
+              15361,
+              17098
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 4520,
+          "interior_margin_ps": 2808,
+          "settled_margin_ps": 32763,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        }
+      }
+    },
+    "tt_100C_1v80": {
+      "lib_sha256": "7c6b9fc62d7e83b8317cdca883d79107d8f2ff1061b04519fda7d3088560015b",
+      "sdf_sha256": "ee6594aa99b722cd0b9c8ce1ff2b55e2706b043f449a8070e33ea475b34ef672",
+      "endpoints": [
+        {
+          "name": "sample0/D:rise",
+          "early_ps": 3773,
+          "late_ps": 3774,
+          "setup_ps": 59,
+          "hold_ps": -35
+        },
+        {
+          "name": "sample0/D:fall",
+          "early_ps": 3764,
+          "late_ps": 3765,
+          "setup_ps": 98,
+          "hold_ps": -43
+        },
+        {
+          "name": "sample1/D:rise",
+          "early_ps": 12175,
+          "late_ps": 12176,
+          "setup_ps": 56,
+          "hold_ps": -32
+        },
+        {
+          "name": "sample1/D:fall",
+          "early_ps": 12148,
+          "late_ps": 12149,
+          "setup_ps": 94,
+          "hold_ps": -39
+        }
+      ],
+      "pulse": {
+        "min_period_ps": 515,
+        "limiting_pin": "sample1/CLK",
+        "polarity": "low",
+        "checks": 6,
+        "required_ps": 231.2474,
+        "actual_ps": 4993.9528,
+        "slack_ps": 4762.7053
+      },
+      "io": {
+        "probe_min_ps": 247,
+        "probe_max_ps": 10129,
+        "taps_early_ps": 575,
+        "taps_late_ps": 585
+      },
+      "nominal_rise": 1,
+      "nominal_fall": 2,
+      "tap_bounds_ps": {
+        "sample0/D:rise": [
+          3808,
+          3833
+        ],
+        "sample0/D:fall": [
+          3807,
+          3863
+        ],
+        "sample1/D:rise": [
+          12207,
+          12232
+        ],
+        "sample1/D:fall": [
+          12187,
+          12243
+        ]
+      },
+      "rise": 1,
+      "fall": 2,
+      "first_margin_ps": 2152,
+      "interior_margin_ps": 7707,
+      "settled_margin_ps": 37662,
+      "decision": "request",
+      "reason": "matched",
+      "clk_code": 2,
+      "integrated": {
+        "0": {
+          "controller": {
+            "setup_ps": 8251,
+            "hold_ps": 322
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 808,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3773,
+              3795
+            ],
+            "sample0/D:fall": [
+              3761,
+              3815
+            ],
+            "sample1/D:rise": [
+              12161,
+              12183
+            ],
+            "sample1/D:fall": [
+              12129,
+              12183
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 2094,
+          "interior_margin_ps": 7767,
+          "settled_margin_ps": 37722,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        },
+        "5": {
+          "controller": {
+            "setup_ps": 8146,
+            "hold_ps": 305
+          },
+          "pulse_checks": 50,
+          "pulse_floor_ps": 809,
+          "tap_bounds_ps": {
+            "sample0/D:rise": [
+              3585,
+              3983
+            ],
+            "sample0/D:fall": [
+              3573,
+              4002
+            ],
+            "sample1/D:rise": [
+              11553,
+              12790
+            ],
+            "sample1/D:fall": [
+              11523,
+              12789
+            ]
+          },
+          "rise": 1,
+          "fall": 2,
+          "first_margin_ps": 1488,
+          "interior_margin_ps": 7160,
+          "settled_margin_ps": 37115,
+          "decision": "request",
+          "reason": "matched",
+          "clk_code": 2
+        }
+      }
+    }
+  }
+}

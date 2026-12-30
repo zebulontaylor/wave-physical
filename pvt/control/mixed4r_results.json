@@ -1,0 +1,2328 @@
+{
+  "controller": {
+    "area_um2": 2166.0,
+    "proof": {
+      "top": "pvt_control_wave",
+      "base_sha256": "3c68986f8c3423071bb1c96197095c4884b884f48ea79a331ae75dba17c1cdfc",
+      "edited_sha256": "154f614776068b1b4b8211e31a0e8db2b60567fc77ff73cc90d71ca9fc5fd7d6",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "routed": true,
+      "equivalent": true,
+      "registers": 40,
+      "output_bits": 8
+    },
+    "sha256": {
+      "routed.v": "154f614776068b1b4b8211e31a0e8db2b60567fc77ff73cc90d71ca9fc5fd7d6",
+      "routed.spef": "76dc1b8f64f9f9a8b4630726859031acec59cf08ee653bc52b7f798469912e80",
+      "route.tcl": "77daf8b71702fbdc4029ac41edfbc768236a60314f80013e6645b1e44b7b21ab",
+      "equivalence.json": "5a6a8add5918caa5d5b4f73a4dc7ef1976f823785a177b537cb59f99ecfe2898"
+    },
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2 ",
+    "sizing": {
+      "top": "pvt_control_wave",
+      "base_sha256": "22b6f2593c511fac7fa069db74d0b3d6f35bb833a23c16c2991732350cf09336",
+      "edited_sha256": "3c68986f8c3423071bb1c96197095c4884b884f48ea79a331ae75dba17c1cdfc",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "plan_sha256": "f23729c6e51a2a6d89fa3efd9420f6cbf155dee82514db0b214876e9b9393c9d",
+      "edits": 61,
+      "routed": false,
+      "equivalent": true,
+      "registers": 40,
+      "output_bits": 8
+    },
+    "core_um": 100,
+    "threads": 4,
+    "or_seed": -1,
+    "mapped_area_um2": 2114.528,
+    "sequential_um2": 850.816
+  },
+  "sensor": {
+    "area_um2": 703.0,
+    "proof": {
+      "top": "pvt_sensor_wave",
+      "base_sha256": "b823b0ce17fb1c529c6942a4ae9528b3b9c39f9cd38434b088fd2db1349f3cc4",
+      "edited_sha256": "caaae5aba48c6e8bc9c9ff62416eca210a938dce4b4119bc0b7e0fa93a3fc752",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "routed": true,
+      "equivalent": true,
+      "registers": 5,
+      "output_bits": 4
+    },
+    "sha256": {
+      "routed.v": "caaae5aba48c6e8bc9c9ff62416eca210a938dce4b4119bc0b7e0fa93a3fc752",
+      "routed.spef": "7ab60fd84a7f2318b052f6568f889d54da8a3e14bed53c9d6bab19f07d12df79",
+      "route.tcl": "77daf8b71702fbdc4029ac41edfbc768236a60314f80013e6645b1e44b7b21ab",
+      "equivalence.json": "04835461856d806af21d2a309a1397bf01cc2c464bd0072594b53a01e78b8a4e"
+    },
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2 "
+  },
+  "sta": "OpenSTA 2.7.0 9c9b5659d6",
+  "reference_ps": 10000,
+  "period_error_ps": 15,
+  "half_error_ps": 10,
+  "uncertainty_ps": 20,
+  "link_ohm": 15,
+  "link_ff": 1.0,
+  "inputs": {
+    "pvt_decode.sv": "8194d827e826732b6b36a323fe48ae8edf6422b8af4ad8534d9e7dd1b8c14250",
+    "wave_clock_pvt.sv": "9c44372f4f23c1eff0037e41b282db682909f97f06ee6d7befe19dabb8072a34",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8"
+  },
+  "sha256": {
+    "pair.v": "2081ad0fac4b8eef96d8f49ec760a9b770bcca4d2c3a77c821e1020c3cde0560",
+    "timing.tcl": "23eb324a5b66d94d1743cc9a171619d1e2cdb9b085eb26a1bfdf5f918d96850c",
+    "limits.tcl": "987742ae700b3d4db6354d329e2c84ed7a1b9707c31a0c319d8f02db045f4eaa",
+    "connect.py": "ad2f7077416684dad4c94496c7a1e689f3bb1ed49ec5991d016503d9d915491a",
+    "manifest.json": "30101c2c956bf2b6ace2dd0ca8e0f5e40e62effa6e1d12bc1bf42c71a5d45fed"
+  },
+  "endpoints": {
+    "controller": 34,
+    "probe": 1,
+    "taps": 4
+  },
+  "corners": {
+    "ff_100C_1v65": {
+      "0": {
+        "controller": {
+          "setup_ps": 8417,
+          "hold_ps": 332
+        },
+        "probe": {
+          "setup_ps": 9385,
+          "hold_ps": 502
+        },
+        "taps": {
+          "setup_ps": 9718,
+          "hold_ps": 172
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 291,
+            "setup_ps": 115
+          },
+          "recalibrate": {
+            "hold_ps": 142,
+            "setup_ps": 231
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "margin_ps": 229,
+          "resolved": true
+        },
+        "code_lead_ps": 9942,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 589,
+        "slew": [
+          "control/_196_/Y",
+          1037.8234
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          35.7973
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 8402,
+          "hold_ps": 328
+        },
+        "probe": {
+          "setup_ps": 9375,
+          "hold_ps": 493
+        },
+        "taps": {
+          "setup_ps": 9710,
+          "hold_ps": 164
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 295,
+            "setup_ps": 123
+          },
+          "recalibrate": {
+            "hold_ps": 147,
+            "setup_ps": 239
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "margin_ps": 131,
+          "resolved": true
+        },
+        "code_lead_ps": 9929,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 589,
+        "slew": [
+          "control/_196_/Y",
+          1037.8234
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          35.7973
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 8329,
+          "hold_ps": 312
+        },
+        "probe": {
+          "setup_ps": 9336,
+          "hold_ps": 455
+        },
+        "taps": {
+          "setup_ps": 9676,
+          "hold_ps": 131
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 310,
+            "setup_ps": 151
+          },
+          "recalibrate": {
+            "hold_ps": 168,
+            "setup_ps": 271
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": -839,
+          "resolved": false
+        },
+        "code_lead_ps": 9879,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 590,
+        "slew": [
+          "control/_196_/Y",
+          1037.8234
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          35.7973
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ff_100C_1v95": {
+      "0": {
+        "controller": {
+          "setup_ps": 8782,
+          "hold_ps": 261
+        },
+        "probe": {
+          "setup_ps": 9509,
+          "hold_ps": 404
+        },
+        "taps": {
+          "setup_ps": 9770,
+          "hold_ps": 130
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 244,
+            "setup_ps": 70
+          },
+          "recalibrate": {
+            "hold_ps": 129,
+            "setup_ps": 169
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "margin_ps": 296,
+          "resolved": true
+        },
+        "code_lead_ps": 9948,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 501,
+        "slew": [
+          "control/_196_/Y",
+          1109.6227
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          50.3603
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 8770,
+          "hold_ps": 258
+        },
+        "probe": {
+          "setup_ps": 9501,
+          "hold_ps": 396
+        },
+        "taps": {
+          "setup_ps": 9764,
+          "hold_ps": 123
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 247,
+            "setup_ps": 75
+          },
+          "recalibrate": {
+            "hold_ps": 133,
+            "setup_ps": 175
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "margin_ps": 198,
+          "resolved": true
+        },
+        "code_lead_ps": 9938,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 501,
+        "slew": [
+          "control/_196_/Y",
+          1109.6227
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          50.3603
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 8713,
+          "hold_ps": 245
+        },
+        "probe": {
+          "setup_ps": 9469,
+          "hold_ps": 365
+        },
+        "taps": {
+          "setup_ps": 9736,
+          "hold_ps": 96
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 259,
+            "setup_ps": 98
+          },
+          "recalibrate": {
+            "hold_ps": 150,
+            "setup_ps": 201
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "margin_ps": -887,
+          "resolved": false
+        },
+        "code_lead_ps": 9897,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 501,
+        "slew": [
+          "control/_196_/Y",
+          1109.6227
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          50.3603
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ff_n40C_1v56": {
+      "0": {
+        "controller": {
+          "setup_ps": 7894,
+          "hold_ps": 393
+        },
+        "probe": {
+          "setup_ps": 9233,
+          "hold_ps": 610
+        },
+        "taps": {
+          "setup_ps": 9675,
+          "hold_ps": 189
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 336,
+            "setup_ps": 237
+          },
+          "recalibrate": {
+            "hold_ps": 150,
+            "setup_ps": 373
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": 124,
+          "resolved": true
+        },
+        "code_lead_ps": 9909,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 692,
+        "slew": [
+          "control/_197_/B",
+          907.9732
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          21.2913
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 7874,
+          "hold_ps": 389
+        },
+        "probe": {
+          "setup_ps": 9221,
+          "hold_ps": 599
+        },
+        "taps": {
+          "setup_ps": 9666,
+          "hold_ps": 180
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 340,
+            "setup_ps": 247
+          },
+          "recalibrate": {
+            "hold_ps": 156,
+            "setup_ps": 383
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": 21,
+          "resolved": true
+        },
+        "code_lead_ps": 9894,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 692,
+        "slew": [
+          "control/_197_/B",
+          907.9732
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          21.2913
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 7785,
+          "hold_ps": 370
+        },
+        "probe": {
+          "setup_ps": 9175,
+          "hold_ps": 556
+        },
+        "taps": {
+          "setup_ps": 9628,
+          "hold_ps": 142
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 358,
+            "setup_ps": 284
+          },
+          "recalibrate": {
+            "hold_ps": 180,
+            "setup_ps": 424
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": -394,
+          "resolved": false
+        },
+        "code_lead_ps": 9836,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 692,
+        "slew": [
+          "control/_197_/B",
+          907.9732
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          21.2913
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ff_n40C_1v65": {
+      "0": {
+        "controller": {
+          "setup_ps": 8195,
+          "hold_ps": 346
+        },
+        "probe": {
+          "setup_ps": 9329,
+          "hold_ps": 541
+        },
+        "taps": {
+          "setup_ps": 9709,
+          "hold_ps": 172
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 298,
+            "setup_ps": 190
+          },
+          "recalibrate": {
+            "hold_ps": 139,
+            "setup_ps": 308
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": 122,
+          "resolved": true
+        },
+        "code_lead_ps": 9920,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 615,
+        "slew": [
+          "control/_196_/Y",
+          964.3895
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          26.7403
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 8178,
+          "hold_ps": 343
+        },
+        "probe": {
+          "setup_ps": 9318,
+          "hold_ps": 532
+        },
+        "taps": {
+          "setup_ps": 9701,
+          "hold_ps": 163
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 302,
+            "setup_ps": 198
+          },
+          "recalibrate": {
+            "hold_ps": 144,
+            "setup_ps": 317
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": 19,
+          "resolved": true
+        },
+        "code_lead_ps": 9907,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 615,
+        "slew": [
+          "control/_196_/Y",
+          964.3895
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          26.7403
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 8099,
+          "hold_ps": 329
+        },
+        "probe": {
+          "setup_ps": 9277,
+          "hold_ps": 493
+        },
+        "taps": {
+          "setup_ps": 9667,
+          "hold_ps": 129
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 317,
+            "setup_ps": 230
+          },
+          "recalibrate": {
+            "hold_ps": 166,
+            "setup_ps": 354
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": -394,
+          "resolved": false
+        },
+        "code_lead_ps": 9855,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 615,
+        "slew": [
+          "control/_196_/Y",
+          964.3895
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          26.7403
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ff_n40C_1v76": {
+      "0": {
+        "controller": {
+          "setup_ps": 8453,
+          "hold_ps": 303
+        },
+        "probe": {
+          "setup_ps": 9413,
+          "hold_ps": 478
+        },
+        "taps": {
+          "setup_ps": 9740,
+          "hold_ps": 149
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 266,
+            "setup_ps": 150
+          },
+          "recalibrate": {
+            "hold_ps": 130,
+            "setup_ps": 254
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "margin_ps": 168,
+          "resolved": true
+        },
+        "code_lead_ps": 9927,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 557,
+        "slew": [
+          "control/_196_/Y",
+          1027.6453
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          33.0993
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 8439,
+          "hold_ps": 300
+        },
+        "probe": {
+          "setup_ps": 9403,
+          "hold_ps": 470
+        },
+        "taps": {
+          "setup_ps": 9732,
+          "hold_ps": 142
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 269,
+            "setup_ps": 157
+          },
+          "recalibrate": {
+            "hold_ps": 135,
+            "setup_ps": 262
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "margin_ps": 71,
+          "resolved": true
+        },
+        "code_lead_ps": 9916,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 558,
+        "slew": [
+          "control/_196_/Y",
+          1027.6453
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          33.0993
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 8372,
+          "hold_ps": 287
+        },
+        "probe": {
+          "setup_ps": 9366,
+          "hold_ps": 435
+        },
+        "taps": {
+          "setup_ps": 9702,
+          "hold_ps": 111
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 284,
+            "setup_ps": 185
+          },
+          "recalibrate": {
+            "hold_ps": 154,
+            "setup_ps": 292
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "margin_ps": -767,
+          "resolved": false
+        },
+        "code_lead_ps": 9869,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 558,
+        "slew": [
+          "control/_196_/Y",
+          1027.6453
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          33.0993
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ff_n40C_1v95": {
+      "0": {
+        "controller": {
+          "setup_ps": 8747,
+          "hold_ps": 252
+        },
+        "probe": {
+          "setup_ps": 9510,
+          "hold_ps": 402
+        },
+        "taps": {
+          "setup_ps": 9775,
+          "hold_ps": 122
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 230,
+            "setup_ps": 107
+          },
+          "recalibrate": {
+            "hold_ps": 119,
+            "setup_ps": 202
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "margin_ps": 581,
+          "resolved": true
+        },
+        "code_lead_ps": 9937,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 482,
+        "slew": [
+          "control/_196_/Y",
+          1090.4233
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          44.0173
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 8735,
+          "hold_ps": 249
+        },
+        "probe": {
+          "setup_ps": 9502,
+          "hold_ps": 395
+        },
+        "taps": {
+          "setup_ps": 9769,
+          "hold_ps": 115
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 233,
+            "setup_ps": 113
+          },
+          "recalibrate": {
+            "hold_ps": 123,
+            "setup_ps": 209
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "margin_ps": 486,
+          "resolved": true
+        },
+        "code_lead_ps": 9927,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 482,
+        "slew": [
+          "control/_196_/Y",
+          1090.4233
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          44.0173
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 8679,
+          "hold_ps": 239
+        },
+        "probe": {
+          "setup_ps": 9471,
+          "hold_ps": 365
+        },
+        "taps": {
+          "setup_ps": 9743,
+          "hold_ps": 89
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 245,
+            "setup_ps": 136
+          },
+          "recalibrate": {
+            "hold_ps": 139,
+            "setup_ps": 235
+          }
+        },
+        "capture": {
+          "indices": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "margin_ps": 106,
+          "resolved": true
+        },
+        "code_lead_ps": 9888,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 482,
+        "slew": [
+          "control/_196_/Y",
+          1090.4233
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          44.0173
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ss_100C_1v40": {
+      "0": {
+        "controller": {
+          "setup_ps": 4157,
+          "hold_ps": 1266
+        },
+        "probe": {
+          "setup_ps": 7979,
+          "hold_ps": 1616
+        },
+        "taps": {
+          "setup_ps": 8907,
+          "hold_ps": 702
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 744,
+            "setup_ps": 664
+          },
+          "recalibrate": {
+            "hold_ps": 187,
+            "setup_ps": 1142
+          }
+        },
+        "capture": {
+          "indices": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "margin_ps": 347,
+          "resolved": true
+        },
+        "code_lead_ps": 9784,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 2179,
+        "slew": [
+          "control/_196_/Y",
+          8842.3033
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          90.5384
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 4093,
+          "hold_ps": 1254
+        },
+        "probe": {
+          "setup_ps": 7949,
+          "hold_ps": 1588
+        },
+        "taps": {
+          "setup_ps": 8883,
+          "hold_ps": 679
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 754,
+            "setup_ps": 686
+          },
+          "recalibrate": {
+            "hold_ps": 202,
+            "setup_ps": 1166
+          }
+        },
+        "capture": {
+          "indices": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "margin_ps": 38,
+          "resolved": true
+        },
+        "code_lead_ps": 9746,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 2180,
+        "slew": [
+          "control/_196_/Y",
+          8842.3033
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          90.5384
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 3837,
+          "hold_ps": 1167
+        },
+        "probe": {
+          "setup_ps": 7830,
+          "hold_ps": 1479
+        },
+        "taps": {
+          "setup_ps": 8787,
+          "hold_ps": 583
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 793,
+            "setup_ps": 775
+          },
+          "recalibrate": {
+            "hold_ps": 262,
+            "setup_ps": 1264
+          }
+        },
+        "capture": {
+          "indices": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "margin_ps": -1201,
+          "resolved": false
+        },
+        "code_lead_ps": 9591,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 2182,
+        "slew": [
+          "control/_196_/Y",
+          8842.3033
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          90.5384
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ss_100C_1v60": {
+      "0": {
+        "controller": {
+          "setup_ps": 6049,
+          "hold_ps": 863
+        },
+        "probe": {
+          "setup_ps": 8589,
+          "hold_ps": 1161
+        },
+        "taps": {
+          "setup_ps": 9275,
+          "hold_ps": 488
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 537,
+            "setup_ps": 408
+          },
+          "recalibrate": {
+            "hold_ps": 134,
+            "setup_ps": 726
+          }
+        },
+        "capture": {
+          "indices": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "margin_ps": 508,
+          "resolved": true
+        },
+        "code_lead_ps": 9862,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1499,
+        "slew": [
+          "control/_196_/Y",
+          650.1369
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          11.0933
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 6007,
+          "hold_ps": 855
+        },
+        "probe": {
+          "setup_ps": 8568,
+          "hold_ps": 1141
+        },
+        "taps": {
+          "setup_ps": 9258,
+          "hold_ps": 471
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 544,
+            "setup_ps": 423
+          },
+          "recalibrate": {
+            "hold_ps": 145,
+            "setup_ps": 744
+          }
+        },
+        "capture": {
+          "indices": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "margin_ps": 212,
+          "resolved": true
+        },
+        "code_lead_ps": 9835,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1500,
+        "slew": [
+          "control/_196_/Y",
+          650.1369
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          11.0933
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 5831,
+          "hold_ps": 814
+        },
+        "probe": {
+          "setup_ps": 8483,
+          "hold_ps": 1061
+        },
+        "taps": {
+          "setup_ps": 9188,
+          "hold_ps": 401
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 574,
+            "setup_ps": 486
+          },
+          "recalibrate": {
+            "hold_ps": 190,
+            "setup_ps": 813
+          }
+        },
+        "capture": {
+          "indices": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "margin_ps": -2284,
+          "resolved": false
+        },
+        "code_lead_ps": 9725,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1501,
+        "slew": [
+          "control/_196_/Y",
+          650.1369
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          11.0933
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ss_n40C_1v28": {
+      "0": {
+        "controller": {
+          "setup_ps": -6798,
+          "hold_ps": 2580
+        },
+        "probe": {
+          "setup_ps": 4765,
+          "hold_ps": 3581
+        },
+        "taps": {
+          "setup_ps": 7666,
+          "hold_ps": 1095
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1729,
+            "setup_ps": 2647
+          },
+          "recalibrate": {
+            "hold_ps": 680,
+            "setup_ps": 3491
+          }
+        },
+        "capture": {
+          "indices": [
+            7,
+            8,
+            8,
+            9
+          ],
+          "margin_ps": 754,
+          "resolved": true
+        },
+        "code_lead_ps": 9043,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 5401,
+        "slew": [
+          "control/_293_/Y",
+          1220.142
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          3.1293
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": -6954,
+          "hold_ps": 2532
+        },
+        "probe": {
+          "setup_ps": 4700,
+          "hold_ps": 3527
+        },
+        "taps": {
+          "setup_ps": 7620,
+          "hold_ps": 1049
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1748,
+            "setup_ps": 2705
+          },
+          "recalibrate": {
+            "hold_ps": 709,
+            "setup_ps": 3548
+          }
+        },
+        "capture": {
+          "indices": [
+            7,
+            8,
+            8,
+            10
+          ],
+          "margin_ps": -3219,
+          "resolved": false
+        },
+        "code_lead_ps": 8958,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 5410,
+        "slew": [
+          "control/_293_/Y",
+          1220.142
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          3.1293
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": -7575,
+          "hold_ps": 2340
+        },
+        "probe": {
+          "setup_ps": 4442,
+          "hold_ps": 3312
+        },
+        "taps": {
+          "setup_ps": 7438,
+          "hold_ps": 867
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1825,
+            "setup_ps": 2934
+          },
+          "recalibrate": {
+            "hold_ps": 824,
+            "setup_ps": 3778
+          }
+        },
+        "capture": {
+          "indices": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "margin_ps": -6771,
+          "resolved": false
+        },
+        "code_lead_ps": 8623,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 5448,
+        "slew": [
+          "control/_293_/Y",
+          1220.142
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          3.1293
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ss_n40C_1v35": {
+      "0": {
+        "controller": {
+          "setup_ps": -1434,
+          "hold_ps": 1913
+        },
+        "probe": {
+          "setup_ps": 6359,
+          "hold_ps": 2614
+        },
+        "taps": {
+          "setup_ps": 8312,
+          "hold_ps": 860
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1225,
+            "setup_ps": 1751
+          },
+          "recalibrate": {
+            "hold_ps": 440,
+            "setup_ps": 2384
+          }
+        },
+        "capture": {
+          "indices": [
+            5,
+            6,
+            6,
+            7
+          ],
+          "margin_ps": 1149,
+          "resolved": true
+        },
+        "code_lead_ps": 9398,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 3767,
+        "slew": [
+          "control/_293_/Y",
+          7467.7672
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          29.7373
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": -1540,
+          "hold_ps": 1877
+        },
+        "probe": {
+          "setup_ps": 6313,
+          "hold_ps": 2574
+        },
+        "taps": {
+          "setup_ps": 8278,
+          "hold_ps": 826
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1240,
+            "setup_ps": 1792
+          },
+          "recalibrate": {
+            "hold_ps": 462,
+            "setup_ps": 2426
+          }
+        },
+        "capture": {
+          "indices": [
+            5,
+            6,
+            6,
+            7
+          ],
+          "margin_ps": 629,
+          "resolved": true
+        },
+        "code_lead_ps": 9337,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 3767,
+        "slew": [
+          "control/_293_/Y",
+          7467.7672
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          29.7373
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": -1961,
+          "hold_ps": 1737
+        },
+        "probe": {
+          "setup_ps": 6125,
+          "hold_ps": 2413
+        },
+        "taps": {
+          "setup_ps": 8141,
+          "hold_ps": 691
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1299,
+            "setup_ps": 1954
+          },
+          "recalibrate": {
+            "hold_ps": 550,
+            "setup_ps": 2591
+          }
+        },
+        "capture": {
+          "indices": [
+            5,
+            6,
+            6,
+            7
+          ],
+          "margin_ps": -1449,
+          "resolved": false
+        },
+        "code_lead_ps": 9092,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 3769,
+        "slew": [
+          "control/_293_/Y",
+          7467.7672
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          29.7373
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ss_n40C_1v40": {
+      "0": {
+        "controller": {
+          "setup_ps": 882,
+          "hold_ps": 1592
+        },
+        "probe": {
+          "setup_ps": 7045,
+          "hold_ps": 2170
+        },
+        "taps": {
+          "setup_ps": 8623,
+          "hold_ps": 730
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1021,
+            "setup_ps": 1367
+          },
+          "recalibrate": {
+            "hold_ps": 359,
+            "setup_ps": 1874
+          }
+        },
+        "capture": {
+          "indices": [
+            4,
+            5,
+            5,
+            6
+          ],
+          "margin_ps": 1341,
+          "resolved": true
+        },
+        "code_lead_ps": 9542,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 3100,
+        "slew": [
+          "control/_293_/Y",
+          8026.8106
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          41.1353
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 798,
+          "hold_ps": 1563
+        },
+        "probe": {
+          "setup_ps": 7006,
+          "hold_ps": 2136
+        },
+        "taps": {
+          "setup_ps": 8594,
+          "hold_ps": 701
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1033,
+            "setup_ps": 1400
+          },
+          "recalibrate": {
+            "hold_ps": 377,
+            "setup_ps": 1909
+          }
+        },
+        "capture": {
+          "indices": [
+            4,
+            5,
+            5,
+            6
+          ],
+          "margin_ps": 955,
+          "resolved": true
+        },
+        "code_lead_ps": 9491,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 3100,
+        "slew": [
+          "control/_293_/Y",
+          8026.8106
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          41.1353
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 456,
+          "hold_ps": 1446
+        },
+        "probe": {
+          "setup_ps": 6850,
+          "hold_ps": 2000
+        },
+        "taps": {
+          "setup_ps": 8478,
+          "hold_ps": 586
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 1083,
+            "setup_ps": 1534
+          },
+          "recalibrate": {
+            "hold_ps": 452,
+            "setup_ps": 2045
+          }
+        },
+        "capture": {
+          "indices": [
+            5,
+            5,
+            5,
+            6
+          ],
+          "margin_ps": -4012,
+          "resolved": false
+        },
+        "code_lead_ps": 9288,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 3101,
+        "slew": [
+          "control/_293_/Y",
+          8026.8106
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          41.1353
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ss_n40C_1v44": {
+      "0": {
+        "controller": {
+          "setup_ps": 2227,
+          "hold_ps": 1387
+        },
+        "probe": {
+          "setup_ps": 7430,
+          "hold_ps": 1898
+        },
+        "taps": {
+          "setup_ps": 8822,
+          "hold_ps": 651
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 896,
+            "setup_ps": 1151
+          },
+          "recalibrate": {
+            "hold_ps": 316,
+            "setup_ps": 1571
+          }
+        },
+        "capture": {
+          "indices": [
+            4,
+            4,
+            5,
+            5
+          ],
+          "margin_ps": 306,
+          "resolved": true
+        },
+        "code_lead_ps": 9624,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 2531,
+        "slew": [
+          "control/_293_/Y",
+          3272.1627
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          19.7553
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 2155,
+          "hold_ps": 1361
+        },
+        "probe": {
+          "setup_ps": 7396,
+          "hold_ps": 1868
+        },
+        "taps": {
+          "setup_ps": 8796,
+          "hold_ps": 625
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 907,
+            "setup_ps": 1180
+          },
+          "recalibrate": {
+            "hold_ps": 333,
+            "setup_ps": 1601
+          }
+        },
+        "capture": {
+          "indices": [
+            4,
+            4,
+            5,
+            5
+          ],
+          "margin_ps": -97,
+          "resolved": false
+        },
+        "code_lead_ps": 9580,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 2531,
+        "slew": [
+          "control/_293_/Y",
+          3272.1627
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          19.7553
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 1860,
+          "hold_ps": 1259
+        },
+        "probe": {
+          "setup_ps": 7260,
+          "hold_ps": 1747
+        },
+        "taps": {
+          "setup_ps": 8693,
+          "hold_ps": 522
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 952,
+            "setup_ps": 1295
+          },
+          "recalibrate": {
+            "hold_ps": 399,
+            "setup_ps": 1720
+          }
+        },
+        "capture": {
+          "indices": [
+            4,
+            4,
+            5,
+            5
+          ],
+          "margin_ps": -1706,
+          "resolved": false
+        },
+        "code_lead_ps": 9402,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 2532,
+        "slew": [
+          "control/_293_/Y",
+          3272.1627
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          19.7553
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ss_n40C_1v60": {
+      "0": {
+        "controller": {
+          "setup_ps": 5237,
+          "hold_ps": 924
+        },
+        "probe": {
+          "setup_ps": 8360,
+          "hold_ps": 1267
+        },
+        "taps": {
+          "setup_ps": 9247,
+          "hold_ps": 447
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 605,
+            "setup_ps": 652
+          },
+          "recalibrate": {
+            "hold_ps": 209,
+            "setup_ps": 921
+          }
+        },
+        "capture": {
+          "indices": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "margin_ps": 189,
+          "resolved": true
+        },
+        "code_lead_ps": 9789,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1680,
+        "slew": [
+          "control/_196_/Y",
+          406.0878
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          4.8313
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 5193,
+          "hold_ps": 907
+        },
+        "probe": {
+          "setup_ps": 8337,
+          "hold_ps": 1246
+        },
+        "taps": {
+          "setup_ps": 9229,
+          "hold_ps": 429
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 613,
+            "setup_ps": 671
+          },
+          "recalibrate": {
+            "hold_ps": 220,
+            "setup_ps": 941
+          }
+        },
+        "capture": {
+          "indices": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "margin_ps": -117,
+          "resolved": false
+        },
+        "code_lead_ps": 9759,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1680,
+        "slew": [
+          "control/_196_/Y",
+          406.0878
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          4.8313
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 5000,
+          "hold_ps": 838
+        },
+        "probe": {
+          "setup_ps": 8244,
+          "hold_ps": 1163
+        },
+        "taps": {
+          "setup_ps": 9157,
+          "hold_ps": 357
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 644,
+            "setup_ps": 746
+          },
+          "recalibrate": {
+            "hold_ps": 267,
+            "setup_ps": 1020
+          }
+        },
+        "capture": {
+          "indices": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "margin_ps": -1343,
+          "resolved": false
+        },
+        "code_lead_ps": 9640,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1680,
+        "slew": [
+          "control/_196_/Y",
+          406.0878
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          4.8313
+        ],
+        "electrical_violations": false
+      }
+    },
+    "ss_n40C_1v76": {
+      "0": {
+        "controller": {
+          "setup_ps": 6650,
+          "hold_ps": 665
+        },
+        "probe": {
+          "setup_ps": 8766,
+          "hold_ps": 958
+        },
+        "taps": {
+          "setup_ps": 9478,
+          "hold_ps": 323
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 477,
+            "setup_ps": 417
+          },
+          "recalibrate": {
+            "hold_ps": 174,
+            "setup_ps": 610
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            3
+          ],
+          "margin_ps": 266,
+          "resolved": true
+        },
+        "code_lead_ps": 9856,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1070,
+        "slew": [
+          "control/_196_/Y",
+          681.1234
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          11.1683
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 6618,
+          "hold_ps": 658
+        },
+        "probe": {
+          "setup_ps": 8749,
+          "hold_ps": 942
+        },
+        "taps": {
+          "setup_ps": 9464,
+          "hold_ps": 309
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 483,
+            "setup_ps": 431
+          },
+          "recalibrate": {
+            "hold_ps": 183,
+            "setup_ps": 625
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            3
+          ],
+          "margin_ps": 70,
+          "resolved": true
+        },
+        "code_lead_ps": 9833,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1070,
+        "slew": [
+          "control/_196_/Y",
+          681.1234
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          11.1683
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 6481,
+          "hold_ps": 610
+        },
+        "probe": {
+          "setup_ps": 8678,
+          "hold_ps": 878
+        },
+        "taps": {
+          "setup_ps": 9408,
+          "hold_ps": 254
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 508,
+            "setup_ps": 487
+          },
+          "recalibrate": {
+            "hold_ps": 220,
+            "setup_ps": 687
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "margin_ps": -1512,
+          "resolved": false
+        },
+        "code_lead_ps": 9743,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 1071,
+        "slew": [
+          "control/_196_/Y",
+          681.1234
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          11.1683
+        ],
+        "electrical_violations": false
+      }
+    },
+    "tt_025C_1v80": {
+      "0": {
+        "controller": {
+          "setup_ps": 8016,
+          "hold_ps": 411
+        },
+        "probe": {
+          "setup_ps": 9246,
+          "hold_ps": 613
+        },
+        "taps": {
+          "setup_ps": 9662,
+          "hold_ps": 215
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 323,
+            "setup_ps": 196
+          },
+          "recalibrate": {
+            "hold_ps": 122,
+            "setup_ps": 323
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": 340,
+          "resolved": true
+        },
+        "code_lead_ps": 9922,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 764,
+        "slew": [
+          "control/_196_/Y",
+          953.1197
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          26.6313
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 7998,
+          "hold_ps": 407
+        },
+        "probe": {
+          "setup_ps": 9235,
+          "hold_ps": 602
+        },
+        "taps": {
+          "setup_ps": 9653,
+          "hold_ps": 205
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 327,
+            "setup_ps": 204
+          },
+          "recalibrate": {
+            "hold_ps": 129,
+            "setup_ps": 333
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": 234,
+          "resolved": true
+        },
+        "code_lead_ps": 9906,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 764,
+        "slew": [
+          "control/_196_/Y",
+          953.1197
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          26.6313
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 7908,
+          "hold_ps": 387
+        },
+        "probe": {
+          "setup_ps": 9188,
+          "hold_ps": 558
+        },
+        "taps": {
+          "setup_ps": 9614,
+          "hold_ps": 167
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 344,
+            "setup_ps": 240
+          },
+          "recalibrate": {
+            "hold_ps": 153,
+            "setup_ps": 371
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": -190,
+          "resolved": false
+        },
+        "code_lead_ps": 9846,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 765,
+        "slew": [
+          "control/_196_/Y",
+          953.1197
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          26.6313
+        ],
+        "electrical_violations": false
+      }
+    },
+    "tt_100C_1v80": {
+      "0": {
+        "controller": {
+          "setup_ps": 8059,
+          "hold_ps": 416
+        },
+        "probe": {
+          "setup_ps": 9257,
+          "hold_ps": 610
+        },
+        "taps": {
+          "setup_ps": 9660,
+          "hold_ps": 219
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 326,
+            "setup_ps": 165
+          },
+          "recalibrate": {
+            "hold_ps": 118,
+            "setup_ps": 301
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": 426,
+          "resolved": true
+        },
+        "code_lead_ps": 9930,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 772,
+        "slew": [
+          "control/_196_/Y",
+          978.5555
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          29.3323
+        ],
+        "electrical_violations": false
+      },
+      "1": {
+        "controller": {
+          "setup_ps": 8041,
+          "hold_ps": 412
+        },
+        "probe": {
+          "setup_ps": 9245,
+          "hold_ps": 599
+        },
+        "taps": {
+          "setup_ps": 9650,
+          "hold_ps": 210
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 331,
+            "setup_ps": 174
+          },
+          "recalibrate": {
+            "hold_ps": 124,
+            "setup_ps": 311
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": 319,
+          "resolved": true
+        },
+        "code_lead_ps": 9915,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 772,
+        "slew": [
+          "control/_196_/Y",
+          978.5555
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          29.3323
+        ],
+        "electrical_violations": false
+      },
+      "5": {
+        "controller": {
+          "setup_ps": 7952,
+          "hold_ps": 387
+        },
+        "probe": {
+          "setup_ps": 9198,
+          "hold_ps": 554
+        },
+        "taps": {
+          "setup_ps": 9611,
+          "hold_ps": 171
+        },
+        "inputs": {
+          "rst": {
+            "hold_ps": 348,
+            "setup_ps": 208
+          },
+          "recalibrate": {
+            "hold_ps": 149,
+            "setup_ps": 349
+          }
+        },
+        "capture": {
+          "indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "margin_ps": -109,
+          "resolved": false
+        },
+        "code_lead_ps": 9855,
+        "pulse_checks": 90,
+        "pulse_floor_ps": 773,
+        "slew": [
+          "control/_196_/Y",
+          978.5555
+        ],
+        "capacitance": [
+          "control/_293_/Y",
+          29.3323
+        ],
+        "electrical_violations": false
+      }
+    }
+  }
+}

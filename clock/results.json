@@ -1,0 +1,742 @@
+{
+  "wave_clock": {
+    "area_um2": 1027.0,
+    "mapped_area_um2": 969.68,
+    "mapped_sequential_um2": 440.4224,
+    "mapped_combinational_um2": 529.2576,
+    "clock_sinks": 22,
+    "endpoints": 18,
+    "uncertainty_ps": 20,
+    "core_um": 100,
+    "or_seed": -1,
+    "threads": 4,
+    "tools": {
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+      "sta": "OpenSTA 2.7.0 9c9b5659d6"
+    },
+    "rtl_sha256": "e56451f34a61e257c293a73f0b237c7dea7cf3958cd1cbe5095a81db554e9646",
+    "sha256": {
+      "mapped.v": "75f8c770b26870912f0eb6395b4be9e60403ec78ef6e4aa7f56e010b65f5e0f8",
+      "routed.v": "b586472fd233523ba89089e938dc6f37ba6953ce9597f9a0ade60f1ef5ee34c8",
+      "routed.spef": "a54863330af2ee5c6d158c2b55080d2b6b1617c6a79b4396b67409b0a60e4987",
+      "route.tcl": "0246dfe4c30b6234f2f71492b4a1628919f1fa186a19b1733ff42a504dd87f27",
+      "equivalence.json": "167dc9ae38f6526a86abfad5ab9e06c0057139c8c21f1cf4099ef3bc636bf706",
+      "measure.tcl": "9493e74f8bb7b89bb2c79268c17247d3d61cefecce5ecb88803acf507c40b6a5",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+      "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46"
+    },
+    "corners": {
+      "tt_025C_1v80": {
+        "0": {
+          "data_floor_ps": 1802,
+          "hold_slack_ps": 412,
+          "inputs": {
+            "rst": {
+              "hold_ps": 290,
+              "setup_ps": 405
+            },
+            "recalibrate": {
+              "hold_ps": -34,
+              "setup_ps": 448
+            },
+            "taps[0]": {
+              "hold_ps": 331,
+              "setup_ps": -207
+            },
+            "taps[1]": {
+              "hold_ps": 331,
+              "setup_ps": -207
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 702,
+              "late_ps": 741
+            },
+            "clk_code[1]": {
+              "early_ps": 707,
+              "late_ps": 750
+            },
+            "clk_req": {
+              "early_ps": 709,
+              "late_ps": 745
+            },
+            "fault": {
+              "early_ps": 697,
+              "late_ps": 724
+            },
+            "probe": {
+              "early_ps": 710,
+              "late_ps": 757
+            },
+            "run": {
+              "early_ps": 702,
+              "late_ps": 730
+            }
+          },
+          "pulse_floor_ps": 723,
+          "pulse_checks": 44,
+          "min_period_ps": 1802
+        },
+        "1": {
+          "data_floor_ps": 1823,
+          "hold_slack_ps": 408,
+          "inputs": {
+            "rst": {
+              "hold_ps": 294,
+              "setup_ps": 415
+            },
+            "recalibrate": {
+              "hold_ps": -26,
+              "setup_ps": 458
+            },
+            "taps[0]": {
+              "hold_ps": 334,
+              "setup_ps": -203
+            },
+            "taps[1]": {
+              "hold_ps": 335,
+              "setup_ps": -203
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 695,
+              "late_ps": 748
+            },
+            "clk_code[1]": {
+              "early_ps": 700,
+              "late_ps": 758
+            },
+            "clk_req": {
+              "early_ps": 702,
+              "late_ps": 753
+            },
+            "fault": {
+              "early_ps": 690,
+              "late_ps": 731
+            },
+            "probe": {
+              "early_ps": 703,
+              "late_ps": 764
+            },
+            "run": {
+              "early_ps": 694,
+              "late_ps": 737
+            }
+          },
+          "pulse_floor_ps": 723,
+          "pulse_checks": 44,
+          "min_period_ps": 1823
+        },
+        "5": {
+          "data_floor_ps": 1907,
+          "hold_slack_ps": 391,
+          "inputs": {
+            "rst": {
+              "hold_ps": 310,
+              "setup_ps": 455
+            },
+            "recalibrate": {
+              "hold_ps": 3,
+              "setup_ps": 500
+            },
+            "taps[0]": {
+              "hold_ps": 348,
+              "setup_ps": -189
+            },
+            "taps[1]": {
+              "hold_ps": 348,
+              "setup_ps": -189
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 667,
+              "late_ps": 778
+            },
+            "clk_code[1]": {
+              "early_ps": 671,
+              "late_ps": 787
+            },
+            "clk_req": {
+              "early_ps": 674,
+              "late_ps": 782
+            },
+            "fault": {
+              "early_ps": 662,
+              "late_ps": 760
+            },
+            "probe": {
+              "early_ps": 675,
+              "late_ps": 794
+            },
+            "run": {
+              "early_ps": 666,
+              "late_ps": 767
+            }
+          },
+          "pulse_floor_ps": 723,
+          "pulse_checks": 44,
+          "min_period_ps": 1907
+        }
+      },
+      "ff_n40C_1v95": {
+        "0": {
+          "data_floor_ps": 1004,
+          "hold_slack_ps": 254,
+          "inputs": {
+            "rst": {
+              "hold_ps": 208,
+              "setup_ps": 148
+            },
+            "recalibrate": {
+              "hold_ps": 0,
+              "setup_ps": 188
+            },
+            "taps[0]": {
+              "hold_ps": 239,
+              "setup_ps": -130
+            },
+            "taps[1]": {
+              "hold_ps": 239,
+              "setup_ps": -130
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 467,
+              "late_ps": 492
+            },
+            "clk_code[1]": {
+              "early_ps": 471,
+              "late_ps": 498
+            },
+            "clk_req": {
+              "early_ps": 473,
+              "late_ps": 495
+            },
+            "fault": {
+              "early_ps": 464,
+              "late_ps": 479
+            },
+            "probe": {
+              "early_ps": 474,
+              "late_ps": 504
+            },
+            "run": {
+              "early_ps": 468,
+              "late_ps": 484
+            }
+          },
+          "pulse_floor_ps": 472,
+          "pulse_checks": 44,
+          "min_period_ps": 1004
+        },
+        "1": {
+          "data_floor_ps": 1013,
+          "hold_slack_ps": 252,
+          "inputs": {
+            "rst": {
+              "hold_ps": 211,
+              "setup_ps": 154
+            },
+            "recalibrate": {
+              "hold_ps": 5,
+              "setup_ps": 194
+            },
+            "taps[0]": {
+              "hold_ps": 241,
+              "setup_ps": -128
+            },
+            "taps[1]": {
+              "hold_ps": 241,
+              "setup_ps": -128
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 463,
+              "late_ps": 496
+            },
+            "clk_code[1]": {
+              "early_ps": 466,
+              "late_ps": 503
+            },
+            "clk_req": {
+              "early_ps": 468,
+              "late_ps": 500
+            },
+            "fault": {
+              "early_ps": 460,
+              "late_ps": 484
+            },
+            "probe": {
+              "early_ps": 469,
+              "late_ps": 509
+            },
+            "run": {
+              "early_ps": 463,
+              "late_ps": 489
+            }
+          },
+          "pulse_floor_ps": 472,
+          "pulse_checks": 44,
+          "min_period_ps": 1013
+        },
+        "5": {
+          "data_floor_ps": 1062,
+          "hold_slack_ps": 241,
+          "inputs": {
+            "rst": {
+              "hold_ps": 221,
+              "setup_ps": 178
+            },
+            "recalibrate": {
+              "hold_ps": 24,
+              "setup_ps": 219
+            },
+            "taps[0]": {
+              "hold_ps": 251,
+              "setup_ps": -118
+            },
+            "taps[1]": {
+              "hold_ps": 251,
+              "setup_ps": -118
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 444,
+              "late_ps": 516
+            },
+            "clk_code[1]": {
+              "early_ps": 447,
+              "late_ps": 523
+            },
+            "clk_req": {
+              "early_ps": 449,
+              "late_ps": 520
+            },
+            "fault": {
+              "early_ps": 441,
+              "late_ps": 503
+            },
+            "probe": {
+              "early_ps": 450,
+              "late_ps": 530
+            },
+            "run": {
+              "early_ps": 445,
+              "late_ps": 508
+            }
+          },
+          "pulse_floor_ps": 472,
+          "pulse_checks": 44,
+          "min_period_ps": 1062
+        }
+      },
+      "ss_n40C_1v40": {
+        "0": {
+          "data_floor_ps": 7612,
+          "hold_slack_ps": 1634,
+          "inputs": {
+            "rst": {
+              "hold_ps": 869,
+              "setup_ps": 2278
+            },
+            "recalibrate": {
+              "hold_ps": -314,
+              "setup_ps": 2390
+            },
+            "taps[0]": {
+              "hold_ps": 1000,
+              "setup_ps": -290
+            },
+            "taps[1]": {
+              "hold_ps": 1000,
+              "setup_ps": -290
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 2206,
+              "late_ps": 2624
+            },
+            "clk_code[1]": {
+              "early_ps": 2214,
+              "late_ps": 2648
+            },
+            "clk_req": {
+              "early_ps": 2245,
+              "late_ps": 2653
+            },
+            "fault": {
+              "early_ps": 2216,
+              "late_ps": 2571
+            },
+            "probe": {
+              "early_ps": 2223,
+              "late_ps": 2678
+            },
+            "run": {
+              "early_ps": 2225,
+              "late_ps": 2593
+            }
+          },
+          "pulse_floor_ps": 2959,
+          "pulse_checks": 44,
+          "min_period_ps": 7612
+        },
+        "1": {
+          "data_floor_ps": 7696,
+          "hold_slack_ps": 1618,
+          "inputs": {
+            "rst": {
+              "hold_ps": 880,
+              "setup_ps": 2317
+            },
+            "recalibrate": {
+              "hold_ps": -291,
+              "setup_ps": 2430
+            },
+            "taps[0]": {
+              "hold_ps": 1010,
+              "setup_ps": -281
+            },
+            "taps[1]": {
+              "hold_ps": 1010,
+              "setup_ps": -281
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 2184,
+              "late_ps": 2650
+            },
+            "clk_code[1]": {
+              "early_ps": 2192,
+              "late_ps": 2675
+            },
+            "clk_req": {
+              "early_ps": 2222,
+              "late_ps": 2680
+            },
+            "fault": {
+              "early_ps": 2193,
+              "late_ps": 2596
+            },
+            "probe": {
+              "early_ps": 2201,
+              "late_ps": 2705
+            },
+            "run": {
+              "early_ps": 2203,
+              "late_ps": 2619
+            }
+          },
+          "pulse_floor_ps": 2961,
+          "pulse_checks": 44,
+          "min_period_ps": 7696
+        },
+        "5": {
+          "data_floor_ps": 8033,
+          "hold_slack_ps": 1553,
+          "inputs": {
+            "rst": {
+              "hold_ps": 923,
+              "setup_ps": 2475
+            },
+            "recalibrate": {
+              "hold_ps": -201,
+              "setup_ps": 2587
+            },
+            "taps[0]": {
+              "hold_ps": 1049,
+              "setup_ps": -242
+            },
+            "taps[1]": {
+              "hold_ps": 1049,
+              "setup_ps": -242
+            }
+          },
+          "outputs": {
+            "clk_code[0]": {
+              "early_ps": 2096,
+              "late_ps": 2755
+            },
+            "clk_code[1]": {
+              "early_ps": 2104,
+              "late_ps": 2781
+            },
+            "clk_req": {
+              "early_ps": 2132,
+              "late_ps": 2786
+            },
+            "fault": {
+              "early_ps": 2105,
+              "late_ps": 2699
+            },
+            "probe": {
+              "early_ps": 2112,
+              "late_ps": 2812
+            },
+            "run": {
+              "early_ps": 2114,
+              "late_ps": 2723
+            }
+          },
+          "pulse_floor_ps": 2968,
+          "pulse_checks": 44,
+          "min_period_ps": 8033
+        }
+      }
+    }
+  },
+  "wave_clock_bridge": {
+    "area_um2": 164.0,
+    "mapped_area_um2": 136.3808,
+    "mapped_sequential_um2": 100.096,
+    "mapped_combinational_um2": 36.2848,
+    "clock_sinks": 5,
+    "endpoints": 4,
+    "uncertainty_ps": 20,
+    "core_um": 100,
+    "or_seed": -1,
+    "threads": 4,
+    "tools": {
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+      "sta": "OpenSTA 2.7.0 9c9b5659d6"
+    },
+    "rtl_sha256": "e56451f34a61e257c293a73f0b237c7dea7cf3958cd1cbe5095a81db554e9646",
+    "sha256": {
+      "mapped.v": "01a84ad1f16a007770fe646c24df434ba8c707469aee2077b4b917ed38f0154c",
+      "routed.v": "6023e87ccb4c7313f6839621dd1f2df1334b0807e493a1fff915e3d89a942bfd",
+      "routed.spef": "8f7dbce4491847cececd375c7da0ae15d49de46b3615b9a5438aafedc8690ce9",
+      "route.tcl": "0246dfe4c30b6234f2f71492b4a1628919f1fa186a19b1733ff42a504dd87f27",
+      "equivalence.json": "3581fb86a7c9cdfb8fa2fb5c9354085324ced3a25bd2a9322ad88768ba8a8701",
+      "measure.tcl": "9493e74f8bb7b89bb2c79268c17247d3d61cefecce5ecb88803acf507c40b6a5",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+      "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46"
+    },
+    "corners": {
+      "tt_025C_1v80": {
+        "0": {
+          "data_floor_ps": 697,
+          "hold_slack_ps": 386,
+          "inputs": {
+            "rst": {
+              "hold_ps": 201,
+              "setup_ps": -18
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 623,
+              "late_ps": 673
+            },
+            "launch_enable": {
+              "early_ps": 634,
+              "late_ps": 693
+            }
+          },
+          "pulse_floor_ps": 563,
+          "pulse_checks": 10,
+          "min_period_ps": 697
+        },
+        "1": {
+          "data_floor_ps": 706,
+          "hold_slack_ps": 380,
+          "inputs": {
+            "rst": {
+              "hold_ps": 204,
+              "setup_ps": -14
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 617,
+              "late_ps": 680
+            },
+            "launch_enable": {
+              "early_ps": 627,
+              "late_ps": 700
+            }
+          },
+          "pulse_floor_ps": 563,
+          "pulse_checks": 10,
+          "min_period_ps": 706
+        },
+        "5": {
+          "data_floor_ps": 740,
+          "hold_slack_ps": 355,
+          "inputs": {
+            "rst": {
+              "hold_ps": 217,
+              "setup_ps": 2
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 592,
+              "late_ps": 707
+            },
+            "launch_enable": {
+              "early_ps": 602,
+              "late_ps": 727
+            }
+          },
+          "pulse_floor_ps": 565,
+          "pulse_checks": 10,
+          "min_period_ps": 740
+        }
+      },
+      "ff_n40C_1v95": {
+        "0": {
+          "data_floor_ps": 445,
+          "hold_slack_ps": 237,
+          "inputs": {
+            "rst": {
+              "hold_ps": 147,
+              "setup_ps": -17
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 413,
+              "late_ps": 446
+            },
+            "launch_enable": {
+              "early_ps": 421,
+              "late_ps": 461
+            }
+          },
+          "pulse_floor_ps": 328,
+          "pulse_checks": 10,
+          "min_period_ps": 445
+        },
+        "1": {
+          "data_floor_ps": 450,
+          "hold_slack_ps": 233,
+          "inputs": {
+            "rst": {
+              "hold_ps": 149,
+              "setup_ps": -15
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 409,
+              "late_ps": 451
+            },
+            "launch_enable": {
+              "early_ps": 417,
+              "late_ps": 466
+            }
+          },
+          "pulse_floor_ps": 328,
+          "pulse_checks": 10,
+          "min_period_ps": 450
+        },
+        "5": {
+          "data_floor_ps": 473,
+          "hold_slack_ps": 217,
+          "inputs": {
+            "rst": {
+              "hold_ps": 158,
+              "setup_ps": -4
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 392,
+              "late_ps": 469
+            },
+            "launch_enable": {
+              "early_ps": 400,
+              "late_ps": 484
+            }
+          },
+          "pulse_floor_ps": 330,
+          "pulse_checks": 10,
+          "min_period_ps": 473
+        }
+      },
+      "ss_n40C_1v40": {
+        "0": {
+          "data_floor_ps": 2908,
+          "hold_slack_ps": 1586,
+          "inputs": {
+            "rst": {
+              "hold_ps": 520,
+              "setup_ps": 344
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 1863,
+              "late_ps": 2361
+            },
+            "launch_enable": {
+              "early_ps": 1883,
+              "late_ps": 2417
+            }
+          },
+          "pulse_floor_ps": 2942,
+          "pulse_checks": 10,
+          "min_period_ps": 2942
+        },
+        "1": {
+          "data_floor_ps": 2936,
+          "hold_slack_ps": 1564,
+          "inputs": {
+            "rst": {
+              "hold_ps": 529,
+              "setup_ps": 354
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 1845,
+              "late_ps": 2385
+            },
+            "launch_enable": {
+              "early_ps": 1864,
+              "late_ps": 2442
+            }
+          },
+          "pulse_floor_ps": 2946,
+          "pulse_checks": 10,
+          "min_period_ps": 2946
+        },
+        "5": {
+          "data_floor_ps": 3051,
+          "hold_slack_ps": 1477,
+          "inputs": {
+            "rst": {
+              "hold_ps": 562,
+              "setup_ps": 396
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 1770,
+              "late_ps": 2479
+            },
+            "launch_enable": {
+              "early_ps": 1789,
+              "late_ps": 2538
+            }
+          },
+          "pulse_floor_ps": 2965,
+          "pulse_checks": 10,
+          "min_period_ps": 3051
+        }
+      }
+    }
+  }
+}

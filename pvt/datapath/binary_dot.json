@@ -1,0 +1,789 @@
+{
+  "design": "binary_dot",
+  "top": "binary_dot_wave",
+  "step_ps": 100,
+  "jitter_ps": 5,
+  "drift_ppm": 1000,
+  "uncertainty_ps": 20,
+  "guard_ps": 20,
+  "cycles": 2,
+  "phase_ps": 0,
+  "launch_bits": 19,
+  "capture_bits": 4,
+  "internal_pins": 72,
+  "pulse_checks": 46,
+  "sha256": {
+    "routed.v": "b7b2008cd9d0a4e91f0a09d7dd245f83d42d564e5083253006e65e3994ec51a4",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "mapped.v": "50e636a26a84a7168afe94f2bce13581795c16bd0faf1e72d7fa77675f19a371",
+    "routed.spef": "b003a9459518c007fed7860bd69e847002a9d5c41c69d7da5c4dd9c5f0c82228",
+    "timing.json": "1ff7c060b07d7afd0b3f061649f7e3e36fd031f8057fd34085225d7734124b76",
+    "cells.v": "28a27ba27298a428b682886d1e0834a027fd15e4874cc1ccdee10379fa22486d"
+  },
+  "corners": {
+    "ff_n40C_1v95": {
+      "lib_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+      "timing_sha256": "59937412b35ad475b23671317f2cfca94cec21b18f267cdd44b194eb66acd40f",
+      "sdf_sha256": "7f85d67a57f980d3044dc762c01783aa26f41c096575ace4be7c2ce785615a89",
+      "raw_sdf_sha256": "e8da752d12d541c0c0fc97173a5dfbfe3b27e4ec574db21ef9f4c25f0bcf9fd9",
+      "slew_or_cap_violations": false,
+      "setup_ps": 3402,
+      "max_period_ps": 2097,
+      "internal_ps": 1123,
+      "pulse_min_period_ps": 492,
+      "directional_min_period_ps": 1461,
+      "directional_threshold_fs": 1440742,
+      "launch_setup_fs": 71786,
+      "launch_hold_fs": 10252,
+      "limiting": {
+        "setup": "_72_/D:fall",
+        "hold": "_71_/D:fall",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 1701,
+      "grid_ps": [
+        1800,
+        1900,
+        2000
+      ],
+      "margins_fs": [
+        92000,
+        190000,
+        90000
+      ],
+      "period_ps": 1900,
+      "in_range": true
+    },
+    "ss_n40C_1v40": {
+      "lib_sha256": "2c6c61b165c313a6eb18d805431f981cebf9cf138cec39a67d01ea99f63a4717",
+      "timing_sha256": "dfde5a90db1ad6a08553d4fe6971e607c9500d5fc1c7492c380001066c3cec84",
+      "sdf_sha256": "d64b5ff4a6b9d2f570a46c908fdb1412d157fc89bed39c2c6edf963ca79ce0c0",
+      "raw_sdf_sha256": "bf25d8af6b68922d8d5ea9216cf84898a823a4c90e3aef67bbdf87f48e9f3982",
+      "slew_or_cap_violations": false,
+      "setup_ps": 21817,
+      "max_period_ps": 11727,
+      "internal_ps": 8434,
+      "pulse_min_period_ps": 3002,
+      "directional_min_period_ps": 10335,
+      "directional_threshold_fs": 10314736,
+      "launch_setup_fs": 590359,
+      "launch_hold_fs": 105524,
+      "limiting": {
+        "setup": "_70_/D:fall",
+        "hold": "_71_/D:rise",
+        "internal": "wp_delay_5_3/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_5_2/X",
+          "wp_delay_5_3/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 10909,
+      "grid_ps": [
+        11000,
+        11100,
+        11200,
+        11300,
+        11400,
+        11500,
+        11600,
+        11700
+      ],
+      "margins_fs": [
+        75000,
+        174000,
+        274000,
+        374000,
+        310000,
+        210000,
+        110000,
+        10000
+      ],
+      "period_ps": 11300,
+      "in_range": true
+    },
+    "tt_025C_1v80": {
+      "lib_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+      "timing_sha256": "13a2b828bc57dfb88513c56ce6b8c85911265d1355d9f3d9c0dee1c018d5c445",
+      "sdf_sha256": "4845ab4a7e9fbdc1104d2a4fd40b4a44fcf832237f14488c247751b02e602e66",
+      "raw_sdf_sha256": "d68bbe8df345c04784f0cc898258488be660e6dcd856e0cec29562de78aba528",
+      "slew_or_cap_violations": false,
+      "setup_ps": 5221,
+      "max_period_ps": 3203,
+      "internal_ps": 1736,
+      "pulse_min_period_ps": 748,
+      "directional_min_period_ps": 2253,
+      "directional_threshold_fs": 2232686,
+      "launch_setup_fs": 89038,
+      "launch_hold_fs": 15361,
+      "limiting": {
+        "setup": "_72_/D:rise",
+        "hold": "_71_/D:fall",
+        "internal": "wp_delay_6_0/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "_52_/Y",
+          "wp_delay_6_0/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 2611,
+      "grid_ps": [
+        2700,
+        2800,
+        2900,
+        3000,
+        3100
+      ],
+      "margins_fs": [
+        81000,
+        181000,
+        281000,
+        195000,
+        94000
+      ],
+      "period_ps": 2900,
+      "in_range": true
+    },
+    "ff_100C_1v65": {
+      "lib_sha256": "913e67fc551be7e4e97fc031f3e72e5ef3251438ceeb44753f73b68df58f5650",
+      "timing_sha256": "f76720d976213f1b2dbb26a669481d6bb23875dfc310772a64cf3e6cd0c6bbab",
+      "sdf_sha256": "eba2960d4519849506642bac0ba5b4056e780ce354d4b20826d90b7f54235025",
+      "raw_sdf_sha256": "8f00ae4e4d3f51597ff94328428726e63a7950c5b7655d16bb7d695859ff28e5",
+      "slew_or_cap_violations": false,
+      "setup_ps": 4513,
+      "max_period_ps": 2801,
+      "internal_ps": 1371,
+      "pulse_min_period_ps": 600,
+      "directional_min_period_ps": 1841,
+      "directional_threshold_fs": 1820502,
+      "launch_setup_fs": 71311,
+      "launch_hold_fs": 16397,
+      "limiting": {
+        "setup": "_72_/D:fall",
+        "hold": "_71_/D:fall",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:negedge"
+      },
+      "min_period_ps": 2257,
+      "grid_ps": [
+        2300,
+        2400,
+        2500,
+        2600,
+        2700
+      ],
+      "margins_fs": [
+        35000,
+        135000,
+        235000,
+        193000,
+        93000
+      ],
+      "period_ps": 2500,
+      "in_range": true
+    },
+    "ff_100C_1v95": {
+      "lib_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+      "timing_sha256": "348922a718afbe5ae2fde98a5c0de5da8a31ef6e31ec2b5da403f1d168587e13",
+      "sdf_sha256": "4db98cf2ce2dd3b396af1493f4a70ec62347d0e208305148b7d8091a52d68bec",
+      "raw_sdf_sha256": "9c13de50d8c66de094a041b78f990ae54fccd3d71d9ffb4791ef6f28cd37deef",
+      "slew_or_cap_violations": false,
+      "setup_ps": 3484,
+      "max_period_ps": 2170,
+      "internal_ps": 1053,
+      "pulse_min_period_ps": 513,
+      "directional_min_period_ps": 1409,
+      "directional_threshold_fs": 1388220,
+      "launch_setup_fs": 61161,
+      "launch_hold_fs": 12073,
+      "limiting": {
+        "setup": "_72_/D:fall",
+        "hold": "_71_/D:fall",
+        "internal": "wp_delay_6_0/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_1/X",
+          "wp_delay_6_2/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:negedge"
+      },
+      "min_period_ps": 1742,
+      "grid_ps": [
+        1800,
+        1900,
+        2000,
+        2100
+      ],
+      "margins_fs": [
+        51000,
+        151000,
+        163000,
+        62000
+      ],
+      "period_ps": 2000,
+      "in_range": true
+    },
+    "ff_n40C_1v56": {
+      "lib_sha256": "d64f38f3e67f8adab818531901385dbd29c6a4805e6166f7166bcc3e9370ef88",
+      "timing_sha256": "e66446031f37804d88f9781b06f0d414f61e543cc6616541444b4281d2d8d879",
+      "sdf_sha256": "d7b448bc86ffa3c9ec7ba241bbf4cdc55d2987f2a6e66aa8d70d3a2b8dda2e13",
+      "raw_sdf_sha256": "db43e1c489bdeb90b3465f1c00a280dfdf7eb7720c4ccb54c7a10166d69d8b30",
+      "slew_or_cap_violations": false,
+      "setup_ps": 5748,
+      "max_period_ps": 3522,
+      "internal_ps": 1964,
+      "pulse_min_period_ps": 702,
+      "directional_min_period_ps": 2564,
+      "directional_threshold_fs": 2543965,
+      "launch_setup_fs": 98962,
+      "launch_hold_fs": 26204,
+      "limiting": {
+        "setup": "_72_/D:fall",
+        "hold": "_71_/D:fall",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 2874,
+      "grid_ps": [
+        2900,
+        3000,
+        3100,
+        3200,
+        3300,
+        3400,
+        3500
+      ],
+      "margins_fs": [
+        18000,
+        118000,
+        217000,
+        313000,
+        213000,
+        113000,
+        13000
+      ],
+      "period_ps": 3200,
+      "in_range": true
+    },
+    "ff_n40C_1v65": {
+      "lib_sha256": "dd777cb159bf2fc853773d74a3c3e8269b73869d25aae49d0f80f117df9631ee",
+      "timing_sha256": "e04f98195d4d81a02f30efd3e6950bd21a46a164027fe35c8801381fac98a848",
+      "sdf_sha256": "1d42c6f02129acd652bd0fa1c5beef4d04759c418a25df1437a9461b0cfa38d2",
+      "raw_sdf_sha256": "ffd9d84e7429ea8d6a318591b257225e5d027c4d9f0fb7f01812e31c0b7e9e07",
+      "slew_or_cap_violations": false,
+      "setup_ps": 4912,
+      "max_period_ps": 3017,
+      "internal_ps": 1671,
+      "pulse_min_period_ps": 625,
+      "directional_min_period_ps": 2178,
+      "directional_threshold_fs": 2157089,
+      "launch_setup_fs": 89287,
+      "launch_hold_fs": 20255,
+      "limiting": {
+        "setup": "_72_/D:fall",
+        "hold": "_71_/D:fall",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 2456,
+      "grid_ps": [
+        2500,
+        2600,
+        2700,
+        2800,
+        2900,
+        3000
+      ],
+      "margins_fs": [
+        36000,
+        136000,
+        236000,
+        209000,
+        109000,
+        9000
+      ],
+      "period_ps": 2700,
+      "in_range": true
+    },
+    "ff_n40C_1v76": {
+      "lib_sha256": "0f5b7ceef23114c3834870f86c2f90ea24d597622fcd5abd2916b1fb604e8a26",
+      "timing_sha256": "ed3f15391c10cd1f34dce42b15e9540f82b179388b6913ea5b7a873e7e43e0d9",
+      "sdf_sha256": "a6e47f553e45ba14b4e25f96573a03af4eccbb4da8881eb2c362c7d8a73fd9c9",
+      "raw_sdf_sha256": "aa59fae2b7152db9f35f27bb3bc77612691eb2f3ca427dcd10fc5c87628a3341",
+      "slew_or_cap_violations": false,
+      "setup_ps": 4196,
+      "max_period_ps": 2583,
+      "internal_ps": 1411,
+      "pulse_min_period_ps": 570,
+      "directional_min_period_ps": 1837,
+      "directional_threshold_fs": 1816631,
+      "launch_setup_fs": 80719,
+      "launch_hold_fs": 14754,
+      "limiting": {
+        "setup": "_72_/D:fall",
+        "hold": "_71_/D:fall",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 2098,
+      "grid_ps": [
+        2200,
+        2300,
+        2400,
+        2500
+      ],
+      "margins_fs": [
+        94000,
+        194000,
+        175000,
+        75000
+      ],
+      "period_ps": 2300,
+      "in_range": true
+    },
+    "ss_100C_1v40": {
+      "lib_sha256": "88c8ce95b6a7f333bd9e618fc765c3005fbeccfca2727226bd821c0d16fcaac8",
+      "timing_sha256": "e785e33bde0e5f89ccbd96c5146a1025ec6071fed08dec796a4d471e4c05b52c",
+      "sdf_sha256": "1cee66e75ac979d0730a3c30ade573c3889cb329d8fed0b18150dd98cd444b1c",
+      "raw_sdf_sha256": "861b5114452096dae9796c1e210589bed1a76c24e87b9f2647aaf3dc6e3afac5",
+      "slew_or_cap_violations": false,
+      "setup_ps": 15598,
+      "max_period_ps": 9242,
+      "internal_ps": 5545,
+      "pulse_min_period_ps": 2114,
+      "directional_min_period_ps": 7053,
+      "directional_threshold_fs": 7032698,
+      "launch_setup_fs": 375190,
+      "launch_hold_fs": 8023,
+      "limiting": {
+        "setup": "_69_/D:fall",
+        "hold": "_71_/D:rise",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 7799,
+      "grid_ps": [
+        7900,
+        8000,
+        8100,
+        8200,
+        8300,
+        8400,
+        8500,
+        8600,
+        8700,
+        8800,
+        8900,
+        9000,
+        9100,
+        9200
+      ],
+      "margins_fs": [
+        88000,
+        188000,
+        287000,
+        387000,
+        487000,
+        587000,
+        687000,
+        628000,
+        528000,
+        428000,
+        328000,
+        228000,
+        127000,
+        27000
+      ],
+      "period_ps": 8500,
+      "in_range": true
+    },
+    "ss_100C_1v60": {
+      "lib_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+      "timing_sha256": "862fdddd573b2c36915762b75a3c05fc74bbe16998523f04beca50a07b51e6c5",
+      "sdf_sha256": "4eb91bf7d977b773aaeac7158a42ca6b4d914daeb31e7c9df5308a34af94f630",
+      "raw_sdf_sha256": "4f18b7bf88a3c4c8fe05863eb35620a470a254da7d8718967dd2527279a9cd60",
+      "slew_or_cap_violations": false,
+      "setup_ps": 10490,
+      "max_period_ps": 6329,
+      "internal_ps": 3679,
+      "pulse_min_period_ps": 1456,
+      "directional_min_period_ps": 4695,
+      "directional_threshold_fs": 4674401,
+      "launch_setup_fs": 221442,
+      "launch_hold_fs": 6324,
+      "limiting": {
+        "setup": "_69_/D:fall",
+        "hold": "_71_/D:rise",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 5245,
+      "grid_ps": [
+        5300,
+        5400,
+        5500,
+        5600,
+        5700,
+        5800,
+        5900,
+        6000,
+        6100,
+        6200,
+        6300
+      ],
+      "margins_fs": [
+        44000,
+        144000,
+        244000,
+        344000,
+        444000,
+        518000,
+        418000,
+        318000,
+        217000,
+        117000,
+        17000
+      ],
+      "period_ps": 5800,
+      "in_range": true
+    },
+    "ss_n40C_1v28": {
+      "lib_sha256": "afd8201328f73996b7c80bf13909674ba7b483ec413dea3fca74831cec712578",
+      "timing_sha256": "f3bd0298ec59b190781bc8820b506884614fc486fbef00d1acb5b0287074e6e6",
+      "sdf_sha256": "8c7c8fff02ca657a2cc46e2d29641f347f15c33b381187fb25050082b772971f",
+      "raw_sdf_sha256": "1057c892cb4aa1a2b6bc6a18dc7aa38aa13ac9434b57d1ffa5fa092f922fd274",
+      "slew_or_cap_violations": false,
+      "setup_ps": 39946,
+      "max_period_ps": 20879,
+      "internal_ps": 15850,
+      "pulse_min_period_ps": 4954,
+      "directional_min_period_ps": 19384,
+      "directional_threshold_fs": 19363244,
+      "launch_setup_fs": 1087436,
+      "launch_hold_fs": 302197,
+      "limiting": {
+        "setup": "_70_/D:fall",
+        "hold": "_71_/D:rise",
+        "internal": "wp_delay_5_3/X",
+        "pulse": "_69_/CLK:low",
+        "directional": [
+          "wp_delay_5_2/X",
+          "wp_delay_5_3/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 19973,
+      "grid_ps": [
+        20000,
+        20100,
+        20200,
+        20300,
+        20400,
+        20500,
+        20600,
+        20700,
+        20800
+      ],
+      "margins_fs": [
+        2000,
+        101000,
+        201000,
+        301000,
+        401000,
+        353000,
+        253000,
+        153000,
+        53000
+      ],
+      "period_ps": 20400,
+      "in_range": false
+    },
+    "ss_n40C_1v35": {
+      "lib_sha256": "8fd5aefd2053feef0a9bd3a5a972680dd77ddb8dda744836611656f37f969855",
+      "timing_sha256": "275939d0c05650b1e17bdd21e51332ef004cf5744c6c40b511c16cc072f7357f",
+      "sdf_sha256": "87b11e7e8b35442a4d6788dddb24e03dad3fa6db69956d67682829d74689d8a2",
+      "raw_sdf_sha256": "23a9eac7f1e619885840f1ff430170671ef3e32ecbe2f42d48a65ac745b23850",
+      "slew_or_cap_violations": false,
+      "setup_ps": 27246,
+      "max_period_ps": 14484,
+      "internal_ps": 10627,
+      "pulse_min_period_ps": 3652,
+      "directional_min_period_ps": 13014,
+      "directional_threshold_fs": 12993694,
+      "launch_setup_fs": 756019,
+      "launch_hold_fs": 152779,
+      "limiting": {
+        "setup": "_70_/D:fall",
+        "hold": "_71_/D:rise",
+        "internal": "wp_delay_5_3/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_5_2/X",
+          "wp_delay_5_3/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 13623,
+      "grid_ps": [
+        13700,
+        13800,
+        13900,
+        14000,
+        14100,
+        14200,
+        14300,
+        14400
+      ],
+      "margins_fs": [
+        58000,
+        158000,
+        258000,
+        358000,
+        364000,
+        264000,
+        164000,
+        64000
+      ],
+      "period_ps": 14100,
+      "in_range": false
+    },
+    "ss_n40C_1v44": {
+      "lib_sha256": "88814187f8226bb6e7ad394a1afef161eb1c4006ed1f095cc31ab0da7dae1f0f",
+      "timing_sha256": "46978e7e61aaa0e651ad72f12023d8b90a86cc8f1faea26da7f46b0d9faf9d3d",
+      "sdf_sha256": "79874eabe88f19c4f0fcfd7bb27fc96c2c1384da95d1d5b1203ca71ba3d1a207",
+      "raw_sdf_sha256": "7de26340967eb40b7dc15cd6b9f703563320d69ea145ee79c9b497124d9466bd",
+      "slew_or_cap_violations": false,
+      "setup_ps": 18618,
+      "max_period_ps": 10119,
+      "internal_ps": 7125,
+      "pulse_min_period_ps": 2456,
+      "directional_min_period_ps": 8746,
+      "directional_threshold_fs": 8725479,
+      "launch_setup_fs": 472800,
+      "launch_hold_fs": 93593,
+      "limiting": {
+        "setup": "_70_/D:fall",
+        "hold": "_71_/D:rise",
+        "internal": "wp_delay_5_3/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_5_2/X",
+          "wp_delay_5_3/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 9309,
+      "grid_ps": [
+        9400,
+        9500,
+        9600,
+        9700,
+        9800,
+        9900,
+        10000,
+        10100
+      ],
+      "margins_fs": [
+        76000,
+        176000,
+        276000,
+        376000,
+        304000,
+        204000,
+        104000,
+        3000
+      ],
+      "period_ps": 9700,
+      "in_range": true
+    },
+    "ss_n40C_1v60": {
+      "lib_sha256": "23cba893b985a950a7951e3f29ae66ae6a639aaef75c1478e2306fb68d4a7ee5",
+      "timing_sha256": "d1fe52dc2b9ee676c81c42fd5085e8db80702bcca56933e4a21e336d62c03301",
+      "sdf_sha256": "792e97c5c480cd2c676655475ef9fb59893999ef956f6879182a871e03ee0cb8",
+      "raw_sdf_sha256": "04190d59dbfe42a9a6568f69bf9604b33eae2ce96a315dbcbc382d32dd2a81fb",
+      "slew_or_cap_violations": false,
+      "setup_ps": 11439,
+      "max_period_ps": 6388,
+      "internal_ps": 4371,
+      "pulse_min_period_ps": 1633,
+      "directional_min_period_ps": 5354,
+      "directional_threshold_fs": 5333157,
+      "launch_setup_fs": 272103,
+      "launch_hold_fs": 36294,
+      "limiting": {
+        "setup": "_70_/D:fall",
+        "hold": "_71_/D:rise",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 5720,
+      "grid_ps": [
+        5800,
+        5900,
+        6000,
+        6100,
+        6200,
+        6300
+      ],
+      "margins_fs": [
+        69000,
+        169000,
+        269000,
+        276000,
+        176000,
+        76000
+      ],
+      "period_ps": 6100,
+      "in_range": true
+    },
+    "ss_n40C_1v76": {
+      "lib_sha256": "f4f16d4f7040623afb60d0480a035e4128c5c1212361ae3bd13c3a52d9692a84",
+      "timing_sha256": "336e122cb309a86811f775002a5d1e0c4e28bb38be54f01ab9828b281bb0a872",
+      "sdf_sha256": "3caba3b53a7f393b6a2d46b9f927e9d0787dbac4d595297ab5f52dfeaa7ec379",
+      "raw_sdf_sha256": "ea0b6a1ce2770b920b57172e05834b82c0465eb4a77710f163b71fe5427ca48c",
+      "slew_or_cap_violations": false,
+      "setup_ps": 8041,
+      "max_period_ps": 4569,
+      "internal_ps": 3104,
+      "pulse_min_period_ps": 1042,
+      "directional_min_period_ps": 3789,
+      "directional_threshold_fs": 3768292,
+      "launch_setup_fs": 151799,
+      "launch_hold_fs": 37649,
+      "limiting": {
+        "setup": "_70_/D:fall",
+        "hold": "_71_/D:rise",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:posedge"
+      },
+      "min_period_ps": 4021,
+      "grid_ps": [
+        4100,
+        4200,
+        4300,
+        4400,
+        4500
+      ],
+      "margins_fs": [
+        69000,
+        169000,
+        259000,
+        159000,
+        59000
+      ],
+      "period_ps": 4300,
+      "in_range": true
+    },
+    "tt_100C_1v80": {
+      "lib_sha256": "7c6b9fc62d7e83b8317cdca883d79107d8f2ff1061b04519fda7d3088560015b",
+      "timing_sha256": "45c7af8fe8eb2e3fd2884b253e8d8ba3caa70118e75293cca046953ac597b70d",
+      "sdf_sha256": "e55c780d7ecee64793eca1b3f278ccadfcee276a4e9c5c934f6dd31f2c95bd2d",
+      "raw_sdf_sha256": "6de603d6f55b21e3e5442d39faec0554760dbd015d6ba4139f9a6c0e2e594393",
+      "slew_or_cap_violations": false,
+      "setup_ps": 5249,
+      "max_period_ps": 3275,
+      "internal_ps": 1734,
+      "pulse_min_period_ps": 756,
+      "directional_min_period_ps": 2258,
+      "directional_threshold_fs": 2237331,
+      "launch_setup_fs": 82089,
+      "launch_hold_fs": 15797,
+      "limiting": {
+        "setup": "_72_/D:fall",
+        "hold": "_71_/D:fall",
+        "internal": "wp_delay_6_4/X",
+        "pulse": "_71_/CLK:high",
+        "directional": [
+          "wp_delay_6_3/X",
+          "wp_delay_6_4/A"
+        ],
+        "launch_setup": "_89_/D:negedge",
+        "launch_hold": "_74_/D:negedge"
+      },
+      "min_period_ps": 2625,
+      "grid_ps": [
+        2700,
+        2800,
+        2900,
+        3000,
+        3100,
+        3200
+      ],
+      "margins_fs": [
+        67000,
+        167000,
+        267000,
+        267000,
+        166000,
+        66000
+      ],
+      "period_ps": 2900,
+      "in_range": true
+    }
+  }
+}

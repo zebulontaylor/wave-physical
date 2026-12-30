@@ -1,0 +1,402 @@
+{
+  "bridge": {
+    "area_um2": 190.0,
+    "mapped_area_um2": 162.656,
+    "mapped_sequential_um2": 120.1152,
+    "mapped_combinational_um2": 42.5408,
+    "clock_sinks": 6,
+    "endpoints": 5,
+    "uncertainty_ps": 20,
+    "core_um": 100,
+    "or_seed": -1,
+    "threads": 4,
+    "tools": {
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+      "sta": "OpenSTA 2.7.0 9c9b5659d6"
+    },
+    "rtl_sha256": "e33d9c720f05b02b089c5e2f85692fabdeba5d593d0dba59662d473b8d2dc6da",
+    "sha256": {
+      "mapped.v": "821c164f3dd63a29da1596d762f916f87763142f88255d854be38faf25a55567",
+      "routed.v": "5f4aadb76f6f05c13e10fc957454b83df48e43dbcfbf10de6a11b09345ab8b08",
+      "routed.spef": "ab1525eff83798af22b27d61423f954cf28feaffa464bc4b4d6755082e9e9f73",
+      "route.tcl": "77daf8b71702fbdc4029ac41edfbc768236a60314f80013e6645b1e44b7b21ab",
+      "equivalence.json": "0ca9ffa5604c5da1e2ac028e5db4b62745e2ee8a3ab14e71f5a39280edb43c00",
+      "measure.tcl": "9493e74f8bb7b89bb2c79268c17247d3d61cefecce5ecb88803acf507c40b6a5",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+      "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46"
+    },
+    "corners": {
+      "tt_025C_1v80": {
+        "0": {
+          "data_floor_ps": 695,
+          "hold_slack_ps": 420,
+          "inputs": {
+            "rst": {
+              "hold_ps": 199,
+              "setup_ps": -10
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 585,
+              "late_ps": 604
+            },
+            "launch_enable": {
+              "early_ps": 610,
+              "late_ps": 651
+            },
+            "read_valid": {
+              "early_ps": 591,
+              "late_ps": 613
+            }
+          },
+          "pulse_floor_ps": 559,
+          "pulse_checks": 12,
+          "min_period_ps": 695
+        },
+        "1": {
+          "data_floor_ps": 703,
+          "hold_slack_ps": 416,
+          "inputs": {
+            "rst": {
+              "hold_ps": 203,
+              "setup_ps": -6
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 579,
+              "late_ps": 610
+            },
+            "launch_enable": {
+              "early_ps": 604,
+              "late_ps": 658
+            },
+            "read_valid": {
+              "early_ps": 585,
+              "late_ps": 620
+            }
+          },
+          "pulse_floor_ps": 560,
+          "pulse_checks": 12,
+          "min_period_ps": 703
+        },
+        "5": {
+          "data_floor_ps": 736,
+          "hold_slack_ps": 399,
+          "inputs": {
+            "rst": {
+              "hold_ps": 216,
+              "setup_ps": 11
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 556,
+              "late_ps": 634
+            },
+            "launch_enable": {
+              "early_ps": 580,
+              "late_ps": 684
+            },
+            "read_valid": {
+              "early_ps": 561,
+              "late_ps": 644
+            }
+          },
+          "pulse_floor_ps": 561,
+          "pulse_checks": 12,
+          "min_period_ps": 736
+        }
+      },
+      "ff_n40C_1v95": {
+        "0": {
+          "data_floor_ps": 439,
+          "hold_slack_ps": 252,
+          "inputs": {
+            "rst": {
+              "hold_ps": 146,
+              "setup_ps": -14
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 386,
+              "late_ps": 394
+            },
+            "launch_enable": {
+              "early_ps": 405,
+              "late_ps": 430
+            },
+            "read_valid": {
+              "early_ps": 391,
+              "late_ps": 402
+            }
+          },
+          "pulse_floor_ps": 325,
+          "pulse_checks": 12,
+          "min_period_ps": 439
+        },
+        "1": {
+          "data_floor_ps": 445,
+          "hold_slack_ps": 250,
+          "inputs": {
+            "rst": {
+              "hold_ps": 148,
+              "setup_ps": -11
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 382,
+              "late_ps": 398
+            },
+            "launch_enable": {
+              "early_ps": 401,
+              "late_ps": 435
+            },
+            "read_valid": {
+              "early_ps": 387,
+              "late_ps": 406
+            }
+          },
+          "pulse_floor_ps": 325,
+          "pulse_checks": 12,
+          "min_period_ps": 445
+        },
+        "5": {
+          "data_floor_ps": 467,
+          "hold_slack_ps": 240,
+          "inputs": {
+            "rst": {
+              "hold_ps": 157,
+              "setup_ps": 0
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 367,
+              "late_ps": 414
+            },
+            "launch_enable": {
+              "early_ps": 385,
+              "late_ps": 452
+            },
+            "read_valid": {
+              "early_ps": 371,
+              "late_ps": 422
+            }
+          },
+          "pulse_floor_ps": 327,
+          "pulse_checks": 12,
+          "min_period_ps": 467
+        }
+      },
+      "ss_n40C_1v40": {
+        "0": {
+          "data_floor_ps": 2770,
+          "hold_slack_ps": 1575,
+          "inputs": {
+            "rst": {
+              "hold_ps": 523,
+              "setup_ps": 361
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 1789,
+              "late_ps": 2108
+            },
+            "launch_enable": {
+              "early_ps": 1840,
+              "late_ps": 2269
+            },
+            "read_valid": {
+              "early_ps": 1801,
+              "late_ps": 2144
+            }
+          },
+          "pulse_floor_ps": 2928,
+          "pulse_checks": 12,
+          "min_period_ps": 2928
+        },
+        "1": {
+          "data_floor_ps": 2799,
+          "hold_slack_ps": 1561,
+          "inputs": {
+            "rst": {
+              "hold_ps": 531,
+              "setup_ps": 372
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 1771,
+              "late_ps": 2129
+            },
+            "launch_enable": {
+              "early_ps": 1821,
+              "late_ps": 2292
+            },
+            "read_valid": {
+              "early_ps": 1783,
+              "late_ps": 2165
+            }
+          },
+          "pulse_floor_ps": 2932,
+          "pulse_checks": 12,
+          "min_period_ps": 2932
+        },
+        "5": {
+          "data_floor_ps": 2918,
+          "hold_slack_ps": 1503,
+          "inputs": {
+            "rst": {
+              "hold_ps": 565,
+              "setup_ps": 414
+            }
+          },
+          "outputs": {
+            "drained": {
+              "early_ps": 1699,
+              "late_ps": 2213
+            },
+            "launch_enable": {
+              "early_ps": 1748,
+              "late_ps": 2383
+            },
+            "read_valid": {
+              "early_ps": 1711,
+              "late_ps": 2251
+            }
+          },
+          "pulse_floor_ps": 2951,
+          "pulse_checks": 12,
+          "min_period_ps": 2951
+        }
+      }
+    }
+  },
+  "corners": {
+    "tt_025C_1v80": {
+      "period_ps": 900,
+      "short_ps": 894,
+      "short_half_ps": 444,
+      "output": {
+        "0": {
+          "data": {
+            "data_floor_ps": 856,
+            "hold_slack_ps": 718
+          },
+          "flags": {
+            "data_floor_ps": 738,
+            "hold_slack_ps": 612
+          },
+          "early_ps": 387,
+          "late_ps": 388,
+          "rise_slew_ps": 108.333,
+          "fall_slew_ps": 74.375,
+          "pulse_floor_ps": 659
+        },
+        "5": {
+          "data": {
+            "data_floor_ps": 892,
+            "hold_slack_ps": 682
+          },
+          "flags": {
+            "data_floor_ps": 770,
+            "hold_slack_ps": 582
+          },
+          "early_ps": 368,
+          "late_ps": 408,
+          "rise_slew_ps": 108.333,
+          "fall_slew_ps": 74.375,
+          "pulse_floor_ps": 659
+        }
+      }
+    },
+    "ff_n40C_1v95": {
+      "period_ps": 500,
+      "short_ps": 494,
+      "short_half_ps": 244,
+      "output": {
+        "0": {
+          "data": {
+            "data_floor_ps": 579,
+            "hold_slack_ps": 467
+          },
+          "flags": {
+            "data_floor_ps": 497,
+            "hold_slack_ps": 399
+          },
+          "early_ps": 268,
+          "late_ps": 269,
+          "rise_slew_ps": 82.268,
+          "fall_slew_ps": 53.751,
+          "pulse_floor_ps": 408
+        },
+        "5": {
+          "data": {
+            "data_floor_ps": 603,
+            "hold_slack_ps": 444
+          },
+          "flags": {
+            "data_floor_ps": 518,
+            "hold_slack_ps": 379
+          },
+          "early_ps": 255,
+          "late_ps": 283,
+          "rise_slew_ps": 82.268,
+          "fall_slew_ps": 53.751,
+          "pulse_floor_ps": 408
+        }
+      }
+    },
+    "ss_n40C_1v40": {
+      "period_ps": 3300,
+      "short_ps": 3291,
+      "short_half_ps": 1643,
+      "output": {
+        "0": {
+          "data": {
+            "data_floor_ps": 3083,
+            "hold_slack_ps": 2373
+          },
+          "flags": {
+            "data_floor_ps": 2576,
+            "hold_slack_ps": 1900
+          },
+          "early_ps": 1171,
+          "late_ps": 1172,
+          "rise_slew_ps": 359.374,
+          "fall_slew_ps": 157.203,
+          "pulse_floor_ps": 2735
+        },
+        "5": {
+          "data": {
+            "data_floor_ps": 3201,
+            "hold_slack_ps": 2258
+          },
+          "flags": {
+            "data_floor_ps": 2689,
+            "hold_slack_ps": 1810
+          },
+          "early_ps": 1113,
+          "late_ps": 1231,
+          "rise_slew_ps": 359.374,
+          "fall_slew_ps": 157.203,
+          "pulse_floor_ps": 2735
+        }
+      }
+    }
+  },
+  "sha256": {
+    "routed.v": "a2953d1aa79d5e299c87fd19c0aac441891d04bb5070e42ec003fe964418a3ab",
+    "routed.spef": "be67b98c32bfc8ed53ba7f138f8764b45a352768d3e0f269fbd319b80a36d4cb",
+    "table.json": "5e6c9e7b978abaf8a643cbfe75a59ccc31b55e94d257aedd4e3056c572f974e3",
+    "sink.v": "9122aea720286007021839bcfee81bb3b1a9f3ded60089908467a83f56d3fccb",
+    "output.tcl": "56485cc992c7bdbb98e890162495f46a0d73c1ef4043b9df5cb84ef86dfaf878"
+  }
+}
