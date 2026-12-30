@@ -4,17 +4,28 @@ read_liberty $env(LIB)
 read_verilog $env(NETLIST)
 link_design $env(TOP)
 set_cmd_units -time ns
-create_clock -period 10 [get_ports clk]
+set clock_port clk
+if {[info exists ::env(WAVE_CLOCK_PORT)]} {
+    set clock_port $::env(WAVE_CLOCK_PORT)
+}
+create_clock -period 10 [get_ports $clock_port]
 if {$env(PARASITICS) ne ""} {
     read_spef $env(PARASITICS)
     report_parasitic_annotation -report_unannotated > parasitics.rpt
-    set_input_transition 0.1 [get_ports clk]
+    set_input_transition 0.1 [get_ports $clock_port]
     set_propagated_clock [all_clocks]
 } else {
     set_clock_transition 0.1 [all_clocks]
 }
 report_checks -path_delay min_max -format full_clock_expanded -digits 6 > critical.rpt
-report_check_types -max_slew -max_capacitance -violators > limits.rpt
+report_check_types -max_slew -max_capacitance -max_fanout -violators > limits.rpt
+report_pulse_width_checks -digits 7 -no_line_splits > pulse.rpt
+# SKY130 HD specifies pulse widths. A separate Liberty period constraint
+# would also have to enter the solver, even if it passes at 10 ns.
+report_check_types -min_period -digits 7 -no_line_splits > min_period.rpt
+if {[file size min_period.rpt]} {
+    error "Unmodeled Liberty minimum period constraint. See min_period.rpt"
+}
 
 set pins [all_registers -data_pins]
 # Query pin arrivals before path enumeration. OpenSTA can
@@ -52,6 +63,16 @@ foreach sense {min max} {
     }
 }
 close $fp
+
+if {$env(PARASITICS) ne ""} {
+    set fp [open clock.tsv w]
+    puts $fp "pin\trise_min_ns\trise_max_ns"
+    foreach pin [all_registers -clock_pins] {
+        puts $fp [join [list [get_property $pin full_name] \
+            [get_property $pin arrival_min_rise] [get_property $pin arrival_max_rise]] "\t"]
+    }
+    close $fp
+}
 
 if {$env(INTERNAL)} {
     set fp [open internal.tsv w]

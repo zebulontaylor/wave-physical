@@ -13,11 +13,70 @@ read_lef [platform_file $std_cell_lef]
 read_liberty $pdk/sky130_fd_sc_hd__tt_025C_1v80.lib
 read_verilog ../../$top/mapped.v
 link_design $top
-create_clock -period 10 [get_ports clk]
-set_input_transition 0.1 [get_ports clk]
+# Insert a noninverting delay chain before one register bank's clock subtree.
+proc delay_bank_clock {bank count {drive 1}} {
+    set block [ord::get_db_block]
+    set master [[ord::get_db] findMaster sky130_fd_sc_hd__clkbuf_$drive]
+    set source [$block findNet clk]
+    set launches {}
+    set captures {}
+    foreach pin [$source getITerms] {
+        set reg [$pin getInst]
+        if {![string match sky130_fd_sc_hd__dfxtp_* [[$reg getMaster] getName]]} {
+            error "non-register clock load [$reg getName]"
+        }
+        if {[llength [[[$reg findITerm D] getNet] getBTerms]]} {
+            lappend launches $pin
+        } elseif {[llength [[[$reg findITerm Q] getNet] getBTerms]]} {
+            lappend captures $pin
+        } else {
+            error "unexpected midpoint register [$reg getName]"
+        }
+    }
+    if {![llength $launches] || ![llength $captures]} {error "expected both register banks"}
+    set pins $launches
+    if {$bank eq "capture"} {set pins $captures}
+    for {set i 0} {$i < $count} {incr i} {
+        set stage [odb::dbInst_create $block $master wp_${bank}_delay_$i]
+        [$stage findITerm A] connect $source
+        set source [odb::dbNet_create $block wp_${bank}_clk_$i]
+        [$stage findITerm X] connect $source
+    }
+    foreach pin $pins {
+        $pin disconnect
+        $pin connect $source
+    }
+    puts "Delayed $bank clock uses $count clkbuf_$drive stages for [llength $pins] registers."
+    return $stage
+}
+set cts_args {}
+if {[info exists ::env(WAVE_LAUNCH_STAGES)] && $::env(WAVE_LAUNCH_STAGES) > 0} {
+    delay_bank_clock launch $::env(WAVE_LAUNCH_STAGES)
+    # Keep CTS from adding compensating delay to the capture subtree.
+    set cts_args {-no_insertion_delay}
+}
+if {[info exists ::env(WAVE_CAPTURE_STAGES)] && $::env(WAVE_CAPTURE_STAGES) > 0} {
+    if {[llength $cts_args]} {error "delay only one register bank"}
+    delay_bank_clock capture $::env(WAVE_CAPTURE_STAGES)
+    set cts_args {-no_insertion_delay}
+}
+
+set clock_port clk
+if {[info exists ::env(WAVE_CLOCK_PORT)]} {
+    set clock_port $::env(WAVE_CLOCK_PORT)
+}
+create_clock -period 10 [get_ports $clock_port]
+set_input_transition 0.1 [get_ports $clock_port]
 
 # Both variants get the same die and core. OpenROAD snaps rows to the site grid.
-initialize_floorplan -site $site -die_area {0 0 150 150} -core_area {10 10 140 140}
+set core 130
+if {[info exists ::env(WAVE_CORE_UM)]} {
+    set core $::env(WAVE_CORE_UM)
+}
+set die_edge [expr {$core + 20}]
+set core_edge [expr {$core + 10}]
+initialize_floorplan -site $site -die_area [list 0 0 $die_edge $die_edge] \
+    -core_area [list 10 10 $core_edge $core_edge]
 source [platform_file $tracks_file]
 tapcell {*}$tapcell_args
 source [platform_file $pdn_cfg]
@@ -40,8 +99,32 @@ set_placement_padding -global -left 1 -right 1
 detailed_placement
 estimate_parasitics -placement
 
+# Keep the original non-clock cells and pins as the starting point for a
+# second CTS pass. The new tree can still move cells during legalization.
+if {[info exists ::env(WAVE_REFIT_CAPTURE)] && $::env(WAVE_REFIT_CAPTURE) eq "1"} {
+    if {[llength $cts_args]} {error "cannot combine two clock delay plans"}
+    set block [ord::get_db_block]
+    set fp [open ../../$top/seed.tsv r]
+    while {[gets $fp row] >= 0} {
+        lassign $row name x y orient
+        set inst [$block findInst $name]
+        $inst setOrient $orient
+        $inst setLocation $x $y
+        $inst setPlacementStatus PLACED
+    }
+    close $fp
+    set tap [delay_bank_clock capture 1 8]
+    set core_rect [$block getCoreArea]
+    $tap setLocation [expr {([$core_rect xMin] + [$core_rect xMax]) / 2}] \
+                     [expr {([$core_rect yMin] + [$core_rect yMax]) / 2}]
+    $tap setPlacementStatus PLACED
+    detailed_placement
+    estimate_parasitics -placement
+    set cts_args {-no_insertion_delay}
+}
+
 # Preserve the mapped datapath for comparison. Only synthesize the clock tree.
-clock_tree_synthesis -buf_list $cts_buffer -root_buf $cts_buffer \
+clock_tree_synthesis {*}$cts_args -buf_list $cts_buffer -root_buf $cts_buffer \
     -sink_clustering_enable -sink_clustering_max_diameter $cts_cluster_diameter
 repair_clock_nets
 detailed_placement

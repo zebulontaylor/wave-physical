@@ -13,6 +13,8 @@ import shutil
 import subprocess
 import sys
 
+from pulse import check_pulses
+
 ROOT = Path(__file__).resolve().parents[1]
 DESIGNS = {
     # Sibling repo, launch bits, output bits, intermediate bits in the pipeline.
@@ -43,16 +45,27 @@ def run(cmd, folder, logfile, **env):
         sys.exit(f"{cmd[0]} failed (exit {proc.returncode}). See {log}\n{tail}")
 
 
-def synthesize(folder, top, rtl, tt):
+def synthesize(folder, top, rtl, tt, extra_rtl=()):
     # Each shift-amount bit can drive an entire mux bank.
-    size = ("chtype -set sky130_fd_sc_hd__dfxtp_2 w:shamt_q %x1 t:sky130_fd_sc_hd__dfxtp_1 %i"
-            if top.startswith("sll_") else "")
-    (folder / "map.ys").write_text(f"""read_verilog -sv "{rtl}"
+    post_map = ("chtype -set sky130_fd_sc_hd__dfxtp_2 w:shamt_q %x1 t:sky130_fd_sc_hd__dfxtp_1 %i"
+                if top.startswith("sll_") else "")
+    # Unused constant bits in the compressor's internal vectors otherwise
+    # appear as a ground net in TritonRoute. Split only internal nets.
+    if top.startswith(("dot4csa_", "tiledcsa_", "dot4compact_")):
+        post_map = "splitnets\nclean -purge"
+    sources = " ".join(f'"{p}"' for p in (*extra_rtl, rtl))
+    read_rtl = f"read_verilog -sv {sources}"
+    if top == "dot4compact_wave":
+        # Load the structural implementation's cells before hierarchy checks.
+        read_rtl = (f"read_verilog -sv -D SKY130_COMPACT {sources}\n"
+                    f'read_liberty -lib -ignore_miss_func "{tt}"')
+        post_map += "\ndelete t:$scopeinfo\nrename -hide c:*"
+    (folder / "map.ys").write_text(f"""{read_rtl}
 synth -top {top} -flatten -noabc
 dfflibmap -liberty "{tt}"
 abc -dont_use sky130_fd_sc_hd__lpflow_* -liberty "{tt}"
 clean -purge
-{size}
+{post_map}
 rename -enumerate
 write_verilog -noattr -noexpr mapped.v
 read_liberty -lib -ignore_miss_func "{tt}"
@@ -63,7 +76,29 @@ write_json mapped.json
     run(["yosys", "map.ys"], folder, "yosys.log")
 
 
-def inventory(folder, top):
+def clock_ranges(report, clocks, endpoints):
+    """Bound the launch bank's clock delay relative to the capture bank in ps."""
+    arrivals = {}
+    with report.open() as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            name = row["pin"]
+            early, late = (1000 * float(row[key]) for key in ("rise_min_ns", "rise_max_ns"))
+            if name in arrivals or not (0 <= early <= late < math.inf):
+                raise ValueError(f"{report}: invalid or repeated clock pin {name}")
+            arrivals[name] = math.floor(early), math.ceil(late)
+    if clocks != arrivals.keys():
+        raise ValueError(f"{report}: unexpected or missing clock pins")
+    captures = {pin.removesuffix("/D") + "/CLK" for pin in endpoints}
+    launches = clocks - captures
+    lo = min(arrivals[p][0] for p in launches)
+    hi = max(arrivals[p][1] for p in launches)
+    first = min(arrivals[p][0] for p in captures)
+    last = max(arrivals[p][1] for p in captures)
+    return dict(launch_min_ps=lo, launch_max_ps=hi, capture_min_ps=first, capture_max_ps=last,
+                launch_minus_capture_min_ps=lo - last, launch_minus_capture_max_ps=hi - first)
+
+
+def inventory(folder, top, expected_counts=None):
     """Classify D pins independently of the STA path search."""
     mod = json.loads((folder / "mapped.json").read_text())["modules"][top]
     ports = mod["ports"]
@@ -90,13 +125,16 @@ def inventory(folder, top):
         else:
             internal.update(inst + "/" + p for p, d in cell["port_directions"].items()
                             if d == "output")
-    design, variant = top.split("_")
-    _, n_in, n_out, n_mid = DESIGNS[design]
-    expected = (n_in, n_out, n_mid if variant == "pipe" else 0)
+    design, variant = top.rsplit("_", 1)
+    if expected_counts is None:
+        _, n_in, n_out, n_mid = DESIGNS[design]
+        expected_counts = (n_in, n_out, n_mid if variant == "pipe" else 0)
     observed = (len(launch), len(capture), len(middle))
-    if observed != expected:
-        raise ValueError(f"{top}: launch/output/middle flop counts {observed}, expected {expected}")
-    return capture | middle, internal, sum(observed)
+    if variant == "wave" and middle:
+        raise ValueError(f"{top}: wave path includes midpoint registers {sorted(middle)}")
+    if observed != expected_counts:
+        raise ValueError(f"{top}: launch/output/middle flop counts {observed}, expected {expected_counts}")
+    return capture | middle, internal, {pin[:-1] + "CLK" for pin in launch | capture | middle}
 
 
 def check_annotation(report):
@@ -150,6 +188,8 @@ def internals(report, expected, guard):
     for line in report.read_text().splitlines():
         name, *times = line.split()
         if name in expected:
+            if name in values:
+                raise ValueError(f"{report}: duplicate internal pin {name}")
             early_r, early_f, late_r, late_f = [float(t) * 1000 for t in times]
             if not (0 < early_r <= late_r and 0 < early_f <= late_f):
                 raise ValueError(f"{report}: invalid arrival at {name}")
@@ -160,17 +200,18 @@ def internals(report, expected, guard):
     return [values[name] for name in sorted(values)]
 
 
-def screen(args, design, variant, libs):
+def screen(args, design, variant, libs, *, build=ROOT / "build", source=None,
+           expected_counts=None, remap=True, extra_rtl=()):
     top = f"{design}_{variant}"
-    source = ROOT.parent / DESIGNS[design][0] / "rtl" / f"{design}.sv"
-    mapped = ROOT / "build" / top
-    folder = ROOT / "build" / "route" / top if args.routed else mapped
+    source = source or ROOT.parent / DESIGNS[design][0] / "rtl" / f"{design}.sv"
+    mapped = build / top
+    folder = build / "route" / top if args.routed else mapped
     folder.mkdir(parents=True, exist_ok=True)
-    for output in ("timing.json", "summary.json"):
+    for output in ("timing.json", "summary.json", "trial.json"):
         (folder / output).unlink(missing_ok=True)
-    if not args.routed:
-        synthesize(mapped, top, source, libs[CORNERS[0]])
-    expected, logic, n_flops = inventory(mapped, top)
+    if remap and not args.routed:
+        synthesize(mapped, top, source, libs[CORNERS[0]], extra_rtl)
+    expected, logic, clocks = inventory(mapped, top, expected_counts)
     stats = json.loads((mapped / "stats.json").read_text())["modules"]["\\" + top]
     netlist = folder / ("routed.v" if args.routed else "mapped.v")
     files = [netlist, *libs.values()]
@@ -185,8 +226,8 @@ def screen(args, design, variant, libs):
         env["PARASITICS"] = str(spef)
         files.append(spef)
     else:
-        files.append(source)
-    summary = dict(top=top, routed=args.routed, flops=n_flops, endpoints=len(expected),
+        files.extend([source, *extra_rtl])
+    summary = dict(top=top, routed=args.routed, flops=len(clocks), endpoints=len(expected),
                    mapped_area_um2=stats["area"], sha256={p.name: digest(p) for p in files},
                    corners={})
     data = dict(uncertainty_ps=args.uncertainty_ps, corners=[])
@@ -213,11 +254,18 @@ def screen(args, design, variant, libs):
         late = max(p["late_ps"] for p in pins)
         violations = bool((work / "limits.rpt").read_text().strip())
         summary["corners"][corner] = dict(earliest_ps=early, latest_ps=late,
+                                          pulse=check_pulses(work / "pulse.rpt", clocks,
+                                                             args.uncertainty_ps),
                                           slew_or_cap_violations=violations)
+        if args.routed and (getattr(args, "launch_clock_stages", 0)
+                            or getattr(args, "capture_clock_stages", 0)):
+            summary["corners"][corner]["clock"] = clock_ranges(work / "clock.tsv", clocks, expected)
         print(f"{top:10} {corner:13} {len(expected):2} D pins  {early:5}..{late:5} ps"
               + ("  inspect limits.rpt" if violations else ""))
-    dump(folder / "summary.json", summary)
     dump(folder / "timing.json", data)
+    summary["sha256"]["timing.json"] = digest(folder / "timing.json")
+    dump(folder / "summary.json", summary)
+    return summary
 
 
 def main():
