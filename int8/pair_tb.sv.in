@@ -1,0 +1,111 @@
+`timescale 1ps/1fs
+module power_tb;
+    localparam int period_ps = @PERIOD@, Latency = @LATENCY@;
+    localparam int Length = @LENGTH@, Matrices = @MATRICES@;
+    localparam int Words = Matrices * Length, SumBits = @SUM_BITS@;
+    localparam int ResetCycles = 8;
+    localparam longint SlotFs = 500 * period_ps;
+    localparam longint FirstFs = 2 * (ResetCycles + 1) * SlotFs;
+    logic [1:0] clk = 0, rst = '1;
+    logic [1:0] in_valid = 0, in_first = 0, in_last = 0;
+    logic [1:0][15:0] a = 0, b = 0;
+    wire [1:0] out_valid;
+    wire [1:0][SumBits-1:0] sums;
+    logic [SumBits+31:0] vectors [0:Words-1];
+    int timing_log, results;
+    int launches = 0, samples = 0, checked = 0;
+
+@PULSE_DECLS@
+    int8_pair dut(.clk, .rst, .in_valid, .in_first, .in_last, .a, .b,
+                  .out_valid, .sums@PORTS@);
+
+    function automatic longint now_fs();
+        return longint'($realtime * 1000.0);
+    endfunction
+
+    initial begin
+        $sdf_annotate("../gate/@TRIAL@/power.sdf", dut.lane0, , , "MAXIMUM");
+        $sdf_annotate("../gate/@TRIAL@/power.sdf", dut.lane1, , , "MAXIMUM");
+        $readmemh("vectors.hex", vectors);
+        timing_log = $fopen("power.log", "w");
+        results = $fopen("results.log", "w");
+        if (!timing_log || !results) $fatal(1, "Cannot open pair logs");
+        $fdisplay(timing_log, "launch lane launch_fs sample_fs");
+        wait (samples == 2 * (Words + Latency));
+        if (launches != 2 * Words || checked != 2 * Matrices)
+            $fatal(1, "Expected %0d launches and %0d results, got %0d and %0d",
+                   2 * Words, 2 * Matrices, launches, checked);
+        $fclose(timing_log);
+        $fclose(results);
+        $display("PASS power_tb period_ps=%0d checked=%0d", period_ps, checked);
+        $finish;
+    end
+
+    for (genvar lane = 0; lane < 2; lane++) begin : stream
+        // Rotate by a whole matrix to distinguish the lanes while exercising
+        // the same operands and matrix boundaries in each copy.
+        localparam int Offset = lane * Length;
+        initial begin
+            #(period_ps + lane * period_ps / 2.0);
+            forever begin
+                clk[lane] = ~clk[lane];
+                #(period_ps / 2.0);
+            end
+        end
+
+@PULSE_DRIVES@
+        initial begin
+            repeat (ResetCycles) @(negedge clk[lane]);
+            rst[lane] = 0;
+            in_valid[lane] = 1;
+            for (int i = 0; i < Words; i++) begin
+                in_first[lane] = i % Length == 0;
+                in_last[lane] = i % Length == Length - 1;
+                {b[lane], a[lane]} = vectors[(i + Offset) % Words][31:0];
+                @(negedge clk[lane]);
+            end
+            in_valid[lane] = 0;
+            in_last[lane] = 0;
+        end
+
+        // The 0.90-period read follows the next drive and the other lane's
+        // launch. Check both event streams against the same half-period grid.
+        initial begin
+            wait (!rst[lane]);
+            for (int i = 0; i < Words + Latency; i++) begin
+                int slot;
+                longint launch_fs, sample_fs;
+                @(posedge clk[lane]);
+                slot = 2 * i + lane;
+                launch_fs = now_fs();
+                if (launch_fs != FirstFs + slot * SlotFs || in_valid[lane] !== (i < Words))
+                    $fatal(1, "Bad edge or validity at slot %0d, time %0d fs", slot, launch_fs);
+                if (i < Words) begin
+                    if (launches != slot || in_first[lane] !== (i % Length == 0) ||
+                        in_last[lane] !== (i % Length == Length - 1) ||
+                        {b[lane], a[lane]} !== vectors[(i + Offset) % Words][31:0])
+                        $fatal(1, "Bad launch at slot %0d", slot);
+                    launches++;
+                end
+                #(0.90 * period_ps);
+                sample_fs = now_fs();
+                if (samples != slot || sample_fs != launch_fs + 900 * period_ps)
+                    $fatal(1, "Bad read at slot %0d, time %0d fs", slot, sample_fs);
+                if (i < Words)
+                    $fdisplay(timing_log, "%0d %0d %0d %0d", slot, lane, launch_fs, sample_fs);
+                if (out_valid[lane] !== (i >= Latency && (i - Latency) % Length == Length - 1))
+                    $fatal(1, "Unexpected out_valid=%b at slot %0d", out_valid[lane], slot);
+                if (out_valid[lane]) begin
+                    int index;
+                    index = (i - Latency + Offset) % Words;
+                    if (sums[lane] !== vectors[index][SumBits+31:32])
+                        $fatal(1, "Slot %0d got %h expected %h", slot, sums[lane],
+                               vectors[index][SumBits+31:32]);
+                    $fdisplay(results, "%0d %h", slot, sums[lane]);
+                    checked++;
+                end
+                samples++;
+            end
+        end
+    end
+endmodule

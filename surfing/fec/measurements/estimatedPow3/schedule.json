@@ -1,0 +1,92 @@
+{
+  "balance": true,
+  "corner": "tt",
+  "errors": {},
+  "frozen_sha256": "04f71f6ca65a051bdd9523b8f6943e7553693e44cda38bfe3509916656c3a6c1",
+  "holdout": null,
+  "passed": true,
+  "selected": {
+    "cycles": 3,
+    "period_ps": 685,
+    "phase_ps": -255,
+    "read_delay_ps": 856
+  },
+  "trials": [
+    {
+      "cycles": 2,
+      "deck_sha256": "ac5a46a86ca7580bec6415b337938c179aa08d76d48d824056eb85e6d54acf08",
+      "errors": {
+        "capture": "out0 changed to 1 at 2824.106, expected 1 in (1854.289, 2540)",
+        "input": "negative launch margin",
+        "read": "wrong or unsettled registered output"
+      },
+      "graph_sha256": "6b1a14bd3a50fe9d7af7b3c227b379bf115b93674a7d810d96721c097b47eb8a",
+      "launch_slack_ps": -19.956,
+      "passed": false,
+      "path": "trial-0",
+      "period_ps": 720,
+      "period_ranges": [
+        {
+          "cycles": 1,
+          "max_ps": null,
+          "min_ps": 1701
+        },
+        {
+          "cycles": 2,
+          "max_ps": 1386,
+          "min_ps": 854
+        },
+        {
+          "cycles": 3,
+          "max_ps": 690,
+          "min_ps": 571
+        }
+      ],
+      "phase_ps": -144,
+      "qualified": false,
+      "read_delay_ps": 900,
+      "read_ps": 2340,
+      "reserve_ps": 10,
+      "results_sha256": "3167000604216c5fe388527faa8790db1c7ba7050807d6318fa1fe0bf95ea88c",
+      "samples_sha256": "325597658ad1df9a0019f96a74676716f1cca943f59ed3115e96a30193947a82",
+      "transition_bounds": {
+        "clock_slew": [
+          29.344,
+          29.782
+        ],
+        "data_slew": [
+          33.468,
+          33.855
+        ],
+        "end": [
+          1553.1720000000007,
+          9,
+          0
+        ],
+        "start": [
+          1418.1929999999968,
+          6,
+          2
+        ]
+      }
+    },
+    {
+      "cycles": 3,
+      "deck_sha256": "091a13abba6f48f5fab89bc6eed8fb794c6071d9ad137fd016bf2a4161c55c2f",
+      "errors": {},
+      "graph_sha256": "6b1a14bd3a50fe9d7af7b3c227b379bf115b93674a7d810d96721c097b47eb8a",
+      "launch_slack_ps": 12.714,
+      "passed": true,
+      "path": "trial-1",
+      "period_ps": 685,
+      "phase_ps": -255,
+      "qualified": true,
+      "read_delay_ps": 856,
+      "read_ps": 2911,
+      "reserve_ps": 10,
+      "results_sha256": "00b0a4e32aaa9d8efa3a13f8e89a725fd525e6f612ecd1be55008c5d4aa1e9ee",
+      "samples_sha256": "b0bd58dc5009785ddd7ebb3626d8818f1ba41a5f87c935a1d24a46ecc6f3f3e8"
+    }
+  ],
+  "verdict": "pass"
+}

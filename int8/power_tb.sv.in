@@ -1,0 +1,71 @@
+`timescale 1ps/1fs
+module power_tb;
+    localparam int period_ps = @PERIOD@;
+    localparam int Length = @LENGTH@, Matrices = @MATRICES@;
+    localparam int Words = Matrices * Length, Latency = @LATENCY@;
+    localparam int ResetCycles = 8;
+    logic clk = 0, rst = 1;
+    logic in_valid = 0, in_first = 0, in_last = 0;
+    logic [15:0] a = 0, b = 0;
+    wire out_valid;
+    wire [@RESULT_MSB@:0] sums;
+    logic [@VECTOR_MSB@:0] vectors [0:Words-1];
+    bit ready;
+    int results;
+
+@PULSES@
+    int8_array dut(.clk, .rst, .in_valid, .in_first, .in_last, .a, .b,
+                   .out_valid, .sums@PORTS@);
+
+    function automatic longint now_fs();
+        return longint'($realtime * 1000.0);
+    endfunction
+
+    initial begin
+        #(period_ps);
+        forever begin
+            clk = ~clk;
+            #(period_ps / 2.0);
+        end
+    end
+
+    initial begin
+        $sdf_annotate("../gate/@TRIAL@/power.sdf", dut, , , "MAXIMUM");
+        $readmemh("vectors.hex", vectors);
+        repeat (ResetCycles) @(negedge clk);
+        rst = 0;
+        in_valid = 1;
+        for (int i = 0; i < Words; i++) begin
+            in_first = i % Length == 0;
+            in_last = i % Length == Length - 1;
+            {b, a} = vectors[i][31:0];
+            @(negedge clk);
+        end
+        in_valid = 0;
+        in_last = 0;
+    end
+
+    // Check results independently so sampling can extend past the next drive.
+    initial begin
+        results = $fopen("results.log", "w");
+        if (!results) $fatal(1, "Cannot open results.log");
+        wait (!rst);
+        for (int i = 0; i < Words + Latency; i++) begin
+            @(posedge clk);
+            if (i == @WINDOW_EDGE@) ready = 1;
+            // Let the routed clock and clock-to-Q delays settle.
+            #(@SAMPLE@ * period_ps);
+            if (out_valid !== (i >= Latency && (i - Latency) % Length == Length - 1))
+                $fatal(1, "Unexpected out_valid=%b at edge %0d", out_valid, i);
+            if (out_valid) begin
+                $fdisplay(results, "%0d %h", i, sums);
+                if (sums !== vectors[i-Latency][@VECTOR_MSB@:32])
+                    $fatal(1, "Edge %0d got %h expected %h", i, sums, vectors[i-Latency][@VECTOR_MSB@:32]);
+            end
+        end
+        $fclose(results);
+        $display("PASS power_tb period_ps=%0d checked=%0d", period_ps, Matrices);
+        $finish;
+    end
+@ACTIVITY@
+endmodule
