@@ -1,0 +1,2384 @@
+{
+  "single": {
+    "first_edge": 18,
+    "last_edge": 85,
+    "key_interval": 68,
+    "field_products": 40,
+    "area_um2": 222009.1744,
+    "sequential_um2": 100536.4224,
+    "logic_um2": 121472.752,
+    "flops": 5012,
+    "extra_copies": 0,
+    "buffers": 1390,
+    "endpoints": 4719,
+    "external_launches": {
+      "in_valid": 1,
+      "key": 310,
+      "key_failed": 1,
+      "reset": 1
+    },
+    "max_fanout": {
+      "bad": 1,
+      "control": 5,
+      "count": 0,
+      "delta": 0,
+      "failed_q": 0,
+      "in_valid": 21,
+      "invalid": 1,
+      "key": 5,
+      "key_failed": 6,
+      "lane": 4,
+      "launch": 3,
+      "m0.operand": 7,
+      "m0.product": 3,
+      "m1.operand": 6,
+      "m1.product": 3,
+      "m2.operand": 3,
+      "m2.product": 3,
+      "m3.operand": 3,
+      "m3.product": 3,
+      "m4.operand": 3,
+      "m4.product": 3,
+      "reset": 3,
+      "roots": 5,
+      "state": 5,
+      "values": 5
+    },
+    "flop_count": {
+      "bad": 1,
+      "control": 25,
+      "count": 4,
+      "delta": 80,
+      "failed_q": 1,
+      "in_valid": 1,
+      "invalid": 120,
+      "key": 310,
+      "key_failed": 1,
+      "lane": 1768,
+      "launch": 310,
+      "m0.operand": 80,
+      "m0.product": 152,
+      "m1.operand": 160,
+      "m1.product": 152,
+      "m2.operand": 160,
+      "m2.product": 152,
+      "m3.operand": 200,
+      "m3.product": 152,
+      "m4.operand": 360,
+      "m4.product": 152,
+      "reset": 1,
+      "roots": 120,
+      "state": 310,
+      "values": 240
+    },
+    "corners": {
+      "tt": {
+        "setup_ps": 2178,
+        "hold_slack_ps": 300,
+        "clock_floor_ps": 866,
+        "period_ps": 2178,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 36730.95,
+        "target_engines": 24,
+        "stages": {
+          "count": {
+            "ps": 2177.925,
+            "source": "roots",
+            "pin": "_38684_/D"
+          },
+          "values": {
+            "ps": 2053.408,
+            "source": "launch",
+            "pin": "_38301_/D"
+          },
+          "state.key_failed": {
+            "ps": 1942.271,
+            "source": "key_failed",
+            "pin": "_33789_/D"
+          },
+          "state.in_valid": {
+            "ps": 2037.915,
+            "source": "in_valid",
+            "pin": "_33850_/D"
+          },
+          "control": {
+            "ps": 1695.31,
+            "source": "in_valid",
+            "pin": "_34063_/D"
+          },
+          "m0.product": {
+            "ps": 1507.902,
+            "source": "m0.operand",
+            "pin": "_34649_/D"
+          },
+          "m1.product": {
+            "ps": 1483.65,
+            "source": "m1.operand",
+            "pin": "_37013_/D"
+          },
+          "m2.product": {
+            "ps": 1443.781,
+            "source": "m2.operand",
+            "pin": "_34732_/D"
+          },
+          "m3.product": {
+            "ps": 1359.195,
+            "source": "m3.operand",
+            "pin": "_35710_/D"
+          },
+          "m4.product": {
+            "ps": 1359.163,
+            "source": "m4.operand",
+            "pin": "_34828_/D"
+          },
+          "roots": {
+            "ps": 1200.003,
+            "source": "values",
+            "pin": "_34868_/D"
+          },
+          "m2.operand": {
+            "ps": 1146.481,
+            "source": "lane",
+            "pin": "_34766_/D"
+          },
+          "invalid": {
+            "ps": 888.288,
+            "source": "values",
+            "pin": "_37679_/D"
+          },
+          "m1.operand": {
+            "ps": 812.547,
+            "source": "lane",
+            "pin": "_34718_/D"
+          },
+          "delta": {
+            "ps": 798.631,
+            "source": "roots",
+            "pin": "_33734_/D"
+          },
+          "m0.operand": {
+            "ps": 728.944,
+            "source": "values",
+            "pin": "_35607_/D"
+          },
+          "lane": {
+            "ps": 727.581,
+            "source": "m0.product",
+            "pin": "_34660_/D"
+          },
+          "m4.operand": {
+            "ps": 727.581,
+            "source": "m4.product",
+            "pin": "_34841_/D"
+          },
+          "m3.operand": {
+            "ps": 692.399,
+            "source": "m2.product",
+            "pin": "_34748_/D"
+          },
+          "bad": {
+            "ps": 852.992,
+            "source": "roots",
+            "pin": "_38680_/D"
+          },
+          "failed_q": {
+            "ps": 579.428,
+            "source": "control",
+            "pin": "_34088_/D"
+          },
+          "launch": {
+            "ps": 484.396,
+            "source": "state",
+            "pin": "_38424_/D"
+          }
+        }
+      },
+      "ff": {
+        "setup_ps": 1330,
+        "hold_slack_ps": 179,
+        "clock_floor_ps": 372,
+        "period_ps": 1330,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 60150.38,
+        "target_engines": 15,
+        "stages": {
+          "count": {
+            "ps": 1329.226,
+            "source": "roots",
+            "pin": "_38684_/D"
+          },
+          "values": {
+            "ps": 1264.201,
+            "source": "launch",
+            "pin": "_38301_/D"
+          },
+          "state.key_failed": {
+            "ps": 1240.847,
+            "source": "key_failed",
+            "pin": "_33788_/D"
+          },
+          "state.in_valid": {
+            "ps": 1320.05,
+            "source": "in_valid",
+            "pin": "_33850_/D"
+          },
+          "control": {
+            "ps": 1119.22,
+            "source": "in_valid",
+            "pin": "_34063_/D"
+          },
+          "m0.product": {
+            "ps": 962.977,
+            "source": "m0.operand",
+            "pin": "_34649_/D"
+          },
+          "m1.product": {
+            "ps": 942.298,
+            "source": "m1.operand",
+            "pin": "_37013_/D"
+          },
+          "m2.product": {
+            "ps": 911.12,
+            "source": "m2.operand",
+            "pin": "_34733_/D"
+          },
+          "m4.product": {
+            "ps": 857.452,
+            "source": "m4.operand",
+            "pin": "_38089_/D"
+          },
+          "m3.product": {
+            "ps": 857.23,
+            "source": "m3.operand",
+            "pin": "_35246_/D"
+          },
+          "m2.operand": {
+            "ps": 728.412,
+            "source": "lane",
+            "pin": "_34766_/D"
+          },
+          "roots": {
+            "ps": 700.611,
+            "source": "values",
+            "pin": "_34868_/D"
+          },
+          "invalid": {
+            "ps": 558.981,
+            "source": "values",
+            "pin": "_37679_/D"
+          },
+          "delta": {
+            "ps": 520.858,
+            "source": "roots",
+            "pin": "_33733_/D"
+          },
+          "m1.operand": {
+            "ps": 515.986,
+            "source": "m1.operand",
+            "pin": "_34714_/D"
+          },
+          "m0.operand": {
+            "ps": 472.277,
+            "source": "values",
+            "pin": "_37467_/D"
+          },
+          "lane": {
+            "ps": 472.005,
+            "source": "m0.product",
+            "pin": "_34660_/D"
+          },
+          "m4.operand": {
+            "ps": 472.005,
+            "source": "m4.product",
+            "pin": "_34841_/D"
+          },
+          "m3.operand": {
+            "ps": 452.547,
+            "source": "m2.product",
+            "pin": "_34748_/D"
+          },
+          "bad": {
+            "ps": 470.195,
+            "source": "roots",
+            "pin": "_38680_/D"
+          },
+          "failed_q": {
+            "ps": 379.8,
+            "source": "control",
+            "pin": "_34088_/D"
+          },
+          "launch": {
+            "ps": 319.342,
+            "source": "state",
+            "pin": "_38478_/D"
+          }
+        }
+      },
+      "ss": {
+        "setup_ps": 9770,
+        "hold_slack_ps": 1036,
+        "clock_floor_ps": 3561,
+        "period_ps": 9770,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 8188.33,
+        "target_engines": 104,
+        "stages": {
+          "count": {
+            "ps": 9769.392,
+            "source": "roots",
+            "pin": "_38684_/D"
+          },
+          "values": {
+            "ps": 9417.213,
+            "source": "launch",
+            "pin": "_38368_/D"
+          },
+          "state.key_failed": {
+            "ps": 8100.397,
+            "source": "key_failed",
+            "pin": "_33789_/D"
+          },
+          "state.in_valid": {
+            "ps": 8769.757,
+            "source": "in_valid",
+            "pin": "_33850_/D"
+          },
+          "control": {
+            "ps": 7145.009,
+            "source": "control",
+            "pin": "_34067_/D"
+          },
+          "m0.product": {
+            "ps": 6596.047,
+            "source": "m0.operand",
+            "pin": "_34649_/D"
+          },
+          "m1.product": {
+            "ps": 6470.593,
+            "source": "m1.operand",
+            "pin": "_37013_/D"
+          },
+          "m2.product": {
+            "ps": 6299.054,
+            "source": "m2.operand",
+            "pin": "_34732_/D"
+          },
+          "m3.product": {
+            "ps": 5872.869,
+            "source": "m3.operand",
+            "pin": "_35710_/D"
+          },
+          "m4.product": {
+            "ps": 5872.813,
+            "source": "m4.operand",
+            "pin": "_34828_/D"
+          },
+          "roots": {
+            "ps": 5206.903,
+            "source": "values",
+            "pin": "_37664_/D"
+          },
+          "m2.operand": {
+            "ps": 4975.378,
+            "source": "lane",
+            "pin": "_34766_/D"
+          },
+          "invalid": {
+            "ps": 3741.83,
+            "source": "values",
+            "pin": "_35349_/D"
+          },
+          "m1.operand": {
+            "ps": 3500.61,
+            "source": "lane",
+            "pin": "_34718_/D"
+          },
+          "delta": {
+            "ps": 3124.159,
+            "source": "roots",
+            "pin": "_33733_/D"
+          },
+          "m0.operand": {
+            "ps": 3149.229,
+            "source": "values",
+            "pin": "_35603_/D"
+          },
+          "lane": {
+            "ps": 3173.883,
+            "source": "m0.product",
+            "pin": "_34660_/D"
+          },
+          "m4.operand": {
+            "ps": 3173.883,
+            "source": "m4.product",
+            "pin": "_34841_/D"
+          },
+          "m3.operand": {
+            "ps": 3000.666,
+            "source": "m2.product",
+            "pin": "_34747_/D"
+          },
+          "bad": {
+            "ps": 3478.401,
+            "source": "roots",
+            "pin": "_38680_/D"
+          },
+          "failed_q": {
+            "ps": 2411.476,
+            "source": "control",
+            "pin": "_34088_/D"
+          },
+          "launch": {
+            "ps": 2400.534,
+            "source": "state",
+            "pin": "_38370_/D"
+          }
+        }
+      }
+    },
+    "sha256": {
+      "fixture.sv": "7b92869b5f05536ed68764c7c7d20b6a357bb41868f52780a6b84274dfcc4150",
+      "fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+      "fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+      "mapped.v": "a72c1fc66ad2eb8b4c2406dde906d2f75253b793d3e2e433f896d3ac001fa180",
+      "measure.tcl": "d5ec85494e3897439195361c7cb2a097f2bb5967e5d21cd975927455939e2e21"
+    }
+  },
+  "pipe": {
+    "first_edge": 19,
+    "last_edge": 86,
+    "key_interval": 68,
+    "field_products": 40,
+    "area_um2": 240916.0576,
+    "sequential_um2": 120976.0256,
+    "logic_um2": 119940.032,
+    "flops": 6033,
+    "extra_copies": 0,
+    "buffers": 1340,
+    "endpoints": 5740,
+    "external_launches": {
+      "in_valid": 1,
+      "key": 310,
+      "key_failed": 1,
+      "reset": 1
+    },
+    "max_fanout": {
+      "bad": 1,
+      "control": 5,
+      "count": 0,
+      "delta": 0,
+      "failed_q": 0,
+      "in_valid": 21,
+      "invalid": 1,
+      "key": 5,
+      "key_failed": 5,
+      "lane": 4,
+      "launch": 3,
+      "m0.operand": 3,
+      "m0.product": 3,
+      "m1.operand": 6,
+      "m1.product": 3,
+      "m2.operand": 3,
+      "m2.product": 3,
+      "m3.operand": 3,
+      "m3.product": 3,
+      "m4.operand": 3,
+      "m4.product": 3,
+      "mid": 2,
+      "reset": 3,
+      "roots": 5,
+      "state": 6,
+      "values": 5
+    },
+    "flop_count": {
+      "bad": 1,
+      "control": 26,
+      "count": 4,
+      "delta": 80,
+      "failed_q": 1,
+      "in_valid": 1,
+      "invalid": 120,
+      "key": 310,
+      "key_failed": 1,
+      "lane": 1768,
+      "launch": 310,
+      "m0.operand": 80,
+      "m0.product": 152,
+      "m1.operand": 160,
+      "m1.product": 152,
+      "m2.operand": 160,
+      "m2.product": 152,
+      "m3.operand": 200,
+      "m3.product": 152,
+      "m4.operand": 360,
+      "m4.product": 152,
+      "mid": 1020,
+      "reset": 1,
+      "roots": 120,
+      "state": 310,
+      "values": 240
+    },
+    "corners": {
+      "tt": {
+        "setup_ps": 2178,
+        "hold_slack_ps": 300,
+        "clock_floor_ps": 866,
+        "period_ps": 2178,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 36730.95,
+        "target_engines": 24,
+        "stages": {
+          "count": {
+            "ps": 2177.925,
+            "source": "roots",
+            "pin": "_39661_/D"
+          },
+          "state.in_valid": {
+            "ps": 2064.716,
+            "source": "in_valid",
+            "pin": "_33806_/D"
+          },
+          "state.key_failed": {
+            "ps": 1936.826,
+            "source": "key_failed",
+            "pin": "_33921_/D"
+          },
+          "mid": {
+            "ps": 1754.009,
+            "source": "launch",
+            "pin": "_39242_/D"
+          },
+          "control": {
+            "ps": 1632.159,
+            "source": "in_valid",
+            "pin": "_34022_/D"
+          },
+          "m0.product": {
+            "ps": 1515.351,
+            "source": "m0.operand",
+            "pin": "_35538_/D"
+          },
+          "m1.product": {
+            "ps": 1500.417,
+            "source": "m1.operand",
+            "pin": "_35575_/D"
+          },
+          "m2.product": {
+            "ps": 1443.781,
+            "source": "m2.operand",
+            "pin": "_34690_/D"
+          },
+          "m4.product": {
+            "ps": 1359.163,
+            "source": "m4.operand",
+            "pin": "_34785_/D"
+          },
+          "m3.product": {
+            "ps": 1359.163,
+            "source": "m3.operand",
+            "pin": "_34736_/D"
+          },
+          "roots": {
+            "ps": 1200.003,
+            "source": "values",
+            "pin": "_36689_/D"
+          },
+          "m2.operand": {
+            "ps": 1146.481,
+            "source": "lane",
+            "pin": "_34723_/D"
+          },
+          "values": {
+            "ps": 1022.031,
+            "source": "mid",
+            "pin": "_38127_/D"
+          },
+          "invalid": {
+            "ps": 888.288,
+            "source": "values",
+            "pin": "_36238_/D"
+          },
+          "m1.operand": {
+            "ps": 812.547,
+            "source": "lane",
+            "pin": "_34675_/D"
+          },
+          "delta": {
+            "ps": 798.631,
+            "source": "roots",
+            "pin": "_33690_/D"
+          },
+          "m0.operand": {
+            "ps": 728.944,
+            "source": "values",
+            "pin": "_35098_/D"
+          },
+          "lane": {
+            "ps": 727.581,
+            "source": "m0.product",
+            "pin": "_34617_/D"
+          },
+          "m4.operand": {
+            "ps": 727.581,
+            "source": "m4.product",
+            "pin": "_34798_/D"
+          },
+          "m3.operand": {
+            "ps": 692.399,
+            "source": "m2.product",
+            "pin": "_34705_/D"
+          },
+          "bad": {
+            "ps": 856.193,
+            "source": "roots",
+            "pin": "_39657_/D"
+          },
+          "failed_q": {
+            "ps": 579.428,
+            "source": "control",
+            "pin": "_34045_/D"
+          },
+          "launch": {
+            "ps": 484.396,
+            "source": "state",
+            "pin": "_38381_/D"
+          }
+        }
+      },
+      "ff": {
+        "setup_ps": 1338,
+        "hold_slack_ps": 179,
+        "clock_floor_ps": 372,
+        "period_ps": 1338,
+        "electrical_violations": 0,
+        "worst": "state.in_valid",
+        "mbps_per_engine": 59790.73,
+        "target_engines": 15,
+        "stages": {
+          "state.in_valid": {
+            "ps": 1337.125,
+            "source": "in_valid",
+            "pin": "_33860_/D"
+          },
+          "count": {
+            "ps": 1329.226,
+            "source": "roots",
+            "pin": "_39661_/D"
+          },
+          "state.key_failed": {
+            "ps": 1236.336,
+            "source": "key_failed",
+            "pin": "_33894_/D"
+          },
+          "mid": {
+            "ps": 1111.295,
+            "source": "launch",
+            "pin": "_39242_/D"
+          },
+          "control": {
+            "ps": 1074.53,
+            "source": "in_valid",
+            "pin": "_34022_/D"
+          },
+          "m0.product": {
+            "ps": 966.424,
+            "source": "m0.operand",
+            "pin": "_35538_/D"
+          },
+          "m1.product": {
+            "ps": 944.341,
+            "source": "m1.operand",
+            "pin": "_35575_/D"
+          },
+          "m2.product": {
+            "ps": 911.12,
+            "source": "m2.operand",
+            "pin": "_34690_/D"
+          },
+          "m4.product": {
+            "ps": 857.452,
+            "source": "m4.operand",
+            "pin": "_35250_/D"
+          },
+          "m3.product": {
+            "ps": 857.452,
+            "source": "m3.operand",
+            "pin": "_37065_/D"
+          },
+          "roots": {
+            "ps": 732.714,
+            "source": "values",
+            "pin": "_36223_/D"
+          },
+          "m2.operand": {
+            "ps": 728.412,
+            "source": "lane",
+            "pin": "_34723_/D"
+          },
+          "values": {
+            "ps": 648.783,
+            "source": "mid",
+            "pin": "_38127_/D"
+          },
+          "invalid": {
+            "ps": 558.981,
+            "source": "values",
+            "pin": "_36238_/D"
+          },
+          "delta": {
+            "ps": 520.858,
+            "source": "roots",
+            "pin": "_33689_/D"
+          },
+          "m1.operand": {
+            "ps": 515.986,
+            "source": "m1.operand",
+            "pin": "_34671_/D"
+          },
+          "m0.operand": {
+            "ps": 472.277,
+            "source": "values",
+            "pin": "_37424_/D"
+          },
+          "lane": {
+            "ps": 472.005,
+            "source": "m0.product",
+            "pin": "_34617_/D"
+          },
+          "m4.operand": {
+            "ps": 472.005,
+            "source": "m4.product",
+            "pin": "_34798_/D"
+          },
+          "m3.operand": {
+            "ps": 452.547,
+            "source": "m2.product",
+            "pin": "_34705_/D"
+          },
+          "bad": {
+            "ps": 470.283,
+            "source": "roots",
+            "pin": "_39657_/D"
+          },
+          "failed_q": {
+            "ps": 379.8,
+            "source": "control",
+            "pin": "_34045_/D"
+          },
+          "launch": {
+            "ps": 319.342,
+            "source": "state",
+            "pin": "_38625_/D"
+          }
+        }
+      },
+      "ss": {
+        "setup_ps": 9770,
+        "hold_slack_ps": 1036,
+        "clock_floor_ps": 3561,
+        "period_ps": 9770,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 8188.33,
+        "target_engines": 104,
+        "stages": {
+          "count": {
+            "ps": 9769.392,
+            "source": "roots",
+            "pin": "_39661_/D"
+          },
+          "state.in_valid": {
+            "ps": 9152.546,
+            "source": "in_valid",
+            "pin": "_33767_/D"
+          },
+          "state.key_failed": {
+            "ps": 7992.74,
+            "source": "key_failed",
+            "pin": "_33744_/D"
+          },
+          "mid": {
+            "ps": 7822.366,
+            "source": "launch",
+            "pin": "_39456_/D"
+          },
+          "control": {
+            "ps": 7338.198,
+            "source": "control",
+            "pin": "_34019_/D"
+          },
+          "m0.product": {
+            "ps": 6587.691,
+            "source": "m0.operand",
+            "pin": "_35538_/D"
+          },
+          "m1.product": {
+            "ps": 6473.684,
+            "source": "m1.operand",
+            "pin": "_36041_/D"
+          },
+          "m2.product": {
+            "ps": 6299.032,
+            "source": "m2.operand",
+            "pin": "_34690_/D"
+          },
+          "m4.product": {
+            "ps": 5872.813,
+            "source": "m4.operand",
+            "pin": "_34785_/D"
+          },
+          "m3.product": {
+            "ps": 5872.813,
+            "source": "m3.operand",
+            "pin": "_34736_/D"
+          },
+          "roots": {
+            "ps": 5215.522,
+            "source": "values",
+            "pin": "_36223_/D"
+          },
+          "m2.operand": {
+            "ps": 4975.378,
+            "source": "lane",
+            "pin": "_34723_/D"
+          },
+          "values": {
+            "ps": 4510.683,
+            "source": "mid",
+            "pin": "_38127_/D"
+          },
+          "invalid": {
+            "ps": 3741.83,
+            "source": "values",
+            "pin": "_34840_/D"
+          },
+          "m1.operand": {
+            "ps": 3500.61,
+            "source": "lane",
+            "pin": "_34675_/D"
+          },
+          "delta": {
+            "ps": 3124.159,
+            "source": "roots",
+            "pin": "_33689_/D"
+          },
+          "m0.operand": {
+            "ps": 3150.084,
+            "source": "values",
+            "pin": "_35560_/D"
+          },
+          "lane": {
+            "ps": 3173.883,
+            "source": "m0.product",
+            "pin": "_34617_/D"
+          },
+          "m4.operand": {
+            "ps": 3173.883,
+            "source": "m4.product",
+            "pin": "_34798_/D"
+          },
+          "m3.operand": {
+            "ps": 3000.666,
+            "source": "m2.product",
+            "pin": "_34704_/D"
+          },
+          "bad": {
+            "ps": 3494.869,
+            "source": "roots",
+            "pin": "_39657_/D"
+          },
+          "failed_q": {
+            "ps": 2411.476,
+            "source": "control",
+            "pin": "_34045_/D"
+          },
+          "launch": {
+            "ps": 2400.534,
+            "source": "state",
+            "pin": "_38327_/D"
+          }
+        }
+      }
+    },
+    "sha256": {
+      "fixture.sv": "7b92869b5f05536ed68764c7c7d20b6a357bb41868f52780a6b84274dfcc4150",
+      "fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+      "fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+      "mapped.v": "d2aa02d383390de0ad15fccfe96f58b244ae506af107f5651885992b3f636306",
+      "measure.tcl": "d5ec85494e3897439195361c7cb2a097f2bb5967e5d21cd975927455939e2e21"
+    }
+  },
+  "local": {
+    "first_edge": 20,
+    "last_edge": 87,
+    "key_interval": 68,
+    "field_products": 40,
+    "area_um2": 265452.0896,
+    "sequential_um2": 139453.7472,
+    "logic_um2": 125998.3424,
+    "flops": 6956,
+    "extra_copies": 159,
+    "buffers": 1420,
+    "endpoints": 6663,
+    "external_launches": {
+      "in_valid": 1,
+      "key": 310,
+      "key_failed": 1,
+      "reset": 1
+    },
+    "max_fanout": {
+      "bad": 1,
+      "control": 2,
+      "count": 3,
+      "delta": 0,
+      "discard": 7,
+      "failed_q": 0,
+      "in_valid": 1,
+      "invalid": 1,
+      "key": 3,
+      "key_failed": 20,
+      "lane": 4,
+      "launch": 3,
+      "load": 3,
+      "m0.operand": 2,
+      "m0.product": 3,
+      "m1.operand": 5,
+      "m1.product": 3,
+      "m2.operand": 4,
+      "m2.product": 3,
+      "m3.operand": 3,
+      "m3.product": 3,
+      "m4.operand": 3,
+      "m4.product": 3,
+      "mid": 3,
+      "reset": 3,
+      "roots": 3,
+      "seed": 1,
+      "state": 6,
+      "values": 5
+    },
+    "flop_count": {
+      "bad": 1,
+      "control": 41,
+      "count": 18,
+      "delta": 80,
+      "discard": 20,
+      "failed_q": 1,
+      "in_valid": 1,
+      "invalid": 120,
+      "key": 310,
+      "key_failed": 1,
+      "lane": 1808,
+      "launch": 358,
+      "load": 21,
+      "m0.operand": 80,
+      "m0.product": 152,
+      "m1.operand": 184,
+      "m1.product": 152,
+      "m2.operand": 168,
+      "m2.product": 152,
+      "m3.operand": 200,
+      "m3.product": 152,
+      "m4.operand": 360,
+      "m4.product": 152,
+      "mid": 1443,
+      "reset": 1,
+      "roots": 120,
+      "seed": 310,
+      "state": 310,
+      "values": 240
+    },
+    "corners": {
+      "tt": {
+        "setup_ps": 1338,
+        "hold_slack_ps": 300,
+        "clock_floor_ps": 866,
+        "period_ps": 1338,
+        "electrical_violations": 0,
+        "worst": "state.state",
+        "mbps_per_engine": 59790.73,
+        "target_engines": 15,
+        "stages": {
+          "mid": {
+            "ps": 1308.388,
+            "source": "launch",
+            "pin": "_39549_/D"
+          },
+          "state.state": {
+            "ps": 1336.897,
+            "source": "state",
+            "pin": "_33761_/D"
+          },
+          "m0.product": {
+            "ps": 1281.932,
+            "source": "m0.operand",
+            "pin": "_34422_/D"
+          },
+          "m1.product": {
+            "ps": 1251.125,
+            "source": "m1.operand",
+            "pin": "_37257_/D"
+          },
+          "m3.product": {
+            "ps": 1230.822,
+            "source": "m3.operand",
+            "pin": "_34554_/D"
+          },
+          "m2.product": {
+            "ps": 1230.822,
+            "source": "m2.operand",
+            "pin": "_34506_/D"
+          },
+          "m4.product": {
+            "ps": 1230.839,
+            "source": "m4.operand",
+            "pin": "_36466_/D"
+          },
+          "roots": {
+            "ps": 1208.735,
+            "source": "values",
+            "pin": "_34643_/D"
+          },
+          "seed": {
+            "ps": 1185.487,
+            "source": "key",
+            "pin": "_39979_/D"
+          },
+          "m2.operand": {
+            "ps": 1165.993,
+            "source": "lane",
+            "pin": "_34544_/D"
+          },
+          "state.load": {
+            "ps": 1158.276,
+            "source": "load",
+            "pin": "_33702_/D"
+          },
+          "control": {
+            "ps": 1049.248,
+            "source": "load",
+            "pin": "_33843_/D"
+          },
+          "values": {
+            "ps": 1037.307,
+            "source": "mid",
+            "pin": "_38048_/D"
+          },
+          "load": {
+            "ps": 1012.713,
+            "source": "reset",
+            "pin": "_39899_/D"
+          },
+          "count": {
+            "ps": 1011.104,
+            "source": "count",
+            "pin": "_40228_/D"
+          },
+          "invalid": {
+            "ps": 887.53,
+            "source": "values",
+            "pin": "_34192_/D"
+          },
+          "state.discard": {
+            "ps": 1020.992,
+            "source": "discard",
+            "pin": "_33512_/D"
+          },
+          "m1.operand": {
+            "ps": 823.957,
+            "source": "m1.operand",
+            "pin": "_34489_/D"
+          },
+          "m0.operand": {
+            "ps": 744.239,
+            "source": "values",
+            "pin": "_34916_/D"
+          },
+          "lane": {
+            "ps": 727.581,
+            "source": "m0.product",
+            "pin": "_34435_/D"
+          },
+          "m4.operand": {
+            "ps": 727.581,
+            "source": "m4.product",
+            "pin": "_34616_/D"
+          },
+          "delta": {
+            "ps": 719.489,
+            "source": "roots",
+            "pin": "_33432_/D"
+          },
+          "m3.operand": {
+            "ps": 692.399,
+            "source": "m2.product",
+            "pin": "_34523_/D"
+          },
+          "discard": {
+            "ps": 635.615,
+            "source": "key_failed",
+            "pin": "_39898_/D"
+          },
+          "launch": {
+            "ps": 593.22,
+            "source": "state",
+            "pin": "_38302_/D"
+          },
+          "bad": {
+            "ps": 829.443,
+            "source": "invalid",
+            "pin": "_40224_/D"
+          },
+          "failed_q": {
+            "ps": 579.428,
+            "source": "control",
+            "pin": "_33863_/D"
+          }
+        }
+      },
+      "ff": {
+        "setup_ps": 863,
+        "hold_slack_ps": 179,
+        "clock_floor_ps": 372,
+        "period_ps": 863,
+        "electrical_violations": 0,
+        "worst": "state.state",
+        "mbps_per_engine": 92699.88,
+        "target_engines": 10,
+        "stages": {
+          "state.state": {
+            "ps": 861.405,
+            "source": "state",
+            "pin": "_33681_/D"
+          },
+          "mid": {
+            "ps": 836.388,
+            "source": "launch",
+            "pin": "_39549_/D"
+          },
+          "m0.product": {
+            "ps": 819.414,
+            "source": "m0.operand",
+            "pin": "_34422_/D"
+          },
+          "m1.product": {
+            "ps": 792.531,
+            "source": "m1.operand",
+            "pin": "_34461_/D"
+          },
+          "m3.product": {
+            "ps": 779.166,
+            "source": "m3.operand",
+            "pin": "_35485_/D"
+          },
+          "m4.product": {
+            "ps": 779.166,
+            "source": "m4.operand",
+            "pin": "_36932_/D"
+          },
+          "m2.product": {
+            "ps": 779.166,
+            "source": "m2.operand",
+            "pin": "_36369_/D"
+          },
+          "seed": {
+            "ps": 753.643,
+            "source": "key",
+            "pin": "_39979_/D"
+          },
+          "roots": {
+            "ps": 734.863,
+            "source": "values",
+            "pin": "_35575_/D"
+          },
+          "state.load": {
+            "ps": 744.89,
+            "source": "load",
+            "pin": "_33547_/D"
+          },
+          "m2.operand": {
+            "ps": 733.69,
+            "source": "lane",
+            "pin": "_34544_/D"
+          },
+          "load": {
+            "ps": 664.918,
+            "source": "reset",
+            "pin": "_39899_/D"
+          },
+          "control": {
+            "ps": 663.98,
+            "source": "load",
+            "pin": "_33843_/D"
+          },
+          "values": {
+            "ps": 665.203,
+            "source": "mid",
+            "pin": "_38048_/D"
+          },
+          "count": {
+            "ps": 605.439,
+            "source": "count",
+            "pin": "_40228_/D"
+          },
+          "invalid": {
+            "ps": 558.382,
+            "source": "values",
+            "pin": "_34192_/D"
+          },
+          "state.discard": {
+            "ps": 641.648,
+            "source": "discard",
+            "pin": "_33512_/D"
+          },
+          "m1.operand": {
+            "ps": 522.889,
+            "source": "m1.operand",
+            "pin": "_34489_/D"
+          },
+          "m0.operand": {
+            "ps": 477.324,
+            "source": "values",
+            "pin": "_34446_/D"
+          },
+          "delta": {
+            "ps": 474.931,
+            "source": "roots",
+            "pin": "_33432_/D"
+          },
+          "lane": {
+            "ps": 472.005,
+            "source": "m0.product",
+            "pin": "_34435_/D"
+          },
+          "m4.operand": {
+            "ps": 472.005,
+            "source": "m4.product",
+            "pin": "_34616_/D"
+          },
+          "m3.operand": {
+            "ps": 452.547,
+            "source": "m2.product",
+            "pin": "_34523_/D"
+          },
+          "discard": {
+            "ps": 411.848,
+            "source": "key_failed",
+            "pin": "_39898_/D"
+          },
+          "launch": {
+            "ps": 376.117,
+            "source": "state",
+            "pin": "_38302_/D"
+          },
+          "bad": {
+            "ps": 452.947,
+            "source": "invalid",
+            "pin": "_40224_/D"
+          },
+          "failed_q": {
+            "ps": 379.8,
+            "source": "control",
+            "pin": "_33863_/D"
+          }
+        }
+      },
+      "ss": {
+        "setup_ps": 5687,
+        "hold_slack_ps": 1036,
+        "clock_floor_ps": 3561,
+        "period_ps": 5687,
+        "electrical_violations": 0,
+        "worst": "state.state",
+        "mbps_per_engine": 14067.17,
+        "target_engines": 61,
+        "stages": {
+          "state.state": {
+            "ps": 5685.238,
+            "source": "state",
+            "pin": "_33761_/D"
+          },
+          "m0.product": {
+            "ps": 5571.162,
+            "source": "m0.operand",
+            "pin": "_34422_/D"
+          },
+          "mid": {
+            "ps": 5484.333,
+            "source": "launch",
+            "pin": "_39477_/D"
+          },
+          "roots": {
+            "ps": 5213.22,
+            "source": "values",
+            "pin": "_35575_/D"
+          },
+          "seed": {
+            "ps": 5252.157,
+            "source": "key",
+            "pin": "_39979_/D"
+          },
+          "m1.product": {
+            "ps": 5236.573,
+            "source": "m1.operand",
+            "pin": "_35853_/D"
+          },
+          "m2.product": {
+            "ps": 5193.743,
+            "source": "m2.operand",
+            "pin": "_34508_/D"
+          },
+          "m3.product": {
+            "ps": 5193.743,
+            "source": "m3.operand",
+            "pin": "_34556_/D"
+          },
+          "m4.product": {
+            "ps": 5193.743,
+            "source": "m4.operand",
+            "pin": "_34605_/D"
+          },
+          "m2.operand": {
+            "ps": 5123.61,
+            "source": "lane",
+            "pin": "_34544_/D"
+          },
+          "state.load": {
+            "ps": 5034.172,
+            "source": "load",
+            "pin": "_33702_/D"
+          },
+          "control": {
+            "ps": 4370.691,
+            "source": "load",
+            "pin": "_33843_/D"
+          },
+          "load": {
+            "ps": 4223.096,
+            "source": "in_valid",
+            "pin": "_39899_/D"
+          },
+          "values": {
+            "ps": 4386.981,
+            "source": "mid",
+            "pin": "_38081_/D"
+          },
+          "invalid": {
+            "ps": 3741.83,
+            "source": "values",
+            "pin": "_34658_/D"
+          },
+          "count": {
+            "ps": 4214.64,
+            "source": "count",
+            "pin": "_40228_/D"
+          },
+          "m1.operand": {
+            "ps": 3500.61,
+            "source": "lane",
+            "pin": "_34493_/D"
+          },
+          "state.discard": {
+            "ps": 4277.244,
+            "source": "discard",
+            "pin": "_33512_/D"
+          },
+          "m0.operand": {
+            "ps": 3207.735,
+            "source": "values",
+            "pin": "_34912_/D"
+          },
+          "lane": {
+            "ps": 3173.883,
+            "source": "m0.product",
+            "pin": "_34435_/D"
+          },
+          "m4.operand": {
+            "ps": 3173.883,
+            "source": "m4.product",
+            "pin": "_34616_/D"
+          },
+          "delta": {
+            "ps": 2812.452,
+            "source": "roots",
+            "pin": "_33432_/D"
+          },
+          "m3.operand": {
+            "ps": 3000.666,
+            "source": "m2.product",
+            "pin": "_34522_/D"
+          },
+          "discard": {
+            "ps": 2411.181,
+            "source": "key_failed",
+            "pin": "_39898_/D"
+          },
+          "launch": {
+            "ps": 2400.534,
+            "source": "state",
+            "pin": "_38145_/D"
+          },
+          "state.seed": {
+            "ps": 2046.984,
+            "source": "seed",
+            "pin": "_33526_/D"
+          },
+          "failed_q": {
+            "ps": 2411.476,
+            "source": "control",
+            "pin": "_33863_/D"
+          },
+          "bad": {
+            "ps": 3435.301,
+            "source": "invalid",
+            "pin": "_40224_/D"
+          }
+        }
+      }
+    },
+    "sha256": {
+      "fixture.sv": "f68e9bb179eb326ba5f35fdc0c7664736606ca227315ca269e3a0fe3877d5adf",
+      "fec_chien.sv": "f3fd28e5073e69342b6663325641a6461b4b4ccc3f74d3b1c5f8ea79cb092c53",
+      "fec_eval.sv": "6d57cb49c82fe1dc32d967d115c1ca56efb573b9771c4ec73d3a9ed23da1def4",
+      "mapped.v": "63fa67a362cfa0343c46e4899c2aa102a420751d40a6bba41a13da8085fe0670",
+      "measure.tcl": "d5ec85494e3897439195361c7cb2a097f2bb5967e5d21cd975927455939e2e21"
+    }
+  },
+  "single2": {
+    "first_edge": 18,
+    "last_edge": 85,
+    "key_interval": 68,
+    "field_products": 40,
+    "area_um2": 221532.4672,
+    "sequential_um2": 100536.4224,
+    "logic_um2": 120996.0448,
+    "flops": 5012,
+    "extra_copies": 0,
+    "buffers": 1389,
+    "endpoints": 4719,
+    "external_launches": {
+      "in_valid": 1,
+      "key": 310,
+      "key_failed": 1,
+      "reset": 1
+    },
+    "max_fanout": {
+      "bad": 1,
+      "control": 5,
+      "count": 0,
+      "delta": 0,
+      "failed_q": 0,
+      "in_valid": 21,
+      "invalid": 1,
+      "key": 5,
+      "key_failed": 6,
+      "lane": 4,
+      "launch": 2,
+      "m0.operand": 7,
+      "m0.product": 3,
+      "m1.operand": 6,
+      "m1.product": 3,
+      "m2.operand": 3,
+      "m2.product": 3,
+      "m3.operand": 3,
+      "m3.product": 3,
+      "m4.operand": 3,
+      "m4.product": 3,
+      "reset": 3,
+      "roots": 5,
+      "state": 5,
+      "values": 5
+    },
+    "flop_count": {
+      "bad": 1,
+      "control": 25,
+      "count": 4,
+      "delta": 80,
+      "failed_q": 1,
+      "in_valid": 1,
+      "invalid": 120,
+      "key": 310,
+      "key_failed": 1,
+      "lane": 1768,
+      "launch": 310,
+      "m0.operand": 80,
+      "m0.product": 152,
+      "m1.operand": 160,
+      "m1.product": 152,
+      "m2.operand": 160,
+      "m2.product": 152,
+      "m3.operand": 200,
+      "m3.product": 152,
+      "m4.operand": 360,
+      "m4.product": 152,
+      "reset": 1,
+      "roots": 120,
+      "state": 310,
+      "values": 240
+    },
+    "corners": {
+      "tt": {
+        "setup_ps": 2115,
+        "hold_slack_ps": 300,
+        "clock_floor_ps": 866,
+        "period_ps": 2115,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 37825.06,
+        "target_engines": 23,
+        "stages": {
+          "count": {
+            "ps": 2113.771,
+            "source": "roots",
+            "pin": "_38773_/D"
+          },
+          "values": {
+            "ps": 1949.865,
+            "source": "launch",
+            "pin": "_38390_/D"
+          },
+          "state.key_failed": {
+            "ps": 1928.797,
+            "source": "key_failed",
+            "pin": "_33879_/D"
+          },
+          "state.in_valid": {
+            "ps": 2005.906,
+            "source": "in_valid",
+            "pin": "_34140_/D"
+          },
+          "control": {
+            "ps": 1693.395,
+            "source": "in_valid",
+            "pin": "_34153_/D"
+          },
+          "m0.product": {
+            "ps": 1507.902,
+            "source": "m0.operand",
+            "pin": "_34739_/D"
+          },
+          "m1.product": {
+            "ps": 1483.65,
+            "source": "m1.operand",
+            "pin": "_37103_/D"
+          },
+          "m2.product": {
+            "ps": 1443.781,
+            "source": "m2.operand",
+            "pin": "_34822_/D"
+          },
+          "m3.product": {
+            "ps": 1359.195,
+            "source": "m3.operand",
+            "pin": "_35800_/D"
+          },
+          "m4.product": {
+            "ps": 1359.163,
+            "source": "m4.operand",
+            "pin": "_34918_/D"
+          },
+          "delta": {
+            "ps": 1250.717,
+            "source": "roots",
+            "pin": "_33823_/D"
+          },
+          "roots": {
+            "ps": 1200.003,
+            "source": "values",
+            "pin": "_34958_/D"
+          },
+          "m2.operand": {
+            "ps": 1165.993,
+            "source": "lane",
+            "pin": "_34859_/D"
+          },
+          "invalid": {
+            "ps": 888.288,
+            "source": "values",
+            "pin": "_37769_/D"
+          },
+          "m1.operand": {
+            "ps": 812.547,
+            "source": "lane",
+            "pin": "_34808_/D"
+          },
+          "m0.operand": {
+            "ps": 728.944,
+            "source": "values",
+            "pin": "_35697_/D"
+          },
+          "lane": {
+            "ps": 727.581,
+            "source": "m0.product",
+            "pin": "_34750_/D"
+          },
+          "m4.operand": {
+            "ps": 727.581,
+            "source": "m4.product",
+            "pin": "_34931_/D"
+          },
+          "m3.operand": {
+            "ps": 692.399,
+            "source": "m2.product",
+            "pin": "_34838_/D"
+          },
+          "bad": {
+            "ps": 859.864,
+            "source": "roots",
+            "pin": "_38770_/D"
+          },
+          "failed_q": {
+            "ps": 579.428,
+            "source": "control",
+            "pin": "_34178_/D"
+          },
+          "launch": {
+            "ps": 484.396,
+            "source": "state",
+            "pin": "_38514_/D"
+          }
+        }
+      },
+      "ff": {
+        "setup_ps": 1290,
+        "hold_slack_ps": 179,
+        "clock_floor_ps": 372,
+        "period_ps": 1290,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 62015.5,
+        "target_engines": 14,
+        "stages": {
+          "count": {
+            "ps": 1288.281,
+            "source": "roots",
+            "pin": "_38773_/D"
+          },
+          "state.in_valid": {
+            "ps": 1258.297,
+            "source": "in_valid",
+            "pin": "_34140_/D"
+          },
+          "state.key_failed": {
+            "ps": 1228.036,
+            "source": "key_failed",
+            "pin": "_34028_/D"
+          },
+          "values": {
+            "ps": 1221.46,
+            "source": "launch",
+            "pin": "_38390_/D"
+          },
+          "control": {
+            "ps": 1122.714,
+            "source": "in_valid",
+            "pin": "_34153_/D"
+          },
+          "m0.product": {
+            "ps": 962.977,
+            "source": "m0.operand",
+            "pin": "_34739_/D"
+          },
+          "m1.product": {
+            "ps": 942.298,
+            "source": "m1.operand",
+            "pin": "_37103_/D"
+          },
+          "m2.product": {
+            "ps": 911.12,
+            "source": "m2.operand",
+            "pin": "_34823_/D"
+          },
+          "m4.product": {
+            "ps": 857.452,
+            "source": "m4.operand",
+            "pin": "_38179_/D"
+          },
+          "m3.product": {
+            "ps": 857.23,
+            "source": "m3.operand",
+            "pin": "_35336_/D"
+          },
+          "delta": {
+            "ps": 829.991,
+            "source": "roots",
+            "pin": "_33823_/D"
+          },
+          "m2.operand": {
+            "ps": 733.69,
+            "source": "lane",
+            "pin": "_34859_/D"
+          },
+          "roots": {
+            "ps": 700.611,
+            "source": "values",
+            "pin": "_34958_/D"
+          },
+          "invalid": {
+            "ps": 558.981,
+            "source": "values",
+            "pin": "_37769_/D"
+          },
+          "m1.operand": {
+            "ps": 515.986,
+            "source": "m1.operand",
+            "pin": "_34804_/D"
+          },
+          "m0.operand": {
+            "ps": 472.277,
+            "source": "values",
+            "pin": "_37557_/D"
+          },
+          "lane": {
+            "ps": 472.005,
+            "source": "m0.product",
+            "pin": "_34750_/D"
+          },
+          "m4.operand": {
+            "ps": 472.005,
+            "source": "m4.product",
+            "pin": "_34931_/D"
+          },
+          "m3.operand": {
+            "ps": 452.547,
+            "source": "m2.product",
+            "pin": "_34838_/D"
+          },
+          "bad": {
+            "ps": 477.655,
+            "source": "roots",
+            "pin": "_38770_/D"
+          },
+          "failed_q": {
+            "ps": 379.8,
+            "source": "control",
+            "pin": "_34178_/D"
+          },
+          "launch": {
+            "ps": 318.915,
+            "source": "state",
+            "pin": "_38529_/D"
+          }
+        }
+      },
+      "ss": {
+        "setup_ps": 9200,
+        "hold_slack_ps": 1036,
+        "clock_floor_ps": 3561,
+        "period_ps": 9200,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 8695.65,
+        "target_engines": 98,
+        "stages": {
+          "count": {
+            "ps": 9198.988,
+            "source": "roots",
+            "pin": "_38774_/D"
+          },
+          "values": {
+            "ps": 8354.177,
+            "source": "launch",
+            "pin": "_38371_/D"
+          },
+          "state.in_valid": {
+            "ps": 8578.649,
+            "source": "in_valid",
+            "pin": "_34140_/D"
+          },
+          "state.key_failed": {
+            "ps": 8012.215,
+            "source": "key_failed",
+            "pin": "_34026_/D"
+          },
+          "control": {
+            "ps": 7145.009,
+            "source": "control",
+            "pin": "_34157_/D"
+          },
+          "m0.product": {
+            "ps": 6596.047,
+            "source": "m0.operand",
+            "pin": "_34739_/D"
+          },
+          "m1.product": {
+            "ps": 6470.593,
+            "source": "m1.operand",
+            "pin": "_37103_/D"
+          },
+          "m2.product": {
+            "ps": 6299.054,
+            "source": "m2.operand",
+            "pin": "_34822_/D"
+          },
+          "m3.product": {
+            "ps": 5872.869,
+            "source": "m3.operand",
+            "pin": "_35800_/D"
+          },
+          "m4.product": {
+            "ps": 5872.813,
+            "source": "m4.operand",
+            "pin": "_34918_/D"
+          },
+          "roots": {
+            "ps": 5206.903,
+            "source": "values",
+            "pin": "_37754_/D"
+          },
+          "m2.operand": {
+            "ps": 5123.61,
+            "source": "lane",
+            "pin": "_34859_/D"
+          },
+          "delta": {
+            "ps": 4806.136,
+            "source": "roots",
+            "pin": "_33823_/D"
+          },
+          "invalid": {
+            "ps": 3741.83,
+            "source": "values",
+            "pin": "_35439_/D"
+          },
+          "m1.operand": {
+            "ps": 3500.61,
+            "source": "lane",
+            "pin": "_34808_/D"
+          },
+          "m0.operand": {
+            "ps": 3149.229,
+            "source": "values",
+            "pin": "_35693_/D"
+          },
+          "lane": {
+            "ps": 3173.883,
+            "source": "m0.product",
+            "pin": "_34750_/D"
+          },
+          "m4.operand": {
+            "ps": 3173.883,
+            "source": "m4.product",
+            "pin": "_34931_/D"
+          },
+          "m3.operand": {
+            "ps": 3000.666,
+            "source": "m2.product",
+            "pin": "_34837_/D"
+          },
+          "bad": {
+            "ps": 3501.12,
+            "source": "roots",
+            "pin": "_38770_/D"
+          },
+          "failed_q": {
+            "ps": 2411.476,
+            "source": "control",
+            "pin": "_34178_/D"
+          },
+          "launch": {
+            "ps": 2400.534,
+            "source": "state",
+            "pin": "_38460_/D"
+          }
+        }
+      }
+    },
+    "sha256": {
+      "fixture.sv": "7b92869b5f05536ed68764c7c7d20b6a357bb41868f52780a6b84274dfcc4150",
+      "fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+      "fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+      "mapped.v": "1b91cb25083c8664d82bf75d89838622a92bfe66f99d7da49e88ab811c822867",
+      "measure.tcl": "d5ec85494e3897439195361c7cb2a097f2bb5967e5d21cd975927455939e2e21"
+    }
+  },
+  "pipe2": {
+    "first_edge": 19,
+    "last_edge": 86,
+    "key_interval": 68,
+    "field_products": 40,
+    "area_um2": 240748.3968,
+    "sequential_um2": 120976.0256,
+    "logic_um2": 119772.3712,
+    "flops": 6033,
+    "extra_copies": 0,
+    "buffers": 1339,
+    "endpoints": 5740,
+    "external_launches": {
+      "in_valid": 1,
+      "key": 310,
+      "key_failed": 1,
+      "reset": 1
+    },
+    "max_fanout": {
+      "bad": 1,
+      "control": 5,
+      "count": 0,
+      "delta": 0,
+      "failed_q": 0,
+      "in_valid": 21,
+      "invalid": 1,
+      "key": 5,
+      "key_failed": 5,
+      "lane": 4,
+      "launch": 3,
+      "m0.operand": 3,
+      "m0.product": 3,
+      "m1.operand": 6,
+      "m1.product": 3,
+      "m2.operand": 3,
+      "m2.product": 3,
+      "m3.operand": 3,
+      "m3.product": 3,
+      "m4.operand": 3,
+      "m4.product": 3,
+      "mid": 2,
+      "reset": 4,
+      "roots": 5,
+      "state": 5,
+      "values": 5
+    },
+    "flop_count": {
+      "bad": 1,
+      "control": 26,
+      "count": 4,
+      "delta": 80,
+      "failed_q": 1,
+      "in_valid": 1,
+      "invalid": 120,
+      "key": 310,
+      "key_failed": 1,
+      "lane": 1768,
+      "launch": 310,
+      "m0.operand": 80,
+      "m0.product": 152,
+      "m1.operand": 160,
+      "m1.product": 152,
+      "m2.operand": 160,
+      "m2.product": 152,
+      "m3.operand": 200,
+      "m3.product": 152,
+      "m4.operand": 360,
+      "m4.product": 152,
+      "mid": 1020,
+      "reset": 1,
+      "roots": 120,
+      "state": 310,
+      "values": 240
+    },
+    "corners": {
+      "tt": {
+        "setup_ps": 2115,
+        "hold_slack_ps": 300,
+        "clock_floor_ps": 866,
+        "period_ps": 2115,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 37825.06,
+        "target_engines": 23,
+        "stages": {
+          "count": {
+            "ps": 2113.771,
+            "source": "roots",
+            "pin": "_39646_/D"
+          },
+          "state.in_valid": {
+            "ps": 2074.942,
+            "source": "in_valid",
+            "pin": "_33727_/D"
+          },
+          "state.key_failed": {
+            "ps": 1937.349,
+            "source": "key_failed",
+            "pin": "_33730_/D"
+          },
+          "mid": {
+            "ps": 1860.903,
+            "source": "launch",
+            "pin": "_39442_/D"
+          },
+          "control": {
+            "ps": 1682.905,
+            "source": "in_valid",
+            "pin": "_34008_/D"
+          },
+          "m0.product": {
+            "ps": 1515.351,
+            "source": "m0.operand",
+            "pin": "_35524_/D"
+          },
+          "m1.product": {
+            "ps": 1500.417,
+            "source": "m1.operand",
+            "pin": "_35561_/D"
+          },
+          "m2.product": {
+            "ps": 1443.781,
+            "source": "m2.operand",
+            "pin": "_34676_/D"
+          },
+          "m4.product": {
+            "ps": 1359.163,
+            "source": "m4.operand",
+            "pin": "_34771_/D"
+          },
+          "m3.product": {
+            "ps": 1359.163,
+            "source": "m3.operand",
+            "pin": "_34722_/D"
+          },
+          "delta": {
+            "ps": 1250.717,
+            "source": "roots",
+            "pin": "_33675_/D"
+          },
+          "roots": {
+            "ps": 1200.003,
+            "source": "values",
+            "pin": "_36675_/D"
+          },
+          "m2.operand": {
+            "ps": 1165.993,
+            "source": "lane",
+            "pin": "_34712_/D"
+          },
+          "values": {
+            "ps": 1022.031,
+            "source": "mid",
+            "pin": "_38113_/D"
+          },
+          "invalid": {
+            "ps": 888.288,
+            "source": "values",
+            "pin": "_36224_/D"
+          },
+          "m1.operand": {
+            "ps": 812.547,
+            "source": "lane",
+            "pin": "_34661_/D"
+          },
+          "m0.operand": {
+            "ps": 728.944,
+            "source": "values",
+            "pin": "_35084_/D"
+          },
+          "lane": {
+            "ps": 727.581,
+            "source": "m0.product",
+            "pin": "_34603_/D"
+          },
+          "m4.operand": {
+            "ps": 727.581,
+            "source": "m4.product",
+            "pin": "_34784_/D"
+          },
+          "m3.operand": {
+            "ps": 692.399,
+            "source": "m2.product",
+            "pin": "_34691_/D"
+          },
+          "bad": {
+            "ps": 861.479,
+            "source": "roots",
+            "pin": "_39643_/D"
+          },
+          "failed_q": {
+            "ps": 579.428,
+            "source": "control",
+            "pin": "_34031_/D"
+          },
+          "launch": {
+            "ps": 484.396,
+            "source": "state",
+            "pin": "_38367_/D"
+          }
+        }
+      },
+      "ff": {
+        "setup_ps": 1347,
+        "hold_slack_ps": 179,
+        "clock_floor_ps": 372,
+        "period_ps": 1347,
+        "electrical_violations": 0,
+        "worst": "state.in_valid",
+        "mbps_per_engine": 59391.24,
+        "target_engines": 15,
+        "stages": {
+          "state.in_valid": {
+            "ps": 1345.693,
+            "source": "in_valid",
+            "pin": "_33727_/D"
+          },
+          "count": {
+            "ps": 1288.281,
+            "source": "roots",
+            "pin": "_39646_/D"
+          },
+          "state.key_failed": {
+            "ps": 1241.891,
+            "source": "key_failed",
+            "pin": "_33730_/D"
+          },
+          "mid": {
+            "ps": 1184.661,
+            "source": "launch",
+            "pin": "_39228_/D"
+          },
+          "control": {
+            "ps": 1113.15,
+            "source": "in_valid",
+            "pin": "_34008_/D"
+          },
+          "m0.product": {
+            "ps": 966.424,
+            "source": "m0.operand",
+            "pin": "_35524_/D"
+          },
+          "m1.product": {
+            "ps": 944.341,
+            "source": "m1.operand",
+            "pin": "_35561_/D"
+          },
+          "m2.product": {
+            "ps": 911.12,
+            "source": "m2.operand",
+            "pin": "_34676_/D"
+          },
+          "m4.product": {
+            "ps": 857.452,
+            "source": "m4.operand",
+            "pin": "_35236_/D"
+          },
+          "m3.product": {
+            "ps": 857.452,
+            "source": "m3.operand",
+            "pin": "_37051_/D"
+          },
+          "delta": {
+            "ps": 829.991,
+            "source": "roots",
+            "pin": "_33675_/D"
+          },
+          "roots": {
+            "ps": 732.714,
+            "source": "values",
+            "pin": "_36209_/D"
+          },
+          "m2.operand": {
+            "ps": 733.69,
+            "source": "lane",
+            "pin": "_34712_/D"
+          },
+          "values": {
+            "ps": 648.783,
+            "source": "mid",
+            "pin": "_38113_/D"
+          },
+          "invalid": {
+            "ps": 558.981,
+            "source": "values",
+            "pin": "_36224_/D"
+          },
+          "m1.operand": {
+            "ps": 515.986,
+            "source": "m1.operand",
+            "pin": "_34657_/D"
+          },
+          "m0.operand": {
+            "ps": 472.277,
+            "source": "values",
+            "pin": "_37410_/D"
+          },
+          "lane": {
+            "ps": 472.005,
+            "source": "m0.product",
+            "pin": "_34603_/D"
+          },
+          "m4.operand": {
+            "ps": 472.005,
+            "source": "m4.product",
+            "pin": "_34784_/D"
+          },
+          "m3.operand": {
+            "ps": 452.547,
+            "source": "m2.product",
+            "pin": "_34691_/D"
+          },
+          "bad": {
+            "ps": 476.685,
+            "source": "roots",
+            "pin": "_39643_/D"
+          },
+          "failed_q": {
+            "ps": 379.8,
+            "source": "control",
+            "pin": "_34031_/D"
+          },
+          "launch": {
+            "ps": 318.915,
+            "source": "state",
+            "pin": "_38382_/D"
+          }
+        }
+      },
+      "ss": {
+        "setup_ps": 9200,
+        "hold_slack_ps": 1036,
+        "clock_floor_ps": 3561,
+        "period_ps": 9200,
+        "electrical_violations": 0,
+        "worst": "count",
+        "mbps_per_engine": 8695.65,
+        "target_engines": 98,
+        "stages": {
+          "count": {
+            "ps": 9198.988,
+            "source": "roots",
+            "pin": "_39647_/D"
+          },
+          "state.in_valid": {
+            "ps": 8976.513,
+            "source": "in_valid",
+            "pin": "_33727_/D"
+          },
+          "state.key_failed": {
+            "ps": 8293.827,
+            "source": "key_failed",
+            "pin": "_33868_/D"
+          },
+          "mid": {
+            "ps": 8013.962,
+            "source": "launch",
+            "pin": "_39442_/D"
+          },
+          "m0.product": {
+            "ps": 6587.691,
+            "source": "m0.operand",
+            "pin": "_35524_/D"
+          },
+          "control": {
+            "ps": 7145.009,
+            "source": "control",
+            "pin": "_34009_/D"
+          },
+          "m1.product": {
+            "ps": 6473.684,
+            "source": "m1.operand",
+            "pin": "_36027_/D"
+          },
+          "m2.product": {
+            "ps": 6299.032,
+            "source": "m2.operand",
+            "pin": "_34676_/D"
+          },
+          "m4.product": {
+            "ps": 5872.813,
+            "source": "m4.operand",
+            "pin": "_34771_/D"
+          },
+          "m3.product": {
+            "ps": 5872.813,
+            "source": "m3.operand",
+            "pin": "_34722_/D"
+          },
+          "roots": {
+            "ps": 5215.522,
+            "source": "values",
+            "pin": "_36209_/D"
+          },
+          "m2.operand": {
+            "ps": 5123.61,
+            "source": "lane",
+            "pin": "_34712_/D"
+          },
+          "delta": {
+            "ps": 4806.136,
+            "source": "roots",
+            "pin": "_33675_/D"
+          },
+          "values": {
+            "ps": 4510.683,
+            "source": "mid",
+            "pin": "_38113_/D"
+          },
+          "invalid": {
+            "ps": 3741.83,
+            "source": "values",
+            "pin": "_34826_/D"
+          },
+          "m1.operand": {
+            "ps": 3500.61,
+            "source": "lane",
+            "pin": "_34661_/D"
+          },
+          "m0.operand": {
+            "ps": 3150.084,
+            "source": "values",
+            "pin": "_35546_/D"
+          },
+          "lane": {
+            "ps": 3173.883,
+            "source": "m0.product",
+            "pin": "_34603_/D"
+          },
+          "m4.operand": {
+            "ps": 3173.883,
+            "source": "m4.product",
+            "pin": "_34784_/D"
+          },
+          "m3.operand": {
+            "ps": 3000.666,
+            "source": "m2.product",
+            "pin": "_34690_/D"
+          },
+          "bad": {
+            "ps": 3517.569,
+            "source": "roots",
+            "pin": "_39643_/D"
+          },
+          "failed_q": {
+            "ps": 2411.476,
+            "source": "control",
+            "pin": "_34031_/D"
+          },
+          "launch": {
+            "ps": 2400.534,
+            "source": "state",
+            "pin": "_38313_/D"
+          }
+        }
+      }
+    },
+    "sha256": {
+      "fixture.sv": "7b92869b5f05536ed68764c7c7d20b6a357bb41868f52780a6b84274dfcc4150",
+      "fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+      "fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+      "mapped.v": "59bd023e0ad1a1c29d7044698ada7f835ba0e11553ce47fb09dc0ddc9fae4e7d",
+      "measure.tcl": "d5ec85494e3897439195361c7cb2a097f2bb5967e5d21cd975927455939e2e21"
+    }
+  },
+  "environment": {
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+    "sta": "2.7.0",
+    "libraries": {
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+      "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46"
+    },
+    "conditions": {
+      "uncertainty_ps": 20,
+      "slew_ps": 48,
+      "load_ff": 6,
+      "target_mhz": 664.0625,
+      "coded_gbps": 850,
+      "lanes": 8,
+      "fixture_flops": 314,
+      "fixture_um2": 6286.0288
+    },
+    "standalone_sha256": "77cde4bbd18e444cd445c40e9a753666da28c2ba744d910e987feb8c602c0176"
+  }
+}

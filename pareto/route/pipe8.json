@@ -1,0 +1,201 @@
+{
+  "top": "tiledcompact_pipe",
+  "bits": [
+    64,
+    40,
+    836
+  ],
+  "clock_sinks": 940,
+  "area_um2": 26019.0,
+  "core_um": 260,
+  "mapped_area_um2": 25669.6192,
+  "mapped_sequential_um2": 18818.048,
+  "clock_buffers": 37,
+  "delay_area_um2": 0,
+  "launch_clock_stages": 0,
+  "tools": {
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "sta": "OpenSTA 2.7.0 9c9b5659d6"
+  },
+  "stage_widths": [
+    64,
+    256,
+    188,
+    132,
+    88,
+    60,
+    60,
+    52,
+    40
+  ],
+  "row_area_um2": 67039.296,
+  "placement_min_density": 0.49,
+  "placement_target_density": 0.49,
+  "placement_final_density": 0.49,
+  "adjusted_density": [
+    0.49,
+    0.49
+  ],
+  "tile_map_sha256": "f187c68abc36ea62e002a81c1802c7c042cae8498505b7cfa64ad7e5e9338705",
+  "trial": "pipe8",
+  "cycles": 8,
+  "wave": false,
+  "uncertainty_ps": 20,
+  "corners": {
+    "tt_025C_1v80": {
+      "max_setup_ps": 123,
+      "max_hold_ps": 7,
+      "max_same_pin_aperture_ps": 94,
+      "aperture_pin": "m7_27/D",
+      "setup": {
+        "launch": "m6_33",
+        "capture": "m7_27",
+        "edge": "rise",
+        "launch_clock_ps": 910.55268,
+        "capture_clock_ps": 904.78992,
+        "launch_minus_capture_ps": 5.76276,
+        "clock_to_q_ps": 383.9047,
+        "logic_ps": 730.23912,
+        "wire_ps": 3.13682,
+        "logic_cells": [
+          "a22oi_1",
+          "xor2_1"
+        ],
+        "crpr_ps": 0.0,
+        "bound_ps": 1228.83698,
+        "setup_ps": 105.79358
+      },
+      "hold": {
+        "launch": "m4_57",
+        "capture": "m5_38",
+        "edge": "fall",
+        "launch_clock_ps": 904.30444,
+        "capture_clock_ps": 920.4607,
+        "launch_minus_capture_ps": -16.15626,
+        "clock_to_q_ps": 356.45598,
+        "logic_ps": 0.0,
+        "wire_ps": 0.07738,
+        "logic_cells": [],
+        "crpr_ps": 0.0,
+        "bound_ps": 336.65432,
+        "hold_ps": 3.72278
+      },
+      "pulse_floor_ps": 1348,
+      "ideal_floor_ps": 1348,
+      "window": {
+        "min_period_ps": 1348,
+        "max_period_ps": null,
+        "feasible": true,
+        "pulse_floor_ps": 1348,
+        "data_floor_ps": 1250
+      }
+    },
+    "ff_n40C_1v95": {
+      "max_setup_ps": 86,
+      "max_hold_ps": -12,
+      "max_same_pin_aperture_ps": 59,
+      "aperture_pin": "m1_28/D",
+      "setup": {
+        "launch": "d01_67_",
+        "capture": "m1_107",
+        "edge": "rise",
+        "launch_clock_ps": 639.35745,
+        "capture_clock_ps": 628.54862,
+        "launch_minus_capture_ps": 10.80883,
+        "clock_to_q_ps": 590.62451,
+        "logic_ps": 93.82051,
+        "wire_ps": 4.7895,
+        "logic_cells": [
+          "and2_1"
+        ],
+        "crpr_ps": 0.0,
+        "bound_ps": 724.9797,
+        "setup_ps": 24.93635
+      },
+      "hold": {
+        "launch": "m4_57",
+        "capture": "m5_38",
+        "edge": "rise",
+        "launch_clock_ps": 629.06331,
+        "capture_clock_ps": 639.95206,
+        "launch_minus_capture_ps": -10.88875,
+        "clock_to_q_ps": 218.09338,
+        "logic_ps": 0.0,
+        "wire_ps": 0.07977,
+        "logic_cells": [],
+        "crpr_ps": 0.0,
+        "bound_ps": 220.27322,
+        "hold_ps": -12.98882
+      },
+      "pulse_floor_ps": 988,
+      "ideal_floor_ps": 988,
+      "window": {
+        "min_period_ps": 988,
+        "max_period_ps": null,
+        "feasible": true,
+        "pulse_floor_ps": 988,
+        "data_floor_ps": 746
+      }
+    },
+    "ss_n40C_1v40": {
+      "max_setup_ps": 674,
+      "max_hold_ps": 164,
+      "max_same_pin_aperture_ps": 731,
+      "aperture_pin": "m1_75/D",
+      "setup": {
+        "launch": "m6_30",
+        "capture": "m7_27",
+        "edge": "rise",
+        "launch_clock_ps": 3218.28151,
+        "capture_clock_ps": 3179.97551,
+        "launch_minus_capture_ps": 38.306,
+        "clock_to_q_ps": 1418.99669,
+        "logic_ps": 3230.93867,
+        "wire_ps": 2.87281,
+        "logic_cells": [
+          "a22oi_1",
+          "xor2_1"
+        ],
+        "crpr_ps": 0.0,
+        "bound_ps": 5300.59872,
+        "setup_ps": 609.48455
+      },
+      "hold": {
+        "launch": "m4_57",
+        "capture": "m5_38",
+        "edge": "fall",
+        "launch_clock_ps": 3176.50104,
+        "capture_clock_ps": 3247.76888,
+        "launch_minus_capture_ps": -71.26784,
+        "clock_to_q_ps": 1379.18675,
+        "logic_ps": 0.0,
+        "wire_ps": 0.06661,
+        "logic_cells": [],
+        "crpr_ps": 0.0,
+        "bound_ps": 1215.14808,
+        "hold_ps": 92.83744
+      },
+      "pulse_floor_ps": 6452,
+      "ideal_floor_ps": 6452,
+      "window": {
+        "min_period_ps": 6452,
+        "max_period_ps": null,
+        "feasible": true,
+        "pulse_floor_ps": 6452,
+        "data_floor_ps": 5322
+      }
+    }
+  },
+  "sha256": {
+    "trial.json": "80c8e50d7ba6d17ed0cb74e3c8406c02e170ff77580884b9dd7c51ac9febb8a0",
+    "routed.v": "daf34aaa84619a404b0a8a38218089f949d0272c38301670545f9d5ad9b61496",
+    "routed.spef": "e6ceebc7013ffc5129d2447bc7ccc82fde982462c1fa81dc344a44a1206ea5e4",
+    "timing.json": "051b85e60a89a44b4906c1fefde2c33da1642f271ba7686e9a1afce89132c527",
+    "summary.json": "4df64ef16371ef082ad5e5ff1bb47276cd0a558bb9f5c19e13e196a852c10146",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "measure.tcl": "b46f471e9fa4b04b7f46e703d5ab433ada502fc89ef4edd31d5b621db669755a"
+  }
+}

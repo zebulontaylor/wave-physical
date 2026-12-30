@@ -1,0 +1,1123 @@
+{
+  "compact_cut15": {
+    "cycles": 2,
+    "launch_drive": 1,
+    "extra_ps": 0,
+    "stage_widths": [
+      64,
+      60,
+      40
+    ],
+    "estimated_stage_ps": null,
+    "mapped_area_um2": 10134.72,
+    "proof": {
+      "top": "tiledcompact_pipe",
+      "equivalent": true,
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "mapped_sha256": "c87bd8493d7670b387432b005b71f4e4130b72d22a65727b31222e53e08f5e18",
+      "proof_sha256": "942e834c8f3c873597c19acd8fcfa514baba345fdcde31db6429f11a61030728",
+      "capture_edge": 3,
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "rtl_sha256": {
+        "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd",
+        "tiledcompact.sv": "4ae84b8aa5d3e0713f76aefd1456973efa25d31b92d699bc2c8bf46af8a1ff71"
+      },
+      "registers": 164,
+      "output_bits": 40
+    },
+    "kernel_sha256": {
+      "mapped.json": "4615aa4be900e501e3495a85d98544c4ae1b648501fdeea381ba08077b11e0aa",
+      "mapped.v": "d7d90dab98fc6e5188f5193115b0131b33501a8c489a4de1370467b7d50f40d7",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd"
+    },
+    "tile_map_sha256": "6e63d065be34973c312fcba3e7f4d93b1b609863fdd9e37cc4a748ddbdf353be",
+    "timing_sha256": "a95c171ef75884cd506ab45e5327d9d2da7f3fcfdc4d333ed004d7e7009af439",
+    "uncertainty_ps": 20,
+    "corners": {
+      "tt_025C_1v80": {
+        "stages": [
+          {
+            "setup_floor_ps": 2974,
+            "hold_slack_ps": 894,
+            "setup_limit": "mid_48/D:rise",
+            "hold_limit": "mid_59/D:fall"
+          },
+          {
+            "setup_floor_ps": 1743,
+            "hold_slack_ps": 322,
+            "setup_limit": "d11_180_/D:rise",
+            "hold_limit": "d11_212_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 1011,
+        "min_period_ps": 2974,
+        "feasible": true
+      },
+      "ff_n40C_1v95": {
+        "stages": [
+          {
+            "setup_floor_ps": 1872,
+            "hold_slack_ps": 566,
+            "setup_limit": "mid_48/D:rise",
+            "hold_limit": "mid_39/D:rise"
+          },
+          {
+            "setup_floor_ps": 999,
+            "hold_slack_ps": 195,
+            "setup_limit": "d00_180_/D:fall",
+            "hold_limit": "d00_204_/D:rise"
+          }
+        ],
+        "pulse_floor_ps": 690,
+        "min_period_ps": 1872,
+        "feasible": true
+      },
+      "ss_n40C_1v40": {
+        "stages": [
+          {
+            "setup_floor_ps": 12772,
+            "hold_slack_ps": 2872,
+            "setup_limit": "mid_48/D:fall",
+            "hold_limit": "mid_29/D:rise"
+          },
+          {
+            "setup_floor_ps": 6994,
+            "hold_slack_ps": 1181,
+            "setup_limit": "d11_180_/D:fall",
+            "hold_limit": "d11_212_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 5445,
+        "min_period_ps": 12772,
+        "feasible": true
+      }
+    }
+  },
+  "pipe2d": {
+    "cycles": 2,
+    "launch_drive": 2,
+    "extra_ps": 110,
+    "stage_widths": [
+      64,
+      84,
+      40
+    ],
+    "estimated_stage_ps": [
+      2590,
+      2395
+    ],
+    "mapped_area_um2": 10695.2576,
+    "proof": {
+      "top": "tiledcompact_pipe",
+      "equivalent": true,
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "registers": 188,
+      "mapped_sha256": "266cd9ade3be91273159f091ed5571424a8afef34297180c2cbdabee0e26d48e",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "rtl_sha256": {
+        "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd",
+        "tiledcompact.sv": "4ae84b8aa5d3e0713f76aefd1456973efa25d31b92d699bc2c8bf46af8a1ff71"
+      },
+      "proof_sha256": "90a27e8853b2cf367bb5aa101b7c60e0711fc83db708c634242f3d4869376e86",
+      "capture_edge": 3,
+      "output_bits": 40
+    },
+    "kernel_sha256": {
+      "mapped.json": "4615aa4be900e501e3495a85d98544c4ae1b648501fdeea381ba08077b11e0aa",
+      "mapped.v": "d7d90dab98fc6e5188f5193115b0131b33501a8c489a4de1370467b7d50f40d7",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd"
+    },
+    "tile_map_sha256": "72aeb92e3433e6dce129ad12c0e2a3095faf7b47ab8eeec7c6ea593d3f41422d",
+    "timing_sha256": "5294745609cbd96a001a223b88c2a3359067ba02a5c1f65e1dada7f33079c7db",
+    "uncertainty_ps": 20,
+    "corners": {
+      "tt_025C_1v80": {
+        "stages": [
+          {
+            "setup_floor_ps": 2377,
+            "hold_slack_ps": 757,
+            "setup_limit": "m1_80/D:rise",
+            "hold_limit": "m1_36/D:fall"
+          },
+          {
+            "setup_floor_ps": 2308,
+            "hold_slack_ps": 324,
+            "setup_limit": "d11_180_/D:rise",
+            "hold_limit": "d00_208_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 1057,
+        "min_period_ps": 2377,
+        "feasible": true
+      },
+      "ff_n40C_1v95": {
+        "stages": [
+          {
+            "setup_floor_ps": 1500,
+            "hold_slack_ps": 481,
+            "setup_limit": "m1_80/D:rise",
+            "hold_limit": "m1_54/D:rise"
+          },
+          {
+            "setup_floor_ps": 1399,
+            "hold_slack_ps": 197,
+            "setup_limit": "d11_180_/D:fall",
+            "hold_limit": "d00_208_/D:rise"
+          }
+        ],
+        "pulse_floor_ps": 719,
+        "min_period_ps": 1500,
+        "feasible": true
+      },
+      "ss_n40C_1v40": {
+        "stages": [
+          {
+            "setup_floor_ps": 10297,
+            "hold_slack_ps": 2562,
+            "setup_limit": "m1_80/D:fall",
+            "hold_limit": "m1_36/D:fall"
+          },
+          {
+            "setup_floor_ps": 9752,
+            "hold_slack_ps": 1202,
+            "setup_limit": "d11_180_/D:fall",
+            "hold_limit": "d10_212_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 5820,
+        "min_period_ps": 10297,
+        "feasible": true
+      }
+    }
+  },
+  "pipe3": {
+    "cycles": 3,
+    "launch_drive": 1,
+    "extra_ps": 0,
+    "stage_widths": [
+      64,
+      200,
+      68,
+      40
+    ],
+    "estimated_stage_ps": [
+      1840,
+      1780,
+      1830
+    ],
+    "mapped_area_um2": 14298.7136,
+    "proof": {
+      "top": "tiledcompact_pipe",
+      "equivalent": true,
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "registers": 372,
+      "mapped_sha256": "e340ed66681eb9ae238bb38b928e536f2ee088728ce9245e193a045f19313e22",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "rtl_sha256": {
+        "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd",
+        "tiledcompact.sv": "4ae84b8aa5d3e0713f76aefd1456973efa25d31b92d699bc2c8bf46af8a1ff71"
+      },
+      "proof_sha256": "b66fd071de917359c164ea73a0b89c54eb1a5b6c04ab3141b81e4c221be30fea",
+      "capture_edge": 4,
+      "output_bits": 40
+    },
+    "kernel_sha256": {
+      "mapped.json": "4615aa4be900e501e3495a85d98544c4ae1b648501fdeea381ba08077b11e0aa",
+      "mapped.v": "d7d90dab98fc6e5188f5193115b0131b33501a8c489a4de1370467b7d50f40d7",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd"
+    },
+    "tile_map_sha256": "c128d51ebf8c75e4451846b46a5c8178ef29b055f5e09bf819b76cc2e40b71d6",
+    "timing_sha256": "b90797edb63cce2534f28f62ec04e065e90149b585ae78af8a409f0e316e6781",
+    "uncertainty_ps": 20,
+    "corners": {
+      "tt_025C_1v80": {
+        "stages": [
+          {
+            "setup_floor_ps": 1903,
+            "hold_slack_ps": 653,
+            "setup_limit": "m1_49/D:rise",
+            "hold_limit": "m1_26/D:fall"
+          },
+          {
+            "setup_floor_ps": 1845,
+            "hold_slack_ps": 332,
+            "setup_limit": "m2_4/D:rise",
+            "hold_limit": "m2_32/D:fall"
+          },
+          {
+            "setup_floor_ps": 1829,
+            "hold_slack_ps": 313,
+            "setup_limit": "d11_180_/D:rise",
+            "hold_limit": "d01_208_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 1315,
+        "min_period_ps": 1903,
+        "feasible": true
+      },
+      "ff_n40C_1v95": {
+        "stages": [
+          {
+            "setup_floor_ps": 1215,
+            "hold_slack_ps": 434,
+            "setup_limit": "m1_49/D:rise",
+            "hold_limit": "m1_26/D:fall"
+          },
+          {
+            "setup_floor_ps": 1157,
+            "hold_slack_ps": 208,
+            "setup_limit": "m2_4/D:rise",
+            "hold_limit": "m2_32/D:rise"
+          },
+          {
+            "setup_floor_ps": 1067,
+            "hold_slack_ps": 194,
+            "setup_limit": "d01_180_/D:fall",
+            "hold_limit": "d01_208_/D:rise"
+          }
+        ],
+        "pulse_floor_ps": 955,
+        "min_period_ps": 1215,
+        "feasible": true
+      },
+      "ss_n40C_1v40": {
+        "stages": [
+          {
+            "setup_floor_ps": 8221,
+            "hold_slack_ps": 2101,
+            "setup_limit": "m1_49/D:fall",
+            "hold_limit": "m1_76/D:fall"
+          },
+          {
+            "setup_floor_ps": 7975,
+            "hold_slack_ps": 1270,
+            "setup_limit": "m2_4/D:rise",
+            "hold_limit": "m2_66/D:fall"
+          },
+          {
+            "setup_floor_ps": 7272,
+            "hold_slack_ps": 1158,
+            "setup_limit": "d01_180_/D:fall",
+            "hold_limit": "d01_208_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 6218,
+        "min_period_ps": 8221,
+        "feasible": true
+      }
+    }
+  },
+  "pipe3a": {
+    "cycles": 3,
+    "launch_drive": 1,
+    "extra_ps": 165,
+    "stage_widths": [
+      64,
+      140,
+      60,
+      40
+    ],
+    "estimated_stage_ps": [
+      2005,
+      1920,
+      1830
+    ],
+    "mapped_area_um2": 12937.408,
+    "proof": {
+      "top": "tiledcompact_pipe",
+      "equivalent": true,
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "registers": 304,
+      "mapped_sha256": "64fba686d8dbbdf4e2e8f70027fb84a4bdb4b4b0506478db8ca6b8e52bd3232f",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "rtl_sha256": {
+        "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd",
+        "tiledcompact.sv": "4ae84b8aa5d3e0713f76aefd1456973efa25d31b92d699bc2c8bf46af8a1ff71"
+      },
+      "proof_sha256": "30014e1ee5ead595fc87724de82bfcd7f46b50886791aba6be70c9c7f39c2bfa",
+      "capture_edge": 4,
+      "output_bits": 40
+    },
+    "kernel_sha256": {
+      "mapped.json": "4615aa4be900e501e3495a85d98544c4ae1b648501fdeea381ba08077b11e0aa",
+      "mapped.v": "d7d90dab98fc6e5188f5193115b0131b33501a8c489a4de1370467b7d50f40d7",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd"
+    },
+    "tile_map_sha256": "8c7f19cb9f08c59aab1c86681cb033a9b153a82fea60188945742904a1dbeebc",
+    "timing_sha256": "f9361f80ff166fce245a13d9fc3c74bf322ecbb68d9867c20ac970518f3ebf09",
+    "uncertainty_ps": 20,
+    "corners": {
+      "tt_025C_1v80": {
+        "stages": [
+          {
+            "setup_floor_ps": 2074,
+            "hold_slack_ps": 662,
+            "setup_limit": "m1_109/D:rise",
+            "hold_limit": "m1_118/D:fall"
+          },
+          {
+            "setup_floor_ps": 1851,
+            "hold_slack_ps": 332,
+            "setup_limit": "m2_37/D:rise",
+            "hold_limit": "m2_28/D:fall"
+          },
+          {
+            "setup_floor_ps": 1795,
+            "hold_slack_ps": 329,
+            "setup_limit": "d11_180_/D:rise",
+            "hold_limit": "d01_204_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 1326,
+        "min_period_ps": 2074,
+        "feasible": true
+      },
+      "ff_n40C_1v95": {
+        "stages": [
+          {
+            "setup_floor_ps": 1317,
+            "hold_slack_ps": 435,
+            "setup_limit": "m1_109/D:rise",
+            "hold_limit": "m1_118/D:fall"
+          },
+          {
+            "setup_floor_ps": 1148,
+            "hold_slack_ps": 208,
+            "setup_limit": "m2_37/D:rise",
+            "hold_limit": "m2_28/D:rise"
+          },
+          {
+            "setup_floor_ps": 1036,
+            "hold_slack_ps": 205,
+            "setup_limit": "d11_180_/D:fall",
+            "hold_limit": "d01_204_/D:rise"
+          }
+        ],
+        "pulse_floor_ps": 964,
+        "min_period_ps": 1317,
+        "feasible": true
+      },
+      "ss_n40C_1v40": {
+        "stages": [
+          {
+            "setup_floor_ps": 8990,
+            "hold_slack_ps": 2170,
+            "setup_limit": "m1_26/D:rise",
+            "hold_limit": "m1_120/D:fall"
+          },
+          {
+            "setup_floor_ps": 7776,
+            "hold_slack_ps": 1280,
+            "setup_limit": "m2_46/D:fall",
+            "hold_limit": "m2_28/D:fall"
+          },
+          {
+            "setup_floor_ps": 7075,
+            "hold_slack_ps": 1258,
+            "setup_limit": "d11_180_/D:rise",
+            "hold_limit": "d01_208_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 6203,
+        "min_period_ps": 8990,
+        "feasible": true
+      }
+    }
+  },
+  "pipe4": {
+    "cycles": 4,
+    "launch_drive": 1,
+    "extra_ps": 0,
+    "stage_widths": [
+      64,
+      188,
+      88,
+      60,
+      40
+    ],
+    "estimated_stage_ps": [
+      1590,
+      1530,
+      1530,
+      1420
+    ],
+    "mapped_area_um2": 15660.0192,
+    "proof": {
+      "top": "tiledcompact_pipe",
+      "equivalent": true,
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "registers": 440,
+      "mapped_sha256": "624dc630caeae0662fdd389974b3487945d168d515d8d7e723c050d44873bc23",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "rtl_sha256": {
+        "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd",
+        "tiledcompact.sv": "4ae84b8aa5d3e0713f76aefd1456973efa25d31b92d699bc2c8bf46af8a1ff71"
+      },
+      "proof_sha256": "9141715c95ae9ecdf53438a551527051187d8cff4516522b512bfdbb87743792",
+      "capture_edge": 5,
+      "output_bits": 40
+    },
+    "kernel_sha256": {
+      "mapped.json": "4615aa4be900e501e3495a85d98544c4ae1b648501fdeea381ba08077b11e0aa",
+      "mapped.v": "d7d90dab98fc6e5188f5193115b0131b33501a8c489a4de1370467b7d50f40d7",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd"
+    },
+    "tile_map_sha256": "ce9084479113cf36545e161ed84b1809a6663a19f2ff294dc77a728606faf44e",
+    "timing_sha256": "9fe67d59dd5e4fa295978301dfe7a849cf53b01108b1cdb8275ffa275d4cf1ba",
+    "uncertainty_ps": 20,
+    "corners": {
+      "tt_025C_1v80": {
+        "stages": [
+          {
+            "setup_floor_ps": 1780,
+            "hold_slack_ps": 584,
+            "setup_limit": "m1_31/D:rise",
+            "hold_limit": "m1_147/D:rise"
+          },
+          {
+            "setup_floor_ps": 1698,
+            "hold_slack_ps": 326,
+            "setup_limit": "m2_62/D:rise",
+            "hold_limit": "m2_82/D:fall"
+          },
+          {
+            "setup_floor_ps": 1400,
+            "hold_slack_ps": 325,
+            "setup_limit": "m3_32/D:rise",
+            "hold_limit": "m3_59/D:fall"
+          },
+          {
+            "setup_floor_ps": 1421,
+            "hold_slack_ps": 268,
+            "setup_limit": "d00_180_/D:rise",
+            "hold_limit": "d10_200_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 1172,
+        "min_period_ps": 1780,
+        "feasible": true
+      },
+      "ff_n40C_1v95": {
+        "stages": [
+          {
+            "setup_floor_ps": 1143,
+            "hold_slack_ps": 382,
+            "setup_limit": "m1_31/D:rise",
+            "hold_limit": "m1_147/D:rise"
+          },
+          {
+            "setup_floor_ps": 1068,
+            "hold_slack_ps": 202,
+            "setup_limit": "m2_62/D:rise",
+            "hold_limit": "m2_82/D:rise"
+          },
+          {
+            "setup_floor_ps": 878,
+            "hold_slack_ps": 201,
+            "setup_limit": "m3_32/D:rise",
+            "hold_limit": "m3_59/D:rise"
+          },
+          {
+            "setup_floor_ps": 825,
+            "hold_slack_ps": 164,
+            "setup_limit": "d11_180_/D:fall",
+            "hold_limit": "d10_200_/D:rise"
+          }
+        ],
+        "pulse_floor_ps": 828,
+        "min_period_ps": 1143,
+        "feasible": true
+      },
+      "ss_n40C_1v40": {
+        "stages": [
+          {
+            "setup_floor_ps": 7622,
+            "hold_slack_ps": 1749,
+            "setup_limit": "m1_31/D:rise",
+            "hold_limit": "m1_147/D:rise"
+          },
+          {
+            "setup_floor_ps": 7404,
+            "hold_slack_ps": 1233,
+            "setup_limit": "m2_62/D:rise",
+            "hold_limit": "m2_82/D:fall"
+          },
+          {
+            "setup_floor_ps": 6094,
+            "hold_slack_ps": 1230,
+            "setup_limit": "m3_32/D:fall",
+            "hold_limit": "m3_59/D:fall"
+          },
+          {
+            "setup_floor_ps": 5648,
+            "hold_slack_ps": 972,
+            "setup_limit": "d00_180_/D:rise",
+            "hold_limit": "d10_200_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 5916,
+        "min_period_ps": 7622,
+        "feasible": true
+      }
+    }
+  },
+  "pipe5": {
+    "cycles": 5,
+    "launch_drive": 1,
+    "extra_ps": 0,
+    "stage_widths": [
+      64,
+      312,
+      136,
+      92,
+      60,
+      40
+    ],
+    "estimated_stage_ps": [
+      1340,
+      1280,
+      1280,
+      1375,
+      1235
+    ],
+    "mapped_area_um2": 20945.088,
+    "proof": {
+      "top": "tiledcompact_pipe",
+      "equivalent": true,
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "registers": 704,
+      "mapped_sha256": "18135e799fda88eb5fac22ba94d19b861559b53a7785686002aad5443b3d9111",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "rtl_sha256": {
+        "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd",
+        "tiledcompact.sv": "4ae84b8aa5d3e0713f76aefd1456973efa25d31b92d699bc2c8bf46af8a1ff71"
+      },
+      "proof_sha256": "1d4bfb6d3dea7cdc14bdb85f952345adf292a66ca281101a3a311354ec30393e",
+      "capture_edge": 6,
+      "output_bits": 40
+    },
+    "kernel_sha256": {
+      "mapped.json": "4615aa4be900e501e3495a85d98544c4ae1b648501fdeea381ba08077b11e0aa",
+      "mapped.v": "d7d90dab98fc6e5188f5193115b0131b33501a8c489a4de1370467b7d50f40d7",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd"
+    },
+    "tile_map_sha256": "6d4ff62d971f912dbf3dbc37a3f79a76967fa0af54d5c92bc861e262684f75a7",
+    "timing_sha256": "9dac63d518221286e53044b9a013afac691e5b1078c739d75e9834a579fbaaf9",
+    "uncertainty_ps": 20,
+    "corners": {
+      "tt_025C_1v80": {
+        "stages": [
+          {
+            "setup_floor_ps": 1494,
+            "hold_slack_ps": 550,
+            "setup_limit": "m1_73/D:rise",
+            "hold_limit": "m1_172/D:rise"
+          },
+          {
+            "setup_floor_ps": 1253,
+            "hold_slack_ps": 425,
+            "setup_limit": "m2_32/D:rise",
+            "hold_limit": "m2_16/D:fall"
+          },
+          {
+            "setup_floor_ps": 1247,
+            "hold_slack_ps": 324,
+            "setup_limit": "m3_75/D:fall",
+            "hold_limit": "m3_15/D:fall"
+          },
+          {
+            "setup_floor_ps": 1483,
+            "hold_slack_ps": 323,
+            "setup_limit": "m4_48/D:rise",
+            "hold_limit": "m4_39/D:fall"
+          },
+          {
+            "setup_floor_ps": 1059,
+            "hold_slack_ps": 326,
+            "setup_limit": "d11_180_/D:rise",
+            "hold_limit": "d01_196_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 1116,
+        "min_period_ps": 1494,
+        "feasible": true
+      },
+      "ff_n40C_1v95": {
+        "stages": [
+          {
+            "setup_floor_ps": 973,
+            "hold_slack_ps": 359,
+            "setup_limit": "m1_73/D:rise",
+            "hold_limit": "m1_172/D:rise"
+          },
+          {
+            "setup_floor_ps": 793,
+            "hold_slack_ps": 269,
+            "setup_limit": "m2_135/D:rise",
+            "hold_limit": "m2_16/D:fall"
+          },
+          {
+            "setup_floor_ps": 794,
+            "hold_slack_ps": 200,
+            "setup_limit": "m3_75/D:fall",
+            "hold_limit": "m3_15/D:rise"
+          },
+          {
+            "setup_floor_ps": 864,
+            "hold_slack_ps": 199,
+            "setup_limit": "m4_48/D:fall",
+            "hold_limit": "m4_13/D:rise"
+          },
+          {
+            "setup_floor_ps": 666,
+            "hold_slack_ps": 201,
+            "setup_limit": "d11_180_/D:fall",
+            "hold_limit": "d10_204_/D:rise"
+          }
+        ],
+        "pulse_floor_ps": 778,
+        "min_period_ps": 973,
+        "feasible": true
+      },
+      "ss_n40C_1v40": {
+        "stages": [
+          {
+            "setup_floor_ps": 6591,
+            "hold_slack_ps": 1688,
+            "setup_limit": "m1_73/D:fall",
+            "hold_limit": "m1_172/D:rise"
+          },
+          {
+            "setup_floor_ps": 5470,
+            "hold_slack_ps": 1574,
+            "setup_limit": "m2_135/D:fall",
+            "hold_limit": "m2_16/D:rise"
+          },
+          {
+            "setup_floor_ps": 5687,
+            "hold_slack_ps": 1217,
+            "setup_limit": "m3_75/D:fall",
+            "hold_limit": "m3_15/D:fall"
+          },
+          {
+            "setup_floor_ps": 6027,
+            "hold_slack_ps": 1208,
+            "setup_limit": "m4_33/D:fall",
+            "hold_limit": "m4_39/D:fall"
+          },
+          {
+            "setup_floor_ps": 4491,
+            "hold_slack_ps": 1225,
+            "setup_limit": "d11_180_/D:fall",
+            "hold_limit": "d10_204_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 5587,
+        "min_period_ps": 6591,
+        "feasible": true
+      }
+    }
+  },
+  "pipe6": {
+    "cycles": 6,
+    "launch_drive": 1,
+    "extra_ps": 0,
+    "stage_widths": [
+      64,
+      256,
+      188,
+      120,
+      68,
+      60,
+      40
+    ],
+    "estimated_stage_ps": [
+      1090,
+      1235,
+      1235,
+      1235,
+      1235,
+      1235
+    ],
+    "mapped_area_um2": 22786.8544,
+    "proof": {
+      "top": "tiledcompact_pipe",
+      "equivalent": true,
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "registers": 796,
+      "mapped_sha256": "e78df84a61a4d3da7ccf69b51e9b3faa2869e671b9ce4a183ce96f94b1feb864",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "rtl_sha256": {
+        "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd",
+        "tiledcompact.sv": "4ae84b8aa5d3e0713f76aefd1456973efa25d31b92d699bc2c8bf46af8a1ff71"
+      },
+      "proof_sha256": "1ff10afad6871bdcc994edd353623fbe4f16049d4be22842567981c316ed5c9c",
+      "capture_edge": 7,
+      "output_bits": 40
+    },
+    "kernel_sha256": {
+      "mapped.json": "4615aa4be900e501e3495a85d98544c4ae1b648501fdeea381ba08077b11e0aa",
+      "mapped.v": "d7d90dab98fc6e5188f5193115b0131b33501a8c489a4de1370467b7d50f40d7",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd"
+    },
+    "tile_map_sha256": "39746157a1a6f905aa51727e67d9090941fc5f6513880b989575a229fb99112e",
+    "timing_sha256": "6c7f557fdb9787d8a8329c9f8bb2d947c0963dd80d00d8f9232d4208f6d87543",
+    "uncertainty_ps": 20,
+    "corners": {
+      "tt_025C_1v80": {
+        "stages": [
+          {
+            "setup_floor_ps": 1222,
+            "hold_slack_ps": 585,
+            "setup_limit": "m1_65/D:rise",
+            "hold_limit": "m1_221/D:rise"
+          },
+          {
+            "setup_floor_ps": 1224,
+            "hold_slack_ps": 380,
+            "setup_limit": "m2_11/D:rise",
+            "hold_limit": "m2_141/D:fall"
+          },
+          {
+            "setup_floor_ps": 1170,
+            "hold_slack_ps": 323,
+            "setup_limit": "m3_39/D:rise",
+            "hold_limit": "m3_18/D:fall"
+          },
+          {
+            "setup_floor_ps": 1294,
+            "hold_slack_ps": 309,
+            "setup_limit": "m4_57/D:rise",
+            "hold_limit": "m4_30/D:fall"
+          },
+          {
+            "setup_floor_ps": 1153,
+            "hold_slack_ps": 322,
+            "setup_limit": "m5_48/D:rise",
+            "hold_limit": "m5_14/D:fall"
+          },
+          {
+            "setup_floor_ps": 1045,
+            "hold_slack_ps": 253,
+            "setup_limit": "d11_180_/D:rise",
+            "hold_limit": "d11_200_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 1367,
+        "min_period_ps": 1367,
+        "feasible": true
+      },
+      "ff_n40C_1v95": {
+        "stages": [
+          {
+            "setup_floor_ps": 798,
+            "hold_slack_ps": 377,
+            "setup_limit": "m1_122/D:rise",
+            "hold_limit": "m1_221/D:rise"
+          },
+          {
+            "setup_floor_ps": 726,
+            "hold_slack_ps": 233,
+            "setup_limit": "m2_11/D:fall",
+            "hold_limit": "m2_141/D:fall"
+          },
+          {
+            "setup_floor_ps": 740,
+            "hold_slack_ps": 204,
+            "setup_limit": "m3_39/D:rise",
+            "hold_limit": "m3_18/D:rise"
+          },
+          {
+            "setup_floor_ps": 821,
+            "hold_slack_ps": 193,
+            "setup_limit": "m4_57/D:rise",
+            "hold_limit": "m4_30/D:rise"
+          },
+          {
+            "setup_floor_ps": 682,
+            "hold_slack_ps": 203,
+            "setup_limit": "m5_48/D:fall",
+            "hold_limit": "m5_14/D:rise"
+          },
+          {
+            "setup_floor_ps": 660,
+            "hold_slack_ps": 157,
+            "setup_limit": "d10_180_/D:fall",
+            "hold_limit": "d11_200_/D:rise"
+          }
+        ],
+        "pulse_floor_ps": 1005,
+        "min_period_ps": 1005,
+        "feasible": true
+      },
+      "ss_n40C_1v40": {
+        "stages": [
+          {
+            "setup_floor_ps": 5524,
+            "hold_slack_ps": 1806,
+            "setup_limit": "m1_95/D:fall",
+            "hold_limit": "m1_149/D:rise"
+          },
+          {
+            "setup_floor_ps": 5104,
+            "hold_slack_ps": 1436,
+            "setup_limit": "m2_11/D:fall",
+            "hold_limit": "m2_165/D:rise"
+          },
+          {
+            "setup_floor_ps": 5216,
+            "hold_slack_ps": 1240,
+            "setup_limit": "m3_40/D:fall",
+            "hold_limit": "m3_18/D:fall"
+          },
+          {
+            "setup_floor_ps": 5809,
+            "hold_slack_ps": 1183,
+            "setup_limit": "m4_55/D:fall",
+            "hold_limit": "m4_30/D:fall"
+          },
+          {
+            "setup_floor_ps": 4672,
+            "hold_slack_ps": 1232,
+            "setup_limit": "m5_48/D:fall",
+            "hold_limit": "m5_56/D:fall"
+          },
+          {
+            "setup_floor_ps": 4501,
+            "hold_slack_ps": 930,
+            "setup_limit": "d11_180_/D:fall",
+            "hold_limit": "d11_200_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 6511,
+        "min_period_ps": 6511,
+        "feasible": true
+      }
+    }
+  },
+  "pipe8": {
+    "cycles": 8,
+    "launch_drive": 1,
+    "extra_ps": 0,
+    "stage_widths": [
+      64,
+      256,
+      188,
+      132,
+      88,
+      60,
+      60,
+      52,
+      40
+    ],
+    "estimated_stage_ps": [
+      1090,
+      1090,
+      1030,
+      1030,
+      1030,
+      1010,
+      1010,
+      1010
+    ],
+    "mapped_area_um2": 25669.6192,
+    "proof": {
+      "top": "tiledcompact_pipe",
+      "equivalent": true,
+      "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+      "registers": 940,
+      "mapped_sha256": "1ea21e38c1bb2e297fc25749afff9c9d782cf1045e5ac122960f5141c253da8b",
+      "cells_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "rtl_sha256": {
+        "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd",
+        "tiledcompact.sv": "4ae84b8aa5d3e0713f76aefd1456973efa25d31b92d699bc2c8bf46af8a1ff71"
+      },
+      "proof_sha256": "5446e9613ce3c0605ca9dbd1ae65b3c3229379b085f9b2f10dabb0f413e260b5",
+      "capture_edge": 9,
+      "output_bits": 40
+    },
+    "kernel_sha256": {
+      "mapped.json": "4615aa4be900e501e3495a85d98544c4ae1b648501fdeea381ba08077b11e0aa",
+      "mapped.v": "d7d90dab98fc6e5188f5193115b0131b33501a8c489a4de1370467b7d50f40d7",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "dot4compact.sv": "dbda688662d183cf865cb40482f2950c3d36f4b4498e11c869e5c9df29414fdd"
+    },
+    "tile_map_sha256": "f187c68abc36ea62e002a81c1802c7c042cae8498505b7cfa64ad7e5e9338705",
+    "timing_sha256": "051b85e60a89a44b4906c1fefde2c33da1642f271ba7686e9a1afce89132c527",
+    "uncertainty_ps": 20,
+    "corners": {
+      "tt_025C_1v80": {
+        "stages": [
+          {
+            "setup_floor_ps": 1148,
+            "hold_slack_ps": 600,
+            "setup_limit": "m1_107/D:rise",
+            "hold_limit": "m1_148/D:rise"
+          },
+          {
+            "setup_floor_ps": 1026,
+            "hold_slack_ps": 412,
+            "setup_limit": "m2_35/D:rise",
+            "hold_limit": "m2_165/D:rise"
+          },
+          {
+            "setup_floor_ps": 969,
+            "hold_slack_ps": 332,
+            "setup_limit": "m3_111/D:rise",
+            "hold_limit": "m3_14/D:fall"
+          },
+          {
+            "setup_floor_ps": 1041,
+            "hold_slack_ps": 331,
+            "setup_limit": "m4_80/D:rise",
+            "hold_limit": "m4_60/D:fall"
+          },
+          {
+            "setup_floor_ps": 994,
+            "hold_slack_ps": 316,
+            "setup_limit": "m5_52/D:rise",
+            "hold_limit": "m5_38/D:fall"
+          },
+          {
+            "setup_floor_ps": 859,
+            "hold_slack_ps": 329,
+            "setup_limit": "m6_33/D:fall",
+            "hold_limit": "m6_44/D:fall"
+          },
+          {
+            "setup_floor_ps": 1250,
+            "hold_slack_ps": 325,
+            "setup_limit": "m7_27/D:rise",
+            "hold_limit": "m7_29/D:fall"
+          },
+          {
+            "setup_floor_ps": 1123,
+            "hold_slack_ps": 324,
+            "setup_limit": "d10_180_/D:rise",
+            "hold_limit": "d10_200_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 1348,
+        "min_period_ps": 1348,
+        "feasible": true
+      },
+      "ff_n40C_1v95": {
+        "stages": [
+          {
+            "setup_floor_ps": 746,
+            "hold_slack_ps": 388,
+            "setup_limit": "m1_107/D:rise",
+            "hold_limit": "m1_148/D:rise"
+          },
+          {
+            "setup_floor_ps": 651,
+            "hold_slack_ps": 254,
+            "setup_limit": "m2_35/D:rise",
+            "hold_limit": "m2_128/D:fall"
+          },
+          {
+            "setup_floor_ps": 611,
+            "hold_slack_ps": 207,
+            "setup_limit": "m3_43/D:rise",
+            "hold_limit": "m3_89/D:rise"
+          },
+          {
+            "setup_floor_ps": 660,
+            "hold_slack_ps": 207,
+            "setup_limit": "m4_80/D:rise",
+            "hold_limit": "m4_60/D:rise"
+          },
+          {
+            "setup_floor_ps": 628,
+            "hold_slack_ps": 199,
+            "setup_limit": "m5_52/D:rise",
+            "hold_limit": "m5_38/D:rise"
+          },
+          {
+            "setup_floor_ps": 549,
+            "hold_slack_ps": 205,
+            "setup_limit": "m6_37/D:rise",
+            "hold_limit": "m6_44/D:rise"
+          },
+          {
+            "setup_floor_ps": 741,
+            "hold_slack_ps": 205,
+            "setup_limit": "m7_27/D:rise",
+            "hold_limit": "m7_29/D:rise"
+          },
+          {
+            "setup_floor_ps": 664,
+            "hold_slack_ps": 205,
+            "setup_limit": "d10_180_/D:rise",
+            "hold_limit": "d10_200_/D:rise"
+          }
+        ],
+        "pulse_floor_ps": 988,
+        "min_period_ps": 988,
+        "feasible": true
+      },
+      "ss_n40C_1v40": {
+        "stages": [
+          {
+            "setup_floor_ps": 5134,
+            "hold_slack_ps": 1806,
+            "setup_limit": "m1_117/D:fall",
+            "hold_limit": "m1_148/D:rise"
+          },
+          {
+            "setup_floor_ps": 4485,
+            "hold_slack_ps": 1430,
+            "setup_limit": "m2_35/D:rise",
+            "hold_limit": "m2_165/D:rise"
+          },
+          {
+            "setup_floor_ps": 4159,
+            "hold_slack_ps": 1260,
+            "setup_limit": "m3_111/D:rise",
+            "hold_limit": "m3_89/D:fall"
+          },
+          {
+            "setup_floor_ps": 4441,
+            "hold_slack_ps": 1259,
+            "setup_limit": "m4_80/D:rise",
+            "hold_limit": "m4_60/D:fall"
+          },
+          {
+            "setup_floor_ps": 4188,
+            "hold_slack_ps": 1194,
+            "setup_limit": "m5_52/D:rise",
+            "hold_limit": "m5_38/D:fall"
+          },
+          {
+            "setup_floor_ps": 3627,
+            "hold_slack_ps": 1253,
+            "setup_limit": "m6_33/D:fall",
+            "hold_limit": "m6_44/D:fall"
+          },
+          {
+            "setup_floor_ps": 5322,
+            "hold_slack_ps": 1247,
+            "setup_limit": "m7_27/D:rise",
+            "hold_limit": "m7_29/D:fall"
+          },
+          {
+            "setup_floor_ps": 4678,
+            "hold_slack_ps": 1247,
+            "setup_limit": "d10_180_/D:rise",
+            "hold_limit": "d10_200_/D:fall"
+          }
+        ],
+        "pulse_floor_ps": 6452,
+        "min_period_ps": 6452,
+        "feasible": true
+      }
+    }
+  }
+}

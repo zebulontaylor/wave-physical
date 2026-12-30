@@ -1,0 +1,11 @@
+    // The first sixteen vectors alternate all zeros and all ones. Timestamp
+    // the actual launch Q changes to distinguish filled waves from clock ticks.
+    for (genvar j = 0; j < N; j++) begin : fill
+        int transitions = 0;
+        always @(launch_q[j]) begin
+            if (ready && now_fs() >= 50001000 && transitions < latency) begin
+                $display("FILL %0d %0d %0d %b", j, transitions, now_fs(), launch_q[j]);
+                transitions++;
+            end
+        end
+    end

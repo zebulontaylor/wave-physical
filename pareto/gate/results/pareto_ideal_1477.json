@@ -1,0 +1,216 @@
+{
+  "synthetic_source": "tile_k3b",
+  "base_sdf_sha256": {
+    "tt": "85d5f6a7b82fc09cac82c5ac66e39314bb3a6088e94335c6bfbd863e19c95c29"
+  },
+  "trial": "tile_k3b",
+  "trial_sha256": "dd05e77dd00efaaac3585a6f3634f0273464f8fa0b178f2938320f0ef0b9b26a",
+  "export": "pareto_ideal_1477",
+  "top": "tiledcompact_wave",
+  "nominal_depth": 3,
+  "phase_ps": -530,
+  "area_um2": 16686.0,
+  "stage_widths": [
+    64,
+    40
+  ],
+  "windows": {
+    "tt_025C_1v80": {
+      "min_period_ps": 1812,
+      "max_period_ps": 1917,
+      "feasible": true,
+      "pulse_floor_ps": 1418,
+      "data_floor_ps": 1812
+    },
+    "ff_n40C_1v95": {
+      "min_period_ps": 1146,
+      "max_period_ps": 1188,
+      "feasible": true,
+      "pulse_floor_ps": 1043,
+      "data_floor_ps": 1146
+    },
+    "ss_n40C_1v40": {
+      "min_period_ps": 8041,
+      "max_period_ps": 6775,
+      "feasible": false,
+      "pulse_floor_ps": 6870,
+      "data_floor_ps": 8041
+    },
+    "all": {
+      "min_period_ps": 8041,
+      "max_period_ps": 1188,
+      "feasible": false,
+      "pulse_floor_ps": 6870,
+      "data_floor_ps": 8041
+    }
+  },
+  "run": "run.MFT6ioJZ",
+  "exit_code": 3,
+  "compiler": "Y-2026.03_Full64",
+  "cases": {
+    "tt_1477": {
+      "top": "tiledcompact_wave",
+      "expected_latency": 4,
+      "seed": "0xd1b54a32d192ed03",
+      "words": 10000,
+      "sha256": {
+        "manifest.json": "dd763af6f469de1e6bc8c2baed17d100a59fe9b3feba693b2ccaadea1de1e6db",
+        "timing.json": "a03a08e0ddf63698919295528882a8115e99b910b3e90a5726a3c3038518aacf",
+        "cases.json": "cf8bb84e5fed985e799894d48b2aa03be96a7e325c55cd3890859f0623bf2c7d"
+      },
+      "passed": false,
+      "first_bad_launch": {
+        "index": 6217,
+        "pin": "d00_200_",
+        "reason": "launch 6217: Launch 6217 output 3 Q=0 expected=1 on edge 6221 at 9239045422 fs"
+      },
+      "pins": {},
+      "annotation": {
+        "cell_arcs": 4472,
+        "conditional_arcs": 1824,
+        "wires": 3670,
+        "flops": 104,
+        "sdf_sha256": "b544f98a2588c6e83d496a405245a0855bb14c925a87000ea87906e0e7c6f5eb",
+        "raw_sdf_sha256": "1cf0a92907ab4bff71dd8016f7e371265eeff6451fb8f75f7938e1b3f07d12f2"
+      },
+      "errors": [
+        "d00_200_: launch 6217: Launch 6217 output 3 Q=0 expected=1 on edge 6221 at 9239045422 fs",
+        "expected 10000 launches, got 6223"
+      ],
+      "tag": "tt",
+      "period_ps": 1477,
+      "input_timing": {
+        "period_ps": 1477,
+        "launch_bits": 64,
+        "checked_edges": 128,
+        "uncertainty_ps": 20,
+        "jitter_ps": 0,
+        "drift_ppm": 0,
+        "worst": {
+          "setup": {
+            "pin": "d10_118_/D",
+            "edge": "negedge",
+            "skew_fs": 523391,
+            "wire_fs": 116,
+            "setup_slack_fs": 1177096,
+            "hold_slack_fs": 195453
+          },
+          "hold": {
+            "pin": "d01_98_/D",
+            "edge": "negedge",
+            "skew_fs": 627293,
+            "wire_fs": 92,
+            "setup_slack_fs": 1314883,
+            "hold_slack_fs": 59079
+          }
+        },
+        "passed": true,
+        "corner": "tt",
+        "anchor": "d00_212_",
+        "raw_sdf_sha256": "1cf0a92907ab4bff71dd8016f7e371265eeff6451fb8f75f7938e1b3f07d12f2",
+        "sdf_sha256": "b544f98a2588c6e83d496a405245a0855bb14c925a87000ea87906e0e7c6f5eb"
+      },
+      "matched_words": 6217,
+      "failure_details": {
+        "edge": 6221,
+        "bit": 3,
+        "pin": "d00_200_/D",
+        "time_fs": 9239045422,
+        "actual": "0",
+        "expected": "1",
+        "input_hex": "0a654d7dfbaeb62e",
+        "last_change_fs": 9236471616,
+        "next_change_fs": 9239799065
+      },
+      "fill": {
+        "last_launch_q_fs": [
+          51740622,
+          53312376,
+          54694622,
+          56266376
+        ],
+        "first_capture_fs": 56528964,
+        "overlap_fs": 262588
+      },
+      "pulse": {
+        "instance": "wp_delay_150_0",
+        "launch": 6217,
+        "high_fs": 556840,
+        "delay_fs": 557202,
+        "margin_fs": -362,
+        "rise_fs": 9236311374,
+        "fall_fs": 9236868214,
+        "output_rise_fs": null
+      }
+    }
+  },
+  "sources": {
+    "cells.v": "2e562adb892e677d22f001ca535c83d14508ac3bca8b3ee75fc89a73af0483e5",
+    "routed.v": "096ae6cf8afce3dbf6e5cd355b8889c0582cee202cd12fdd144341c2a06b0800",
+    "timing.json": "a03a08e0ddf63698919295528882a8115e99b910b3e90a5726a3c3038518aacf",
+    "gate_tb.sv": "1bd021cd71ec1887e094e2dbf64f7d740866de8e61344d34068dd5bc5b34d718"
+  },
+  "route_sha256": {
+    "routed.v": "096ae6cf8afce3dbf6e5cd355b8889c0582cee202cd12fdd144341c2a06b0800",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "mapped.v": "d757434b170e33a5c3d8a79173ee4004d6425925cb4d1b70f722f355310ea1d0",
+    "routed.spef": "47b2de9a84c1dc96a47e8677a94ee56c0fa86b66217ae600e8f4c5b6024b20a8",
+    "timing.json": "a03a08e0ddf63698919295528882a8115e99b910b3e90a5726a3c3038518aacf"
+  },
+  "log_sha256": {
+    "cases.json": "cf8bb84e5fed985e799894d48b2aa03be96a7e325c55cd3890859f0623bf2c7d",
+    "checks.sha256": "68ca77df61cf06b8b76e262c8c008aae110d6fda7d0c3605b589cc08f71b9eb8",
+    "compile_tt.log": "f973f5a552a488a0aacfcb1f207abbe2dbea81439ee2b6279414c2c1f180e2d5",
+    "inputs.sha256": "9f97c7b9e53cb869b7b9ffbf9140c30b67d6a629a418663ed652be9f61e1d61c",
+    "manifest.json": "dd763af6f469de1e6bc8c2baed17d100a59fe9b3feba693b2ccaadea1de1e6db",
+    "pin_checks.json": "025d34a0d67d01e866e17c4b0361cac9ba03a8c82191afa491943cbed8b01ce9",
+    "summary.log": "417c15aeb9395304b6b356dc724a85c2b25a77b1e7c8dc3dd7995261d289e4cd",
+    "timing.json": "a03a08e0ddf63698919295528882a8115e99b910b3e90a5726a3c3038518aacf",
+    "tt_1477.log": "62976f954957544897f36a65971a51b5dc7347d34b1b9b022ceb94aa0a40bf79",
+    "tt_1477_bit0_events.log": "4384c4af894692111f69ffa76cdf079bd248a232d2dd0429494728cf9f789bee",
+    "tt_1477_bit10_events.log": "80a03c500ef465134403009c1337a916cf9e858db192ff90cd484fc8b13ae2e1",
+    "tt_1477_bit11_events.log": "e26c5cce3f4acfefad09570b9845e5fbe0f200585ab3b3daa257e71a30006144",
+    "tt_1477_bit12_events.log": "e19b1a46693f32a9ae7a2fdd36007f7ea2f5e46b5014eff2a7c8a35d2562e74b",
+    "tt_1477_bit13_events.log": "e557a150792dd89964369c4735596fd4178abbd315a34e7266a8ddbb398177a0",
+    "tt_1477_bit14_events.log": "9b567f8869519a4a6042e6fe481d75eddba05219d660d14af34f56f84ad32293",
+    "tt_1477_bit15_events.log": "08f6c6085d58324c77239e94fc7a0c5d29de2a7ee7a4b84d274fb167cfa14a4f",
+    "tt_1477_bit16_events.log": "fba27c06b8a426552f6d88ee560d22994248434967f93c63747ee7f2a337eba6",
+    "tt_1477_bit17_events.log": "e3a5c0c14958e65c5793df4c995f42959f59261c697e2c3004ba1ff31f141ee9",
+    "tt_1477_bit18_events.log": "773f891b7d847693efa51840a9551ea0e2d3f160ceca953340b6c335cc68fa71",
+    "tt_1477_bit19_events.log": "429a6184745f613aee06ddc80afda9ea02a16ead4813f244fafff62f98ec7d4f",
+    "tt_1477_bit1_events.log": "d77a3411b828de051da09aea9dd76f1a3dd34d8d3f42b1e6e75addc70715a17f",
+    "tt_1477_bit20_events.log": "4b4868bd9236bf1d6ffa2e21ba71612ce3622410858b159a2a067a11b003ddd4",
+    "tt_1477_bit21_events.log": "8576931cb8a1a76f9ac4ff4004f66b8e29f28f78f64c031c69566764b47b0358",
+    "tt_1477_bit22_events.log": "eae35f18db92886045f8a681524c32dbccfff493853a6dcd6f498f03928f0284",
+    "tt_1477_bit23_events.log": "bc692081c72add046efb137287960a70620806a57c7d6cee4f63bc0251ed6c59",
+    "tt_1477_bit24_events.log": "180e88450361cf19f160ecfcb245eca28e8d965b7ca24814605b73f2633057a5",
+    "tt_1477_bit25_events.log": "2a892a3d347ff44c530ea5fe024a2df67869b534e3e363dc869c3302c2ffe0a1",
+    "tt_1477_bit26_events.log": "f55e3490375c7945af7ef7bbaa7af1ba3aeff22344ed6c4a0ef1b5f45c03d766",
+    "tt_1477_bit27_events.log": "2b514c6ef5b9baba5af4d94967d2d844d87f8ba61e4bdf076d56c6ed2d72e153",
+    "tt_1477_bit28_events.log": "ea656e15baef9063c1be0b34d58a7d9528353a888300f62c96055fbb4618348e",
+    "tt_1477_bit29_events.log": "b13d93a780d080ab5f6ea6bbb4b9077323a5c8b829cb08f4e047229187a889a4",
+    "tt_1477_bit2_events.log": "1a2d4bdf5843446d14bb38e61e260e6e1a2d08ff6bd73605ed0490b860b2037b",
+    "tt_1477_bit30_events.log": "20d17d390168be72d61139d7fd82f89638bac6f8859c795764d0395aec4ddd39",
+    "tt_1477_bit31_events.log": "e38580c105960649837b605b6992493a5258522377514e46ac4e51dd3b3a27c6",
+    "tt_1477_bit32_events.log": "c08d89df75a0f5d0dbff27d1a65dc4fdcce2d0a30d78fc2407cfb3978a35c0eb",
+    "tt_1477_bit33_events.log": "59684175502de940a98fd20839d99fa7e8c8e9553c72754b135019e23208e85a",
+    "tt_1477_bit34_events.log": "0a229c28da71ca8e4f529fbf3c6be2cc54cc906bc3a1338825b7f409443f09fb",
+    "tt_1477_bit35_events.log": "618658cf6f5421c71a31fe2860f8ea9649e004ed2592a6dcf50091e3ce40172e",
+    "tt_1477_bit36_events.log": "e5e7d633a79635ea2626411574fd088e0141df78510ed881940ffdecbc51cc1e",
+    "tt_1477_bit37_events.log": "1e6748d822f73924e00e1beffc2c045fd03fefbbcaf7862e9d6a11d45140587d",
+    "tt_1477_bit38_events.log": "05617d728f2b1173a6278dbd3c397ae27125954c840dabbe042799ff64d76dde",
+    "tt_1477_bit39_events.log": "f97b574982b9b24a266a8c33df9cb77007bf169ed0aa86e6a220401b9f28a503",
+    "tt_1477_bit3_events.log": "f80017c2f36f84c93b67dddc30baa804a3cff0ae5c966f7f9108f85f52a787e0",
+    "tt_1477_bit4_events.log": "335eb302e58dee7fc196f69aa98f56dcf8a0afac429066c92b029996640f8e9f",
+    "tt_1477_bit5_events.log": "f3160d1208485da9a69754ebc8ed3c78749fb62fd338084c81a776631a300730",
+    "tt_1477_bit6_events.log": "97c983720c0f0fc42f2357bf98e8e5684b729cef4dd3fe82a8f48f64c6683496",
+    "tt_1477_bit7_events.log": "20a66891310f26b606fda898f48f1f3776249683cfa778d52026dc6e510b3af4",
+    "tt_1477_bit8_events.log": "b7b7e2a7cee68a24d382f9f458e952754983a9133684ac138a58ba87298857af",
+    "tt_1477_bit9_events.log": "3c0a4470893ffcc3804c314cc2c2951333bcac110de55a7e4f32e0d5d47ab76e",
+    "tt_1477_probe.log": "a9323339e7391db01e1f13d5ca798db7f786ecedd9edff1da87ab9cf754c74a4",
+    "tt_1477_stimulus.log": "d07fd21c22cda4fee689c03c47880ab5c76bed6d22041eedcce10de60dea5848",
+    "version.log": "a47924015544de3aa45544e1a6664b65d28f782a54ae059dbec94432a822d887"
+  }
+}

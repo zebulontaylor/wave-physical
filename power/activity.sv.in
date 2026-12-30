@@ -1,0 +1,49 @@
+
+    localparam int PinCount = @COUNT@;
+    wire [PinCount-1:0] probes;
+@TAPS@
+    bit measuring;
+    int power_log;
+    longint start_fs, stop_fs;
+    longint high_fs [0:PinCount-1], since_fs [0:PinCount-1];
+    int toggles [0:PinCount-1];
+    for (genvar k = 0; k < PinCount; k++) begin : activity
+        always @(probes[k]) begin
+            if (measuring) begin
+                if ($isunknown(probes[k])) $fatal(1, "Unknown activity on pin %0d", k);
+                if (!probes[k]) high_fs[k] += now_fs() - since_fs[k];
+                toggles[k]++;
+                since_fs[k] = now_fs();
+            end
+        end
+    end
+
+    task automatic emit_pin(input int k, input string name);
+        if (probes[k]) high_fs[k] += stop_fs - since_fs[k];
+        $fdisplay(power_log, "%s %0d %0d", name, toggles[k], high_fs[k]);
+    endtask
+
+    initial begin
+        wait (ready);
+        // Start after the first valid result settles. Stop before the final
+        // launch so data inputs are still changing throughout this interval.
+        repeat (3) @(posedge capture_clk[0]);
+        #(0.95 * period_ps);
+        #1fs;
+        if ($isunknown(probes)) $fatal(1, "Unknown activity at start of observation");
+        start_fs = now_fs();
+        for (int k = 0; k < PinCount; k++) begin
+            since_fs[k] = start_fs;
+            high_fs[k] = 0;
+            toggles[k] = 0;
+        end
+        measuring = 1;
+        #((Words - 4) * period_ps);
+        measuring = 0;
+        stop_fs = now_fs();
+        power_log = $fopen("power.log", "w");
+        if (!power_log) $fatal(1, "Cannot open power.log");
+        $fdisplay(power_log, "window_fs %0d %0d", start_fs, stop_fs);
+@REPORT@
+        $fclose(power_log);
+    end

@@ -1,0 +1,71 @@
+    // Check every stored intermediate, including bits that bypass an arithmetic stage.
+    localparam int Middle = @COUNT@;
+    wire [Middle-1:0] mid_clk = @CLK@;
+    wire [Middle-1:0] mid_d = @D@;
+    wire [Middle-1:0] mid_q = @Q@;
+    int stage [0:Middle-1];
+    longint setup_rise [0:Middle-1], setup_fall [0:Middle-1];
+    longint hold_rise [0:Middle-1], hold_fall [0:Middle-1];
+    bit [Middle-1:0] mid_done;
+
+    initial begin
+@STAGES@
+@LIMITS@
+    end
+
+    for (genvar j = 0; j < Middle; j++) begin : intermediates
+        longint first_edge, last_edge, rising = 0, falling = 0, setup_margin, hold_margin;
+        bit active;
+        logic sampled;
+
+        always @(mid_d[j]) begin
+            longint t, limit;
+            t = now_fs();
+            if (mid_d[j] !== 0) rising = t;
+            if (mid_d[j] !== 1) falling = t;
+            if (active) begin
+                limit = mid_d[j] === 1 ? hold_rise[j] :
+                        mid_d[j] === 0 ? hold_fall[j] :
+                        hold_rise[j] > hold_fall[j] ? hold_rise[j] : hold_fall[j];
+                if (t == last_edge || t - last_edge < limit)
+                    $fatal(1, "Midpoint %0d hold at %0d fs", j, t);
+                if (t - last_edge - limit < hold_margin)
+                    hold_margin = t - last_edge - limit;
+            end
+        end
+
+        initial begin
+            longint t;
+            setup_margin = 64'sh7fff_ffff_ffff_ffff;
+            hold_margin = 64'sh7fff_ffff_ffff_ffff;
+            // Allow stage[] to initialize independently of the DUT reset-free startup.
+            #1;
+            for (int i = 0; i < Words + stage[j]; i++) begin
+                @(posedge mid_clk[j]);
+                t = now_fs();
+                if (i == 0)
+                    first_edge = t;
+                else if (t - last_edge != 1000 * period_ps)
+                    $fatal(1, "Midpoint %0d spacing at %0d fs", j, t);
+                last_edge = t;
+                if (i >= stage[j]) begin
+                    active = 1;
+                    sampled = mid_d[j];
+                    if ($isunknown(sampled) || t == rising || t == falling ||
+                        t - rising < setup_rise[j] || t - falling < setup_fall[j])
+                        $fatal(1, "Midpoint %0d setup or unknown at %0d fs", j, t);
+                    if (t - rising - setup_rise[j] < setup_margin)
+                        setup_margin = t - rising - setup_rise[j];
+                    if (t - falling - setup_fall[j] < setup_margin)
+                        setup_margin = t - falling - setup_fall[j];
+                    #(0.9 * period_ps);
+                    if (mid_q[j] !== sampled)
+                        $fatal(1, "Midpoint %0d at launch %0d Q=%b D=%b", j, i-stage[j], mid_q[j], sampled);
+                end
+            end
+            active = 0;
+            $display("MID %0d %0d %0d %0d %0d %0d", j, first_edge, last_edge, Words,
+                     setup_margin, hold_margin);
+            mid_done[j] = 1;
+        end
+    end

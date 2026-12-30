@@ -1,0 +1,210 @@
+{
+  "trial": "tile_k3",
+  "trial_sha256": "6ccc37eec57febbb67cceb69d8e51dddc594c6dec88e5d6b07b36227b769498e",
+  "export": "pareto_probe_2028",
+  "top": "tiledcompact_wave",
+  "nominal_depth": 3,
+  "phase_ps": 0,
+  "area_um2": 13942.0,
+  "stage_widths": [
+    64,
+    40
+  ],
+  "windows": {
+    "tt_025C_1v80": {
+      "min_period_ps": 2028,
+      "max_period_ps": 2027,
+      "feasible": false,
+      "pulse_floor_ps": 1082,
+      "data_floor_ps": 2028
+    },
+    "ff_n40C_1v95": {
+      "min_period_ps": 1320,
+      "max_period_ps": 1264,
+      "feasible": false,
+      "pulse_floor_ps": 742,
+      "data_floor_ps": 1320
+    },
+    "ss_n40C_1v40": {
+      "min_period_ps": 9030,
+      "max_period_ps": 7205,
+      "feasible": false,
+      "pulse_floor_ps": 5354,
+      "data_floor_ps": 9030
+    },
+    "all": {
+      "min_period_ps": 9030,
+      "max_period_ps": 1264,
+      "feasible": false,
+      "pulse_floor_ps": 5354,
+      "data_floor_ps": 9030
+    }
+  },
+  "run": "run.e2k1hMUE",
+  "exit_code": 3,
+  "compiler": "Y-2026.03_Full64",
+  "cases": {
+    "tt_2028": {
+      "top": "tiledcompact_wave",
+      "expected_latency": 3,
+      "seed": "0xd1b54a32d192ed03",
+      "words": 10000,
+      "sha256": {
+        "manifest.json": "ecfb0fb577dedf28181bc874aaea75a77038195c02ca0de57e476d77a01d6735",
+        "timing.json": "a2eface28a624de465dd3f92a9d5b416d9ade1856ccb75c9468940645798cbcc",
+        "cases.json": "e44da4636d04f049071a311cf6cbf2ccf1247848107bdba6f61a9a9046f8fa3f"
+      },
+      "passed": false,
+      "first_bad_launch": {
+        "index": 1931,
+        "pin": "d00_192_",
+        "reason": "launch 1931: Launch 1931 output 5 Q=0 expected=1 on edge 1934 at 3972774954 fs"
+      },
+      "pins": {},
+      "annotation": {
+        "cell_arcs": 4034,
+        "conditional_arcs": 1824,
+        "wires": 3235,
+        "flops": 104,
+        "sdf_sha256": "714b03d439d793ceda5fa1fc625672f226046d85fe3690bacc7ece6d97eb1cf8",
+        "raw_sdf_sha256": "d6b72c7421ed21231521f68ed7ee2ac55a24f2b8cccfe2a1aaea310f262d1ade"
+      },
+      "errors": [
+        "d00_192_: launch 1931: Launch 1931 output 5 Q=0 expected=1 on edge 1934 at 3972774954 fs",
+        "expected 10000 launches, got 1936"
+      ],
+      "tag": "tt",
+      "period_ps": 2028,
+      "input_timing": {
+        "period_ps": 2028,
+        "launch_bits": 64,
+        "checked_edges": 128,
+        "uncertainty_ps": 20,
+        "jitter_ps": 0,
+        "drift_ppm": 0,
+        "worst": {
+          "setup": {
+            "pin": "d10_153_/D",
+            "edge": "negedge",
+            "skew_fs": -15331,
+            "wire_fs": 193,
+            "setup_slack_fs": 906665,
+            "hold_slack_fs": 1016585
+          },
+          "hold": {
+            "pin": "d00_83_/D",
+            "edge": "negedge",
+            "skew_fs": 34877,
+            "wire_fs": 791,
+            "setup_slack_fs": 971355,
+            "hold_slack_fs": 952520
+          }
+        },
+        "passed": true,
+        "corner": "tt",
+        "raw_sdf_sha256": "d6b72c7421ed21231521f68ed7ee2ac55a24f2b8cccfe2a1aaea310f262d1ade",
+        "sdf_sha256": "714b03d439d793ceda5fa1fc625672f226046d85fe3690bacc7ece6d97eb1cf8"
+      },
+      "matched_words": 1931,
+      "failure_details": {
+        "edge": 1934,
+        "bit": 5,
+        "pin": "d00_192_/D",
+        "time_fs": 3972774954,
+        "actual": "0",
+        "expected": "1",
+        "input_hex": "d439e5a7050ffc48",
+        "last_change_fs": 3971805723,
+        "next_change_fs": 3974347389
+      },
+      "fill": {
+        "last_launch_q_fs": [
+          51111744,
+          53254336,
+          55167744
+        ],
+        "first_capture_fs": 56694850,
+        "overlap_fs": 1527106
+      },
+      "pulse": {
+        "instance": "wp_delay_99_0",
+        "launch": 1931,
+        "high_fs": 604353,
+        "delay_fs": 605896,
+        "margin_fs": -1543,
+        "rise_fs": 3970193662,
+        "fall_fs": 3970798015,
+        "output_rise_fs": null
+      }
+    }
+  },
+  "sources": {
+    "cells.v": "2b4271deb8dded80d6e66e8275436167f2e2a433ed020afe8f2ef552b975bc94",
+    "routed.v": "d1fcf2ee913048bb8c1cb9fc3dcebf801d4c153fb6551e6a800f827d20db03d2",
+    "timing.json": "a2eface28a624de465dd3f92a9d5b416d9ade1856ccb75c9468940645798cbcc",
+    "gate_tb.sv": "ee166c00d7c9a2984b67dafc6e525304fadf295d71e7a8e31d7b3c8e940f8953"
+  },
+  "route_sha256": {
+    "routed.v": "d1fcf2ee913048bb8c1cb9fc3dcebf801d4c153fb6551e6a800f827d20db03d2",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "mapped.v": "49536231f5024cb5c73d9f212c3eb106ae53775186c789519ca44434f995840c",
+    "routed.spef": "2b06f92e4439ce9f621d252ea9cf797247dcd9978230dac41e1e799e61e6e21a",
+    "timing.json": "a2eface28a624de465dd3f92a9d5b416d9ade1856ccb75c9468940645798cbcc"
+  },
+  "log_sha256": {
+    "cases.json": "e44da4636d04f049071a311cf6cbf2ccf1247848107bdba6f61a9a9046f8fa3f",
+    "checks.sha256": "a87726478b43c806adf6a3a31df22daaa5c4ce8f9a6f7392188f2d366e40a2b3",
+    "compile_tt.log": "a428a9cef60220482730bd1c43b82667c8d0eaf80992dc87571d6837a7525f04",
+    "inputs.sha256": "3bee8615676d6751d2b212e84bc10ebf399f1eecb571c4ede9301b3511831018",
+    "manifest.json": "ecfb0fb577dedf28181bc874aaea75a77038195c02ca0de57e476d77a01d6735",
+    "pin_checks.json": "6fd3779c3cf5d331c5fef8723b3562f380f990818df3f37f19e38f872054597d",
+    "summary.log": "b157c62f77157b0e35a35b687cb076d7b52c972080504080ae5a1f1d0bc1a7d3",
+    "timing.json": "a2eface28a624de465dd3f92a9d5b416d9ade1856ccb75c9468940645798cbcc",
+    "tt_2028.log": "385e297bc711999a05dd8c4a736f8ebb0c325442962b5d42529941124a7257ce",
+    "tt_2028_bit0_events.log": "59de78726a5dcf93e003fbde3812c582835b082a8df026659797dc18368ba8d6",
+    "tt_2028_bit10_events.log": "0b1bad9b3393562f264f92a3707a7c0d92a888d977d04956f40d09175b9dac55",
+    "tt_2028_bit11_events.log": "2971d7a5071891d3b15975b7840321eff49180005da7b4aaf7d61c521ade10b7",
+    "tt_2028_bit12_events.log": "a5caa6af11050fcea26f5dbc82c7b6ddb2ef8be5f96910b103a545fda49aeb9f",
+    "tt_2028_bit13_events.log": "e24532c9bc235bf17020673e97e2af0dbd9982aa6a236f3168c61fb141671e48",
+    "tt_2028_bit14_events.log": "87dd606b16e4b16a88e534661cbc27d479102729c08d88078e066f800e0a3b2d",
+    "tt_2028_bit15_events.log": "9183ea7bb8908f00d867e070102cc244627a84b0d5e08ef851503e59ba1e85a9",
+    "tt_2028_bit16_events.log": "3f82562b0a16d2d08b8d345a332e186c8d970527ef4a0fe0ef6fe12125c3727e",
+    "tt_2028_bit17_events.log": "aa898033c7549b95c161276b6fafb333f71f9ec6cbfa9d7231d248ddf209bda7",
+    "tt_2028_bit18_events.log": "c5f704a183082f3c86c36b02d1d08695a06c9b049ab6ee0b00035b5e792243af",
+    "tt_2028_bit19_events.log": "7eff7666213bdc663bf13a1d6ab99b0fbafc6c3a4dd8184c2a3759debe0566cd",
+    "tt_2028_bit1_events.log": "c44edc203c8b04ed685ea716d883f2ec7e1a214c78e772f4c50b366f2f159faf",
+    "tt_2028_bit20_events.log": "97fc1f24bac3f88ad7d6f429ef396cea31261d50a64776ff94e2d24b5d7fa697",
+    "tt_2028_bit21_events.log": "6f624317719efd744c9498a4bc09f87593b0b87a110077d20e47b56427edd38a",
+    "tt_2028_bit22_events.log": "7410b677a184a24656a18f9936eb69c5240dc87feaf36d3fe8e437174a789c0f",
+    "tt_2028_bit23_events.log": "f6278f57d7ed6597a5a53e6e9a01ecae5f5a7e63e712c5cf6d9debfae10b2b39",
+    "tt_2028_bit24_events.log": "0543ec1bea5a54350b94bd6d945547f2d2edbe7e7d67d1127381270e6050d962",
+    "tt_2028_bit25_events.log": "ea6c5d16cc7cceb227e98c27c8a89d1c9c9ed6c4c773e8b5dad74768b2afd86d",
+    "tt_2028_bit26_events.log": "fe49dde8e19abcca6802673c91bf67e58658e996f1bc765cd8440c12d348955e",
+    "tt_2028_bit27_events.log": "04b72f22cbd07dd88e17810722f3079acbbee33902f987b1d9c46eaa61cb2671",
+    "tt_2028_bit28_events.log": "968f195fdf201019afce5bde7913323be5fb6b8245615807d27aa91f04ccc510",
+    "tt_2028_bit29_events.log": "d4481ac996bc9fcb51a27170d941998d494d111bb5b924626b6eac3573861fd2",
+    "tt_2028_bit2_events.log": "c9989070a8a6f9ab82a4c7dd059634a4ce09127fbf762cd80d669b0bbf413fcc",
+    "tt_2028_bit30_events.log": "7b406adc8956bc21257e21635be7861312f3e932461f23b98ddb019182c3bfca",
+    "tt_2028_bit31_events.log": "aa235e93360ccd8fb75103ec4a7e473288774339b9508af7b01b4fafe857bacf",
+    "tt_2028_bit32_events.log": "11805b550aad8849bd5031e92ff57b5426a291a1b4230966ccfce8139bebd5ef",
+    "tt_2028_bit33_events.log": "4e5fe56d8c14753ed9b6b32c35713b0ab79042ec119eec77d3c4485dd5bdaeac",
+    "tt_2028_bit34_events.log": "bebac33ce135d110c2159b6be4ca0dbc59e69e6a69e27269139c6bb9d1ebd6eb",
+    "tt_2028_bit35_events.log": "eefddd0bf10b8b716e069ada3e3b8edb8fbcc1ed5d39b56accccfb3b05fb25c6",
+    "tt_2028_bit36_events.log": "e6b97eadf109272014ea359b854982a3da0d4e3cd9049c4e51e5869856f10f2a",
+    "tt_2028_bit37_events.log": "4579d28a06fc2ec940b43e76129ed8a3ce1655c4f0e0eb91a576251456a4f708",
+    "tt_2028_bit38_events.log": "f08b0ce41c6617b6da95296b1b0baa8a8b452addae9edd17b3ded977d612fce4",
+    "tt_2028_bit39_events.log": "9408af677601d53b7b38155e63cca353d1f9c2b6959c0cc7f75736f13bcd744d",
+    "tt_2028_bit3_events.log": "15a4914d2f71e5f1fc91b54a3d580e1673e98e04b09e64060b2ad088d2206e22",
+    "tt_2028_bit4_events.log": "614910b7303e4d92f7efaef4b06da9aa0d0fe869d1b7ef6f719539df872c8cc4",
+    "tt_2028_bit5_events.log": "1b9adbf82e6d11a7db076cb6819dbf0fa7ce31cbb5fc1f612be6cb199401fbf4",
+    "tt_2028_bit6_events.log": "1816ac5ebf721160fb248611f95a06a2b07dcb935be576cc61b5cad42c55c847",
+    "tt_2028_bit7_events.log": "3a422e826864113f115d143b2d9694a62907e23fb9def94eb7c4cab594256f03",
+    "tt_2028_bit8_events.log": "d82600198610de790c7a0583b8467a723215101d5781e6ba827eb7f3776888b3",
+    "tt_2028_bit9_events.log": "5b7bb8623a0d7165e37c72bf1db3ef9b8a47f966fcc8b08ec0c7cc7020bf20cf",
+    "tt_2028_probe.log": "685c309fba1241eb9636ac6e67e2b8f7da03498001550128eec873d3aef7b7ff",
+    "tt_2028_stimulus.log": "cb82d6b315e749e8e2c329adfe2ab06c55b32f9e793ff8df949c00800bfb8e6e",
+    "version.log": "b070d40d8b4b4d82965b51de98e347d2134bd4e6b40f19928c648b3211587e3f"
+  }
+}

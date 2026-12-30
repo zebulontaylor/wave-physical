@@ -1,0 +1,212 @@
+{
+  "synthetic_source": "tile_k3d",
+  "base_sdf_sha256": {
+    "tt": "f0234c23ef76f6b325bb6eeac1c90e6d3b46018b5af588a9ceb51eb34d63f25a"
+  },
+  "drive": "launch0",
+  "high_ps": 742,
+  "directed": [
+    "662d000055640000",
+    "5564000079cd0000"
+  ],
+  "directed_sha256": "9cbc13ec7c5a731e37d7b3c15eac947bd7dc52e2541ee98455683f3545c93fcb",
+  "trial": "tile_k3d",
+  "trial_sha256": "6ab4e327665f4eedaacdaeee6ef30f0c4511ba0baeb1d4005e93ee72fc729604",
+  "export": "pareto_directed1336",
+  "top": "tiledcompact_wave",
+  "nominal_depth": 3,
+  "phase_ps": -653,
+  "area_um2": 18435.0,
+  "stage_widths": [
+    64,
+    40
+  ],
+  "windows": {
+    "tt_025C_1v80": {
+      "min_period_ps": 1564,
+      "max_period_ps": 1600,
+      "feasible": true,
+      "pulse_floor_ps": 1122,
+      "data_floor_ps": 1564
+    },
+    "ff_n40C_1v95": {
+      "min_period_ps": 1005,
+      "max_period_ps": 936,
+      "feasible": false,
+      "pulse_floor_ps": 786,
+      "data_floor_ps": 1005
+    },
+    "ss_n40C_1v40": {
+      "min_period_ps": 7835,
+      "max_period_ps": 5537,
+      "feasible": false,
+      "pulse_floor_ps": 5391,
+      "data_floor_ps": 7835
+    },
+    "all": {
+      "min_period_ps": 7835,
+      "max_period_ps": 936,
+      "feasible": false,
+      "pulse_floor_ps": 5391,
+      "data_floor_ps": 7835
+    }
+  },
+  "run": "run.F6Z8I4Y7",
+  "exit_code": 3,
+  "compiler": "Y-2026.03_Full64",
+  "cases": {
+    "tt_1336": {
+      "top": "tiledcompact_wave",
+      "expected_latency": 4,
+      "seed": "0xd1b54a32d192ed03",
+      "words": 10000,
+      "sha256": {
+        "manifest.json": "705dfcea15a49b71039e0445b45ec1b7f9e6c521528055224e144cbe3a07a631",
+        "timing.json": "c77655e11365259b9812ebbedb2551c071f366934818ea90a54394043eb4712d",
+        "cases.json": "53c57304d25ee4a02dbed5743793f212b22f1edcc772a14c50bfc74aa4b55208"
+      },
+      "passed": false,
+      "first_bad_launch": {
+        "index": 16,
+        "pin": "d11_192_",
+        "reason": "launch 16: Launch 16 output 35 Q=0 expected=1 on edge 20 at 77348795 fs"
+      },
+      "pins": {},
+      "annotation": {
+        "cell_arcs": 4828,
+        "conditional_arcs": 1824,
+        "wires": 4033,
+        "flops": 104,
+        "sdf_sha256": "8bf9ca06ce974536631d24d98c6b92936c4b6330bb86e13c59b7d42999f3d8b1",
+        "raw_sdf_sha256": "b855ed28f3c77fdf26508bd76682cec97247fd9b9e7bab4dbc1287d875d34510"
+      },
+      "errors": [
+        "d11_192_: launch 16: Launch 16 output 35 Q=0 expected=1 on edge 20 at 77348795 fs",
+        "expected 10000 launches, got 21"
+      ],
+      "tag": "tt",
+      "period_ps": 1336,
+      "input_timing": {
+        "period_ps": 1336,
+        "launch_bits": 64,
+        "checked_edges": 128,
+        "uncertainty_ps": 20,
+        "jitter_ps": 0,
+        "drift_ppm": 0,
+        "worst": {
+          "setup": {
+            "pin": "d10_169_/D",
+            "edge": "negedge",
+            "skew_fs": -47269,
+            "wire_fs": 380,
+            "setup_slack_fs": 532414,
+            "hold_slack_fs": 698996
+          },
+          "hold": {
+            "pin": "d00_51_/D",
+            "edge": "negedge",
+            "skew_fs": 1446,
+            "wire_fs": 51,
+            "setup_slack_fs": 597007,
+            "hold_slack_fs": 635055
+          }
+        },
+        "passed": true,
+        "corner": "tt",
+        "anchor": "d00_173_",
+        "raw_sdf_sha256": "b855ed28f3c77fdf26508bd76682cec97247fd9b9e7bab4dbc1287d875d34510",
+        "sdf_sha256": "8bf9ca06ce974536631d24d98c6b92936c4b6330bb86e13c59b7d42999f3d8b1"
+      },
+      "matched_words": 16,
+      "failure_details": {
+        "edge": 20,
+        "bit": 35,
+        "pin": "d11_192_/D",
+        "time_fs": 77348795,
+        "actual": "0",
+        "expected": "1",
+        "input_hex": "662d000055640000",
+        "last_change_fs": 77345559,
+        "next_change_fs": null
+      },
+      "fill": {
+        "last_launch_q_fs": [
+          51776318,
+          53226300,
+          54448318,
+          55898300
+        ],
+        "first_capture_fs": 55948194,
+        "overlap_fs": 49894
+      }
+    }
+  },
+  "sources": {
+    "cells.v": "42c3796a7459d187abf1d0a72a2d8f5c40ff7afff5e1fadefab4eb91b3381296",
+    "routed.v": "d36868cdb9d1057246bbe9db09fc6ea7fc94f7da50111d731569f50f538addec",
+    "timing.json": "c77655e11365259b9812ebbedb2551c071f366934818ea90a54394043eb4712d",
+    "gate_tb.sv": "9162abd11c35cd1efb0058cccd24c58161f4616aead6bcedea67baf39eebc860"
+  },
+  "route_sha256": {
+    "routed.v": "d36868cdb9d1057246bbe9db09fc6ea7fc94f7da50111d731569f50f538addec",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "mapped.v": "1dd702f7c6bfd104edbc9344f83d22eabddd2120a44969f43d365bc6798f1695",
+    "routed.spef": "565f3e232928ce707d1a1807d63318c13ecb445fe80b60bdde40832dcd9ec8cc",
+    "timing.json": "c77655e11365259b9812ebbedb2551c071f366934818ea90a54394043eb4712d"
+  },
+  "log_sha256": {
+    "cases.json": "53c57304d25ee4a02dbed5743793f212b22f1edcc772a14c50bfc74aa4b55208",
+    "checks.sha256": "61a149b18956c98419a0a6e6a3d63615e894c4664e9844099cb49825924d182b",
+    "compile_tt.log": "7a7d95e46848ad214468c0e488f7c7c2f4bdfc9af3989c51f0fe1562dbc9b191",
+    "inputs.sha256": "de8b187321af4db447b79ae866d08edcb2634386df740a51e963ad5825bb70f2",
+    "manifest.json": "705dfcea15a49b71039e0445b45ec1b7f9e6c521528055224e144cbe3a07a631",
+    "pin_checks.json": "49240a82cf0ed84096d99a6df3ee697c83360205d6f4788c42610cb5487e6dd2",
+    "summary.log": "b121069ab8c75a160a4ceea5b73ffb15d4c5f91c93a1490a88b12e14c3025708",
+    "timing.json": "c77655e11365259b9812ebbedb2551c071f366934818ea90a54394043eb4712d",
+    "tt_1336.log": "9e01cac72257c4de48af1957a5caff20638e4cbe1ed52552bab6f9f43401ff23",
+    "tt_1336_bit0_events.log": "5a1f377b6400e87eb6dc8401c06df8d81ecdd9e2792c690dbcc6de1865b112e2",
+    "tt_1336_bit10_events.log": "086206fa5836fc1e881a4bf52d9df5910f1563b864e13622969576f258bbd617",
+    "tt_1336_bit11_events.log": "868f81a3f8c4f27ecbd9f377bddec6fc7f86d317d3537174e88d75feff0d37c0",
+    "tt_1336_bit12_events.log": "ce0872d42b8264f4e363d78fb397eee5e9c024d054472cfe70affe8fb02a36a9",
+    "tt_1336_bit13_events.log": "c5a56fcb1607675c226e885290ee5f6e89889fd86b75c6d9c304148e782b500d",
+    "tt_1336_bit14_events.log": "3a681a5c49e92c6c8e5bdf867bf42580dcc26e66d784e78fc651e7dac0d11b1c",
+    "tt_1336_bit15_events.log": "741f6ae50b87eff328b68152683f7c74c2dce372d649996aaf0904b20ea9c017",
+    "tt_1336_bit16_events.log": "5692fa00970430eff3aae75da423b5f2815fde4a42ff3b5dbafa564d86a9e177",
+    "tt_1336_bit17_events.log": "118d20a5b1783f46cf11b2f2d207f40bd931785ca10b29691ea4f55562b20420",
+    "tt_1336_bit18_events.log": "f72e26b71233c1aea14d7ef7aff991bc4e9cb40a35467efdea96d4acdf5a57c8",
+    "tt_1336_bit19_events.log": "8129ae27ff7c0a66696b8c3fb41c1bb6604cf223cc3938636694e0e5f8c0d98e",
+    "tt_1336_bit1_events.log": "7327c488ac055ea9aae5f91feb8bdf26da83987d5581b4ba2f85af8f28214189",
+    "tt_1336_bit20_events.log": "130085c9549823997360ef43d5ef9dbd7adc6b00b2716ebdddd2c714f1fe2df4",
+    "tt_1336_bit21_events.log": "4a3285e1605544e4d9ae0e23af9c9480fea84812d7fc444a41773a050e1f6c4e",
+    "tt_1336_bit22_events.log": "5f9e1b80c91bd47fcfa93d3840a92b7e48e95cf1b28e8d0a8d96298f6ef3cde7",
+    "tt_1336_bit23_events.log": "c2d37fcbe342617b9545b605cf5216919261b39aeeb6f517555f0b981006da47",
+    "tt_1336_bit24_events.log": "a78f2e4c42df78913e48c6ea5916ee6bf5e9ee8546d1db6c1864d3e8562efd8b",
+    "tt_1336_bit25_events.log": "477508dbda58bea6d5aa589359d4bf600a5e2c3f6e8258487d79034cf800e227",
+    "tt_1336_bit26_events.log": "ca4fabe24178c01391f80e997354f378bc836246bca1c2b9c4d651dacd0abf55",
+    "tt_1336_bit27_events.log": "fc4105f4783b209e4cdf8a46a7a9c6adfa57a76b84fb6a58133936ccf8e52b5b",
+    "tt_1336_bit28_events.log": "c84c1094cd020624f94f53c1f7916e1b84ddd67441e1002612de7c1d31a38e30",
+    "tt_1336_bit29_events.log": "416422ba0640f406101a7760dfb65e087c88c977fcb455f9292547b6f20baa86",
+    "tt_1336_bit2_events.log": "01a094b57606a444578a277d33021b7b3513fa83c4e62686c3983d00a63ce846",
+    "tt_1336_bit30_events.log": "216ad10cacfdd114214ffdc6d0eabf274f74135d259856c063686d5a7c1eec1a",
+    "tt_1336_bit31_events.log": "aaee175306d64f2952d1e1cbc3bcf69a9de4da6715442ca8f1660ea9c139f8a6",
+    "tt_1336_bit32_events.log": "8ad17c9eccfa09dd1377b1de4dd340a279a0abea6d3ab94b53222088041f749d",
+    "tt_1336_bit33_events.log": "a0d95c9bf0383a4c258d0adb6a6d6c0f1067577d88029f3c09bd95df53c1a1d4",
+    "tt_1336_bit34_events.log": "5e4da70aedd2567d2fd225dc46f0c99142560f3334d802ffa1b9fd6697acec0f",
+    "tt_1336_bit35_events.log": "21d166338bf70c10727dba3488900c3e0c0dc3e6741bc4c5dfa4c3e221512794",
+    "tt_1336_bit36_events.log": "593e67842e89a6bf8438b2ca49018d497bb626bac84e6182e1870a8c34527c77",
+    "tt_1336_bit37_events.log": "06f0eee89d62dd7ce746f183d6c88f8dbd367a8032d52b096b262d6d7361d4de",
+    "tt_1336_bit38_events.log": "baddca5f2a5c5878029fbbbdf2d77d9156deff24ab616e7bb73e04a745fb40c4",
+    "tt_1336_bit39_events.log": "2050b60e067989554c79f11de3d9cd87802e947a72f7d9e04fe5c05668beb247",
+    "tt_1336_bit3_events.log": "c2b73fd62621d2dad6841bb8c68cb6c952a57f4574f86dc93b7c5dc24a8fbb95",
+    "tt_1336_bit4_events.log": "d49cb727a916c44d3c167fe01e98b1f0d87cf6295874ac64b77ee31e3f4e8649",
+    "tt_1336_bit5_events.log": "9638e8c53d351529f4e8618a4915ccc8fe40d7025fe9156d9af2fa036b93a2b7",
+    "tt_1336_bit6_events.log": "dd77cb9bd3877a44820e0feb00adbbab0c280d57e06f53d1d92a0497e32d1803",
+    "tt_1336_bit7_events.log": "8ce69ab19558cf3f78ab0befe9ce97d33711bd1982c1ec9a844e9a1247423dcf",
+    "tt_1336_bit8_events.log": "528b91e0c284c427745a5b0af91469135d4e133eda849aee75c7b5692df04139",
+    "tt_1336_bit9_events.log": "8be63294175a217e1af04453700e3718338e4709c76a8f4ef36bec1c94a51711",
+    "tt_1336_stimulus.log": "d98b04d3120c69aa0ea4b990a9a07d93b85fde01a0f9eefca3f9eca2669a1542",
+    "version.log": "52bea10660df42c89ade5e84728679e4c247c8280c0df54177a2677fb73d10db"
+  }
+}

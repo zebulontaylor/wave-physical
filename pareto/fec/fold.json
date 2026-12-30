@@ -1,0 +1,398 @@
+{
+  "fec_fold2": {
+    "top": "fec_fold2",
+    "depth": 3,
+    "flops": 2213,
+    "area_um2": 71979.0336,
+    "corners": {
+      "tt": {
+        "worst_endpoint": "_5611_/D:fall",
+        "endpoints": 2513,
+        "setup_ps": 1296,
+        "hold_ps": 300,
+        "pulse_ps": 866,
+        "violations": false,
+        "feedback_ps": 1295.235,
+        "banks": {
+          "input_1": {
+            "hold_ps": 300.796,
+            "hold_from": "input_0",
+            "setup_ps": 727.241,
+            "setup_from": "input_0"
+          },
+          "input_0": {
+            "hold_ps": 317.636,
+            "hold_from": "pending",
+            "setup_ps": 1123.116,
+            "setup_from": "group"
+          },
+          "group": {
+            "hold_ps": 393.052,
+            "hold_from": "pending",
+            "setup_ps": 572.717,
+            "setup_from": "pending"
+          },
+          "control": {
+            "hold_ps": 404.989,
+            "hold_from": "control",
+            "setup_ps": 1269.07,
+            "setup_from": "control"
+          },
+          "state_0": {
+            "hold_ps": 416.346,
+            "hold_from": "control",
+            "setup_ps": 1295.235,
+            "setup_from": "result"
+          },
+          "result": {
+            "hold_ps": 500.05,
+            "hold_from": "state_0",
+            "setup_ps": 1003.742,
+            "setup_from": "state_0"
+          },
+          "enable": {
+            "hold_ps": 581.472,
+            "hold_from": "control",
+            "setup_ps": 851.07,
+            "setup_from": "control"
+          }
+        }
+      },
+      "ff": {
+        "worst_endpoint": "_5611_/D:fall",
+        "endpoints": 2513,
+        "setup_ps": 838,
+        "hold_ps": 179,
+        "pulse_ps": 372,
+        "violations": false,
+        "feedback_ps": 836.401,
+        "banks": {
+          "input_1": {
+            "hold_ps": 180.355,
+            "hold_from": "input_0",
+            "setup_ps": 467.318,
+            "setup_from": "input_0"
+          },
+          "input_0": {
+            "hold_ps": 191.228,
+            "hold_from": "pending",
+            "setup_ps": 718.466,
+            "setup_from": "group"
+          },
+          "group": {
+            "hold_ps": 231.406,
+            "hold_from": "pending",
+            "setup_ps": 361.708,
+            "setup_from": "pending"
+          },
+          "control": {
+            "hold_ps": 246.591,
+            "hold_from": "control",
+            "setup_ps": 828.217,
+            "setup_from": "control"
+          },
+          "state_0": {
+            "hold_ps": 261.762,
+            "hold_from": "control",
+            "setup_ps": 836.401,
+            "setup_from": "result"
+          },
+          "result": {
+            "hold_ps": 299.219,
+            "hold_from": "state_0",
+            "setup_ps": 631.013,
+            "setup_from": "state_0"
+          },
+          "enable": {
+            "hold_ps": 412.68,
+            "hold_from": "control",
+            "setup_ps": 476.657,
+            "setup_from": "control"
+          }
+        }
+      },
+      "ss": {
+        "worst_endpoint": "_5390_/D:fall",
+        "endpoints": 2513,
+        "setup_ps": 5730,
+        "hold_ps": 1114,
+        "pulse_ps": 3561,
+        "violations": false,
+        "feedback_ps": 5729.211,
+        "banks": {
+          "input_1": {
+            "hold_ps": 1115.056,
+            "hold_from": "input_0",
+            "setup_ps": 3151.516,
+            "setup_from": "input_0"
+          },
+          "input_0": {
+            "hold_ps": 1139.786,
+            "hold_from": "pending",
+            "setup_ps": 5212.506,
+            "setup_from": "group"
+          },
+          "control": {
+            "hold_ps": 1508.114,
+            "hold_from": "control",
+            "setup_ps": 5141.636,
+            "setup_from": "control"
+          },
+          "group": {
+            "hold_ps": 1564.479,
+            "hold_from": "pending",
+            "setup_ps": 2369.746,
+            "setup_from": "pending"
+          },
+          "state_0": {
+            "hold_ps": 1441.577,
+            "hold_from": "control",
+            "setup_ps": 5729.211,
+            "setup_from": "result"
+          },
+          "result": {
+            "hold_ps": 1730.047,
+            "hold_from": "state_0",
+            "setup_ps": 4337.623,
+            "setup_from": "state_0"
+          },
+          "enable": {
+            "hold_ps": 1796.996,
+            "hold_from": "control",
+            "setup_ps": 2690.685,
+            "setup_from": "control"
+          }
+        }
+      }
+    },
+    "rtl_sha256": {
+      "fec_stripe2.sv": "f94333a27680e12026843bc48bb9abc17f19ba4a5ed3f0f98e27d918db1d528b"
+    },
+    "mapped_sha256": "604b0535c7b27a6fbe1de1aae7c9490a58de6ddf7d343f888047950f73925bf1"
+  },
+  "fec_fold4": {
+    "top": "fec_fold4",
+    "depth": 4,
+    "flops": 4555,
+    "area_um2": 147706.6624,
+    "corners": {
+      "tt": {
+        "worst_endpoint": "_9037_/D:fall",
+        "endpoints": 5455,
+        "setup_ps": 1180,
+        "hold_ps": 300,
+        "pulse_ps": 866,
+        "violations": false,
+        "feedback_ps": 1179.309,
+        "banks": {
+          "control": {
+            "hold_ps": 300.796,
+            "hold_from": "control",
+            "setup_ps": 1088.888,
+            "setup_from": "control"
+          },
+          "state_1": {
+            "hold_ps": 300.796,
+            "hold_from": "state_0",
+            "setup_ps": 733.361,
+            "setup_from": "state_0"
+          },
+          "input_2": {
+            "hold_ps": 300.796,
+            "hold_from": "input_1",
+            "setup_ps": 566.502,
+            "setup_from": "input_1"
+          },
+          "input_1": {
+            "hold_ps": 300.796,
+            "hold_from": "input_0",
+            "setup_ps": 854.707,
+            "setup_from": "input_0"
+          },
+          "input_0": {
+            "hold_ps": 341.684,
+            "hold_from": "pending",
+            "setup_ps": 1172.533,
+            "setup_from": "group"
+          },
+          "state_0": {
+            "hold_ps": 371.999,
+            "hold_from": "result",
+            "setup_ps": 1179.308,
+            "setup_from": "result"
+          },
+          "state_2": {
+            "hold_ps": 403.071,
+            "hold_from": "state_1",
+            "setup_ps": 598.721,
+            "setup_from": "control"
+          },
+          "group": {
+            "hold_ps": 427.725,
+            "hold_from": "pending",
+            "setup_ps": 591.864,
+            "setup_from": "pending"
+          },
+          "result": {
+            "hold_ps": 500.58,
+            "hold_from": "state_2",
+            "setup_ps": 704.952,
+            "setup_from": "input_2"
+          },
+          "enable": {
+            "hold_ps": 581.472,
+            "hold_from": "control",
+            "setup_ps": 851.07,
+            "setup_from": "control"
+          }
+        }
+      },
+      "ff": {
+        "worst_endpoint": "_9037_/D:fall",
+        "endpoints": 5455,
+        "setup_ps": 758,
+        "hold_ps": 179,
+        "pulse_ps": 372,
+        "violations": false,
+        "feedback_ps": 757.084,
+        "banks": {
+          "control": {
+            "hold_ps": 180.355,
+            "hold_from": "control",
+            "setup_ps": 698.116,
+            "setup_from": "control"
+          },
+          "state_1": {
+            "hold_ps": 180.355,
+            "hold_from": "state_0",
+            "setup_ps": 479.766,
+            "setup_from": "state_0"
+          },
+          "input_2": {
+            "hold_ps": 180.355,
+            "hold_from": "input_1",
+            "setup_ps": 369.547,
+            "setup_from": "input_1"
+          },
+          "input_1": {
+            "hold_ps": 180.355,
+            "hold_from": "input_0",
+            "setup_ps": 543.844,
+            "setup_from": "input_0"
+          },
+          "input_0": {
+            "hold_ps": 211.997,
+            "hold_from": "pending",
+            "setup_ps": 732.011,
+            "setup_from": "group"
+          },
+          "state_0": {
+            "hold_ps": 229.423,
+            "hold_from": "result",
+            "setup_ps": 757.083,
+            "setup_from": "result"
+          },
+          "state_2": {
+            "hold_ps": 244.389,
+            "hold_from": "state_1",
+            "setup_ps": 395.933,
+            "setup_from": "control"
+          },
+          "group": {
+            "hold_ps": 254.418,
+            "hold_from": "pending",
+            "setup_ps": 375.095,
+            "setup_from": "pending"
+          },
+          "result": {
+            "hold_ps": 307.48,
+            "hold_from": "state_2",
+            "setup_ps": 444.087,
+            "setup_from": "input_2"
+          },
+          "enable": {
+            "hold_ps": 412.68,
+            "hold_from": "control",
+            "setup_ps": 476.657,
+            "setup_from": "control"
+          }
+        }
+      },
+      "ss": {
+        "worst_endpoint": "_9127_/D:fall",
+        "endpoints": 5455,
+        "setup_ps": 5323,
+        "hold_ps": 1114,
+        "pulse_ps": 3561,
+        "violations": false,
+        "feedback_ps": 5321.534,
+        "banks": {
+          "control": {
+            "hold_ps": 1115.056,
+            "hold_from": "control",
+            "setup_ps": 4486.579,
+            "setup_from": "control"
+          },
+          "state_1": {
+            "hold_ps": 1115.056,
+            "hold_from": "state_0",
+            "setup_ps": 3179.099,
+            "setup_from": "state_0"
+          },
+          "input_2": {
+            "hold_ps": 1115.056,
+            "hold_from": "input_1",
+            "setup_ps": 2389.938,
+            "setup_from": "input_1"
+          },
+          "input_1": {
+            "hold_ps": 1115.056,
+            "hold_from": "input_0",
+            "setup_ps": 3776.799,
+            "setup_from": "input_0"
+          },
+          "state_0": {
+            "hold_ps": 1257.535,
+            "hold_from": "result",
+            "setup_ps": 5321.534,
+            "setup_from": "result"
+          },
+          "input_0": {
+            "hold_ps": 1183.522,
+            "hold_from": "pending",
+            "setup_ps": 5203.081,
+            "setup_from": "group"
+          },
+          "state_2": {
+            "hold_ps": 1582.659,
+            "hold_from": "state_1",
+            "setup_ps": 2380.699,
+            "setup_from": "control"
+          },
+          "group": {
+            "hold_ps": 1688.374,
+            "hold_from": "pending",
+            "setup_ps": 2409.33,
+            "setup_from": "pending"
+          },
+          "result": {
+            "hold_ps": 1730.047,
+            "hold_from": "state_2",
+            "setup_ps": 2955.984,
+            "setup_from": "input_2"
+          },
+          "enable": {
+            "hold_ps": 1796.996,
+            "hold_from": "control",
+            "setup_ps": 2690.685,
+            "setup_from": "control"
+          }
+        }
+      }
+    },
+    "rtl_sha256": {
+      "fec_stripe4.sv": "a67b2286db7213eaa699acefc2af3ef6b385239fe5a395dd2ebbb73cdf672003"
+    },
+    "mapped_sha256": "a5a5e3b05975470e479bde57c59feaadd932b24e97003e49710b608b89eecfcf"
+  }
+}

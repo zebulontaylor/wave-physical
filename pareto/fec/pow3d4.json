@@ -1,0 +1,438 @@
+{
+  "top": "fec_pow3_pipe",
+  "trial": "pow3d4",
+  "area_um2": 5654.0,
+  "clock_buffers": 17,
+  "dummy_loads": 15,
+  "trial_sha256": "184eb2acb12c3615106d8cae803338eabfb8b6d1fd78ff80b9ada900ed42c964",
+  "sha256": {
+    "vectors.hex": "f84f6e65a25a83a67a89c6587d42c438184e6a90f1fe655ac37ae85decaef879",
+    "routed.v": "e15a178a1ce323d3c778c832821b69beeaed00bb9fd86023be3da461ae591c1b",
+    "timing.json": "30b470b6364db1e900ad05148ed6534bd3bcd3b4e3e41386ba25dad8cfb1982c",
+    "cells.v": "3b66a49dda97669772aade5826912160504955a3a8532e9c47ab3d6deedec568",
+    "gate_tb.sv": "6d28e2749acb40950e1b841536170c831c38a148469eddb6d76b43902bcd74f3",
+    "cases.json": "b0c23320bdeab9e4d4ed5f2b36313f03d345f333201d53f68d4455fbd05a7fec"
+  },
+  "annotation": {
+    "tt": {
+      "cell_arcs": 910,
+      "conditional_arcs": 604,
+      "wires": 792,
+      "flops": 184,
+      "sdf_sha256": "f467f789ad1897851aa0d9798fd6b2eb84666277a1a1c93548eba27b805024ad"
+    },
+    "ff": {
+      "cell_arcs": 910,
+      "conditional_arcs": 604,
+      "wires": 792,
+      "flops": 184,
+      "sdf_sha256": "f402d4e97c43f73cc170e1e7ab89c26ec5b04f5cd1fb434df5d2244471f92133"
+    },
+    "ss": {
+      "cell_arcs": 910,
+      "conditional_arcs": 604,
+      "wires": 792,
+      "flops": 184,
+      "sdf_sha256": "ab83a42122403a168179eed2af0638910d89ba1f0f47d8bab9eae4e1d9862f17"
+    }
+  },
+  "tradeoff": {
+    "tt": {
+      "setup_ps": 891,
+      "pulse_ps": 895,
+      "hold_slack_ps": 363,
+      "period_ps": 908,
+      "capture_ps": 3632,
+      "input": {
+        "period_ps": 908,
+        "launch_bits": 10,
+        "checked_edges": 20,
+        "uncertainty_ps": 20,
+        "jitter_ps": 5,
+        "drift_ppm": 1000,
+        "worst": {
+          "setup": {
+            "pin": "_416_/D",
+            "edge": "negedge",
+            "skew_fs": -6179,
+            "wire_fs": 72,
+            "setup_slack_fs": 321622,
+            "hold_slack_fs": 454251
+          },
+          "hold": {
+            "pin": "_417_/D",
+            "edge": "posedge",
+            "skew_fs": 2889,
+            "wire_fs": 48,
+            "setup_slack_fs": 378140,
+            "hold_slack_fs": 444743
+          }
+        },
+        "passed": true
+      },
+      "gate": {
+        "activity_sha256": "86e2696587e83115a1588c31fbd89466bc9f22f38fdf99f5bb9bc29ebf19e24e",
+        "log_sha256": "f909ac7cdc570cd320d8ebc7b63a3d008a19d8e917a09396661bb3ce9dd51941",
+        "checked": 10000,
+        "middle": [
+          {
+            "stage": 1,
+            "flops": 55,
+            "captures": 550000,
+            "setup": {
+              "pin": "_394_/D",
+              "slack_fs": 192404
+            },
+            "hold": {
+              "pin": "_541_/D",
+              "slack_fs": 403179
+            }
+          },
+          {
+            "stage": 2,
+            "flops": 77,
+            "captures": 770000,
+            "setup": {
+              "pin": "_511_/D",
+              "slack_fs": 71624
+            },
+            "hold": {
+              "pin": "_479_/D",
+              "slack_fs": 378516
+            }
+          },
+          {
+            "stage": 3,
+            "flops": 32,
+            "captures": 320000,
+            "setup": {
+              "pin": "_462_/D",
+              "slack_fs": 19000
+            },
+            "hold": {
+              "pin": "_451_/D",
+              "slack_fs": 346840
+            }
+          }
+        ],
+        "depth": 4,
+        "passed": true,
+        "other_epoch_mismatches": 9968,
+        "captures": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      },
+      "power": {
+        "cell_pins_annotated": 1204,
+        "drivers_cross_checked": 397,
+        "clock_buffer_load_ff": 738.0596920300922,
+        "delay_cells": 0,
+        "delay_cells_w": 0,
+        "internal_w": 0.0131990099,
+        "switching_w": 0.00479561137,
+        "leakage_w": 2.46647702e-09,
+        "total_w": 0.0179946236,
+        "sequential_w": 0.0114433719,
+        "clock_w": 0.0049509462,
+        "combinational_w": 0.00160030404,
+        "pj_per_result": 16.3391182288
+      },
+      "results_per_ns": 1.1013215859030836,
+      "input_bits_per_ns": 11.013215859030836,
+      "estimate_sha256": {
+        "activity.tcl": "d710b4340adb3a3345bd1a979a43102d99c88f3c6b62f9448a9bcc00e9042c5e",
+        "instances.rpt": "f556bb231e29df134a3e516a11cecd7a339dc8b00f10b26efee4e35b9ba253c6",
+        "power.rpt": "7fbb8c13e6226ba6cd52873b569497ef85109375da0cbbca9096678c6f6c4dc3",
+        "caps.tsv": "0ef41da743b23063473c27f7ae339418f969f2807f9b124dd2dcc965082c6dba"
+      }
+    },
+    "ff": {
+      "setup_ps": 562,
+      "pulse_ps": 578,
+      "hold_slack_ps": 235,
+      "period_ps": 590,
+      "capture_ps": 2360,
+      "input": {
+        "period_ps": 590,
+        "launch_bits": 10,
+        "checked_edges": 20,
+        "uncertainty_ps": 20,
+        "jitter_ps": 5,
+        "drift_ppm": 1000,
+        "worst": {
+          "setup": {
+            "pin": "_416_/D",
+            "edge": "negedge",
+            "skew_fs": -4504,
+            "wire_fs": 75,
+            "setup_slack_fs": 188715,
+            "hold_slack_fs": 293579
+          },
+          "hold": {
+            "pin": "_417_/D",
+            "edge": "posedge",
+            "skew_fs": 2460,
+            "wire_fs": 50,
+            "setup_slack_fs": 234500,
+            "hold_slack_fs": 282584
+          }
+        },
+        "passed": true
+      },
+      "gate": {
+        "activity_sha256": "5e9777598fde648348c701c827f2f85f9d8d5d486b7847fa6267ea55b645ed50",
+        "log_sha256": "f1ae99415213bf95040ab48bc4e57b56daef54e00125c132b7d7b4e59aed54e9",
+        "checked": 10000,
+        "middle": [
+          {
+            "stage": 1,
+            "flops": 55,
+            "captures": 550000,
+            "setup": {
+              "pin": "_394_/D",
+              "slack_fs": 110326
+            },
+            "hold": {
+              "pin": "_541_/D",
+              "slack_fs": 258040
+            }
+          },
+          {
+            "stage": 2,
+            "flops": 77,
+            "captures": 770000,
+            "setup": {
+              "pin": "_511_/D",
+              "slack_fs": 62446
+            },
+            "hold": {
+              "pin": "_515_/D",
+              "slack_fs": 241672
+            }
+          },
+          {
+            "stage": 3,
+            "flops": 32,
+            "captures": 320000,
+            "setup": {
+              "pin": "_462_/D",
+              "slack_fs": 29585
+            },
+            "hold": {
+              "pin": "_451_/D",
+              "slack_fs": 220669
+            }
+          }
+        ],
+        "depth": 4,
+        "passed": true,
+        "other_epoch_mismatches": 9968,
+        "captures": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      },
+      "power": {
+        "cell_pins_annotated": 1204,
+        "drivers_cross_checked": 397,
+        "clock_buffer_load_ff": 751.7857321913401,
+        "delay_cells": 0,
+        "delay_cells_w": 0,
+        "internal_w": 0.023645021,
+        "switching_w": 0.00889241043,
+        "leakage_w": 4.73130113e-09,
+        "total_w": 0.0325374343,
+        "sequential_w": 0.0207291152,
+        "clock_w": 0.0089338338,
+        "combinational_w": 0.00287448452,
+        "pj_per_result": 19.197086237
+      },
+      "results_per_ns": 1.694915254237288,
+      "input_bits_per_ns": 16.949152542372882,
+      "estimate_sha256": {
+        "activity.tcl": "ec63c050c3f057eb0fe0b5312f94b266c2abba3a5924e4be477d93f1d9936b62",
+        "instances.rpt": "6132e608c585598b0ea66b50c10d571b9e7768be2e1b2a0017618141cdd0e27c",
+        "power.rpt": "ad96bb3dfa33ec026f34688a70a0dd3fdfad0e7478d062f0f17a35bf981708d1",
+        "caps.tsv": "f1bd9988ad2c01471e48c8a2824b30f7057e4a1ff3c575bae1f1877fe75d652d"
+      }
+    },
+    "ss": {
+      "setup_ps": 3801,
+      "pulse_ps": 4135,
+      "hold_slack_ps": 1268,
+      "period_ps": 4152,
+      "capture_ps": 16608,
+      "input": {
+        "period_ps": 4152,
+        "launch_bits": 10,
+        "checked_edges": 20,
+        "uncertainty_ps": 20,
+        "jitter_ps": 5,
+        "drift_ppm": 1000,
+        "worst": {
+          "setup": {
+            "pin": "_416_/D",
+            "edge": "negedge",
+            "skew_fs": -21648,
+            "wire_fs": 64,
+            "setup_slack_fs": 1401920,
+            "hold_slack_fs": 2089712
+          },
+          "hold": {
+            "pin": "_417_/D",
+            "edge": "posedge",
+            "skew_fs": 10770,
+            "wire_fs": 43,
+            "setup_slack_fs": 1923428,
+            "hold_slack_fs": 1991260
+          }
+        },
+        "passed": true
+      },
+      "gate": {
+        "activity_sha256": "4862e9d67a581a8a2d2e71edb07aec5f30c250bcbb5537f07c058b4ce59426f6",
+        "log_sha256": "be0652c396e950e9e7ef5de50b1fe77f71fd511a6c42ce1a8c27782884514338",
+        "checked": 10000,
+        "middle": [
+          {
+            "stage": 1,
+            "flops": 55,
+            "captures": 550000,
+            "setup": {
+              "pin": "_394_/D",
+              "slack_fs": 1306149
+            },
+            "hold": {
+              "pin": "_541_/D",
+              "slack_fs": 1449054
+            }
+          },
+          {
+            "stage": 2,
+            "flops": 77,
+            "captures": 770000,
+            "setup": {
+              "pin": "_511_/D",
+              "slack_fs": 602309
+            },
+            "hold": {
+              "pin": "_479_/D",
+              "slack_fs": 1267537
+            }
+          },
+          {
+            "stage": 3,
+            "flops": 32,
+            "captures": 320000,
+            "setup": {
+              "pin": "_462_/D",
+              "slack_fs": 351605
+            },
+            "hold": {
+              "pin": "_451_/D",
+              "slack_fs": 1194361
+            }
+          }
+        ],
+        "depth": 4,
+        "passed": true,
+        "other_epoch_mismatches": 9968,
+        "captures": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      },
+      "power": {
+        "cell_pins_annotated": 1204,
+        "drivers_cross_checked": 397,
+        "clock_buffer_load_ff": 650.8456764525196,
+        "delay_cells": 0,
+        "delay_cells_w": 0,
+        "internal_w": 0.00134836265,
+        "switching_w": 0.000568346761,
+        "leakage_w": 8.81357903e-11,
+        "total_w": 0.00191670947,
+        "sequential_w": 0.0011109811,
+        "clock_w": 0.000605002046,
+        "combinational_w": 0.000200726252,
+        "pj_per_result": 7.95817771944
+      },
+      "results_per_ns": 0.24084778420038536,
+      "input_bits_per_ns": 2.4084778420038537,
+      "estimate_sha256": {
+        "activity.tcl": "7b8b578986c347d807641d9009a1393183905861b158690255c270f7ef9cafa6",
+        "instances.rpt": "beef882c5cc9a96375b829dda1e548ac10f64172fa5e26445e002764df0da34a",
+        "power.rpt": "a646bf83d2925d8784a986dee69fc6ae0c2a6cf5fe5e658dce400fc875fd849a",
+        "caps.tsv": "b5dd3f1393fef3a674b49946578646981218f517556e94979905582513e49c3f"
+      }
+    }
+  },
+  "stage_widths": [
+    10,
+    55,
+    77,
+    32,
+    10
+  ],
+  "tools": {
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "sta": "OpenSTA 2.7.0 9c9b5659d6"
+  },
+  "log_directory": "run.e3YjJVsC",
+  "gate_directory": "pow3d4m",
+  "summary_sha256": "94cf8aec9b7b55db06136a24cb7d7a7d1777d3f66b1460922411252519b43bb8",
+  "activity_window": [
+    4,
+    8
+  ],
+  "useful_results": 4,
+  "output_load_ff": 6,
+  "input_slew_ps": 48,
+  "route_sha256": {
+    "routed.v": "e15a178a1ce323d3c778c832821b69beeaed00bb9fd86023be3da461ae591c1b",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "mapped.v": "ffc00fefbb0c5e45a68b1c4345dc022ff1f7a4d8c8518d920840b43d9532d966",
+    "routed.spef": "a27bfb852f68ef3136a8f072467d1c31cd876d611f7f44d32bd1cc11b34ddcfa",
+    "timing.json": "e6748b6ef30bd39f3d9a3bb7519358043df9df30f5f1221b54d0f1927d8b37c3",
+    "core.sv": "721215833733632371fa6590b960387633538547cd9c2cb4a50d82da47157043",
+    "mapped.json": "0ec95e60feefa31f08a0a0c9aee5c7c1f1e62d606f2625da040120eedcacd6e1",
+    "stats.json": "c43b5b8c632c2ebf280e21e7d5636487be6ac324de019525ce2bfcd1c9b8eb7f",
+    "openroad.log": "2beda0c50b6f7178f0bc1e076e9780cba7df696bb75c0aaa04d761e2e4aab74e",
+    "summary.json": "b786a2b197eb5447b1dc46d8d2e7b8ba89a9e03e92092133d7e36fceaeccaa61",
+    "route.tcl": "ebe6e32c573e36d19c4323b819d673442785b24aa540eb3d3378d2551ab125d4",
+    "plan.json": "3f671cf5d3b8cbc4fb654510226d620a676772352e827a8e7b828c80afd2a213",
+    "base.v": "1c62619664d99712ceb2abddf5b45471f55970425e2117181d064554585b1902",
+    "base.json": "3ee6f7531842d36013b970fefeb27112d319e42cf7b0f2d6b616e18c255d9ccb",
+    "equivalence.json": "153adc27da46518379ab6e668b98ee76664a1c1f620f56b8e64809f2994821e8"
+  },
+  "route_equivalent": true,
+  "checks_sha256": "99cee214cbcc5a30517b261859a2d4e3685977dd49ef3ee8bcbccd013734b0cb"
+}
