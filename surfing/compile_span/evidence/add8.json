@@ -1,0 +1,154 @@
+{
+  "name": "add8_wave",
+  "certificate": {
+    "source_sha256": "60ff948305ac06f7577817715ffe30dc4d8c5c020fa75cde80b85e57809d153b",
+    "removed": [
+      26,
+      29,
+      61,
+      72,
+      75,
+      88,
+      90
+    ],
+    "sparse_sha256": "f7ab72db150ec3ff93612cc1e3529baebc908251135b5cf870b508a551d56c51"
+  },
+  "status": "fail",
+  "read_ps": 1340.0,
+  "inputs": {
+    "0": [
+      32768,
+      32896,
+      32895,
+      65279,
+      65534,
+      32639
+    ]
+  },
+  "base": {
+    "data": 76,
+    "relays": 46,
+    "instances": 153,
+    "area_um2": 3746.0928,
+    "runs": {
+      "0": {
+        "verdict": "pass",
+        "errors": {},
+        "samples_sha256": "d962c0f0b16b1144109f6a37dd3ede5932448d2b0e499c23587be78916cdab9c",
+        "deck_sha256": "0862de751995a94e74f4accbc20db2ef74731ec74dd7f6cae8837aa4c5c30ec0",
+        "common_q_bands_ps": [
+          [
+            1192.5,
+            1497.5
+          ]
+        ],
+        "pj_per_launch": 21.444624,
+        "coverage": {
+          "launches": 6,
+          "driver_events": 564,
+          "gate_input_pairs": 118,
+          "q_bits": 54
+        },
+        "input_min_ps": {
+          "overlap": 273.659,
+          "gap": 196.46
+        }
+      }
+    },
+    "ngspice": "ngspice-45.2",
+    "includes_sha256": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "folded.spice": "2f6060a1f80471c423c27b823303067602e72fcd47e75384789fafec5561616c",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+    },
+    "windows": {
+      "active": {
+        "gate": 92,
+        "width_ps": 201.635,
+        "interval_ps": [
+          846.586,
+          1048.221
+        ]
+      },
+      "spacer": {
+        "gate": 86,
+        "width_ps": 120.0,
+        "interval_ps": [
+          1182.5,
+          1302.5
+        ]
+      }
+    }
+  },
+  "skip": {
+    "data": 69,
+    "relays": 39,
+    "instances": 145,
+    "area_um2": 3575.9296,
+    "runs": {
+      "0": {
+        "verdict": "pass",
+        "errors": {},
+        "samples_sha256": "39bb89d383b5096fe1d8335ddbb7fcb0e42f9a57ab0cbdecb3843e29dd36e911",
+        "deck_sha256": "2ea3a6e189b97ddd4d4c2b39471b6afebff91635d07e4204db404d6e3b2f0bbd",
+        "common_q_bands_ps": [
+          [
+            1182.5,
+            1497.5
+          ]
+        ],
+        "pj_per_launch": 20.009449,
+        "coverage": {
+          "launches": 6,
+          "driver_events": 522,
+          "gate_input_pairs": 111,
+          "q_bits": 54
+        },
+        "input_min_ps": {
+          "overlap": 190.067,
+          "gap": 116.832
+        }
+      }
+    },
+    "ngspice": "ngspice-45.2",
+    "includes_sha256": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "folded.spice": "2f6060a1f80471c423c27b823303067602e72fcd47e75384789fafec5561616c",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+    },
+    "windows": {
+      "active": {
+        "gate": 38,
+        "width_ps": 98.264,
+        "interval_ps": [
+          487.441,
+          585.705
+        ]
+      },
+      "spacer": {
+        "gate": 82,
+        "width_ps": 35.0,
+        "interval_ps": [
+          1177.5,
+          1212.5
+        ]
+      }
+    }
+  },
+  "spacer_retained": {
+    "required_percent": 90.0,
+    "min_percent": 29.167,
+    "checked": 69,
+    "below_required": 12,
+    "source_gate": 87,
+    "sparse_gate": 82,
+    "before_ps": 120.0,
+    "after_ps": 35.0
+  },
+  "source_proof": "RTL SAT and launch equivalence",
+  "corner": "tt",
+  "period_ps": 720,
+  "profile": "folded"
+}

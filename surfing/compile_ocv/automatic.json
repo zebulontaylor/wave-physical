@@ -1,0 +1,192 @@
+{
+  "name": "add8_wave",
+  "profile": "folded",
+  "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+  "route": "add8_wave",
+  "spef_sha256": "c59f02fe244a2e76a39d13d0015142f85fff32bed075e8734698f4f3d07d935a",
+  "coupling_caps": 2146,
+  "corner": "tt",
+  "supply_v": 1.8,
+  "temperature_c": 25,
+  "step_ps": 5,
+  "period_ps": 680,
+  "data_offset_ps": 70,
+  "words": [
+    11220,
+    11221,
+    54570,
+    43947,
+    4081,
+    20437
+  ],
+  "read_ps": 1615.0,
+  "guard_ps": 20,
+  "nominal": {
+    "340": {
+      "deck_sha256": "99ea3be1e74577c066d97095ed8aa4f00714cec723e1a86f4c98a470b5a26cc7",
+      "samples_sha256": "e3a05033d93ed210959cdcdf667b0325c120cf1819c3b34c11f55af4fb14fc31",
+      "verdict": "pass",
+      "errors": {},
+      "energy_pj": 228.295157
+    }
+  },
+  "trials": {
+    "mm1": {
+      "seed": 1,
+      "data_mv": 0,
+      "timing_mv": 0,
+      "widths_ps": {
+        "340": {
+          "deck_sha256": "b596e7af43cc2aa220fc8c2ceef8ce1e55de67f3c683bc18c1310b114aa4e65c",
+          "samples_sha256": "9472a5475f177cecf7e8bac75804c7cfb79dbb1aaad63e4b04c047b0528dd9a1",
+          "samples": 1516,
+          "verdict": "pass",
+          "errors": {},
+          "energy_pj": 227.756747,
+          "peak_mw": 67.381262,
+          "mean_mw": 32.536678,
+          "active_start": 3,
+          "active_pj": 38.062064,
+          "first": {},
+          "setup_hold_ps": [
+            81.183,
+            200.029
+          ],
+          "overlap_gap_ps": {
+            "overlap": 271.568,
+            "gap": 91.099
+          },
+          "joint_low_ps": {
+            "driver": 60.0,
+            "logic_input": 60.0,
+            "receiver": 105.0
+          },
+          "timing_peak": {
+            "volts": 1.73586,
+            "pin": "f66",
+            "pulse_index": 5
+          },
+          "timing_width_ps": [
+            245.456,
+            314.187
+          ],
+          "logic_reset": {
+            "volts": 0.07145,
+            "pin": "pin_xg90_at",
+            "pulse_index": 1
+          },
+          "q_margin_ps": [
+            172.5,
+            192.5
+          ],
+          "q_failure": null,
+          "q_bad_bits": 0,
+          "quality": {
+            "taps": [
+              54,
+              54,
+              0,
+              1.85883,
+              -0.03166
+            ],
+            "timing": [
+              954,
+              954,
+              0,
+              1.73586,
+              -0.01282
+            ],
+            "transmitters": [
+              96,
+              96,
+              0,
+              1.85869,
+              -0.00039
+            ],
+            "gates": [
+              858,
+              858,
+              0,
+              1.79548,
+              0.06933
+            ],
+            "logic_inputs": [
+              1128,
+              1128,
+              0,
+              1.79554,
+              0.07145
+            ],
+            "receiver_inputs": [
+              54,
+              54,
+              0,
+              1.86316,
+              0.00024
+            ]
+          }
+        }
+      },
+      "model": {
+        "local_sha256": "a8364f796c8668da9dcd207ac384c4486e1f7d2a921aead814a6d9e83106b036",
+        "readback_sha256": "d7c6da98de5627ba6caee498fc0308fb441edfdcc38d809f837d3110fd3edbe1"
+      }
+    }
+  },
+  "inventory": {
+    "ngspice": "ngspice-45.2",
+    "model_pins_sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "devices": 2345,
+    "bins": {
+      "n.143": 47,
+      "n.53": 345,
+      "n.62": 102,
+      "n.71": 557,
+      "n.80": 352,
+      "n.89": 4,
+      "p.35": 84,
+      "p.44": 297,
+      "p.62": 115,
+      "p.71": 397,
+      "p.80": 45
+    },
+    "cells": {
+      "inv_055": 4,
+      "inv_080": 2,
+      "inv_095": 2,
+      "inv_115": 14,
+      "surf_tap_240": 9,
+      "inv_070": 4,
+      "inv_230": 9,
+      "inv_240": 26,
+      "surf_tx": 16,
+      "sbuf": 105,
+      "sand": 16,
+      "sxor": 15,
+      "smaj": 7,
+      "surf_rx": 9
+    },
+    "parameter_count": 7973,
+    "coverage": {
+      "launches": 6,
+      "drivers": 159,
+      "driver_events": 954,
+      "gate_input_pairs": 188,
+      "timing_leaves": 159,
+      "taps": 9,
+      "receivers": 9,
+      "q_bits": 54,
+      "gates": {
+        "sbuf": 105,
+        "sand": 16,
+        "sxor": 15,
+        "smaj": 7
+      },
+      "possible_patterns": 390
+    }
+  },
+  "passed": {
+    "340": true
+  },
+  "frozen_sha256": "e531fc859d0adeb17633c1d5c3fc9dbb72856d9698025e400b16fbcd75ab728a"
+}

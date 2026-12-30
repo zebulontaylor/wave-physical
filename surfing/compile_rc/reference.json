@@ -1,0 +1,1329 @@
+{
+  "coefficients": {
+    "sharing.json": "ee4f9dc7e4fada02fa02e11bbfab4f9bcfbfd8a879e3ad4f36a8693e64736957",
+    "inset.json": "220dfc7a67496960608696ab128957ef2cefc1f356c582e374a74fc8c535b5ec",
+    "guide_inset.json": "d3cd30e499cd530d891011d6e61c2953bee78ec6377b08d843db1c00e80c3f4d"
+  },
+  "designs": [
+    {
+      "design": "dot4",
+      "depth": null,
+      "cells": 387,
+      "sha256": {
+        "graph.json": "64d3b7ce793b0b7b088ce151084b5cd0700bd53cf6531cbbebf49e3251b5e6ea",
+        "cells.lef": "c3a93d4c0c46d2d8f2226546d9f4de4c628fdd737d4d679d5c4f8f5763d33486",
+        "placed.def": "8575491d829a89aa778cf0e14ad55467411fa4b614a971a66ebf821594d1dde1",
+        "route.guide": "6c58347602fdfe67fc4bedf9258da5f561ec8014407e07a7fc892649691f423a"
+      },
+      "placement": {
+        "cost": 8403.051504,
+        "net_cost": 8204.902929,
+        "pair_cost": 198.148576,
+        "nets": 754,
+        "sinks": 1529,
+        "wire_ff": 4845.739234,
+        "length_um": 23681.441,
+        "peak_ff": 32.585385,
+        "max_res_ohm": 61.706573,
+        "max_pair_delta_ff": 2.50044,
+        "classes": {
+          "branch": 16,
+          "clear": 1,
+          "ladder": 27,
+          "leaf": 43,
+          "logic": 484,
+          "other_inputs": 32,
+          "root_clock": 1,
+          "stored_output": 10,
+          "tap": 12,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "n187",
+          "cap_ff": 12.720952
+        },
+        "leaves": {
+          "net": "p0_1_l5",
+          "cap_ff": 25.346596
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "clear",
+            "value": 1.551685,
+            "kind": "clear"
+          },
+          "data_ff": {
+            "net": "n187",
+            "value": 12.720952,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_1_l5",
+            "value": 25.346596,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 193.277,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "p0_1_l5",
+            "value": 12.911716,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "n16",
+            "value": 9.607028,
+            "kind": "transmitter"
+          },
+          "wire_rc_ps": {
+            "net": "clear",
+            "value": 1.627731,
+            "kind": "clear"
+          },
+          "imbalance_ff": {
+            "true": "t209",
+            "false": "n209",
+            "value": 2.50044
+          }
+        }
+      },
+      "guide": {
+        "cost": 8479.216354,
+        "net_cost": 8198.162016,
+        "pair_cost": 281.054338,
+        "nets": 754,
+        "sinks": 1529,
+        "wire_ff": 4807.855506,
+        "length_um": 25626.841,
+        "peak_ff": 35.003273,
+        "max_res_ohm": 98.479563,
+        "max_pair_delta_ff": 14.127798,
+        "classes": {
+          "branch": 16,
+          "clear": 1,
+          "ladder": 27,
+          "leaf": 43,
+          "logic": 484,
+          "other_inputs": 32,
+          "root_clock": 1,
+          "stored_output": 10,
+          "tap": 12,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "n84",
+          "cap_ff": 20.73992
+        },
+        "leaves": {
+          "net": "p0_2_l1",
+          "cap_ff": 24.695362
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "n84",
+            "value": 1.885447,
+            "kind": "logic"
+          },
+          "data_ff": {
+            "net": "n84",
+            "value": 20.73992,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_2_l1",
+            "value": 24.695362,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 198.417,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "p0_2_l1",
+            "value": 11.880283,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "b0_clk7",
+            "value": 7.595514,
+            "kind": "ladder"
+          },
+          "wire_rc_ps": {
+            "net": "clear",
+            "value": 1.741986,
+            "kind": "clear"
+          },
+          "detour_um": {
+            "net": "n84",
+            "value": 96.6,
+            "kind": "logic"
+          },
+          "imbalance_ff": {
+            "true": "t84",
+            "false": "n84",
+            "value": 14.127798
+          }
+        }
+      },
+      "placement_error": {
+        "cap_ff": {
+          "count": 754,
+          "mae": 1.173184,
+          "bias": -0.339174,
+          "p95": 3.487891,
+          "worst": {
+            "pin": "d9",
+            "predicted": 6.171598,
+            "extracted": 22.0542,
+            "delta": -15.882602
+          }
+        },
+        "ground_ff": {
+          "count": 754,
+          "mae": 0.662418,
+          "bias": 0.000436,
+          "p95": 1.807133,
+          "worst": {
+            "pin": "d9",
+            "predicted": 3.469791,
+            "extracted": 11.03606,
+            "delta": -7.566269
+          }
+        },
+        "coupling_ff": {
+          "count": 754,
+          "mae": 0.993434,
+          "bias": -0.339611,
+          "p95": 2.838761,
+          "worst": {
+            "pin": "d9",
+            "predicted": 2.701806,
+            "extracted": 11.018097,
+            "delta": -8.316291
+          }
+        },
+        "max_res_ohm": {
+          "count": 754,
+          "mae": 6.578938,
+          "bias": 0.898713,
+          "p95": 16.938819,
+          "worst": {
+            "pin": "d4",
+            "predicted": 43.329634,
+            "extracted": 96.36016,
+            "delta": -53.030526
+          }
+        },
+        "sink_r_ohm": {
+          "count": 1529,
+          "mae": 6.471158,
+          "bias": 1.694364,
+          "p95": 16.244593,
+          "worst": {
+            "pin": "xtx4:d",
+            "predicted": 43.329634,
+            "extracted": 96.36016,
+            "delta": -53.030526
+          }
+        },
+        "nominal_ff": {
+          "count": 754,
+          "mae": 5.275206,
+          "bias": -5.143184,
+          "p95": 11.5507,
+          "worst": {
+            "pin": "clear",
+            "predicted": 0.0,
+            "extracted": 23.1187,
+            "delta": -23.1187
+          }
+        },
+        "coupling_tail": {
+          "count": 20,
+          "overlap": 14,
+          "by_wire_cap": 13
+        },
+        "sha256": {
+          "rc.json": "ec92c32795b45899a710d10fca27ecbd04432748bbf0022d758ea07ae90505f0",
+          "sink_r.json": "45c139b87d535b77e951e3905cb7693a4e41d8df1d6ecef15fa069e1b53ff543"
+        }
+      },
+      "guide_error": {
+        "cap_ff": {
+          "count": 754,
+          "mae": 1.170991,
+          "bias": -0.389418,
+          "p95": 3.550104,
+          "worst": {
+            "pin": "p0_4_l0",
+            "predicted": 15.373407,
+            "extracted": 28.037,
+            "delta": -12.663593
+          }
+        },
+        "ground_ff": {
+          "count": 754,
+          "mae": 0.644441,
+          "bias": 0.005639,
+          "p95": 1.924854,
+          "worst": {
+            "pin": "clear",
+            "predicted": 25.203737,
+            "extracted": 17.539369,
+            "delta": 7.664368
+          }
+        },
+        "coupling_ff": {
+          "count": 754,
+          "mae": 0.915989,
+          "bias": -0.395057,
+          "p95": 2.680681,
+          "worst": {
+            "pin": "p0_1_l5",
+            "predicted": 11.66963,
+            "extracted": 18.445271,
+            "delta": -6.775641
+          }
+        },
+        "max_res_ohm": {
+          "count": 754,
+          "mae": 4.9454,
+          "bias": 0.992011,
+          "p95": 14.746037,
+          "worst": {
+            "pin": "p0_1_l4",
+            "predicted": 15.345068,
+            "extracted": 57.93083,
+            "delta": -42.585762
+          }
+        },
+        "sink_r_ohm": {
+          "count": 1529,
+          "mae": 5.07929,
+          "bias": 0.874074,
+          "p95": 15.356796,
+          "worst": {
+            "pin": "xg65:fast",
+            "predicted": 19.671276,
+            "extracted": 65.957088,
+            "delta": -46.285812
+          }
+        },
+        "nominal_ff": {
+          "count": 754,
+          "mae": 5.275206,
+          "bias": -5.143184,
+          "p95": 11.5507,
+          "worst": {
+            "pin": "clear",
+            "predicted": 0.0,
+            "extracted": 23.1187,
+            "delta": -23.1187
+          }
+        },
+        "coupling_tail": {
+          "count": 20,
+          "overlap": 13,
+          "by_wire_cap": 13
+        },
+        "sha256": {
+          "rc.json": "ec92c32795b45899a710d10fca27ecbd04432748bbf0022d758ea07ae90505f0",
+          "sink_r.json": "45c139b87d535b77e951e3905cb7693a4e41d8df1d6ecef15fa069e1b53ff543"
+        }
+      }
+    },
+    {
+      "design": "dot4",
+      "depth": null,
+      "cells": 387,
+      "sha256": {
+        "graph.json": "650091e6e0606ef053f99d77a9dec5afae4b6a75a40b6acf17ff11163e0b2105",
+        "cells.lef": "c3a93d4c0c46d2d8f2226546d9f4de4c628fdd737d4d679d5c4f8f5763d33486",
+        "placed.def": "e671219ac62466b54e3a5b92ef46c0467c11d9a68197cf86b1d6606de59ccb2d",
+        "route.guide": "ead144565505e8f688ac9a1f0c9ab19e57df00d9408942bc2b008a7b48a69e8d"
+      },
+      "placement": {
+        "cost": 7960.609463,
+        "net_cost": 7766.485557,
+        "pair_cost": 194.123905,
+        "nets": 754,
+        "sinks": 1529,
+        "wire_ff": 4662.818127,
+        "length_um": 22696.101,
+        "peak_ff": 26.518545,
+        "max_res_ohm": 59.363413,
+        "max_pair_delta_ff": 2.293442,
+        "classes": {
+          "branch": 16,
+          "clear": 1,
+          "ladder": 27,
+          "leaf": 43,
+          "logic": 484,
+          "other_inputs": 32,
+          "root_clock": 1,
+          "stored_output": 10,
+          "tap": 12,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "n187",
+          "cap_ff": 11.789463
+        },
+        "leaves": {
+          "net": "p0_1_l5",
+          "cap_ff": 23.138864
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "b0_neg10",
+            "value": 1.268648,
+            "kind": "ladder"
+          },
+          "data_ff": {
+            "net": "n187",
+            "value": 11.789463,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_1_l5",
+            "value": 23.138864,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 163.857,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "p0_2_l1",
+            "value": 12.706609,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "n182",
+            "value": 9.653335,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "p0_2_l1",
+            "value": 1.35822,
+            "kind": "leaf"
+          },
+          "imbalance_ff": {
+            "true": "t89",
+            "false": "n89",
+            "value": 2.293442
+          }
+        }
+      },
+      "guide": {
+        "cost": 8730.268806,
+        "net_cost": 8332.495853,
+        "pair_cost": 397.772953,
+        "nets": 754,
+        "sinks": 1529,
+        "wire_ff": 4806.617251,
+        "length_um": 26171.121,
+        "peak_ff": 29.972399,
+        "max_res_ohm": 105.142401,
+        "max_pair_delta_ff": 13.625041,
+        "classes": {
+          "branch": 16,
+          "clear": 1,
+          "ladder": 27,
+          "leaf": 43,
+          "logic": 484,
+          "other_inputs": 32,
+          "root_clock": 1,
+          "stored_output": 10,
+          "tap": 12,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "n139",
+          "cap_ff": 25.519996
+        },
+        "leaves": {
+          "net": "p0_8_l1",
+          "cap_ff": 28.268383
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "n139",
+            "value": 2.32,
+            "kind": "logic"
+          },
+          "data_ff": {
+            "net": "n139",
+            "value": 25.519996,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_8_l1",
+            "value": 28.268383,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "p0_8_l1",
+            "value": 175.14,
+            "kind": "leaf"
+          },
+          "coupling_ff": {
+            "net": "clear",
+            "value": 17.469882,
+            "kind": "clear"
+          },
+          "parallel_demand": {
+            "net": "n151",
+            "value": 9.297085,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "n92",
+            "value": 2.642097,
+            "kind": "logic"
+          },
+          "detour_um": {
+            "net": "n139",
+            "value": 124.2,
+            "kind": "logic"
+          },
+          "imbalance_ff": {
+            "true": "t190",
+            "false": "n190",
+            "value": 13.625041
+          }
+        }
+      },
+      "placement_error": {
+        "cap_ff": {
+          "count": 754,
+          "mae": 1.37074,
+          "bias": -0.868264,
+          "p95": 5.04379,
+          "worst": {
+            "pin": "n139",
+            "predicted": 9.957092,
+            "extracted": 36.4295,
+            "delta": -26.472408
+          }
+        },
+        "ground_ff": {
+          "count": 754,
+          "mae": 0.711406,
+          "bias": -0.218523,
+          "p95": 2.396335,
+          "worst": {
+            "pin": "n190",
+            "predicted": 3.977981,
+            "extracted": 14.784802,
+            "delta": -10.806821
+          }
+        },
+        "coupling_ff": {
+          "count": 754,
+          "mae": 1.113275,
+          "bias": -0.649741,
+          "p95": 3.349202,
+          "worst": {
+            "pin": "n139",
+            "predicted": 5.305879,
+            "extracted": 21.700567,
+            "delta": -16.394688
+          }
+        },
+        "max_res_ohm": {
+          "count": 754,
+          "mae": 6.464966,
+          "bias": 1.224759,
+          "p95": 16.421351,
+          "worst": {
+            "pin": "n139",
+            "predicted": 26.941448,
+            "extracted": 80.13796,
+            "delta": -53.196512
+          }
+        },
+        "sink_r_ohm": {
+          "count": 1529,
+          "mae": 6.217922,
+          "bias": 1.935121,
+          "p95": 15.399753,
+          "worst": {
+            "pin": "xg188:bf",
+            "predicted": 26.941448,
+            "extracted": 80.13796,
+            "delta": -53.196512
+          }
+        },
+        "nominal_ff": {
+          "count": 754,
+          "mae": 5.508507,
+          "bias": -5.429673,
+          "p95": 11.8938,
+          "worst": {
+            "pin": "n139",
+            "predicted": 1.0,
+            "extracted": 36.4295,
+            "delta": -35.4295
+          }
+        },
+        "coupling_tail": {
+          "count": 20,
+          "overlap": 13,
+          "by_wire_cap": 13
+        },
+        "sha256": {
+          "rc.json": "9c76d21a8f9d0b4e9e8e589e9d64a5bcd7791d4a7a6e2d4c568e1e3bbd0c190f",
+          "sink_r.json": "8c64f2ff28bd225a92b0d1aab4c7cb19a030f3240b4d0f2816372a15ce7e97ff"
+        }
+      },
+      "guide_error": {
+        "cap_ff": {
+          "count": 754,
+          "mae": 1.303341,
+          "bias": -0.677549,
+          "p95": 4.802722,
+          "worst": {
+            "pin": "p0_4_l1",
+            "predicted": 17.643346,
+            "extracted": 32.1857,
+            "delta": -14.542354
+          }
+        },
+        "ground_ff": {
+          "count": 754,
+          "mae": 0.679522,
+          "bias": -0.136586,
+          "p95": 2.51258,
+          "worst": {
+            "pin": "t255",
+            "predicted": 11.878928,
+            "extracted": 5.30208,
+            "delta": 6.576848
+          }
+        },
+        "coupling_ff": {
+          "count": 754,
+          "mae": 0.97428,
+          "bias": -0.540964,
+          "p95": 2.948363,
+          "worst": {
+            "pin": "p0_4_l1",
+            "predicted": 8.77505,
+            "extracted": 18.636815,
+            "delta": -9.861765
+          }
+        },
+        "max_res_ohm": {
+          "count": 754,
+          "mae": 5.194708,
+          "bias": 1.215658,
+          "p95": 15.471991,
+          "worst": {
+            "pin": "t176",
+            "predicted": 67.786767,
+            "extracted": 10.45439,
+            "delta": 57.332377
+          }
+        },
+        "sink_r_ohm": {
+          "count": 1529,
+          "mae": 5.115017,
+          "bias": 1.234598,
+          "p95": 16.063936,
+          "worst": {
+            "pin": "xg206:bt",
+            "predicted": 67.786767,
+            "extracted": 7.608641,
+            "delta": 60.178126
+          }
+        },
+        "nominal_ff": {
+          "count": 754,
+          "mae": 5.508507,
+          "bias": -5.429673,
+          "p95": 11.8938,
+          "worst": {
+            "pin": "n139",
+            "predicted": 1.0,
+            "extracted": 36.4295,
+            "delta": -35.4295
+          }
+        },
+        "coupling_tail": {
+          "count": 20,
+          "overlap": 15,
+          "by_wire_cap": 14
+        },
+        "sha256": {
+          "rc.json": "9c76d21a8f9d0b4e9e8e589e9d64a5bcd7791d4a7a6e2d4c568e1e3bbd0c190f",
+          "sink_r.json": "8c64f2ff28bd225a92b0d1aab4c7cb19a030f3240b4d0f2816372a15ce7e97ff"
+        }
+      }
+    },
+    {
+      "design": "dot4",
+      "depth": null,
+      "cells": 387,
+      "sha256": {
+        "graph.json": "47179970ba71b2ce397da1c1c702f2815b050cb3f70b351a7ac0fdcbdd93f8a3",
+        "cells.lef": "2ebc723bf52f169972472ec5639ec7ccac31989c9b79210bc3ba8586125eb858",
+        "placed.def": "655e47eca446e737485f0c1238413afcdd7b501c0742974d44ec9bd9885c3bab",
+        "imported.guide": "d9a35d78315b608b2b77e5cb6fcf61a2b5b69bce74fa8bcb19e295b23ba30d38"
+      },
+      "placement": {
+        "cost": 8204.993136,
+        "net_cost": 7996.139465,
+        "pair_cost": 208.853671,
+        "nets": 754,
+        "sinks": 1529,
+        "wire_ff": 4772.146151,
+        "length_um": 23163.061,
+        "peak_ff": 26.129827,
+        "max_res_ohm": 61.267231,
+        "max_pair_delta_ff": 2.293442,
+        "classes": {
+          "branch": 16,
+          "clear": 1,
+          "ladder": 27,
+          "leaf": 43,
+          "logic": 484,
+          "other_inputs": 32,
+          "root_clock": 1,
+          "stored_output": 10,
+          "tap": 12,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "t139",
+          "cap_ff": 12.250534
+        },
+        "leaves": {
+          "net": "p0_1_l5",
+          "cap_ff": 24.315011
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "b0_neg10",
+            "value": 1.268648,
+            "kind": "ladder"
+          },
+          "data_ff": {
+            "net": "t139",
+            "value": 12.250534,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_1_l5",
+            "value": 24.315011,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 161.097,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "p0_2_l1",
+            "value": 12.844539,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "t16",
+            "value": 9.66768,
+            "kind": "transmitter"
+          },
+          "wire_rc_ps": {
+            "net": "p0_2_l1",
+            "value": 1.453379,
+            "kind": "leaf"
+          },
+          "imbalance_ff": {
+            "true": "t264",
+            "false": "n264",
+            "value": 2.293442
+          }
+        }
+      },
+      "guide": {
+        "cost": 8880.514792,
+        "net_cost": 8518.308883,
+        "pair_cost": 362.205909,
+        "nets": 754,
+        "sinks": 1529,
+        "wire_ff": 4882.36552,
+        "length_um": 26380.541,
+        "peak_ff": 32.215523,
+        "max_res_ohm": 108.487918,
+        "max_pair_delta_ff": 25.616242,
+        "classes": {
+          "branch": 16,
+          "clear": 1,
+          "ladder": 27,
+          "leaf": 43,
+          "logic": 484,
+          "other_inputs": 32,
+          "root_clock": 1,
+          "stored_output": 10,
+          "tap": 12,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "n89",
+          "cap_ff": 32.215523
+        },
+        "leaves": {
+          "net": "p0_2_l1",
+          "cap_ff": 26.004085
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "n89",
+            "value": 2.928684,
+            "kind": "logic"
+          },
+          "data_ff": {
+            "net": "n89",
+            "value": 32.215523,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_2_l1",
+            "value": 26.004085,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "n89",
+            "value": 214.56,
+            "kind": "logic"
+          },
+          "coupling_ff": {
+            "net": "clear",
+            "value": 17.77784,
+            "kind": "clear"
+          },
+          "parallel_demand": {
+            "net": "t273",
+            "value": 9.061053,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "n89",
+            "value": 3.494995,
+            "kind": "logic"
+          },
+          "detour_um": {
+            "net": "n89",
+            "value": 172.5,
+            "kind": "logic"
+          },
+          "imbalance_ff": {
+            "true": "t89",
+            "false": "n89",
+            "value": 25.616242
+          }
+        }
+      },
+      "placement_error": {
+        "cap_ff": {
+          "count": 754,
+          "mae": 1.333841,
+          "bias": -0.792902,
+          "p95": 4.311304,
+          "worst": {
+            "pin": "n92",
+            "predicted": 10.620421,
+            "extracted": 37.8239,
+            "delta": -27.203479
+          }
+        },
+        "ground_ff": {
+          "count": 754,
+          "mae": 0.739757,
+          "bias": -0.261002,
+          "p95": 2.029064,
+          "worst": {
+            "pin": "n216",
+            "predicted": 5.292772,
+            "extracted": 23.345412,
+            "delta": -18.05264
+          }
+        },
+        "coupling_ff": {
+          "count": 754,
+          "mae": 1.023621,
+          "bias": -0.531901,
+          "p95": 2.936301,
+          "worst": {
+            "pin": "n92",
+            "predicted": 5.929895,
+            "extracted": 16.066297,
+            "delta": -10.136402
+          }
+        },
+        "max_res_ohm": {
+          "count": 754,
+          "mae": 6.972957,
+          "bias": 1.304935,
+          "p95": 17.841796,
+          "worst": {
+            "pin": "t216",
+            "predicted": 26.54141,
+            "extracted": 92.56258,
+            "delta": -66.02117
+          }
+        },
+        "sink_r_ohm": {
+          "count": 1529,
+          "mae": 6.684097,
+          "bias": 1.692872,
+          "p95": 16.888598,
+          "worst": {
+            "pin": "xg233:bt",
+            "predicted": 22.894529,
+            "extracted": 92.56258,
+            "delta": -69.668051
+          }
+        },
+        "nominal_ff": {
+          "count": 754,
+          "mae": 5.595024,
+          "bias": -5.499308,
+          "p95": 11.8865,
+          "worst": {
+            "pin": "n92",
+            "predicted": 1.0,
+            "extracted": 37.8239,
+            "delta": -36.8239
+          }
+        },
+        "coupling_tail": {
+          "count": 20,
+          "overlap": 15,
+          "by_wire_cap": 13
+        },
+        "sha256": {
+          "rc.json": "c34b443b3f3a15d986fe8555f73c5bf8f8aff0d9f8087189e38710e761c8fed8",
+          "sink_r.json": "db99110262a7a0818c779230b01f77c4b9487ea16ef08c987ace7cff279f5276"
+        }
+      },
+      "guide_error": {
+        "cap_ff": {
+          "count": 754,
+          "mae": 1.329378,
+          "bias": -0.646723,
+          "p95": 4.311662,
+          "worst": {
+            "pin": "n89",
+            "predicted": 32.215523,
+            "extracted": 11.8214,
+            "delta": 20.394123
+          }
+        },
+        "ground_ff": {
+          "count": 754,
+          "mae": 0.73544,
+          "bias": -0.179378,
+          "p95": 2.292224,
+          "worst": {
+            "pin": "d9",
+            "predicted": 3.567676,
+            "extracted": 15.09918,
+            "delta": -11.531504
+          }
+        },
+        "coupling_ff": {
+          "count": 754,
+          "mae": 0.930939,
+          "bias": -0.467346,
+          "p95": 2.70958,
+          "worst": {
+            "pin": "n89",
+            "predicted": 16.81585,
+            "extracted": 5.825604,
+            "delta": 10.990246
+          }
+        },
+        "max_res_ohm": {
+          "count": 754,
+          "mae": 5.910729,
+          "bias": 1.568657,
+          "p95": 17.476503,
+          "worst": {
+            "pin": "n89",
+            "predicted": 108.487918,
+            "extracted": 20.83866,
+            "delta": 87.649258
+          }
+        },
+        "sink_r_ohm": {
+          "count": 1529,
+          "mae": 5.784834,
+          "bias": 1.30555,
+          "p95": 17.097362,
+          "worst": {
+            "pin": "xg150:af",
+            "predicted": 108.487918,
+            "extracted": 8.37394,
+            "delta": 100.113978
+          }
+        },
+        "nominal_ff": {
+          "count": 754,
+          "mae": 5.595024,
+          "bias": -5.499308,
+          "p95": 11.8865,
+          "worst": {
+            "pin": "n92",
+            "predicted": 1.0,
+            "extracted": 37.8239,
+            "delta": -36.8239
+          }
+        },
+        "coupling_tail": {
+          "count": 20,
+          "overlap": 13,
+          "by_wire_cap": 11
+        },
+        "sha256": {
+          "rc.json": "c34b443b3f3a15d986fe8555f73c5bf8f8aff0d9f8087189e38710e761c8fed8",
+          "sink_r.json": "db99110262a7a0818c779230b01f77c4b9487ea16ef08c987ace7cff279f5276"
+        }
+      }
+    },
+    {
+      "design": "tile",
+      "depth": null,
+      "cells": 1660,
+      "sha256": {
+        "graph.json": "e8c87c76d30ce77d9ac9fd8f087bf95c5c6ba3aecd81fa9c8a192711d10012b0",
+        "cells.lef": "c9ffc4321baa62854c0bd32c0ae5928f175108447c273dd54bca4d775ada30eb",
+        "placed.def": "fc48f7644f48b69099251cfa880807f84aa81ef0d10ecc950601d20fc86e7a42",
+        "route.guide": "178634ab47f96fe510d79468464849de920415d76e31eabdf7121af7dc8fcfe7"
+      },
+      "placement": {
+        "cost": 40108.089331,
+        "net_cost": 39315.495027,
+        "pair_cost": 792.594304,
+        "nets": 2946,
+        "sinks": 6228,
+        "wire_ff": 20763.294057,
+        "length_um": 105922.59,
+        "peak_ff": 192.818122,
+        "max_res_ohm": 328.331052,
+        "max_pair_delta_ff": 2.50044,
+        "classes": {
+          "branch": 64,
+          "clear": 1,
+          "ladder": 108,
+          "leaf": 172,
+          "logic": 1936,
+          "other_inputs": 64,
+          "root_clock": 1,
+          "stored_output": 40,
+          "tap": 48,
+          "transmitter": 512
+        },
+        "data": {
+          "net": "n1105",
+          "cap_ff": 12.720952
+        },
+        "leaves": {
+          "net": "p0_1_l5",
+          "cap_ff": 25.346596
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "clear",
+            "value": 9.181815,
+            "kind": "clear"
+          },
+          "data_ff": {
+            "net": "n1105",
+            "value": 12.720952,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_1_l5",
+            "value": 25.346596,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 1119.19,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "clear",
+            "value": 72.033846,
+            "kind": "clear"
+          },
+          "parallel_demand": {
+            "net": "b2_1",
+            "value": 10.850131,
+            "kind": "tap"
+          },
+          "wire_rc_ps": {
+            "net": "clear",
+            "value": 63.308177,
+            "kind": "clear"
+          },
+          "imbalance_ff": {
+            "true": "t1127",
+            "false": "n1127",
+            "value": 2.50044
+          }
+        }
+      },
+      "guide": {
+        "cost": 42024.012095,
+        "net_cost": 40785.869234,
+        "pair_cost": 1238.142861,
+        "nets": 2946,
+        "sinks": 6228,
+        "wire_ff": 20842.617241,
+        "length_um": 115071.97,
+        "peak_ff": 183.969733,
+        "max_res_ohm": 308.927326,
+        "max_pair_delta_ff": 17.872528,
+        "classes": {
+          "branch": 64,
+          "clear": 1,
+          "ladder": 108,
+          "leaf": 172,
+          "logic": 1936,
+          "other_inputs": 64,
+          "root_clock": 1,
+          "stored_output": 40,
+          "tap": 48,
+          "transmitter": 512
+        },
+        "data": {
+          "net": "t650",
+          "cap_ff": 27.312823
+        },
+        "leaves": {
+          "net": "p3_1_l5",
+          "cap_ff": 32.130609
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "clear",
+            "value": 8.760463,
+            "kind": "clear"
+          },
+          "data_ff": {
+            "net": "t650",
+            "value": 27.312823,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p3_1_l5",
+            "value": 32.130609,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 1101.49,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "clear",
+            "value": 51.672284,
+            "kind": "clear"
+          },
+          "parallel_demand": {
+            "net": "b3_0",
+            "value": 10.015954,
+            "kind": "tap"
+          },
+          "wire_rc_ps": {
+            "net": "clear",
+            "value": 56.833278,
+            "kind": "clear"
+          },
+          "detour_um": {
+            "net": "d5",
+            "value": 144.9,
+            "kind": "other_inputs"
+          },
+          "imbalance_ff": {
+            "true": "t650",
+            "false": "n650",
+            "value": 17.872528
+          }
+        }
+      },
+      "placement_error": {
+        "cap_ff": {
+          "count": 2946,
+          "mae": 1.534602,
+          "bias": -0.802393,
+          "p95": 4.714436,
+          "worst": {
+            "pin": "d16",
+            "predicted": 33.678133,
+            "extracted": 94.0289,
+            "delta": -60.350767
+          }
+        },
+        "ground_ff": {
+          "count": 2946,
+          "mae": 0.879962,
+          "bias": -0.24515,
+          "p95": 2.392802,
+          "worst": {
+            "pin": "d20",
+            "predicted": 20.435979,
+            "extracted": 61.95735,
+            "delta": -41.521371
+          }
+        },
+        "coupling_ff": {
+          "count": 2946,
+          "mae": 1.190518,
+          "bias": -0.557243,
+          "p95": 3.555301,
+          "worst": {
+            "pin": "d16",
+            "predicted": 15.091472,
+            "extracted": 60.072357,
+            "delta": -44.980885
+          }
+        },
+        "max_res_ohm": {
+          "count": 2946,
+          "mae": 7.417205,
+          "bias": -0.170675,
+          "p95": 20.462249,
+          "worst": {
+            "pin": "d7",
+            "predicted": 127.040925,
+            "extracted": 271.032386,
+            "delta": -143.991461
+          }
+        },
+        "sink_r_ohm": {
+          "count": 6228,
+          "mae": 7.404501,
+          "bias": 0.564402,
+          "p95": 20.6027,
+          "worst": {
+            "pin": "xtx39:d",
+            "predicted": 127.040925,
+            "extracted": 271.032386,
+            "delta": -143.991461
+          }
+        },
+        "nominal_ff": {
+          "count": 2946,
+          "mae": 6.312726,
+          "bias": -6.189097,
+          "p95": 13.49944,
+          "worst": {
+            "pin": "clear",
+            "predicted": 0.0,
+            "extracted": 148.034,
+            "delta": -148.034
+          }
+        },
+        "coupling_tail": {
+          "count": 20,
+          "overlap": 12,
+          "by_wire_cap": 12
+        },
+        "sha256": {
+          "rc.json": "d97dd308b15e9927008f63ce516a5fa0823e4104a5949a2302ede08bfc4f383b",
+          "sink_r.json": "4f5f06feafcd04b4e097f2e8612e3a285bd87147270ea6fc90f4a9a0ed2c56cc"
+        }
+      },
+      "guide_error": {
+        "cap_ff": {
+          "count": 2946,
+          "mae": 1.427226,
+          "bias": -0.775468,
+          "p95": 4.664575,
+          "worst": {
+            "pin": "d16",
+            "predicted": 56.672988,
+            "extracted": 94.0289,
+            "delta": -37.355912
+          }
+        },
+        "ground_ff": {
+          "count": 2946,
+          "mae": 0.827415,
+          "bias": -0.25799,
+          "p95": 2.322398,
+          "worst": {
+            "pin": "d2",
+            "predicted": 33.410737,
+            "extracted": 64.01645,
+            "delta": -30.605713
+          }
+        },
+        "coupling_ff": {
+          "count": 2946,
+          "mae": 1.01599,
+          "bias": -0.517477,
+          "p95": 3.115215,
+          "worst": {
+            "pin": "d16",
+            "predicted": 36.516811,
+            "extracted": 60.072357,
+            "delta": -23.555546
+          }
+        },
+        "max_res_ohm": {
+          "count": 2946,
+          "mae": 4.968524,
+          "bias": 0.6755,
+          "p95": 14.131685,
+          "worst": {
+            "pin": "t650",
+            "predicted": 96.481255,
+            "extracted": 17.76037,
+            "delta": 78.720885
+          }
+        },
+        "sink_r_ohm": {
+          "count": 6228,
+          "mae": 5.034388,
+          "bias": 0.717818,
+          "p95": 15.271725,
+          "worst": {
+            "pin": "xg668:bt",
+            "predicted": 96.481255,
+            "extracted": 17.76037,
+            "delta": 78.720885
+          }
+        },
+        "nominal_ff": {
+          "count": 2946,
+          "mae": 6.312726,
+          "bias": -6.189097,
+          "p95": 13.49944,
+          "worst": {
+            "pin": "clear",
+            "predicted": 0.0,
+            "extracted": 148.034,
+            "delta": -148.034
+          }
+        },
+        "coupling_tail": {
+          "count": 20,
+          "overlap": 14,
+          "by_wire_cap": 12
+        },
+        "sha256": {
+          "rc.json": "d97dd308b15e9927008f63ce516a5fa0823e4104a5949a2302ede08bfc4f383b",
+          "sink_r.json": "4f5f06feafcd04b4e097f2e8612e3a285bd87147270ea6fc90f4a9a0ed2c56cc"
+        }
+      }
+    }
+  ]
+}

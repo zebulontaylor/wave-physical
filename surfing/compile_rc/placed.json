@@ -1,0 +1,765 @@
+{
+  "coefficients": {
+    "sharing.json": "ee4f9dc7e4fada02fa02e11bbfab4f9bcfbfd8a879e3ad4f36a8693e64736957",
+    "inset.json": "220dfc7a67496960608696ab128957ef2cefc1f356c582e374a74fc8c535b5ec",
+    "guide_inset.json": "d3cd30e499cd530d891011d6e61c2953bee78ec6377b08d843db1c00e80c3f4d"
+  },
+  "designs": [
+    {
+      "design": "small_hd_wave",
+      "depth": 3,
+      "cells": 100,
+      "sha256": {
+        "graph.json": "6dbe7b267dfc265a35813bac7b415fccd6b860c2b18fe868a83881e97d511a9d",
+        "cells.lef": "fef552bf47e5d83d642865ef772b48c44b8f84f94f1d177e9ea5954fc4f5804c",
+        "preflight.json": "bb78664df5e640f991ae453c354805b9dabdea73b0f64d4911d4d07219580f9c"
+      },
+      "placement": {
+        "cost": 841.055163,
+        "net_cost": 811.287466,
+        "pair_cost": 29.767697,
+        "nets": 177,
+        "sinks": 272,
+        "wire_ff": 570.731718,
+        "length_um": 3172.374,
+        "peak_ff": 19.681386,
+        "max_res_ohm": 42.914915,
+        "max_pair_delta_ff": 1.893559,
+        "classes": {
+          "branch": 5,
+          "clear": 1,
+          "ladder": 11,
+          "leaf": 11,
+          "logic": 64,
+          "other_inputs": 24,
+          "root_clock": 1,
+          "stored_output": 8,
+          "tap": 4,
+          "transmitter": 48
+        },
+        "data": {
+          "net": "n28",
+          "cap_ff": 7.287278
+        },
+        "leaves": {
+          "net": "p0_1_l0",
+          "cap_ff": 16.371153
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "b0_neg4",
+            "value": 1.268648,
+            "kind": "ladder"
+          },
+          "data_ff": {
+            "net": "n28",
+            "value": 7.287278,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_1_l0",
+            "value": 16.371153,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 115.677,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "p0_1_l0",
+            "value": 6.59046,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "t18",
+            "value": 5.926058,
+            "kind": "transmitter"
+          },
+          "wire_rc_ps": {
+            "net": "p0_1_l0",
+            "value": 0.702567,
+            "kind": "leaf"
+          },
+          "imbalance_ff": {
+            "true": "t38",
+            "false": "n38",
+            "value": 1.893559
+          }
+        }
+      }
+    },
+    {
+      "design": "small_hd_wave",
+      "depth": 2,
+      "cells": 82,
+      "sha256": {
+        "graph.json": "5c8f6ab7d40a5b84becf8a343909eca5640a06b98e519b96e028094d24ff3a9c",
+        "cells.lef": "ba309ff773d5650813a148d9bf04067703bfa679356861dba1f7064633dc5dd0",
+        "preflight.json": "c8ff48e6edcd39cba483eb7135bf6c8b531fdd372073bfab823e8b8615ed7607"
+      },
+      "placement": {
+        "cost": 767.170832,
+        "net_cost": 741.164385,
+        "pair_cost": 26.006447,
+        "nets": 147,
+        "sinks": 229,
+        "wire_ff": 507.797335,
+        "length_um": 2776.368,
+        "peak_ff": 28.87177,
+        "max_res_ohm": 48.277052,
+        "max_pair_delta_ff": 1.686562,
+        "classes": {
+          "branch": 4,
+          "clear": 1,
+          "ladder": 9,
+          "leaf": 9,
+          "logic": 40,
+          "other_inputs": 24,
+          "root_clock": 1,
+          "stored_output": 8,
+          "tap": 3,
+          "transmitter": 48
+        },
+        "data": {
+          "net": "t27",
+          "cap_ff": 5.908857
+        },
+        "leaves": {
+          "net": "p0_1_l0",
+          "cap_ff": 15.972441
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "clear",
+            "value": 1.374846,
+            "kind": "clear"
+          },
+          "data_ff": {
+            "net": "t27",
+            "value": 5.908857,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_1_l0",
+            "value": 15.972441,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 163.637,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "clear",
+            "value": 9.934589,
+            "kind": "clear"
+          },
+          "parallel_demand": {
+            "net": "n42",
+            "value": 5.129067,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "clear",
+            "value": 1.393844,
+            "kind": "clear"
+          },
+          "imbalance_ff": {
+            "true": "t32",
+            "false": "n32",
+            "value": 1.686562
+          }
+        }
+      }
+    },
+    {
+      "design": "add8_wave",
+      "depth": 8,
+      "cells": 238,
+      "sha256": {
+        "graph.json": "a80bb00f3d1864e49044e6daf143d8d85012020f4c1ffe80391d64ab5b66dc31",
+        "cells.lef": "db2cf862500007da0b65cd78227ab8d37c07316b52822f611f8d5c101cfbc48f",
+        "preflight.json": "47fdb7df4fc579fd868e61170ca0bcba4d529900a1d4c8335387aa8a0af09955"
+      },
+      "placement": {
+        "cost": 2468.856456,
+        "net_cost": 2385.850295,
+        "pair_cost": 83.00616,
+        "nets": 410,
+        "sinks": 666,
+        "wire_ff": 1570.342458,
+        "length_um": 7941.104,
+        "peak_ff": 24.56916,
+        "max_res_ohm": 36.13355,
+        "max_pair_delta_ff": 2.055864,
+        "classes": {
+          "branch": 9,
+          "clear": 1,
+          "ladder": 21,
+          "leaf": 26,
+          "logic": 286,
+          "other_inputs": 16,
+          "root_clock": 1,
+          "stored_output": 9,
+          "tap": 9,
+          "transmitter": 32
+        },
+        "data": {
+          "net": "t45",
+          "cap_ff": 9.213749
+        },
+        "leaves": {
+          "net": "p0_2_l1",
+          "cap_ff": 24.56916
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "b0_neg10",
+            "value": 1.268648,
+            "kind": "ladder"
+          },
+          "data_ff": {
+            "net": "t45",
+            "value": 9.213749,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_2_l1",
+            "value": 24.56916,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "p0_2_l1",
+            "value": 143.68,
+            "kind": "leaf"
+          },
+          "coupling_ff": {
+            "net": "p0_2_l1",
+            "value": 12.502685,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "t50",
+            "value": 8.598084,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "clear",
+            "value": 0.792276,
+            "kind": "clear"
+          },
+          "imbalance_ff": {
+            "true": "t49",
+            "false": "n49",
+            "value": 2.055864
+          }
+        }
+      }
+    },
+    {
+      "design": "add8_wave",
+      "depth": 8,
+      "cells": 189,
+      "sha256": {
+        "graph.json": "165cc6f9003c33d25fa3509664b1515fc34e35943618c029a3a02766aa387487",
+        "cells.lef": "25aadd725d768aefda7faf21c2314301239a90d2e585631babd8a3ab810fbfc0",
+        "preflight.json": "f6d37b07190823444f3e8020fdd99d7be08af22e64f9bb3bf9e246414efa1f75"
+      },
+      "placement": {
+        "cost": 1600.480747,
+        "net_cost": 1542.35666,
+        "pair_cost": 58.124088,
+        "nets": 318,
+        "sinks": 501,
+        "wire_ff": 1077.598867,
+        "length_um": 5442.426,
+        "peak_ff": 17.120671,
+        "max_res_ohm": 32.585061,
+        "max_pair_delta_ff": 1.952365,
+        "classes": {
+          "branch": 9,
+          "clear": 1,
+          "ladder": 21,
+          "leaf": 20,
+          "logic": 200,
+          "other_inputs": 16,
+          "root_clock": 1,
+          "stored_output": 9,
+          "tap": 9,
+          "transmitter": 32
+        },
+        "data": {
+          "net": "t47",
+          "cap_ff": 8.341091
+        },
+        "leaves": {
+          "net": "p0_1_l1",
+          "cap_ff": 16.650212
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "b0_neg3",
+            "value": 1.268648,
+            "kind": "ladder"
+          },
+          "data_ff": {
+            "net": "t47",
+            "value": 8.341091,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_1_l1",
+            "value": 16.650212,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 104.497,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "p0_2_l0",
+            "value": 7.050999,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "t24",
+            "value": 6.78959,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "p0_1_l0",
+            "value": 0.519164,
+            "kind": "leaf"
+          },
+          "imbalance_ff": {
+            "true": "t88",
+            "false": "n88",
+            "value": 1.952365
+          }
+        }
+      }
+    },
+    {
+      "design": "parity_wave",
+      "depth": 6,
+      "cells": 230,
+      "sha256": {
+        "graph.json": "4bb44a9927b600f9777636b9cf24db08245e9a6b1484fff972713d8bdc96ff05",
+        "cells.lef": "97787c00c4257c610efb614701285d3216dd4c4057fd49e5bf88a6a87d6638e1",
+        "preflight.json": "572dd3252d79d2cb39fbe165ac8bad3da6b0ec0ac4a387fb9eae31ad434ca143"
+      },
+      "placement": {
+        "cost": 2294.0453,
+        "net_cost": 2230.38171,
+        "pair_cost": 63.66359,
+        "nets": 412,
+        "sinks": 563,
+        "wire_ff": 1516.587906,
+        "length_um": 8126.766,
+        "peak_ff": 24.913103,
+        "max_res_ohm": 54.516339,
+        "max_pair_delta_ff": 1.893559,
+        "classes": {
+          "branch": 15,
+          "clear": 1,
+          "ladder": 34,
+          "leaf": 29,
+          "logic": 126,
+          "other_inputs": 64,
+          "root_clock": 1,
+          "stored_output": 1,
+          "tap": 13,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "n103",
+          "cap_ff": 7.644824
+        },
+        "leaves": {
+          "net": "p0_2_l0",
+          "cap_ff": 24.913103
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "b0_neg4",
+            "value": 1.268648,
+            "kind": "ladder"
+          },
+          "data_ff": {
+            "net": "n103",
+            "value": 7.644824,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_2_l0",
+            "value": 24.913103,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "p0_2_l0",
+            "value": 133.38,
+            "kind": "leaf"
+          },
+          "coupling_ff": {
+            "net": "p0_2_l0",
+            "value": 11.548928,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "t102",
+            "value": 7.419393,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "p0_2_l0",
+            "value": 1.358171,
+            "kind": "leaf"
+          },
+          "imbalance_ff": {
+            "true": "t117",
+            "false": "n117",
+            "value": 1.893559
+          }
+        }
+      }
+    },
+    {
+      "design": "parity_wave",
+      "depth": 4,
+      "cells": 183,
+      "sha256": {
+        "graph.json": "e9de4822f05d9779ed3521676aa58e8835a20c3ace5b4ff78cde9a5a6c0e5ca2",
+        "cells.lef": "126fd9ade5db7ef18eb1a4c344181a6744a55538776fe13fd9a7b5e6d1bd7cc5",
+        "preflight.json": "918fab9e5ef061c27757f1a586b729c355b8feca33cee8e7b41f694716607c48"
+      },
+      "placement": {
+        "cost": 1983.127582,
+        "net_cost": 1933.775023,
+        "pair_cost": 49.352559,
+        "nets": 338,
+        "sinks": 458,
+        "wire_ff": 1299.51091,
+        "length_um": 6955.456,
+        "peak_ff": 19.605498,
+        "max_res_ohm": 46.444414,
+        "max_pair_delta_ff": 1.524257,
+        "classes": {
+          "branch": 11,
+          "clear": 1,
+          "ladder": 26,
+          "leaf": 25,
+          "logic": 72,
+          "other_inputs": 64,
+          "root_clock": 1,
+          "stored_output": 1,
+          "tap": 9,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "t24",
+          "cap_ff": 12.382257
+        },
+        "leaves": {
+          "net": "p1_1_l0",
+          "cap_ff": 19.605498
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "b0_neg4",
+            "value": 1.268648,
+            "kind": "ladder"
+          },
+          "data_ff": {
+            "net": "t24",
+            "value": 12.382257,
+            "kind": "transmitter"
+          },
+          "timing_ff": {
+            "net": "p1_1_l0",
+            "value": 19.605498,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clk",
+            "value": 114.038,
+            "kind": "root_clock"
+          },
+          "coupling_ff": {
+            "net": "p1_1_l0",
+            "value": 9.197063,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "t33",
+            "value": 6.736544,
+            "kind": "transmitter"
+          },
+          "wire_rc_ps": {
+            "net": "clk",
+            "value": 0.868215,
+            "kind": "root_clock"
+          },
+          "imbalance_ff": {
+            "true": "t0",
+            "false": "n0",
+            "value": 1.524257
+          }
+        }
+      }
+    },
+    {
+      "design": "dot4_wave",
+      "depth": 21,
+      "cells": 1291,
+      "sha256": {
+        "graph.json": "9a52eab2b625b97176d9092646ff74d271fb24a325466947fbd3ba4a9ab6bbcc",
+        "cells.lef": "db2cf862500007da0b65cd78227ab8d37c07316b52822f611f8d5c101cfbc48f",
+        "preflight.json": "55c2fab2f97ec8d01c534efc5f6fc8e3974986631b65ce6cb54ba50c82634de3"
+      },
+      "placement": {
+        "cost": 21215.160469,
+        "net_cost": 20741.563467,
+        "pair_cost": 473.597002,
+        "nets": 2253,
+        "sinks": 4007,
+        "wire_ff": 12299.348089,
+        "length_um": 61626.349,
+        "peak_ff": 38.124618,
+        "max_res_ohm": 91.475171,
+        "max_pair_delta_ff": 2.189943,
+        "classes": {
+          "branch": 55,
+          "clear": 1,
+          "ladder": 94,
+          "leaf": 140,
+          "logic": 1812,
+          "other_inputs": 32,
+          "root_clock": 1,
+          "stored_output": 10,
+          "tap": 44,
+          "transmitter": 64
+        },
+        "data": {
+          "net": "t442",
+          "cap_ff": 9.881791
+        },
+        "leaves": {
+          "net": "p1_6_l1",
+          "cap_ff": 36.50976
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "p1_6_l1",
+            "value": 1.825488,
+            "kind": "leaf"
+          },
+          "data_ff": {
+            "net": "t442",
+            "value": 9.881791,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p1_6_l1",
+            "value": 36.50976,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clk",
+            "value": 242.058,
+            "kind": "root_clock"
+          },
+          "coupling_ff": {
+            "net": "p0_7_l1",
+            "value": 19.962708,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "t773",
+            "value": 13.120162,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "clk",
+            "value": 3.487456,
+            "kind": "root_clock"
+          },
+          "imbalance_ff": {
+            "true": "t121",
+            "false": "n121",
+            "value": 2.189943
+          }
+        }
+      }
+    },
+    {
+      "design": "dot4_wave",
+      "depth": 13,
+      "cells": 651,
+      "sha256": {
+        "graph.json": "b34746894ae98beae27e2e86d821c01fc43edbc8f6cea8129270c41fb95bb4fc",
+        "cells.lef": "25aadd725d768aefda7faf21c2314301239a90d2e585631babd8a3ab810fbfc0",
+        "preflight.json": "4cb4e594c375f7755b0aeacacd4d3838c63754f64b5dbcb2c25fe8d1cec95995"
+      },
+      "placement": {
+        "cost": 9552.704292,
+        "net_cost": 9275.235427,
+        "pair_cost": 277.468865,
+        "nets": 1177,
+        "sinks": 2333,
+        "wire_ff": 5942.977051,
+        "length_um": 29646.909,
+        "peak_ff": 31.73546,
+        "max_res_ohm": 60.988722,
+        "max_pair_delta_ff": 1.952365,
+        "classes": {
+          "branch": 22,
+          "clear": 1,
+          "ladder": 31,
+          "leaf": 72,
+          "logic": 930,
+          "other_inputs": 32,
+          "root_clock": 1,
+          "stored_output": 10,
+          "tap": 14,
+          "transmitter": 64
+        },
+        "data": {
+          "net": "t104",
+          "cap_ff": 9.663038
+        },
+        "leaves": {
+          "net": "p0_4_l4",
+          "cap_ff": 31.73546
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "p0_4_l4",
+            "value": 1.586773,
+            "kind": "leaf"
+          },
+          "data_ff": {
+            "net": "t104",
+            "value": 9.663038,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_4_l4",
+            "value": 31.73546,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "p0_4_l4",
+            "value": 205.44,
+            "kind": "leaf"
+          },
+          "coupling_ff": {
+            "net": "p0_4_l4",
+            "value": 15.888485,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "b0_5",
+            "value": 11.176154,
+            "kind": "tap"
+          },
+          "wire_rc_ps": {
+            "net": "p0_4_l4",
+            "value": 1.935505,
+            "kind": "leaf"
+          },
+          "imbalance_ff": {
+            "true": "t212",
+            "false": "n212",
+            "value": 1.952365
+          }
+        }
+      }
+    },
+    {
+      "design": "add32_wave",
+      "depth": 16,
+      "cells": 1614,
+      "sha256": {
+        "graph.json": "00472385fce6cea30785994507bec3b8e886fd18d46e80b5869b35ed4219aa1d",
+        "cells.lef": "25aadd725d768aefda7faf21c2314301239a90d2e585631babd8a3ab810fbfc0",
+        "preflight.json": "32b14aae8ac9b1aff702714700e8d8ebd9b8af2bfccab51da5595e5c6f40080e"
+      },
+      "placement": {
+        "cost": 27793.820783,
+        "net_cost": 27229.626574,
+        "pair_cost": 564.194209,
+        "nets": 2899,
+        "sinks": 4579,
+        "wire_ff": 16452.376782,
+        "length_um": 81526.556,
+        "peak_ff": 64.530553,
+        "max_res_ohm": 111.131207,
+        "max_pair_delta_ff": 2.055864,
+        "classes": {
+          "branch": 58,
+          "clear": 1,
+          "ladder": 74,
+          "leaf": 176,
+          "logic": 2330,
+          "other_inputs": 64,
+          "root_clock": 1,
+          "stored_output": 33,
+          "tap": 34,
+          "transmitter": 128
+        },
+        "data": {
+          "net": "t625",
+          "cap_ff": 10.018227
+        },
+        "leaves": {
+          "net": "p0_3_l1",
+          "cap_ff": 46.337419
+        },
+        "witnesses": {
+          "relative_load": {
+            "net": "clear",
+            "value": 3.072883,
+            "kind": "clear"
+          },
+          "data_ff": {
+            "net": "t625",
+            "value": 10.018227,
+            "kind": "logic"
+          },
+          "timing_ff": {
+            "net": "p0_3_l1",
+            "value": 46.337419,
+            "kind": "leaf"
+          },
+          "length_um": {
+            "net": "clear",
+            "value": 382.857,
+            "kind": "clear"
+          },
+          "coupling_ff": {
+            "net": "p0_3_l1",
+            "value": 27.137788,
+            "kind": "leaf"
+          },
+          "parallel_demand": {
+            "net": "t470",
+            "value": 14.325119,
+            "kind": "logic"
+          },
+          "wire_rc_ps": {
+            "net": "clk",
+            "value": 5.136816,
+            "kind": "root_clock"
+          },
+          "imbalance_ff": {
+            "true": "t1021",
+            "false": "n1021",
+            "value": 2.055864
+          }
+        }
+      }
+    }
+  ]
+}

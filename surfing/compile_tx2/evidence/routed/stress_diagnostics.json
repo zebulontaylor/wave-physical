@@ -1,0 +1,103 @@
+{
+  "driver": {
+    "joint_low": {
+      "ps": 5.0,
+      "pair": [
+        "t149",
+        "n149"
+      ],
+      "after_launch": 0,
+      "samples": 2
+    }
+  },
+  "logic_input": {
+    "joint_low": {
+      "ps": 5.0,
+      "pair": [
+        "pin_xg187_ct",
+        "pin_xg187_cf"
+      ],
+      "after_launch": 0,
+      "samples": 2
+    }
+  },
+  "triggers": {
+    "sand": {
+      "events": 630,
+      "delay": {
+        "ps": 59.027,
+        "gate": 66,
+        "launch": 4
+      },
+      "with_fast": {
+        "ps": 177.737,
+        "gate": 262,
+        "launch": 1
+      }
+    },
+    "sxor3": {
+      "events": 486,
+      "delay": {
+        "ps": 73.309,
+        "gate": 253,
+        "launch": 5
+      },
+      "with_fast": {
+        "ps": 195.689,
+        "gate": 249,
+        "launch": 4
+      }
+    },
+    "smaj": {
+      "events": 486,
+      "delay": {
+        "ps": 58.792,
+        "gate": 254,
+        "launch": 2
+      },
+      "with_fast": {
+        "ps": 200.543,
+        "gate": 252,
+        "launch": 0
+      }
+    },
+    "sxor": {
+      "events": 54,
+      "delay": {
+        "ps": 64.178,
+        "gate": 247,
+        "launch": 6
+      },
+      "with_fast": {
+        "ps": 177.756,
+        "gate": 261,
+        "launch": 1
+      }
+    },
+    "sbuf": {
+      "events": 522,
+      "delay": {
+        "ps": 48.336,
+        "gate": 286,
+        "launch": 5
+      },
+      "with_fast": {
+        "ps": 189.795,
+        "gate": 299,
+        "launch": 1
+      }
+    }
+  },
+  "receiver": {
+    "joint_low": {
+      "ps": 200.0,
+      "pair": [
+        "pin_xrx0_one",
+        "pin_xrx0_zero"
+      ],
+      "after_launch": 3,
+      "samples": 47
+    }
+  },
+  "samples_sha256": "2f5e219bb3755cad5189b2e7471095fa6188014a5b1758f50e90c685e98aef11"
+}

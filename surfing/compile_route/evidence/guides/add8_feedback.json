@@ -1,0 +1,612 @@
+{
+  "design": "add8_wave",
+  "common_sha256": {
+    "source.spice": "00e7b112af4c59ac8c51ce2bfad4d007e95dfb2fbaac7cfa962ee8d56335c8e7",
+    "graph.json": "a80bb00f3d1864e49044e6daf143d8d85012020f4c1ffe80391d64ab5b66dc31",
+    "cells.lef": "db2cf862500007da0b65cd78227ab8d37c07316b52822f611f8d5c101cfbc48f",
+    "placed.def": "434765e088687d97e52269034f50f3085bc4a5d925d488fd48df86b07526b484",
+    "route.guide": "8205d2eb60b21b54cfda4753795b435c326613d4fbdfa66f5840406e59168ab3",
+    "floorplan.tcl": "15509842a6f186922c50693e42e29fe7699df42bb667d5bf30d5e025894b2798",
+    "placement.tcl": "9fdfc1f8c7c38fe07523d37f336c452eee1eb875a6f64b7fc420f0c995297f1a",
+    "routing_reserve": "a6311009c6c322ca8ac2e620cff5204f0c3af23115d403293a0cb5be36796688"
+  },
+  "examined": 9,
+  "skipped": {
+    "access_or_size": 17,
+    "budget": 0,
+    "external_or_timing": 57,
+    "short": 148
+  },
+  "policy_sha256": "0343bfc70ca1de309b49c7bcd7c2b3a335d9acc3359e999c7e9e1370b8366231",
+  "groups": 2,
+  "group_budget": 4,
+  "same_routed_def": false,
+  "same_spef_ignoring_date": false,
+  "impact": {
+    "predicted_delta_ff": -18.799292,
+    "edited_delta_ff": -11.84229,
+    "unedited_delta_ff": 16.502647,
+    "unedited_cap_increases": 143,
+    "largest_unedited_increases": [
+      {
+        "net": "t46",
+        "family": "data",
+        "delta_ff": 3.50782,
+        "extracted": [
+          {
+            "cap_ff": 5.18868,
+            "coupling_ff": 2.313355,
+            "ground_ff": 2.875325,
+            "max_res_ohm": 23.3221
+          },
+          {
+            "cap_ff": 8.6965,
+            "coupling_ff": 5.222748,
+            "ground_ff": 3.473754,
+            "max_res_ohm": 24.01841
+          }
+        ]
+      },
+      {
+        "net": "p0_0_l1",
+        "family": "leaf",
+        "delta_ff": 2.7266,
+        "extracted": [
+          {
+            "cap_ff": 18.721,
+            "coupling_ff": 4.982736,
+            "ground_ff": 13.738277,
+            "max_res_ohm": 23.655076
+          },
+          {
+            "cap_ff": 21.4476,
+            "coupling_ff": 4.839889,
+            "ground_ff": 16.607757,
+            "max_res_ohm": 20.359806
+          }
+        ]
+      },
+      {
+        "net": "p0_2_l0",
+        "family": "leaf",
+        "delta_ff": 2.6728,
+        "extracted": [
+          {
+            "cap_ff": 24.6034,
+            "coupling_ff": 12.309708,
+            "ground_ff": 12.293737,
+            "max_res_ohm": 38.584166
+          },
+          {
+            "cap_ff": 27.2762,
+            "coupling_ff": 15.461714,
+            "ground_ff": 11.814461,
+            "max_res_ohm": 33.775325
+          }
+        ]
+      },
+      {
+        "net": "p0_2_l3",
+        "family": "leaf",
+        "delta_ff": 1.827,
+        "extracted": [
+          {
+            "cap_ff": 12.4812,
+            "coupling_ff": 4.824871,
+            "ground_ff": 7.656345,
+            "max_res_ohm": 15.87734
+          },
+          {
+            "cap_ff": 14.3082,
+            "coupling_ff": 7.5159,
+            "ground_ff": 6.792248,
+            "max_res_ohm": 21.75523
+          }
+        ]
+      },
+      {
+        "net": "p0_3_l0",
+        "family": "leaf",
+        "delta_ff": 1.7876,
+        "extracted": [
+          {
+            "cap_ff": 24.742,
+            "coupling_ff": 10.857529,
+            "ground_ff": 13.884475,
+            "max_res_ohm": 40.37978
+          },
+          {
+            "cap_ff": 26.5296,
+            "coupling_ff": 12.499327,
+            "ground_ff": 14.030288,
+            "max_res_ohm": 32.132672
+          }
+        ]
+      }
+    ],
+    "largest_pair_increases": [
+      {
+        "nets": [
+          "n46",
+          "t46"
+        ],
+        "imbalance_ff": [
+          0.53868,
+          3.00111
+        ],
+        "increase_ff": 2.46243,
+        "edited": false
+      },
+      {
+        "nets": [
+          "n69",
+          "t69"
+        ],
+        "imbalance_ff": [
+          1.71311,
+          3.65236
+        ],
+        "increase_ff": 1.93925,
+        "edited": false
+      },
+      {
+        "nets": [
+          "n78",
+          "t78"
+        ],
+        "imbalance_ff": [
+          0.14424,
+          1.3927
+        ],
+        "increase_ff": 1.24846,
+        "edited": false
+      },
+      {
+        "nets": [
+          "n67",
+          "t67"
+        ],
+        "imbalance_ff": [
+          0.6223,
+          1.77367
+        ],
+        "increase_ff": 1.15137,
+        "edited": true
+      },
+      {
+        "nets": [
+          "n20",
+          "t20"
+        ],
+        "imbalance_ff": [
+          0.4006,
+          1.24521
+        ],
+        "increase_ff": 0.84461,
+        "edited": false
+      }
+    ],
+    "edited_pairs": [
+      {
+        "nets": [
+          "n67",
+          "t67"
+        ],
+        "imbalance_ff": [
+          0.6223,
+          1.77367
+        ],
+        "increase_ff": 1.15137,
+        "edited": true
+      },
+      {
+        "nets": [
+          "n122",
+          "t122"
+        ],
+        "imbalance_ff": [
+          1.61067,
+          0.90436
+        ],
+        "increase_ff": -0.70631,
+        "edited": true
+      }
+    ]
+  },
+  "control": {
+    "router_violations": 0,
+    "wire_um": 8464.82,
+    "rc_sha256": "e079d2720f0d0c2d8004d3a133bebdc4db913bf8820b77a5f8743c5c58985e23",
+    "spef_sha256": "c59f02fe244a2e76a39d13d0015142f85fff32bed075e8734698f4f3d07d935a",
+    "families": {
+      "data": {
+        "cap_ff": {
+          "n": 318,
+          "mean": 2.56781,
+          "median": 1.88348,
+          "p95": 6.36223,
+          "maximum": 15.5743
+        },
+        "max_res_ohm": {
+          "n": 318,
+          "mean": 8.01827,
+          "median": 6.84927,
+          "p95": 17.96567,
+          "maximum": 76.93292
+        },
+        "heaviest": "n67"
+      },
+      "leaf": {
+        "cap_ff": {
+          "n": 35,
+          "mean": 13.84179,
+          "median": 12.4812,
+          "p95": 25.5869,
+          "maximum": 29.8173
+        },
+        "max_res_ohm": {
+          "n": 35,
+          "mean": 24.29318,
+          "median": 23.65508,
+          "p95": 40.37978,
+          "maximum": 45.74663
+        },
+        "heaviest": "p0_2_l1"
+      },
+      "port": {
+        "cap_ff": {
+          "n": 27,
+          "mean": 3.94543,
+          "median": 2.4518,
+          "p95": 10.0993,
+          "maximum": 15.8727
+        },
+        "max_res_ohm": {
+          "n": 27,
+          "mean": 20.99702,
+          "median": 19.9016,
+          "p95": 52.93942,
+          "maximum": 60.63094
+        },
+        "heaviest": "clear"
+      },
+      "timing": {
+        "cap_ff": {
+          "n": 30,
+          "mean": 1.80812,
+          "median": 1.98005,
+          "p95": 2.67913,
+          "maximum": 2.91219
+        },
+        "max_res_ohm": {
+          "n": 30,
+          "mean": 10.77261,
+          "median": 9.87708,
+          "p95": 21.92291,
+          "maximum": 22.01451
+        },
+        "heaviest": "b0_neg8"
+      }
+    },
+    "imbalance_ff": {
+      "n": 159,
+      "mean": 0.73212,
+      "median": 0.48228,
+      "p95": 2.19247,
+      "maximum": 4.64165
+    },
+    "wire_end_total_ff": 1461.796856
+  },
+  "guided": {
+    "router_violations": 0,
+    "wire_um": 8395.76,
+    "rc_sha256": "38a1e8dd2428a6651030b36d71611673d1a0e6a7a31ff2ddcf1a8e1cbf21328c",
+    "spef_sha256": "abfb7de4bc96d8718c989d9459a15e08be038eab76c45267736cd78bdbc8a614",
+    "families": {
+      "data": {
+        "cap_ff": {
+          "n": 318,
+          "mean": 2.55304,
+          "median": 1.87407,
+          "p95": 6.99219,
+          "maximum": 10.7827
+        },
+        "max_res_ohm": {
+          "n": 318,
+          "mean": 7.94017,
+          "median": 6.84572,
+          "p95": 18.4981,
+          "maximum": 27.91353
+        },
+        "heaviest": "t67"
+      },
+      "leaf": {
+        "cap_ff": {
+          "n": 35,
+          "mean": 14.02816,
+          "median": 14.3082,
+          "p95": 27.2762,
+          "maximum": 30.2841
+        },
+        "max_res_ohm": {
+          "n": 35,
+          "mean": 22.65515,
+          "median": 21.94909,
+          "p95": 38.74514,
+          "maximum": 39.76519
+        },
+        "heaviest": "p0_2_l1"
+      },
+      "port": {
+        "cap_ff": {
+          "n": 27,
+          "mean": 3.98905,
+          "median": 2.47857,
+          "p95": 9.99153,
+          "maximum": 15.8695
+        },
+        "max_res_ohm": {
+          "n": 27,
+          "mean": 21.1857,
+          "median": 19.9016,
+          "p95": 52.93942,
+          "maximum": 60.63094
+        },
+        "heaviest": "clear"
+      },
+      "timing": {
+        "cap_ff": {
+          "n": 30,
+          "mean": 1.86334,
+          "median": 2.05124,
+          "p95": 2.88944,
+          "maximum": 2.90486
+        },
+        "max_res_ohm": {
+          "n": 30,
+          "mean": 10.79062,
+          "median": 9.87708,
+          "p95": 21.92291,
+          "maximum": 22.26481
+        },
+        "heaviest": "b0_neg8"
+      }
+    },
+    "imbalance_ff": {
+      "n": 159,
+      "mean": 0.75033,
+      "median": 0.50335,
+      "p95": 2.30028,
+      "maximum": 4.29147
+    },
+    "wire_end_total_ff": 1466.457213
+  },
+  "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+  "edited": {
+    "n67": {
+      "prediction": {
+        "family": "data",
+        "sinks": 1,
+        "partner": "t67",
+        "prior_excess": 10,
+        "before": {
+          "steps": 16,
+          "vias": 4,
+          "cap_ff": 16.8068,
+          "max_ohm": 66.280769
+        },
+        "after": {
+          "steps": 6,
+          "vias": 4,
+          "cap_ff": 7.5998,
+          "max_ohm": 11.247692
+        },
+        "extracted_control_ff": 15.5743,
+        "full_edges": 2
+      },
+      "extracted": [
+        {
+          "cap_ff": 15.5743,
+          "coupling_ff": 4.229267,
+          "ground_ff": 11.34504,
+          "max_res_ohm": 76.93292
+        },
+        {
+          "cap_ff": 9.00903,
+          "coupling_ff": 4.367024,
+          "ground_ff": 4.642,
+          "max_res_ohm": 8.68013
+        }
+      ]
+    },
+    "t67": {
+      "prediction": {
+        "family": "data",
+        "sinks": 1,
+        "partner": "n67",
+        "prior_excess": 10,
+        "before": {
+          "steps": 16,
+          "vias": 6,
+          "cap_ff": 16.383584,
+          "max_ohm": 21.235076
+        },
+        "after": {
+          "steps": 8,
+          "vias": 4,
+          "cap_ff": 8.401517,
+          "max_ohm": 14.274076
+        },
+        "extracted_control_ff": 14.952,
+        "full_edges": 2
+      },
+      "extracted": [
+        {
+          "cap_ff": 14.952,
+          "coupling_ff": 2.62656,
+          "ground_ff": 12.32544,
+          "max_res_ohm": 12.259
+        },
+        {
+          "cap_ff": 10.7827,
+          "coupling_ff": 3.973007,
+          "ground_ff": 6.80966,
+          "max_res_ohm": 9.63875
+        }
+      ]
+    },
+    "n122": {
+      "prediction": {
+        "family": "data",
+        "sinks": 1,
+        "partner": "t122",
+        "prior_excess": 2,
+        "before": {
+          "steps": 6,
+          "vias": 4,
+          "cap_ff": 5.243376,
+          "max_ohm": 10.299803
+        },
+        "after": {
+          "steps": 4,
+          "vias": 4,
+          "cap_ff": 3.633151,
+          "max_ohm": 6.768286
+        },
+        "extracted_control_ff": 4.71469,
+        "full_edges": 1
+      },
+      "extracted": [
+        {
+          "cap_ff": 4.71469,
+          "coupling_ff": 2.696723,
+          "ground_ff": 2.01796,
+          "max_res_ohm": 4.36828
+        },
+        {
+          "cap_ff": 3.60697,
+          "coupling_ff": 2.215612,
+          "ground_ff": 1.391362,
+          "max_res_ohm": 3.37391
+        }
+      ]
+    }
+  },
+  "nets": 410,
+  "changed_rc_by_family": {
+    "data": 219,
+    "leaf": 32,
+    "port": 13,
+    "timing": 27
+  },
+  "changed_without_guide_edit": 288,
+  "peak_loads": {
+    "b0_neg8": {
+      "family": "timing",
+      "edited": false,
+      "extracted": [
+        {
+          "cap_ff": 2.91219,
+          "coupling_ff": 1.32592,
+          "ground_ff": 1.586268,
+          "max_res_ohm": 17.49049
+        },
+        {
+          "cap_ff": 2.90486,
+          "coupling_ff": 1.366423,
+          "ground_ff": 1.538439,
+          "max_res_ohm": 17.49049
+        }
+      ]
+    },
+    "clear": {
+      "family": "port",
+      "edited": false,
+      "extracted": [
+        {
+          "cap_ff": 15.8727,
+          "coupling_ff": 3.209752,
+          "ground_ff": 12.662994,
+          "max_res_ohm": 52.939416
+        },
+        {
+          "cap_ff": 15.8695,
+          "coupling_ff": 3.217943,
+          "ground_ff": 12.651524,
+          "max_res_ohm": 52.939416
+        }
+      ]
+    },
+    "n67": {
+      "family": "data",
+      "edited": true,
+      "extracted": [
+        {
+          "cap_ff": 15.5743,
+          "coupling_ff": 4.229267,
+          "ground_ff": 11.34504,
+          "max_res_ohm": 76.93292
+        },
+        {
+          "cap_ff": 9.00903,
+          "coupling_ff": 4.367024,
+          "ground_ff": 4.642,
+          "max_res_ohm": 8.68013
+        }
+      ]
+    },
+    "p0_2_l1": {
+      "family": "leaf",
+      "edited": false,
+      "extracted": [
+        {
+          "cap_ff": 29.8173,
+          "coupling_ff": 16.688808,
+          "ground_ff": 13.128475,
+          "max_res_ohm": 24.89952
+        },
+        {
+          "cap_ff": 30.2841,
+          "coupling_ff": 16.345603,
+          "ground_ff": 13.938481,
+          "max_res_ohm": 23.305326
+        }
+      ]
+    },
+    "t67": {
+      "family": "data",
+      "edited": true,
+      "extracted": [
+        {
+          "cap_ff": 14.952,
+          "coupling_ff": 2.62656,
+          "ground_ff": 12.32544,
+          "max_res_ohm": 12.259
+        },
+        {
+          "cap_ff": 10.7827,
+          "coupling_ff": 3.973007,
+          "ground_ff": 6.80966,
+          "max_res_ohm": 9.63875
+        }
+      ]
+    }
+  },
+  "screen": {
+    "preferred": "control",
+    "improved": [
+      "data.cap_ff",
+      "data.max_res_ohm",
+      "imbalance_ff",
+      "leaf.max_res_ohm",
+      "port.cap_ff",
+      "timing.cap_ff",
+      "wire_um"
+    ],
+    "worse": [
+      "leaf.cap_ff",
+      "timing.max_res_ohm",
+      "wire_end_total_ff"
+    ]
+  }
+}

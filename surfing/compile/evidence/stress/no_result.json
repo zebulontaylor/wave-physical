@@ -1,0 +1,64 @@
+[
+  {
+    "name": "add8_wave",
+    "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+    "deck_sha256": "32f2f946c7e11a85cccb3a6edae4879fca453a4a6bc58cb9d85ac7e450ca13e9",
+    "source": {
+      "period_ps": 580,
+      "rise_ps": 200,
+      "stop_ps": 6220,
+      "words": [
+        32768,
+        32896,
+        32895,
+        65279,
+        65534,
+        32639
+      ]
+    },
+    "expected": [
+      128,
+      256,
+      255,
+      509,
+      509,
+      254
+    ],
+    "step_ps": 2,
+    "corner": "tt",
+    "tail_cycles": 5,
+    "error": "doAnalyses: TRAN:  Timestep too small; time = 6.22e-09, timestep = 2.5e-24: trouble with node \"vd15#branch\"",
+    "aborted": true
+  },
+  {
+    "name": "add8_wave",
+    "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+    "deck_sha256": "fb59fd618fd1c6ec99a4c2f851bf2370c63b79df7ed2db550d25bf8c9661085c",
+    "source": {
+      "period_ps": 580,
+      "rise_ps": 200,
+      "stop_ps": 6580,
+      "words": [
+        32768,
+        32896,
+        32895,
+        65279,
+        65534,
+        32639
+      ]
+    },
+    "expected": [
+      128,
+      256,
+      255,
+      509,
+      509,
+      254
+    ],
+    "step_ps": 2,
+    "corner": "tt",
+    "tail_cycles": 6,
+    "error": "doAnalyses: TRAN:  Timestep too small; time = 6.58e-09, timestep = 2.5e-24: trouble with node \"vd15#branch\"",
+    "aborted": true
+  }
+]

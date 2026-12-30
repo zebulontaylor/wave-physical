@@ -1,0 +1,145 @@
+{
+  "candidates": {
+    "folded": {
+      "audit_sha256": "4470143b134a5d87622b1659c3c299642d2c76a764e6d3f5fdade6ad16b7bc40",
+      "cells_sha256": "db2cf862500007da0b65cd78227ab8d37c07316b52822f611f8d5c101cfbc48f",
+      "deck_sha256": "b5d8a6c1fb3bdb6a4a2c6d362399cdbd0f5888ac3b983cc14368e9913f69cf6b",
+      "errors": {},
+      "gate_margin_ps": 130.333,
+      "logic_sha256": "2f6060a1f80471c423c27b823303067602e72fcd47e75384789fafec5561616c",
+      "period_ps": 720,
+      "physical": {
+        "cell_um2": 5512.7872,
+        "data_ff": 16.8656,
+        "data_ohm": 70.2623,
+        "leaf_ff": 25.151,
+        "leaf_ohm": 37.29317,
+        "pair_delta_ff": 11.73884,
+        "row_um2": 10044.6336,
+        "wire_ff": 1101.589402,
+        "wire_um": 8350.86
+      },
+      "pj_per_launch": 38.7739928,
+      "profile": "folded",
+      "read_ps": 1653.75,
+      "read_reserve_ps": 213.75,
+      "samples_sha256": "dd6a5282aa84be9d8f46c0aa7d08cae7f6682e9764b905b273a68746265498c3",
+      "spef_sha256": "9fe16d07392c848ca191323697eefc37fd20dfca66116b3a9b1d70b636208ee4",
+      "stop_ps": 7400,
+      "time_margin_ps": 81.487,
+      "trace_sha256": "3c56efabbbca2f461826e9512f8f407b2d37cfd9e27e02ca58cd372ae1681b10",
+      "training_sha256": "a83b78f2909f413faef7766b2589d59a344c353dcd036e2b225f244bf16a24cb",
+      "verdict": "pass",
+      "voltage_margin_v": 0.1584
+    },
+    "weak": {
+      "audit_sha256": "7dc09e3cc9cc7b4bf29fe99e113d2d1ca873294408100de945bf364ecee58a66",
+      "cells_sha256": "1fc3b71a923d3897335a5c79f57c0b2f557e9311bbd0f7bbb6dd8b2f3834579d",
+      "deck_sha256": "6a4f17034debc0e99801f7cffa48a9f89d37bcf1af05169dab2702dcc4ddbf06",
+      "errors": {},
+      "gate_margin_ps": 128.114,
+      "logic_sha256": "5bc1bb2e06c099863791b17dddbff1dc17be3f4e9b6829276128e1c28976ed51",
+      "period_ps": 720,
+      "physical": {
+        "cell_um2": 5169.9584,
+        "data_ff": 13.8807,
+        "data_ohm": 51.94827,
+        "leaf_ff": 36.3655,
+        "leaf_ohm": 48.32929,
+        "pair_delta_ff": 4.43201,
+        "row_um2": 9639.2448,
+        "wire_ff": 1046.756061,
+        "wire_um": 7868.87
+      },
+      "pj_per_launch": 24.1011868,
+      "profile": "weak",
+      "read_ps": 1653.75,
+      "read_reserve_ps": 193.75,
+      "samples_sha256": "710357b18c743548b7ccc4fa6db91d4eee474eab73eca8e8136b3998d995a827",
+      "spef_sha256": "4b29f14c2fe946d6ec4212540a640db46bc7cc67933beb9fd934ce09d93d77ba",
+      "stop_ps": 7400,
+      "time_margin_ps": 78.877,
+      "trace_sha256": "10f6c98d9f177c58f86d2a4e40bb65e1a7f4aa274f7bfebfed5c676f04152d43",
+      "training_sha256": "b9841d0e0910ab258e8097f90927219edc5c722ab9b1fd93c7199003f0bd000e",
+      "verdict": "pass",
+      "voltage_margin_v": 0.15957
+    }
+  },
+  "fixed_read_ps": 1653.75,
+  "objective": {
+    "cost": "(value - minimum) / maximum, zero when constant",
+    "energy": "pj_per_launch only for identical stop_ps",
+    "gate": "passing training sweep",
+    "margin": "maximum time_margin_ps minus one step_ps",
+    "minimize": "period_ps",
+    "order": [
+      "minimum worst penalty",
+      "minimum sum of penalties",
+      "maximum voltage_margin_v",
+      "lexicographic label"
+    ],
+    "version": 1
+  },
+  "selection": {
+    "minimum_time_margin_ps": 76.487,
+    "penalties": {
+      "folded": {
+        "cell_um2": 0.062187926,
+        "data_ff": 0.176981548,
+        "data_ohm": 0.260652299,
+        "leaf_ff": 0.0,
+        "leaf_ohm": 0.0,
+        "pair_delta_ff": 0.622449067,
+        "pj_per_launch": 0.378418753,
+        "row_um2": 0.040358744,
+        "wire_ff": 0.049776569,
+        "wire_um": 0.057717409
+      },
+      "weak": {
+        "cell_um2": 0.0,
+        "data_ff": 0.0,
+        "data_ohm": 0.0,
+        "leaf_ff": 0.308382945,
+        "leaf_ohm": 0.22835262,
+        "pair_delta_ff": 0.0,
+        "pj_per_launch": 0.0,
+        "row_um2": 0.0,
+        "wire_ff": 0.0,
+        "wire_um": 0.0
+      }
+    },
+    "period_ps": 720,
+    "rejected": {
+      "folded": "higher_penalty_or_tiebreak"
+    },
+    "winner": "weak"
+  },
+  "shared": {
+    "corner": "tt",
+    "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+    "models": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+    },
+    "netlist_sha256": "9c10d30368b60c34915006bdcebc84c53bde54f0d1844c8533afe4389d3b2d88",
+    "ngspice": "ngspice-45.2",
+    "offset_ps": 70,
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "source": {
+      "period_ps": 720,
+      "rise_ps": 200,
+      "stop_ps": 7400,
+      "words": [
+        0,
+        65535,
+        511,
+        255,
+        255,
+        21862
+      ]
+    },
+    "step_ps": 5,
+    "vectors_sha256": "e768e1a72acc4d318c2782210f9016ef51aac840d0367acdcff10787bbedf32e"
+  }
+}

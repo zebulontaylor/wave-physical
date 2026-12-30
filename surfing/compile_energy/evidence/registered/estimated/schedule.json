@@ -1,0 +1,93 @@
+{
+  "corner": "tt",
+  "errors": {},
+  "frozen_sha256": "c548276b60b9529f36ab2fcfc84e8e24ad2189b573d8c4c4f5ecf03b15c7640e",
+  "holdout": {
+    "cycles": 2,
+    "deck_sha256": "34f00046626ef32b9272406af579ba566b94c8d11736cc48acc2c8ad97913e6a",
+    "errors": {},
+    "graph_sha256": "34bb5911c5eac0ccf6da19749ff7c8199d1f3a007cef01c3940bda1e00e47bf6",
+    "passed": true,
+    "path": "holdout",
+    "period_ps": 900,
+    "read_delay_ps": 1125,
+    "read_ps": 2925,
+    "results_sha256": "0430d40ee113287bdbb8438a6d5a7264552f6c482172c5c36fbe61fae42a4e30",
+    "samples_sha256": "0ff731f58c15b8b883fda8b568a4212ba243a70f9bad7c0f1102cec16fc7bf4a"
+  },
+  "passed": true,
+  "selected": {
+    "cycles": 2,
+    "period_ps": 900,
+    "read_delay_ps": 1125
+  },
+  "trials": [
+    {
+      "cycles": 2,
+      "deck_sha256": "056f6262c68d76de346eb3bc43a1234aa6d7696c5c08bf25f6996b897b50bed6",
+      "errors": {
+        "capture": "out4 expected 3 edges, saw [(3551.208, 1)]",
+        "read": "wrong or unsettled registered output"
+      },
+      "graph_sha256": "34bb5911c5eac0ccf6da19749ff7c8199d1f3a007cef01c3940bda1e00e47bf6",
+      "passed": false,
+      "path": "trial-0",
+      "period_ps": 720,
+      "period_ranges": [
+        {
+          "cycles": 1,
+          "max_ps": null,
+          "min_ps": 1776
+        },
+        {
+          "cycles": 2,
+          "max_ps": 1171,
+          "min_ps": 891
+        },
+        {
+          "cycles": 3,
+          "max_ps": 582,
+          "min_ps": 596
+        }
+      ],
+      "read_delay_ps": 900,
+      "read_ps": 2340,
+      "results_sha256": "b0fe4372d8252cf912c64629671c346d08866678d8b2ce8eb82d6f0609546ccf",
+      "samples_sha256": "da9ceeff4c45159cb470c2c753ba253a0eed25d2614242568ba5bc2a485c6efe",
+      "transition_bounds": {
+        "clock_slew": [
+          29.345,
+          29.782
+        ],
+        "data_slew": [
+          33.383,
+          33.934
+        ],
+        "end": [
+          1628.1799999999998,
+          8,
+          4
+        ],
+        "start": [
+          1203.2020000000005,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "cycles": 2,
+      "deck_sha256": "d7813a10b13f9453550e0f4f011393eda7ccf1e00814e31c603376ca0f637819",
+      "errors": {},
+      "graph_sha256": "34bb5911c5eac0ccf6da19749ff7c8199d1f3a007cef01c3940bda1e00e47bf6",
+      "passed": true,
+      "path": "trial-1",
+      "period_ps": 900,
+      "read_delay_ps": 1125,
+      "read_ps": 2925,
+      "results_sha256": "03858eac64ba53db83c6a9345ef5e3e5f974fab7098f3c8f2da8ec9b22f208b8",
+      "samples_sha256": "c05df734924c860fcc41ecd491c5a83bc90db8d2b2f62dd80f6d633778e0bb93"
+    }
+  ],
+  "verdict": "pass"
+}

@@ -1,0 +1,106 @@
+{
+  "balance": true,
+  "corner": "tt",
+  "errors": {},
+  "frozen_sha256": "48cf424271bedd2206f72a294d53a4f64f4cebb57af1dbaee9ee2a53764ca428",
+  "holdout": {
+    "cycles": 2,
+    "deck_sha256": "43585c0d8e1173c8f152838683a96f06c29a23535588b69db2b0d46d88de343e",
+    "errors": {},
+    "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+    "launch_slack_ps": 41.207,
+    "passed": true,
+    "path": "holdout",
+    "period_ps": 650,
+    "phase_ps": -185,
+    "qualified": true,
+    "read_delay_ps": 812,
+    "read_ps": 2112,
+    "reserve_ps": 10,
+    "results_sha256": "09049e8acec2fbfc37a6cab6073663ac33dc509584f5861762d1190d80ae4f3f",
+    "samples_sha256": "70bfe65eaa49f77be55059515d3ade51bcb8746335513939117168d1edf9385a"
+  },
+  "passed": true,
+  "selected": {
+    "cycles": 2,
+    "period_ps": 650,
+    "phase_ps": -185,
+    "read_delay_ps": 812
+  },
+  "trials": [
+    {
+      "cycles": 2,
+      "deck_sha256": "a1c4cd23f7fb01b322206abbcbb28261200998aa11ce17b728e9fe52e9be90bd",
+      "errors": {
+        "capture": "bad D or Q at pin_xout1_d, clock 7"
+      },
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "launch_slack_ps": 7.16,
+      "passed": false,
+      "path": "trial-0",
+      "period_ps": 720,
+      "period_ranges": [
+        {
+          "cycles": 1,
+          "max_ps": null,
+          "min_ps": 1005
+        },
+        {
+          "cycles": 2,
+          "max_ps": 661,
+          "min_ps": 506
+        },
+        {
+          "cycles": 3,
+          "max_ps": 327,
+          "min_ps": 339
+        }
+      ],
+      "phase_ps": -144,
+      "qualified": false,
+      "read_delay_ps": 900,
+      "read_ps": 2340,
+      "reserve_ps": 10,
+      "results_sha256": "c8cef46abbd02776f29a4f0fe312eea63e422a322b15b260b3cdef258581decd",
+      "samples_sha256": "4969af23c7289358e3e227f34687c68d98289b52cb3e2890352d98437a3ad36b",
+      "transition_bounds": {
+        "clock_slew": [
+          18.138,
+          19.013
+        ],
+        "data_slew": [
+          31.071,
+          43.22
+        ],
+        "end": [
+          853.8220000000001,
+          4,
+          1
+        ],
+        "start": [
+          693.6829999999973,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "cycles": 2,
+      "deck_sha256": "2b747070872b45a8d40bd1f11cbb3b6391e7b3fadc721670d82c3495edb32666",
+      "errors": {},
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "launch_slack_ps": 41.274,
+      "passed": true,
+      "path": "trial-1",
+      "period_ps": 650,
+      "phase_ps": -185,
+      "qualified": true,
+      "read_delay_ps": 812,
+      "read_ps": 2112,
+      "reserve_ps": 10,
+      "results_sha256": "c95b6e520e751f87e78c40b9f6b437f887537d195c1dcb9f3a4141745230c58a",
+      "samples_sha256": "0f37815e2696b8f99322f3a40e04b5453945647c3bb95e59b49ee992cdf2fe89"
+    }
+  ],
+  "verdict": "pass"
+}

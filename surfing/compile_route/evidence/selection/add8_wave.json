@@ -1,0 +1,192 @@
+{
+  "candidates": {
+    "base": {
+      "audit_sha256": "40d19b2959c03e334ca25babded3a5ec67769fa891f3f8aa18402aa2fb9efdef",
+      "errors": {},
+      "gate_margin_ps": 128.097,
+      "period_ps": 720,
+      "physical": {
+        "data_ff": 15.5743,
+        "data_ohm": 76.93292,
+        "leaf_ff": 29.8173,
+        "leaf_ohm": 45.74663,
+        "pair_delta_ff": 4.64165,
+        "row_um2": 10044.6336,
+        "wire_ff": 1133.661198,
+        "wire_um": 8464.82
+      },
+      "pj_per_launch": 38.65146,
+      "read_ps": 1647,
+      "read_reserve_ps": 214.5,
+      "spef_sha256": "c59f02fe244a2e76a39d13d0015142f85fff32bed075e8734698f4f3d07d935a",
+      "stop_ps": 7400,
+      "time_margin_ps": 79.784,
+      "training_sha256": "4ff9970f297a93096008183e0985c2aa6a74be44b76499f44dc8d37f9af46f19",
+      "verdict": "pass",
+      "voltage_margin_v": 0.15868
+    },
+    "both": {
+      "audit_sha256": "d917831187d902ab3b8abc351c04bcc12f18c81e65df97f49a1d585ecc48b0b9",
+      "errors": {},
+      "gate_margin_ps": 137.18,
+      "period_ps": 720,
+      "physical": {
+        "data_ff": 19.655,
+        "data_ohm": 59.1796,
+        "leaf_ff": 25.2379,
+        "leaf_ohm": 38.82834,
+        "pair_delta_ff": 11.08981,
+        "row_um2": 10044.6336,
+        "wire_ff": 1095.009715,
+        "wire_um": 8311.36
+      },
+      "pj_per_launch": 38.860587,
+      "read_ps": 1642,
+      "read_reserve_ps": 209.5,
+      "spef_sha256": "0b3ef0e2c213570faaacb5d5e90f26d821f7e8fdf8452219be4b33a88aaee5e6",
+      "stop_ps": 7400,
+      "time_margin_ps": 79.532,
+      "training_sha256": "1d5dbd1b61020d431d2169faeb61e1f9ee064a2de6d3fb46b2e6c7cf2adef1f9",
+      "verdict": "pass",
+      "voltage_margin_v": 0.16918
+    },
+    "guides": {
+      "audit_sha256": "6d1cbaee5d1e9d5b45c78bed830ee520412d626cacca813bd77cd3f9c4b93d9b",
+      "errors": {},
+      "gate_margin_ps": 127.961,
+      "period_ps": 720,
+      "physical": {
+        "data_ff": 18.081,
+        "data_ohm": 65.24933,
+        "leaf_ff": 31.7659,
+        "leaf_ohm": 41.64438,
+        "pair_delta_ff": 4.54212,
+        "row_um2": 10044.6336,
+        "wire_ff": 1149.694965,
+        "wire_um": 8516.08
+      },
+      "pj_per_launch": 38.7851033,
+      "read_ps": 1652,
+      "read_reserve_ps": 214.5,
+      "spef_sha256": "34d70e441f4acacde79fa19cab71233b57c17ef7230c8a6ed9249de3db3fd4e7",
+      "stop_ps": 7400,
+      "time_margin_ps": 79.355,
+      "training_sha256": "e0f438cfcca9a3c33225a36ee2dd597c5cabbc46fcdaabfbe15249dd6b677d51",
+      "verdict": "pass",
+      "voltage_margin_v": 0.1552
+    },
+    "placement": {
+      "audit_sha256": "4470143b134a5d87622b1659c3c299642d2c76a764e6d3f5fdade6ad16b7bc40",
+      "errors": {},
+      "gate_margin_ps": 130.333,
+      "period_ps": 720,
+      "physical": {
+        "data_ff": 16.8656,
+        "data_ohm": 70.2623,
+        "leaf_ff": 25.151,
+        "leaf_ohm": 37.29317,
+        "pair_delta_ff": 11.73884,
+        "row_um2": 10044.6336,
+        "wire_ff": 1101.589402,
+        "wire_um": 8350.86
+      },
+      "pj_per_launch": 38.7739928,
+      "read_ps": 1650,
+      "read_reserve_ps": 217.5,
+      "spef_sha256": "9fe16d07392c848ca191323697eefc37fd20dfca66116b3a9b1d70b636208ee4",
+      "stop_ps": 7400,
+      "time_margin_ps": 81.487,
+      "training_sha256": "a83b78f2909f413faef7766b2589d59a344c353dcd036e2b225f244bf16a24cb",
+      "verdict": "pass",
+      "voltage_margin_v": 0.1584
+    }
+  },
+  "objective": {
+    "cost": "(value - minimum) / maximum, zero when constant",
+    "energy": "pj_per_launch only for identical stop_ps",
+    "gate": "passing training sweep",
+    "margin": "maximum time_margin_ps minus one step_ps",
+    "minimize": "period_ps",
+    "order": [
+      "minimum worst penalty",
+      "minimum sum of penalties",
+      "maximum voltage_margin_v",
+      "lexicographic label"
+    ],
+    "version": 1
+  },
+  "read_policy": "continuous",
+  "selection": {
+    "minimum_time_margin_ps": 76.487,
+    "penalties": {
+      "base": {
+        "data_ff": 0.0,
+        "data_ohm": 0.230763631,
+        "leaf_ff": 0.146896515,
+        "leaf_ohm": 0.184788694,
+        "pair_delta_ff": 0.008478691,
+        "pj_per_launch": 0.0,
+        "row_um2": 0.0,
+        "wire_ff": 0.033618903,
+        "wire_um": 0.018020028
+      },
+      "both": {
+        "data_ff": 0.207616383,
+        "data_ohm": 0.0,
+        "leaf_ff": 0.002735638,
+        "leaf_ohm": 0.0335581,
+        "pair_delta_ff": 0.557779985,
+        "pj_per_launch": 0.005381468,
+        "row_um2": 0.0,
+        "wire_ff": 0.0,
+        "wire_um": 0.0
+      },
+      "guides": {
+        "data_ff": 0.127534978,
+        "data_ohm": 0.078896394,
+        "leaf_ff": 0.208239024,
+        "leaf_ohm": 0.095115422,
+        "pair_delta_ff": 0.0,
+        "pj_per_launch": 0.003439045,
+        "row_um2": 0.0,
+        "wire_ff": 0.047565008,
+        "wire_um": 0.024039229
+      },
+      "placement": {
+        "data_ff": 0.065698296,
+        "data_ohm": 0.144056667,
+        "leaf_ff": 0.0,
+        "leaf_ohm": 0.0,
+        "pair_delta_ff": 0.613069094,
+        "pj_per_launch": 0.003153138,
+        "row_um2": 0.0,
+        "wire_ff": 0.005722985,
+        "wire_um": 0.004638284
+      }
+    },
+    "period_ps": 720,
+    "rejected": {
+      "base": "higher_penalty_or_tiebreak",
+      "both": "higher_penalty_or_tiebreak",
+      "placement": "higher_penalty_or_tiebreak"
+    },
+    "winner": "guides"
+  },
+  "shared": {
+    "cells_sha256": "db2cf862500007da0b65cd78227ab8d37c07316b52822f611f8d5c101cfbc48f",
+    "corner": "tt",
+    "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+    "models": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "folded.spice": "2f6060a1f80471c423c27b823303067602e72fcd47e75384789fafec5561616c",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+    },
+    "netlist_sha256": "9c10d30368b60c34915006bdcebc84c53bde54f0d1844c8533afe4389d3b2d88",
+    "ngspice": "ngspice-45.2",
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "profile": "folded",
+    "step_ps": 5,
+    "vectors_sha256": "e768e1a72acc4d318c2782210f9016ef51aac840d0367acdcff10787bbedf32e"
+  }
+}

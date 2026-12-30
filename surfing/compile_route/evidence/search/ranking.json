@@ -1,0 +1,80 @@
+{
+  "candidates": {
+    "replay1": {
+      "audit_sha256": "691bd493ced6879acd70b77fa71299c11f55b3e5973e64fe724a31059edddc54",
+      "errors": {},
+      "gate_margin_ps": 217.033,
+      "period_ps": 640,
+      "physical": {
+        "data_ff": 7.46623,
+        "data_ohm": 35.4369,
+        "leaf_ff": 18.1297,
+        "leaf_ohm": 42.82971,
+        "pair_delta_ff": 2.01219,
+        "row_um2": 4354.176,
+        "wire_ff": 358.104524,
+        "wire_um": 2879.95
+      },
+      "pj_per_launch": 8.9676637,
+      "read_ps": 1070.0,
+      "read_reserve_ps": 210.5,
+      "spef_sha256": "f009bce89487c4a2fbd6b3a9efe558249784dfb8cdefbff9d8fb87dfb84d4cdb",
+      "stop_ps": 6600,
+      "time_margin_ps": 72.711,
+      "training_sha256": "a20982fdbd02eb0b7175e9c9b0411ed3731d7c415d16929c469b48e054c3efce",
+      "verdict": "pass",
+      "voltage_margin_v": 0.16667
+    }
+  },
+  "objective": {
+    "cost": "(value - minimum) / maximum, zero when constant",
+    "energy": "pj_per_launch only for identical stop_ps",
+    "gate": "passing training sweep",
+    "margin": "maximum time_margin_ps minus one step_ps",
+    "minimize": "period_ps",
+    "order": [
+      "minimum worst penalty",
+      "minimum sum of penalties",
+      "maximum voltage_margin_v",
+      "lexicographic label"
+    ],
+    "version": 1
+  },
+  "read_policy": "quantized",
+  "selection": {
+    "minimum_time_margin_ps": 67.711,
+    "penalties": {
+      "replay1": {
+        "data_ff": 0.0,
+        "data_ohm": 0.0,
+        "leaf_ff": 0.0,
+        "leaf_ohm": 0.0,
+        "pair_delta_ff": 0.0,
+        "pj_per_launch": 0.0,
+        "row_um2": 0.0,
+        "wire_ff": 0.0,
+        "wire_um": 0.0
+      }
+    },
+    "period_ps": 640,
+    "rejected": {},
+    "winner": "replay1"
+  },
+  "shared": {
+    "cells_sha256": "ba309ff773d5650813a148d9bf04067703bfa679356861dba1f7064633dc5dd0",
+    "corner": "tt",
+    "graph_sha256": "5a909e787249ac4dd20cadf8b4e9b89c8cab21f65d4e8b3b559bd72ba604b34b",
+    "models": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "folded.spice": "2f6060a1f80471c423c27b823303067602e72fcd47e75384789fafec5561616c",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+    },
+    "netlist_sha256": "a922df4128405d2a095da05ea3cda2b4d8e33758fb85ad0631dd820b8a50eaae",
+    "ngspice": "ngspice-45.2",
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "profile": "folded",
+    "step_ps": 5,
+    "vectors_sha256": "dd51cadcdd81062c5898d5bd56d5e77083f3ff18ca677e02720cd3dd4c5041b4"
+  }
+}

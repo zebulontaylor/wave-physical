@@ -1,0 +1,346 @@
+{
+  "fec_pow15_wave": {
+    "attempts": [
+      {
+        "acquired_utc": "2026-12-29T03:57:16.698+00:00",
+        "detour_limit_ff": 50.0,
+        "drt_iterations": 32,
+        "exit_code": 1,
+        "failure_type": "ValueError",
+        "metrics": {
+          "drc_iterations": [],
+          "errors": [
+            "[ERROR GRT-0116] Global routing finished with congestion. Check the congestion regions in the DRC Viewer."
+          ],
+          "final_congestion": {
+            "Total": {
+              "demand": 14283,
+              "max_h": 10,
+              "max_v": 5,
+              "overflow": 524,
+              "resource": 30660,
+              "usage_pct": 46.59
+            },
+            "li1": {
+              "demand": 0,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 0,
+              "usage_pct": 0.0
+            },
+            "met1": {
+              "demand": 137,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 4943,
+              "usage_pct": 2.77
+            },
+            "met2": {
+              "demand": 3340,
+              "max_h": 1,
+              "max_v": 2,
+              "overflow": 24,
+              "resource": 8258,
+              "usage_pct": 40.45
+            },
+            "met3": {
+              "demand": 7358,
+              "max_h": 7,
+              "max_v": 1,
+              "overflow": 448,
+              "resource": 9968,
+              "usage_pct": 73.82
+            },
+            "met4": {
+              "demand": 2808,
+              "max_h": 0,
+              "max_v": 2,
+              "overflow": 21,
+              "resource": 6334,
+              "usage_pct": 44.33
+            },
+            "met5": {
+              "demand": 640,
+              "max_h": 2,
+              "max_v": 0,
+              "overflow": 31,
+              "resource": 1157,
+              "usage_pct": 55.32
+            }
+          },
+          "peak_memory_mb": 94.88,
+          "warnings": {
+            "DRT-0349": 10,
+            "GRT-0230": 1,
+            "IFP-0028": 1,
+            "ORD-0046": 2
+          }
+        },
+        "openroad_seconds": 81.5377,
+        "phase": "openroad",
+        "placement": {
+          "cell_area_um2": 23668.9504,
+          "physical_cells": 1125,
+          "placed_core_area_um2": 47190.2592,
+          "rows": 46,
+          "sites_per_row": 449,
+          "utilization": 0.5015643
+        },
+        "queue_seconds": 221.2762,
+        "recipe": {
+          "optimize": true,
+          "seed": 37,
+          "utilization": 0.55
+        },
+        "released_utc": "2026-12-29T03:58:38.235+00:00",
+        "retryable": true,
+        "sha256": {
+          "execution.json": "774a2a8aecab73e2f64ff00a6ecb9f61dc353b1e50d24446e32b2a75364d560b",
+          "graph.json": "5b8fc68fb872d1c81447c8f120db191fa071028a11814430044d818e5a3344e2",
+          "openroad.log": "55913c5858932909ecc13094e24642fa61d96dff85f9c23f7c59f80ae49e9c7c",
+          "placement.tcl": "335fa4bee37840223cbb5bfec9b02fe7b41ec44c5655b8ebac591dae08d59c84",
+          "preflight.json": "d3ba6749f9a63f2f65e1ca3f30e3db0076cbf42a3975bb523239ad4a069722c1"
+        },
+        "started_utc": "2026-12-29T03:53:35.422+00:00",
+        "status": "failed",
+        "timeout_seconds": 1800,
+        "workload": {
+          "abutting_pairs": 657,
+          "cells": 1125,
+          "longest_run": 10,
+          "pin_access_seconds": 74
+        }
+      },
+      {
+        "acquired_utc": "2026-12-29T03:59:58.330+00:00",
+        "detour_limit_ff": 50.0,
+        "drt_iterations": 32,
+        "exit_code": 42,
+        "failure_type": "DetourError",
+        "metrics": {
+          "drc_iterations": [],
+          "errors": [],
+          "final_congestion": {
+            "Total": {
+              "demand": 13001,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 33971,
+              "usage_pct": 38.27
+            },
+            "li1": {
+              "demand": 0,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 0,
+              "usage_pct": 0.0
+            },
+            "met1": {
+              "demand": 770,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 5639,
+              "usage_pct": 13.65
+            },
+            "met2": {
+              "demand": 2681,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 9273,
+              "usage_pct": 28.91
+            },
+            "met3": {
+              "demand": 5903,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 10926,
+              "usage_pct": 54.03
+            },
+            "met4": {
+              "demand": 3021,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 6841,
+              "usage_pct": 44.16
+            },
+            "met5": {
+              "demand": 626,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 1292,
+              "usage_pct": 48.45
+            }
+          },
+          "peak_memory_mb": 95.14,
+          "warnings": {
+            "DRT-0349": 10,
+            "GRT-0008": 1,
+            "IFP-0028": 1,
+            "ORD-0046": 2
+          }
+        },
+        "openroad_seconds": 74.233,
+        "phase": "openroad",
+        "placement": {
+          "cell_area_um2": 23668.9504,
+          "physical_cells": 1125,
+          "placed_core_area_um2": 52630.4768,
+          "rows": 48,
+          "sites_per_row": 478,
+          "utilization": 0.4497195
+        },
+        "queue_seconds": 46.093,
+        "recipe": {
+          "optimize": true,
+          "seed": 38,
+          "utilization": 0.47826086956521746
+        },
+        "released_utc": "2026-12-29T04:01:12.563+00:00",
+        "retryable": true,
+        "screen": {
+          "flagged": 36,
+          "sha256": "daa0f39b13e1cc7f3346e354b7d63a814ea868522ba7072dc99ed4fbf222c8e6"
+        },
+        "sha256": {
+          "execution.json": "082ec4d3646fa1832a9ad1dab7c7bee6a7f70392ff93f339da9db5e7345d8f6d",
+          "graph.json": "549e8c553f754b8708abb0ae1a4ad638183450bdef917d4881b7f458ac221d4e",
+          "openroad.log": "aaadf67e0883df0f2ac47ab47e15348b58f0ad749b87d87b0de4c5371ad7dede",
+          "placement.tcl": "adfb326cd6e52058bbbd225a280ae6e1f41da212425ced126096ab9bc0956a6e",
+          "preflight.json": "0ded5339c6b97c4713ef5a0b72afb532ee0c96acd2d11c602707ba5051ce763b"
+        },
+        "started_utc": "2026-12-29T03:59:12.237+00:00",
+        "status": "failed",
+        "timeout_seconds": 1800,
+        "workload": {
+          "abutting_pairs": 597,
+          "cells": 1125,
+          "longest_run": 10,
+          "pin_access_seconds": 66
+        }
+      },
+      {
+        "acquired_utc": "2026-12-29T04:02:30.240+00:00",
+        "detour_limit_ff": 50.0,
+        "drt_iterations": 32,
+        "exit_code": 1,
+        "failure_type": "ValueError",
+        "metrics": {
+          "drc_iterations": [],
+          "errors": [
+            "[ERROR GRT-0116] Global routing finished with congestion. Check the congestion regions in the DRC Viewer."
+          ],
+          "final_congestion": {
+            "Total": {
+              "demand": 14133,
+              "max_h": 11,
+              "max_v": 8,
+              "overflow": 807,
+              "resource": 41589,
+              "usage_pct": 33.98
+            },
+            "li1": {
+              "demand": 0,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 0,
+              "usage_pct": 0.0
+            },
+            "met1": {
+              "demand": 100,
+              "max_h": 0,
+              "max_v": 0,
+              "overflow": 0,
+              "resource": 7920,
+              "usage_pct": 1.26
+            },
+            "met2": {
+              "demand": 3399,
+              "max_h": 1,
+              "max_v": 3,
+              "overflow": 122,
+              "resource": 11905,
+              "usage_pct": 28.55
+            },
+            "met3": {
+              "demand": 7050,
+              "max_h": 5,
+              "max_v": 1,
+              "overflow": 495,
+              "resource": 12479,
+              "usage_pct": 56.49
+            },
+            "met4": {
+              "demand": 2900,
+              "max_h": 2,
+              "max_v": 3,
+              "overflow": 120,
+              "resource": 7840,
+              "usage_pct": 36.99
+            },
+            "met5": {
+              "demand": 684,
+              "max_h": 3,
+              "max_v": 1,
+              "overflow": 70,
+              "resource": 1445,
+              "usage_pct": 47.34
+            }
+          },
+          "peak_memory_mb": 95.42,
+          "warnings": {
+            "DRT-0349": 10,
+            "GRT-0230": 1,
+            "IFP-0028": 1,
+            "ORD-0046": 2
+          }
+        },
+        "openroad_seconds": 99.5477,
+        "phase": "openroad",
+        "placement": {
+          "cell_area_um2": 23668.9504,
+          "physical_cells": 1125,
+          "placed_core_area_um2": 61258.752,
+          "rows": 52,
+          "sites_per_row": 510,
+          "utilization": 0.3863766
+        },
+        "queue_seconds": 43.0751,
+        "recipe": {
+          "optimize": true,
+          "seed": 39,
+          "utilization": 0.4230769230769231
+        },
+        "released_utc": "2026-12-29T04:04:09.787+00:00",
+        "retryable": true,
+        "sha256": {
+          "execution.json": "31bc2ee92e7090e65b853ea7c6027e4567d98b9aea6ccd2b79ade4bc358ee5a9",
+          "graph.json": "f916533989601e744516ba7681d31cd479c54630899d089aaf32205abcc155e7",
+          "openroad.log": "9e61d21175333426c0b0d839fb5576d6636f5514df3e0262d8685543336b79d8",
+          "placement.tcl": "7f442eea00d62139f430ac7ca8e806479a94fb3655038a3f64720777e1f9b16e",
+          "preflight.json": "c70c166c1d0a84b8c606e48bddf3296d10a04dfef7183bc2241d37e1eb7a5b78"
+        },
+        "started_utc": "2026-12-29T04:01:47.164+00:00",
+        "status": "failed",
+        "timeout_seconds": 1800,
+        "workload": {
+          "abutting_pairs": 839,
+          "cells": 1125,
+          "longest_run": 14,
+          "pin_access_seconds": 87
+        }
+      }
+    ],
+    "budget": 3,
+    "status": "failed"
+  }
+}
