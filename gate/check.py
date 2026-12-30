@@ -17,6 +17,10 @@ from vcs import gate_cases
 WIDTHS = {"parity_wave": (64, 0, 1),
           "small_hd_wave": (24, 0, 8), "small_hd_pipe": (24, 12, 8),
           "dot4_wave": (32, 0, 10), "dot4csa_wave": (32, 0, 10),
+          "dot4csa_pipe": (32, 4, 10),
+          "dot4csa_low3_pipe": (32, 3, 10),
+          **{f"dot4csa_{variant}_wave": (32, 0, 10)
+             for variant in ("group", "sym", "group_sym", "mux", "group_mux")},
           "dot4compact_wave": (32, 0, 10),
           "dot4_pipe": (32, 32, 10), "dot4cut_pipe": (32, 22, 10),
           "tiled_wave": (64, 0, 40), "tiledcsa_wave": (64, 0, 40),
@@ -284,6 +288,8 @@ def check_hashes(logs, manifest, hashes, cases):
 def banks(folder, manifest):
     """Check custom bank order and load answers before opening any simulator logs."""
     if "custom" not in manifest:
+        if manifest["top"] == "dot4csa_wave" and manifest.get("storage") in ("latch", "fall"):
+            return (32, 10, 10), None
         return WIDTHS[manifest["top"]], None
     root = Path(__file__).resolve().parents[1]
     if str(root) not in sys.path:

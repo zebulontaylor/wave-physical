@@ -120,7 +120,7 @@ def identity(source):
 
 
 def generate(source_name, name, specs, expect, power=False, probes=(), phase_ps=0, drive_launch=False,
-             high_ps=None, prefix=None):
+             high_ps=None, prefix=None, midpoint_phase=False):
     source, out = directory(source_name), directory(name)
     info = identity(source)
     k = info["depth"]["nominal"] if expect is None else expect
@@ -132,6 +132,8 @@ def generate(source_name, name, specs, expect, power=False, probes=(), phase_ps=
     require(1 <= k <= 16 and len(set(specs)) == len(specs), "invalid capture depth or duplicate case")
     if phase_ps:
         require(all(abs(phase_ps) < period for _, period, _ in cases), "offset must be below a period")
+        if midpoint_phase:
+            info["depth"]["phase_bank"] = "middle"
         info["depth"].update(phase_ps=phase_ps, synthetic_source=source_name, base_sdf_sha256={})
     if drive_launch:
         info["depth"]["drive_launch"] = True

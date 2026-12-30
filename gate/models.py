@@ -35,7 +35,12 @@ def _conditions(inputs, function):
         return {(pin, "positive_unate" if pin in literals else "negative_unate"): ""
                 for pin in inputs}
 
-    # Only XOR and XNOR have two senses per input in the arithmetic netlist.
+    # Selecting A1 instead of A0 reverses the output sense on an inverting mux.
+    if inputs == ["A0", "A1", "S"] and function == "(!A0&!S) | (!A1&S)":
+        return {("A0", "negative_unate"): "", ("A1", "negative_unate"): "",
+                ("S", "negative_unate"): "A0 == 1'b0 && A1 == 1'b1",
+                ("S", "positive_unate"): "A0 == 1'b1 && A1 == 1'b0"}
+
     # Recognize their full minterm sets before attaching parity conditions.
     if len(inputs) not in (2, 3):
         raise ValueError(f"unsupported mixed polarity function {function}")

@@ -9,8 +9,15 @@ from preflight import require
 
 def shifted(sdf, info, phase_ps):
     """Shift both polarities at the leaf wires, leaving the routed data delays untouched."""
-    require(info["top"] == "tiledcompact_wave" and phase_ps != 0, "phase experiment requires a wave")
-    selected = set(info["captures" if phase_ps > 0 else "launches"])
+    outer = info["launches"] + info["captures"]
+    if info.get("depth", {}).get("phase_bank") == "middle":
+        require(info["top"] == "tiledcompact_pipe" and info["middles"] and phase_ps != 0,
+                "midpoint shift requires a registered cut")
+        # For an earlier midpoint, delay both outside banks equally so all SDF delays stay positive.
+        selected = set(info["middles"] if phase_ps > 0 else outer)
+    else:
+        require(info["top"] == "tiledcompact_wave" and phase_ps != 0, "phase experiment requires a wave")
+        selected = set(info["captures" if phase_ps > 0 else "launches"])
     offset = abs(phase_ps) * 1000
     seen = set()
 
@@ -35,7 +42,7 @@ def shifted(sdf, info, phase_ps):
     pattern = r"(\(INTERCONNECT \S+ (\w+)/CLK )\(([^()]+)\) \(([^()]+)\)\)"
     output = re.sub(pattern, wire, sdf)
     require(seen == selected, "missing clock leaf")
-    names = info["captures"] + info["launches"]
+    names = outer + info.get("middles", [])
     actual = clock_insertions(output, names)
     base = clock_insertions(sdf, names)
     require(all(actual[n] == base[n] + (offset if n in selected else 0) for n in names),

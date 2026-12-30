@@ -57,6 +57,10 @@ DESIGNS = {
     "dot4_pipe": (["a", "b"], 16, "sum", 10, DOT),
     "dot4cut_pipe": (["a", "b"], 16, "sum", 10, DOT),
     "dot4csa_wave": (["a", "b"], 16, "sum", 10, DOT),
+    "dot4csa_pipe": (["a", "b"], 16, "sum", 10, DOT),
+    "dot4csa_low3_pipe": (["a", "b"], 16, "sum", 10, DOT),
+    **{f"dot4csa_{variant}_wave": (["a", "b"], 16, "sum", 10, DOT)
+       for variant in ("group", "sym", "group_sym", "mux", "group_mux")},
     "dot4compact_wave": (["a", "b"], 16, "sum", 10, DOT),
     "tiled_wave": (["rows", "cols"], 32, "sums", 40, TILE),
     "tiledcsa_wave": (["rows", "cols"], 32, "sums", 40, TILE),
@@ -184,7 +188,7 @@ def bench(name, info, clock=None, setup=None, annotations=None, finish=""):
 def delays(raw, cells, captures, verilog):
     """Check the input pin and propagation path inventory before dropping timing checks."""
     model = dict(re.findall(r"module (\w+)\((.*?)endmodule", verilog, re.S))
-    outputs = {"Q", "X", "Y"}
+    outputs = {"Q", "X", "Y", "HI"}
     drivers = {net: f"{inst}/{pin}" for inst, (_, pins) in cells.items()
                for pin, net in pins.items() if pin in outputs}
     wires = {(drivers.get(net, net), f"{inst}/{pin}") for inst, (_, pins) in cells.items()
@@ -197,8 +201,10 @@ def delays(raw, cells, captures, verilog):
     sdf = re.sub(r"    \(INTERCONNECT \S+/Q [^ /]+ .*\n", "", raw)
     sdf, checks = re.subn(r"  \(TIMINGCHECK\n.*?\n  \)\n", "", sdf, flags=re.S)
     sdf = sdf.replace("(IOPATH CLK Q ", "(IOPATH (posedge CLK) Q ")
-    flops = sum(kind.startswith(PREFIX + "dfxtp_") for kind, _ in cells.values())
-    if (checks != flops or sdf.count("(IOPATH (posedge CLK) Q ") != flops or
+    rising = sum(kind.startswith(PREFIX + "dfxtp_") for kind, _ in cells.values())
+    flops = rising + sum(kind in {PREFIX + "dfrtn_1", PREFIX + "dlxtp_1"}
+                         for kind, _ in cells.values())
+    if (checks != flops or sdf.count("(IOPATH (posedge CLK) Q ") != rising or
             sdf.count("(INTERCONNECT ") != len(wires) or "(TIMINGCHECK" in sdf):
         raise ValueError("incorrect flop, timing check or wire coverage")
     instances = {}
@@ -216,10 +222,10 @@ def delays(raw, cells, captures, verilog):
     omitted = []
     for inst, (kind, pins) in cells.items():
         section = instances.pop(inst, "")
-        arcs = Counter(re.findall(r"(?:if \(([^)]+)\) )?\((?:posedge )?(\w+) => \(?(\w+)",
+        arcs = Counter(re.findall(r"(?:if \(([^)]+)\) )?\((?:(?:pos|neg)edge )?(\w+) => \(?(\w+)",
                                   model[kind]))
         exported = Counter(re.findall(r"(?:\(COND ([^\n]+)\s+)?"
-                                      r"\(IOPATH (?:\(posedge )?(\w+)\)? (\w+)", section))
+                                      r"\(IOPATH (?:\((?:pos|neg)edge )?(\w+)\)? (\w+)", section))
         if (arcs != exported or section.count("(COND ") != model[kind].count("if (")
                 or (section and f'(CELLTYPE "{kind}")' not in section)):
             raise ValueError(f"{inst}: inconsistent cell type, conditions or arcs {arcs} vs {exported}")

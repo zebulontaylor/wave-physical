@@ -54,9 +54,15 @@ def intermediates(lines, info, clocks, rows, uncertainty, period_fs):
         reports[name] = (setup, hold)
     require(set(names) == reports.keys(), "incomplete midpoint coverage")
     result = []
-    for i, width in enumerate(info["depth"]["stage_widths"][1:-1], 1):
+    widths = info["depth"]["stage_widths"][1:-1]
+    require(len(names) == len(stages) and all(1 <= age <= len(widths) for age in stages),
+            "midpoint age outside the stage map")
+    for i, width in enumerate(widths, 1):
         bank = [name for name, stage in zip(names, stages) if stage == i]
         require(len(bank) == width, f"stage {i} width differs from mapped cut")
+        # Two waves can share a section. There is no physical bank on the intervening edge.
+        if not width:
+            continue
         record = dict(stage=i, flops=width, captures=width * words)
         for side, idx in (("setup", 0), ("hold", 1)):
             slack, pin = min((reports[name][idx], name) for name in bank)

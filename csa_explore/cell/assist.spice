@@ -1,0 +1,22 @@
+* Use the SKY130 HD HVT PMOS and isolated diffusion estimates from surfing/reference.
+* Each finger has the dimensions of one inv_1. The weak driver uses the
+* narrower devices of the latch input inverter.
+.subckt up d g s vdd w=1
+Mp d g s vdd sky130_fd_pr__pfet_01v8_hvt__model w={w} l=0.15
++ ad={0.29*w} as={0.29*w} pd={2*(0.29+w)} ps={2*(0.29+w)}
++ nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1
+.ends
+
+.subckt invert d y vdd wn=0.65 wp=1
+Xn y d 0 ndev w={wn}
+Xp y d vdd vdd up w={wp}
+.ends
+
+* One tri-state finger. The data devices face the common node, so opening
+* the assist stack must also charge or discharge its two internal nodes.
+.subckt finger d gate_n enable y vdd
+Xp0 p gate_n vdd vdd up
+Xp1 y d p vdd up
+Xn0 y d n ndev w=0.65
+Xn1 n enable 0 ndev w=0.65
+.ends

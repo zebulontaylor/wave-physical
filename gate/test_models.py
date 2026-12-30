@@ -65,6 +65,16 @@ class ModelsTest(unittest.TestCase):
                     self.assertIn(f"if ({label}) ({pin} => {output}) = (1, 1);", model)
                 self.assertEqual(re.sub(r'\n +sdf_cond : ".*?";', '', tagged), text)
 
+    def test_inverting_mux_select_senses(self):
+        text = cell("mux2i_1", ["A0", "A1", "S"], "Y", "(!A0&!S) | (!A1&S)",
+                    [("A0", "negative"), ("A1", "negative"), ("S", "negative"), ("S", "positive")])
+        tagged, model = self.generate(text, "mux2i_1")
+        labels = re.findall(r'sdf_cond : "(.*?)";', tagged)
+        self.assertEqual(labels, ["A0 == 1'b0 && A1 == 1'b1", "A0 == 1'b1 && A1 == 1'b0"])
+        for label in labels:
+            self.assertIn(f"if ({label}) (S => Y)", model)
+        self.assertEqual(model.count("=>"), 4)
+
     def test_clock_loads_delay_and_mixed_input_polarities(self):
         text = (cell("diode_2", ["DIODE"], None, None, [])
                 + cell("clkinv_4", ["A"], "Y", "(!A)", [("A", "negative")])

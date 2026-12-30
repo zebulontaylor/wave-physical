@@ -6,13 +6,26 @@ import unittest
 from unittest.mock import patch
 
 import archive
-from check_depth import filled, pins
+from check_depth import filled, intermediates, pins
 from phase import aperture, shifted
 from preflight import read
 from prepare_depth import bench, stages
 
 
 class DepthTest(unittest.TestCase):
+    def test_two_waves_on_each_side_of_a_bank(self):
+        depth = dict(stage_widths=[64, 0, 1, 0, 40], middle_stages=[2])
+        info = dict(middles=["mid"], words=3, depth=depth)
+        first = pins.FIRST_SOURCE_FS
+        rows = {f"mid/D:{edge}": {"hold_ps": 0} for edge in ("rise", "fall")}
+        lines = [f"MID 0 {first} {first + 6000000} 3 18000 29000"]
+        args = lines, info, {"mid": 0}, rows, 20, 1500000
+        bank, = intermediates(*args)
+        self.assertEqual((bank["stage"], bank["captures"]), (2, 3))
+        depth["stage_widths"] = [64, 1, 0, 0, 40]
+        with self.assertRaisesRegex(ValueError, "width differs"):
+            intermediates(*args)
+
     def test_stage_ids_are_physical_ages(self):
         design = dict(top="tiledcompact_pipe", middles=["m2_0", "m1_1", "m1_0"])
         plan = dict(pipeline_cycles=3, stage_widths=[64, 2, 1, 40])
@@ -39,6 +52,18 @@ class DepthTest(unittest.TestCase):
                     self.assertEqual(row, result[i])
         with self.assertRaisesRegex(ValueError, "missing clock"):
             shifted(sdf.replace("src/CLK", "other/CLK"), info, -2)
+
+    def test_midpoint_phase_keeps_outer_clock_difference(self):
+        names = ["src", "mid", "dst"]
+        info = dict(top="tiledcompact_pipe", captures=["dst"], launches=["src"],
+                    middles=["mid"], depth={"phase_bank": "middle"})
+        delay = "(0.001000:0.001500:0.002000)"
+        sdf = "(TIMESCALE 1ns)\n" + "\n".join(
+            f"(INTERCONNECT clk {name}/CLK {delay} {delay})" for name in names)
+        for phase in (17, -24):
+            times = pins.clock_insertions(shifted(sdf, info, phase), names)
+            self.assertEqual(times["mid"] - times["src"], phase * 1000)
+            self.assertEqual(times["src"], times["dst"])
 
     def test_drive_anchor_preserves_capture_phase_check(self):
         first = pins.FIRST_SOURCE_FS

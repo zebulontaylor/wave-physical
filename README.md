@@ -1,5 +1,7 @@
 # Screen a wave-pipelined region
 
+The [4×4 weight-stationary array](../wave-lab/reports/ws4/README.md) compares registers at every PE, at 2×2 and 4×4 group boundaries, and inside pipelined column dots.
+
 The [INT8 array comparison](../wave-lab/reports/int8/fast24/README.md) routes a registered systolic array and a single-rail version with pulsed multiplier banks. It tests one lane and two interleaved copies of each layout.
 
 Compare two implementations of the same logic with one input launch per clock.

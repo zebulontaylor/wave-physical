@@ -1,0 +1,99 @@
+`timescale 1ps/1fs
+module power_tb;
+    localparam int period_ps = @PERIOD@;
+    localparam int Length = @LENGTH@, Matrices = @MATRICES@;
+    localparam int Words = Matrices * Length, Latency = @LATENCY@;
+    localparam int ResetCycles = 8;
+    localparam int WeightRows = 4;
+
+    logic clk = 0, rst = 1;
+    logic w_load = 0, in_valid = 0, in_first = 0, in_last = 0;
+    logic [15:0] w_in = 0, a = 0;
+    wire [15:0] a_east;
+    wire out_valid;
+    wire [1:0] out_col;
+    wire [15:0] out_sum;
+
+    // First 4 entries hold stationary weight rows; remaining Words hold {sum3,sum2,sum1,sum0,a}.
+    logic [79:0] vectors [0:WeightRows+Words-1];
+    bit ready;
+    int results;
+
+@PULSES@
+    ws4_array dut(
+        .clk, .rst, .w_load, .w_in,
+        .in_valid, .in_first, .in_last, .a,
+        .a_east, .out_valid, .out_col, .out_sum@PORTS@
+    );
+
+    function automatic longint now_fs();
+        return longint'($realtime * 1000.0);
+    endfunction
+
+    initial begin
+        #(period_ps);
+        forever begin
+            clk = ~clk;
+            #(period_ps / 2.0);
+        end
+    end
+
+    initial begin
+        $sdf_annotate("../gate/@TRIAL@/power.sdf", dut, , , "MAXIMUM");
+        $readmemh("vectors.hex", vectors);
+        repeat (ResetCycles) @(negedge clk);
+        rst = 0;
+        // Load 4 stationary weight rows.
+        w_load = 1;
+        for (int r = 0; r < WeightRows; r++) begin
+            w_in = vectors[r][15:0];
+            @(negedge clk);
+        end
+        w_load = 0;
+        w_in = 0;
+        // Stream Words consecutive activation vectors (16 MACs/cycle, zero bubbles).
+        in_valid = 1;
+        for (int i = 0; i < Words; i++) begin
+            in_first = (i % Length == 0);
+            in_last  = (i % Length == Length - 1);
+            a = vectors[WeightRows + i][15:0];
+            @(negedge clk);
+        end
+        in_valid = 0;
+        in_first = 0;
+        in_last  = 0;
+    end
+
+    initial begin
+        int m_idx, c_idx;
+        logic [15:0] expected;
+        results = $fopen("results.log", "w");
+        if (!results) $fatal(1, "Cannot open results.log");
+        wait (!rst);
+        // Skip the 4 weight-load rising edges.
+        repeat (WeightRows) @(posedge clk);
+        for (int i = 0; i < Words + Latency + 4; i++) begin
+            @(posedge clk);
+            if (i == @WINDOW_EDGE@) ready = 1;
+            #(0.85 * period_ps);
+            // Col c of matrix m appears at edge m*Length + (Length-1) + Latency + c.
+            if (i >= Latency + Length - 1 && ((i - (Latency + Length - 1)) % Length) < 4
+                    && ((i - (Latency + Length - 1)) / Length) < Matrices) begin
+                m_idx = (i - (Latency + Length - 1)) / Length;
+                c_idx = (i - (Latency + Length - 1)) % Length;
+                expected = vectors[WeightRows + m_idx * Length + Length - 1][16 + 16*c_idx +: 16];
+                if (out_valid !== 1'b1 || out_col !== c_idx[1:0] || out_sum !== expected)
+                    $fatal(1, "Edge %0d m=%0d c=%0d got v=%b col=%0d sum=%h expected %h",
+                           i, m_idx, c_idx, out_valid, out_col, out_sum, expected);
+                $fdisplay(results, "%0d %0d %04x", i, out_col, out_sum);
+            end else begin
+                if (out_valid !== 1'b0)
+                    $fatal(1, "Unexpected out_valid=%b at edge %0d", out_valid, i);
+            end
+        end
+        $fclose(results);
+        $display("PASS power_tb period_ps=%0d checked=%0d", period_ps, Matrices);
+        $finish;
+    end
+@ACTIVITY@
+endmodule
