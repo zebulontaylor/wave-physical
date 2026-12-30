@@ -1,0 +1,158 @@
+{
+  "annotation": {
+    "loaded": 674,
+    "resistors": 1414,
+    "ground_ff": 4101.743772,
+    "coupling_caps": 0,
+    "prediction_sha256": "d40a277cfcccc9a869720f823759276a8ec7748d982d5e74ad2fe865cdd78a6a",
+    "route": "factor_folded",
+    "graph_sha256": "411b69b5da061a03a97851fac6cc44506b94e4851d0128848d619e1f659af2a9",
+    "commands_sha256": "46ae68e0666b78e27f4c84f9bf1e0f50b3dea5eb1e3a3da55ec209994ca9c24c",
+    "seed_sha256": "15b37425132c229ca99fa1bf78a4631cf98f4037a34b49f56220fe100d80f86b",
+    "preview": {
+      "core_um": 136.0,
+      "rows": 24,
+      "sites_per_row": 295,
+      "placed_core_area_um2": 17716.992,
+      "utilization": 0.5672316,
+      "commands_sha256": "46ae68e0666b78e27f4c84f9bf1e0f50b3dea5eb1e3a3da55ec209994ca9c24c"
+    },
+    "ladder": {
+      "changed": 24,
+      "area_um2": 0,
+      "widths_nm": [
+        550,
+        550,
+        800,
+        950,
+        950,
+        800,
+        700,
+        700,
+        950,
+        700,
+        550,
+        500
+      ]
+    },
+    "generated_masters": 340,
+    "variant": "folded",
+    "cell_area_um2": 10049.6384,
+    "model": "placement",
+    "logic_graph_sha256": "7b18448311782f9cd8983ddc330732bac72b4558812f7d28694698bbeef2a4a8"
+  },
+  "source": {
+    "rise_ps": 200,
+    "period_ps": 720,
+    "words": [
+      0,
+      4294967295,
+      201976051,
+      3083770367,
+      4221873135,
+      4221873135
+    ],
+    "stop_ps": 6200
+  },
+  "data_offset_ps": 70,
+  "corner": "tt",
+  "ngspice": "ngspice-45.2",
+  "step_ps": 5,
+  "samples_sha256": "8a24ec56692c77b7a53d11d402dff7ac80d6ff567091e28f1878f18abd4171a1",
+  "deck_sha256": "c7211b1b2beae2bffe24a55e637080aab5cb570df380fc678da5f774c93f3b6d",
+  "includes_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "folded.spice": "2f6060a1f80471c423c27b823303067602e72fcd47e75384789fafec5561616c",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+    "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+  },
+  "coverage": {
+    "drivers": 273,
+    "gate_input_pairs": 501,
+    "receivers": 10,
+    "transmitters": 32,
+    "gates": {
+      "sand": 70,
+      "sbuf": 25,
+      "sxor": 6,
+      "smaj": 54,
+      "sxor3": 54
+    },
+    "assists": 241
+  },
+  "verdict": "pass",
+  "errors": {},
+  "data_extrema": {
+    "lowest_peak": {
+      "v": 1.79374,
+      "pin": "n220",
+      "pulse_on_pin": 2
+    },
+    "highest_trough": {
+      "v": 0.00986,
+      "pair": [
+        "pin_xg248_at",
+        "pin_xg248_af"
+      ],
+      "after_event": 2
+    }
+  },
+  "guarded_read_ps": [
+    1920,
+    1940,
+    1960
+  ],
+  "common_q_bands_ps": [
+    [
+      1777.5,
+      2057.5
+    ]
+  ],
+  "inputs_at_half_supply": {
+    "incomplete": [],
+    "all": {
+      "events": 1254,
+      "overlap": {
+        "ps": 216.724,
+        "gate": 247,
+        "word": 4
+      },
+      "gap": {
+        "ps": 12.211,
+        "gate": 269,
+        "word": 1
+      }
+    },
+    "same_tap": {
+      "events": 30,
+      "overlap": {
+        "ps": 230.021,
+        "gate": 252,
+        "word": 4
+      },
+      "gap": {
+        "ps": 57.498,
+        "gate": 252,
+        "word": 1
+      }
+    }
+  },
+  "energy_per_launch_pj": 65.148589,
+  "first_error": {},
+  "min_hold_ps": 212.559,
+  "min_setup_ps": 97.146,
+  "tx_lead_ps": 70.392,
+  "products_lead_ps": -36.189,
+  "min_old_arithmetic_high": 56,
+  "min_old_arithmetic_pending": 15,
+  "min_tx_before_last_old_output_ps": 314.061,
+  "required_read_ps": 1960,
+  "read_words": [
+    0,
+    900,
+    123,
+    552,
+    471,
+    471
+  ]
+}

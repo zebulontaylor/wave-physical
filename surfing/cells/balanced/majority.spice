@@ -1,0 +1,18 @@
+* Each rail's three evaluation paths share a current-limiting NMOS.
+.subckt mpair g a b tail
+Xtop g a mid ndev w=1.5
+Xbot mid b tail ndev w=1.5
+.ends
+
+.subckt smaj at af bt bf ct cf fast yt yf vdd
+Xabt gt at bt tt mpair
+Xbct gt bt ct tt mpair
+Xcat gt ct at tt mpair
+Xabf gf af bf tf mpair
+Xbcf gf bf cf tf mpair
+Xcaf gf cf af tf mpair
+Xft tt vdd 0 ndev w=1.1
+Xff tf vdd 0 ndev w=1.1
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends

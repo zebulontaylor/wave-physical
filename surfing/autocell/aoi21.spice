@@ -1,0 +1,9 @@
+* y = NOT (a AND b OR c). All widths and lengths are in micrometres.
+.subckt aoi21 a b c y vdd vss wn=0.80
+Xna y a series vss sky130_fd_pr__nfet_01v8 w={wn} l=0.15
+Xnb series b vss vss sky130_fd_pr__nfet_01v8 w={wn} l=0.15
+Xnc y c vss vss sky130_fd_pr__nfet_01v8 w={wn} l=0.15
+Xpa y a parallel vdd sky130_fd_pr__pfet_01v8 w={2*wn} l=0.15
+Xpb y b parallel vdd sky130_fd_pr__pfet_01v8 w={2*wn} l=0.15
+Xpc parallel c vdd vdd sky130_fd_pr__pfet_01v8 w={2*wn} l=0.15
+.ends

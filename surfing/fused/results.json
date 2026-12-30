@@ -1,0 +1,1335 @@
+{
+  "words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    7,
+    0
+  ],
+  "resources": {
+    "v1": {
+      "cells": {
+        "sxor": 2,
+        "sbuf": 1,
+        "smaj": 1
+      },
+      "transistors": 120,
+      "width_um": 133.36,
+      "folded_um2": 237.728
+    },
+    "v1_aligned": {
+      "cells": {
+        "sxor": 2,
+        "sbuf": 2,
+        "smaj": 1
+      },
+      "transistors": 146,
+      "width_um": 160.7,
+      "folded_um2": 277.7664
+    },
+    "fused": {
+      "cells": {
+        "sxor3": 1,
+        "smaj": 1
+      },
+      "transistors": 66,
+      "width_um": 75.68,
+      "folded_um2": 145.1392
+    },
+    "keeper": {
+      "cells": {
+        "sxor3": 1,
+        "smaj": 1
+      },
+      "transistors": 68,
+      "width_um": 76.52,
+      "folded_um2": 145.1392
+    }
+  },
+  "runs": [
+    {
+      "mode": "fused",
+      "corner": "tt",
+      "wn": 0.8,
+      "period_ps": 1000,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 3.731,
+      "deck_sha256": "788fa3ef48a6c1c4a31024a69eb7ed1fe278ee8bbd2d1dc5e75b8589cffbd0c8",
+      "hop_ps": [
+        [
+          84.704,
+          85.029
+        ],
+        [
+          76.969,
+          77.271
+        ]
+      ],
+      "sum_ps": [
+        84.005,
+        90.415
+      ],
+      "carry_ps": [
+        61.353,
+        84.88
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            63.114,
+            64.271
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.74
+          ],
+          "width_ps": [
+            162.454,
+            165.798
+          ],
+          "recovery_ps": 266.95,
+          "wrong_peak_fraction": 0.1245
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            62.984,
+            64.237
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.74
+          ],
+          "width_ps": [
+            163.188,
+            166.604
+          ],
+          "recovery_ps": 266.992,
+          "wrong_peak_fraction": 0.125
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            61.425,
+            62.607
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.74
+          ],
+          "width_ps": [
+            161.744,
+            164.982
+          ],
+          "recovery_ps": 264.908,
+          "wrong_peak_fraction": 0.1261
+        },
+        "s": {
+          "cell": "sxor3",
+          "delay_ps": [
+            84.005,
+            90.415
+          ],
+          "phase_ps": [
+            -44.259,
+            -43.426
+          ],
+          "width_ps": [
+            168.866,
+            170.326
+          ],
+          "recovery_ps": 291.984,
+          "wrong_peak_fraction": 0.3263
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            61.353,
+            84.88
+          ],
+          "phase_ps": [
+            -44.259,
+            -43.426
+          ],
+          "width_ps": [
+            178.115,
+            186.46
+          ],
+          "recovery_ps": 287.527,
+          "wrong_peak_fraction": 0.1767
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            69.583,
+            73.693
+          ],
+          "phase_ps": [
+            -36.841,
+            -30.289
+          ],
+          "width_ps": [
+            151.579,
+            152.625
+          ],
+          "recovery_ps": 257.171,
+          "wrong_peak_fraction": 0.1267
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            69.583,
+            73.693
+          ],
+          "phase_ps": [
+            -36.841,
+            -30.289
+          ],
+          "width_ps": [
+            151.579,
+            152.625
+          ],
+          "recovery_ps": 257.171,
+          "wrong_peak_fraction": 0.1267
+        },
+        "k0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            72.829,
+            82.066
+          ],
+          "phase_ps": [
+            -59.801,
+            -36.512
+          ],
+          "width_ps": [
+            153.44,
+            155.112
+          ],
+          "recovery_ps": 259.619,
+          "wrong_peak_fraction": 0.1251
+        },
+        "k1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            72.829,
+            82.066
+          ],
+          "phase_ps": [
+            -59.801,
+            -36.512
+          ],
+          "width_ps": [
+            153.44,
+            155.112
+          ],
+          "recovery_ps": 259.619,
+          "wrong_peak_fraction": 0.1251
+        }
+      }
+    },
+    {
+      "mode": "fused",
+      "corner": "ff",
+      "wn": 0.8,
+      "period_ps": 700,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 2.451,
+      "deck_sha256": "3aa9f0ba884f60d39c8f1c0e04e4668faa9e52157c4bd782ba916dbda8e5358e",
+      "hop_ps": [
+        [
+          54.526,
+          54.781
+        ],
+        [
+          49.236,
+          49.556
+        ]
+      ],
+      "sum_ps": [
+        51.752,
+        54.909
+      ],
+      "carry_ps": [
+        37.803,
+        52.488
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            38.425,
+            39.14
+          ],
+          "phase_ps": [
+            -13.244,
+            -13.242
+          ],
+          "width_ps": [
+            111.559,
+            113.913
+          ],
+          "recovery_ps": 176.477,
+          "wrong_peak_fraction": 0.1168
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            38.268,
+            39.167
+          ],
+          "phase_ps": [
+            -13.244,
+            -13.242
+          ],
+          "width_ps": [
+            111.48,
+            113.887
+          ],
+          "recovery_ps": 176.635,
+          "wrong_peak_fraction": 0.1172
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            37.45,
+            38.217
+          ],
+          "phase_ps": [
+            -13.244,
+            -13.242
+          ],
+          "width_ps": [
+            110.82,
+            113.337
+          ],
+          "recovery_ps": 175.001,
+          "wrong_peak_fraction": 0.1178
+        },
+        "s": {
+          "cell": "sxor3",
+          "delay_ps": [
+            51.752,
+            54.909
+          ],
+          "phase_ps": [
+            -29.416,
+            -28.724
+          ],
+          "width_ps": [
+            106.284,
+            108.192
+          ],
+          "recovery_ps": 194.705,
+          "wrong_peak_fraction": 0.3351
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            37.803,
+            52.488
+          ],
+          "phase_ps": [
+            -29.416,
+            -28.724
+          ],
+          "width_ps": [
+            114.04,
+            129.89
+          ],
+          "recovery_ps": 192.593,
+          "wrong_peak_fraction": 0.1664
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            43.967,
+            46.035
+          ],
+          "phase_ps": [
+            -26.892,
+            -23.446
+          ],
+          "width_ps": [
+            95.904,
+            96.775
+          ],
+          "recovery_ps": 163.465,
+          "wrong_peak_fraction": 0.1161
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            43.967,
+            46.035
+          ],
+          "phase_ps": [
+            -26.892,
+            -23.446
+          ],
+          "width_ps": [
+            95.904,
+            96.775
+          ],
+          "recovery_ps": 163.465,
+          "wrong_peak_fraction": 0.1161
+        },
+        "k0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            45.92,
+            51.526
+          ],
+          "phase_ps": [
+            -40.773,
+            -26.416
+          ],
+          "width_ps": [
+            99.909,
+            109.51
+          ],
+          "recovery_ps": 173.742,
+          "wrong_peak_fraction": 0.1153
+        },
+        "k1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            45.92,
+            51.526
+          ],
+          "phase_ps": [
+            -40.773,
+            -26.416
+          ],
+          "width_ps": [
+            99.909,
+            109.51
+          ],
+          "recovery_ps": 173.742,
+          "wrong_peak_fraction": 0.1153
+        }
+      }
+    },
+    {
+      "mode": "fused",
+      "corner": "ss",
+      "wn": 0.8,
+      "period_ps": 3000,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 10.871,
+      "deck_sha256": "f5c2f4960f68951069b10244a99b2f000fe3560e497a6f899a9cc326b84bc366",
+      "hop_ps": [
+        [
+          248.581,
+          248.671
+        ],
+        [
+          226.037,
+          226.204
+        ]
+      ],
+      "sum_ps": [
+        259.605,
+        287.425
+      ],
+      "carry_ps": [
+        211.782,
+        264.108
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            199.202,
+            202.733
+          ],
+          "phase_ps": [
+            -28.641,
+            -28.586
+          ],
+          "width_ps": [
+            492.707,
+            511.182
+          ],
+          "recovery_ps": 819.977,
+          "wrong_peak_fraction": 0.1029
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            199.296,
+            202.866
+          ],
+          "phase_ps": [
+            -28.641,
+            -28.586
+          ],
+          "width_ps": [
+            488.542,
+            514.459
+          ],
+          "recovery_ps": 830.023,
+          "wrong_peak_fraction": 0.1029
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            191.713,
+            196.044
+          ],
+          "phase_ps": [
+            -28.641,
+            -28.586
+          ],
+          "width_ps": [
+            481.298,
+            501.614
+          ],
+          "recovery_ps": 805.724,
+          "wrong_peak_fraction": 0.1036
+        },
+        "s": {
+          "cell": "sxor3",
+          "delay_ps": [
+            259.605,
+            287.425
+          ],
+          "phase_ps": [
+            -77.412,
+            -74.341
+          ],
+          "width_ps": [
+            549.595,
+            560.098
+          ],
+          "recovery_ps": 875.461,
+          "wrong_peak_fraction": 0.3148
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            211.782,
+            264.108
+          ],
+          "phase_ps": [
+            -77.412,
+            -74.341
+          ],
+          "width_ps": [
+            584.881,
+            597.202
+          ],
+          "recovery_ps": 905.406,
+          "wrong_peak_fraction": 0.1772
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            223.066,
+            238.037
+          ],
+          "phase_ps": [
+            -40.956,
+            -15.043
+          ],
+          "width_ps": [
+            482.103,
+            484.081
+          ],
+          "recovery_ps": 798.066,
+          "wrong_peak_fraction": 0.1073
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            223.066,
+            238.037
+          ],
+          "phase_ps": [
+            -40.956,
+            -15.043
+          ],
+          "width_ps": [
+            482.103,
+            484.081
+          ],
+          "recovery_ps": 798.066,
+          "wrong_peak_fraction": 0.1073
+        },
+        "k0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            226.214,
+            243.376
+          ],
+          "phase_ps": [
+            -91.784,
+            -38.549
+          ],
+          "width_ps": [
+            494.77,
+            503.091
+          ],
+          "recovery_ps": 820.968,
+          "wrong_peak_fraction": 0.1074
+        },
+        "k1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            226.214,
+            243.376
+          ],
+          "phase_ps": [
+            -91.784,
+            -38.549
+          ],
+          "width_ps": [
+            494.77,
+            503.091
+          ],
+          "recovery_ps": 820.968,
+          "wrong_peak_fraction": 0.1074
+        }
+      }
+    },
+    {
+      "mode": "v1",
+      "corner": "tt",
+      "wn": 0.8,
+      "period_ps": 1000,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 3.731,
+      "deck_sha256": "ef667b6a9e4c692e3fb105b9d4019e36abb40568f54b3152b86310d87136235e",
+      "hop_ps": [
+        [
+          82.056,
+          82.354
+        ],
+        [
+          85.003,
+          85.158
+        ],
+        [
+          78.908,
+          79.334
+        ]
+      ],
+      "sum_ps": [
+        147.921,
+        153.77
+      ],
+      "carry_ps": [
+        132.478,
+        154.331
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            62.95,
+            64.304
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.741
+          ],
+          "width_ps": [
+            163.734,
+            167.269
+          ],
+          "recovery_ps": 267.114,
+          "wrong_peak_fraction": 0.1261
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            63.947,
+            65.231
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.741
+          ],
+          "width_ps": [
+            165.903,
+            170.176
+          ],
+          "recovery_ps": 269.755,
+          "wrong_peak_fraction": 0.1262
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            63.564,
+            64.607
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.741
+          ],
+          "width_ps": [
+            166.036,
+            169.459
+          ],
+          "recovery_ps": 270.231,
+          "wrong_peak_fraction": 0.1268
+        },
+        "p": {
+          "cell": "sxor",
+          "delay_ps": [
+            70.083,
+            75.17
+          ],
+          "phase_ps": [
+            -41.13,
+            -39.842
+          ],
+          "width_ps": [
+            150.024,
+            151.245
+          ],
+          "recovery_ps": 262.645,
+          "wrong_peak_fraction": 0.1698
+        },
+        "u": {
+          "cell": "sbuf",
+          "delay_ps": [
+            68.641,
+            71.835
+          ],
+          "phase_ps": [
+            -41.435,
+            -40.49
+          ],
+          "width_ps": [
+            149.874,
+            151.132
+          ],
+          "recovery_ps": 255.553,
+          "wrong_peak_fraction": 0.1245
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            56.113,
+            77.575
+          ],
+          "phase_ps": [
+            -41.13,
+            -39.842
+          ],
+          "width_ps": [
+            165.6,
+            182.162
+          ],
+          "recovery_ps": 284.531,
+          "wrong_peak_fraction": 0.169
+        },
+        "s": {
+          "cell": "sxor",
+          "delay_ps": [
+            76.423,
+            79.535
+          ],
+          "phase_ps": [
+            -55.741,
+            -50.686
+          ],
+          "width_ps": [
+            165.607,
+            167.191
+          ],
+          "recovery_ps": 272.945,
+          "wrong_peak_fraction": 0.1736
+        },
+        "h": {
+          "cell": "sbuf",
+          "delay_ps": [
+            75.487,
+            77.75
+          ],
+          "phase_ps": [
+            -69.679,
+            -48.679
+          ],
+          "width_ps": [
+            158.541,
+            163.035
+          ],
+          "recovery_ps": 270.637,
+          "wrong_peak_fraction": 0.1277
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            78.329,
+            82.569
+          ],
+          "phase_ps": [
+            -57.234,
+            -51.103
+          ],
+          "width_ps": [
+            149.371,
+            149.823
+          ],
+          "recovery_ps": 256.25,
+          "wrong_peak_fraction": 0.123
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            78.329,
+            82.569
+          ],
+          "phase_ps": [
+            -57.234,
+            -51.103
+          ],
+          "width_ps": [
+            149.371,
+            149.823
+          ],
+          "recovery_ps": 256.25,
+          "wrong_peak_fraction": 0.123
+        },
+        "h0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            79.118,
+            84.965
+          ],
+          "phase_ps": [
+            -72.199,
+            -51.257
+          ],
+          "width_ps": [
+            148.775,
+            149.132
+          ],
+          "recovery_ps": 254.711,
+          "wrong_peak_fraction": 0.1229
+        },
+        "h1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            79.118,
+            84.965
+          ],
+          "phase_ps": [
+            -72.199,
+            -51.257
+          ],
+          "width_ps": [
+            148.775,
+            149.132
+          ],
+          "recovery_ps": 254.711,
+          "wrong_peak_fraction": 0.1229
+        }
+      }
+    },
+    {
+      "mode": "v1",
+      "corner": "ff",
+      "wn": 0.8,
+      "period_ps": 700,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 2.451,
+      "deck_sha256": "f0ab034390c8bceb6d898295b59f5106aeeded978af94fec9fb1b94c7c8ea8c7",
+      "hop_ps": [
+        [
+          52.682,
+          52.96
+        ],
+        [
+          54.646,
+          54.747
+        ],
+        [
+          50.561,
+          50.738
+        ]
+      ],
+      "sum_ps": [
+        91.631,
+        95.254
+      ],
+      "carry_ps": [
+        81.301,
+        95.859
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            38.325,
+            39.198
+          ],
+          "phase_ps": [
+            -13.246,
+            -13.244
+          ],
+          "width_ps": [
+            112.058,
+            114.554
+          ],
+          "recovery_ps": 176.577,
+          "wrong_peak_fraction": 0.1183
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            39.016,
+            40.137
+          ],
+          "phase_ps": [
+            -13.246,
+            -13.244
+          ],
+          "width_ps": [
+            112.573,
+            115.094
+          ],
+          "recovery_ps": 178.338,
+          "wrong_peak_fraction": 0.1177
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            38.672,
+            39.469
+          ],
+          "phase_ps": [
+            -13.246,
+            -13.244
+          ],
+          "width_ps": [
+            113.569,
+            115.991
+          ],
+          "recovery_ps": 178.682,
+          "wrong_peak_fraction": 0.1181
+        },
+        "p": {
+          "cell": "sxor",
+          "delay_ps": [
+            42.909,
+            45.748
+          ],
+          "phase_ps": [
+            -27.142,
+            -26.048
+          ],
+          "width_ps": [
+            99.96,
+            102.309
+          ],
+          "recovery_ps": 169.503,
+          "wrong_peak_fraction": 0.1703
+        },
+        "u": {
+          "cell": "sbuf",
+          "delay_ps": [
+            42.495,
+            44.067
+          ],
+          "phase_ps": [
+            -27.469,
+            -26.66
+          ],
+          "width_ps": [
+            101.201,
+            102.954
+          ],
+          "recovery_ps": 167.877,
+          "wrong_peak_fraction": 0.1161
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            33.736,
+            47.477
+          ],
+          "phase_ps": [
+            -27.142,
+            -26.048
+          ],
+          "width_ps": [
+            109.27,
+            127.879
+          ],
+          "recovery_ps": 188.682,
+          "wrong_peak_fraction": 0.1618
+        },
+        "s": {
+          "cell": "sxor",
+          "delay_ps": [
+            47.451,
+            50.114
+          ],
+          "phase_ps": [
+            -38.594,
+            -35.437
+          ],
+          "width_ps": [
+            102.756,
+            103.273
+          ],
+          "recovery_ps": 171.738,
+          "wrong_peak_fraction": 0.1634
+        },
+        "h": {
+          "cell": "sbuf",
+          "delay_ps": [
+            47.361,
+            48.567
+          ],
+          "phase_ps": [
+            -47.884,
+            -34.372
+          ],
+          "width_ps": [
+            101.141,
+            118.557
+          ],
+          "recovery_ps": 184.722,
+          "wrong_peak_fraction": 0.1172
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            50.157,
+            51.914
+          ],
+          "phase_ps": [
+            -40.915,
+            -36.547
+          ],
+          "width_ps": [
+            92.706,
+            93.035
+          ],
+          "recovery_ps": 160.332,
+          "wrong_peak_fraction": 0.114
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            50.157,
+            51.914
+          ],
+          "phase_ps": [
+            -40.915,
+            -36.547
+          ],
+          "width_ps": [
+            92.706,
+            93.035
+          ],
+          "recovery_ps": 160.332,
+          "wrong_peak_fraction": 0.114
+        },
+        "h0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            50.409,
+            52.634
+          ],
+          "phase_ps": [
+            -50.88,
+            -36.728
+          ],
+          "width_ps": [
+            92.621,
+            98.869
+          ],
+          "recovery_ps": 165.379,
+          "wrong_peak_fraction": 0.114
+        },
+        "h1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            50.409,
+            52.634
+          ],
+          "phase_ps": [
+            -50.88,
+            -36.728
+          ],
+          "width_ps": [
+            92.621,
+            98.869
+          ],
+          "recovery_ps": 165.379,
+          "wrong_peak_fraction": 0.114
+        }
+      }
+    },
+    {
+      "mode": "v1",
+      "corner": "ss",
+      "wn": 0.8,
+      "period_ps": 3000,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 10.871,
+      "deck_sha256": "df04393db9a227773cc1089b0be12664fc8acdfcf31051b4e93ee9a6030b7499",
+      "hop_ps": [
+        [
+          239.194,
+          239.319
+        ],
+        [
+          254.407,
+          254.727
+        ],
+        [
+          231.115,
+          231.359
+        ]
+      ],
+      "sum_ps": [
+        455.362,
+        473.261
+      ],
+      "carry_ps": [
+        430.41,
+        473.566
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            198.467,
+            201.824
+          ],
+          "phase_ps": [
+            -28.647,
+            -28.587
+          ],
+          "width_ps": [
+            496.283,
+            513.44
+          ],
+          "recovery_ps": 820.712,
+          "wrong_peak_fraction": 0.1042
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            198.751,
+            202.504
+          ],
+          "phase_ps": [
+            -28.647,
+            -28.587
+          ],
+          "width_ps": [
+            501.744,
+            534.258
+          ],
+          "recovery_ps": 842.17,
+          "wrong_peak_fraction": 0.1042
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            199.408,
+            203.182
+          ],
+          "phase_ps": [
+            -28.647,
+            -28.587
+          ],
+          "width_ps": [
+            502.303,
+            525.104
+          ],
+          "recovery_ps": 840.16,
+          "wrong_peak_fraction": 0.1044
+        },
+        "p": {
+          "cell": "sxor",
+          "delay_ps": [
+            219.46,
+            246.08
+          ],
+          "phase_ps": [
+            -69.102,
+            -65.422
+          ],
+          "width_ps": [
+            482.041,
+            486.716
+          ],
+          "recovery_ps": 812.015,
+          "wrong_peak_fraction": 0.1923
+        },
+        "u": {
+          "cell": "sbuf",
+          "delay_ps": [
+            211.249,
+            230.212
+          ],
+          "phase_ps": [
+            -68.445,
+            -64.67
+          ],
+          "width_ps": [
+            468.446,
+            478.05
+          ],
+          "recovery_ps": 805.743,
+          "wrong_peak_fraction": 0.1018
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            189.084,
+            247.684
+          ],
+          "phase_ps": [
+            -68.445,
+            -64.67
+          ],
+          "width_ps": [
+            535.196,
+            551.336
+          ],
+          "recovery_ps": 860.162,
+          "wrong_peak_fraction": 0.1869
+        },
+        "s": {
+          "cell": "sxor",
+          "delay_ps": [
+            227.838,
+            237.799
+          ],
+          "phase_ps": [
+            -100.433,
+            -77.67
+          ],
+          "width_ps": [
+            549.848,
+            561.332
+          ],
+          "recovery_ps": 877.779,
+          "wrong_peak_fraction": 0.2056
+        },
+        "h": {
+          "cell": "sbuf",
+          "delay_ps": [
+            222.966,
+            244.97
+          ],
+          "phase_ps": [
+            -132.761,
+            -73.707
+          ],
+          "width_ps": [
+            512.398,
+            522.546
+          ],
+          "recovery_ps": 849.691,
+          "wrong_peak_fraction": 0.1029
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            231.723,
+            246.456
+          ],
+          "phase_ps": [
+            -96.295,
+            -81.064
+          ],
+          "width_ps": [
+            481.237,
+            482.525
+          ],
+          "recovery_ps": 812.547,
+          "wrong_peak_fraction": 0.1003
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            231.723,
+            246.456
+          ],
+          "phase_ps": [
+            -96.295,
+            -81.064
+          ],
+          "width_ps": [
+            481.237,
+            482.525
+          ],
+          "recovery_ps": 812.547,
+          "wrong_peak_fraction": 0.1003
+        },
+        "h0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            232.233,
+            251.976
+          ],
+          "phase_ps": [
+            -122.794,
+            -79.047
+          ],
+          "width_ps": [
+            480.997,
+            481.798
+          ],
+          "recovery_ps": 816.776,
+          "wrong_peak_fraction": 0.1004
+        },
+        "h1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            232.233,
+            251.976
+          ],
+          "phase_ps": [
+            -122.794,
+            -79.047
+          ],
+          "width_ps": [
+            480.997,
+            481.798
+          ],
+          "recovery_ps": 816.776,
+          "wrong_peak_fraction": 0.1004
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "fused/parity.spice": "70c9a924708bc89a3846b7a0c3d4d9f11cc15156187fc9d0d942c587c98ee5dc",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "fused/keeper.spice": "6dc510b6898f5a45b918bdd761baf5919e8df286624d197d6a60987a71725a64",
+    "fused/candidate.py": "d2eda8e2a7713bec9f417841109edeb2b0d66a3dd0ae91369a3b7196c01a57c6",
+    "fused/run.py": "15ac6c975a285e5657c70b19da5310805d4ee8ef81bd33e5fb3a45e0c3c311be",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "area/count.py": "927d6bdc39e6dcb345996e077fb70f9cc4a1008c74e9df8901d424a9557fdf31",
+    "area/estimate.py": "6f1e33d9d77f1d9850724a198de59d3c888db15a560378fbe94505597074a8f0",
+    "area/hd.json": "165a79104858de807b11963fdb3046ac88fc61ad4bdd6403cd35aa7349cd131a"
+  }
+}

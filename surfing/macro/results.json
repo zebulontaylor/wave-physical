@@ -1,0 +1,1265 @@
+{
+  "versions": {
+    "magic": "8.3.722",
+    "klayout": "KLayout 0.29.8",
+    "ngspice": "ngspice-45.2"
+  },
+  "model_revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "sources_sha256": {
+    "macro/route.py": "95f287932425ab9035eb482cbc193778a83423d5a96284386c677df4188a93be",
+    "macro/extract.py": "09988ba7eb56726cd0347396e33b5491f43f58a2baa53347ed81b2a7d4c4afe7",
+    "macro/run.py": "610e3cec46708ec5cad730eb1c4b425c0bad3505fb6eafeacb049d316ef04b43",
+    "macro/measure.py": "46da3e0cd07dfc93e28db8f067185190c5a05536bda68386eaececd4cb0bde5b",
+    "layout/build.py": "e61ce5c822f8cb755b34d92e6be9775816677657b6802e558e99e845303a3319",
+    "layout/cells.py": "c59ad8768cef995a6682ca4c31438f6f4b65ad4d19a863db94b0c4ea52ac7218",
+    "layout/support.py": "b75350368a97081bd6d44a2d03cae57bffd2b7eb1ddc5320558cf2adc7c62265",
+    "layout/deck.py": "0f645579f29b5d77a0a18dc1f1a20108d765bb21cf4d551ecd28ebca16d46dd1",
+    "layout/compare.py": "b39262939e78e5156bb5bb937dba8440a8282de0c1fc3372c8dd54b886802b1f",
+    "layout/setup.sh": "726aeff39246d1dd0e93f7624d8479cd5d733ca6a77c043e6a954564e1786156",
+    "arithmetic/add2.py": "50f8f61e90713388fbb548d11af71aaed042d6e131710bbc77ab91c1f1fc9063",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d"
+  },
+  "rules_sha256": {
+    "sky130A-cifin.tech": "40f66da5cd9513f94ec9d9f9ad3f31f1b73f3672be61a0967dcb494cee865c99",
+    "sky130A-cifout.tech": "283b4e0ce512518d4c1bcfacb967f08d6ed5d266ce4afa3463c52ea86521d3b5",
+    "sky130A-drc.tech": "4497b06a8cdae7ce41b3c996fde8154ef82067c2e705031f581d2fa8be0f4d01",
+    "sky130A-extract.tech": "b276dcdf0e381434bd6a6bdf72027551f3cc7f6fc69a9d0f7d6dc44fda91fe99",
+    "sky130A.tech": "531ec7a192b8b4f32c904dd1c28b0e8fb841240d399cdb6b4a5d286707970796",
+    "sky130.lydrc": "6c3b2cd6d691965a858af4e4ccc716447118f25dcb6e22dad3f35fcc9ccdf66b"
+  },
+  "geometry": {
+    "fets": 732,
+    "schematic_fets": 704,
+    "nodes": 341,
+    "rc_nodes": 3657,
+    "resistors": 4988,
+    "capacitors": 6154,
+    "total_ff": 729.95254,
+    "coupling_ff": 248.97029,
+    "flat_total_ff": 727.01004,
+    "incident_ff": {
+      "a0f": 8.10817,
+      "a0t": 9.16429,
+      "a1f": 3.31477,
+      "a1t": 2.55595,
+      "axf": 4.24014,
+      "axt": 4.78929,
+      "b0f": 8.08591,
+      "b0t": 7.49599,
+      "b1f": 3.46165,
+      "b1t": 2.82985,
+      "bxf": 3.76616,
+      "bxt": 4.02936,
+      "cinf": 11.15492,
+      "cint": 11.67154,
+      "clear": 12.23665,
+      "clk": 2.71267,
+      "cyf": 3.98479,
+      "cyt": 3.91162,
+      "d0": 1.39045,
+      "d1": 1.4327,
+      "d2": 1.46942,
+      "d3": 1.46404,
+      "f0": 13.89963,
+      "f1": 20.61728,
+      "f2": 17.26445,
+      "f3": 19.76626,
+      "f4": 26.40254,
+      "f5": 18.05437,
+      "fclk1": 4.59435,
+      "fclk2": 4.60629,
+      "fclk3": 4.1848,
+      "fclk4": 4.84136,
+      "fclk5": 5.83278,
+      "fclk6": 5.0437,
+      "fclk7": 3.44679,
+      "fclk8": 0.66611,
+      "fneg0": 3.07279,
+      "fneg1": 3.23961,
+      "fneg2": 4.06373,
+      "fneg3": 5.09752,
+      "fneg4": 5.01281,
+      "fneg5": 5.28049,
+      "fneg6": 5.89937,
+      "fneg7": 4.288,
+      "funused0": 0.64441,
+      "funused1": 0.68033,
+      "funused2": 0.67213,
+      "funused3": 0.67042,
+      "genf": 5.53017,
+      "gent": 5.20161,
+      "lof": 4.68381,
+      "lot": 4.64476,
+      "lowf": 3.74375,
+      "lowt": 3.631,
+      "propf": 6.56244,
+      "propt": 8.61246,
+      "q0": 0.66583,
+      "q1": 0.62971,
+      "q2": 0.66526,
+      "r0_0f": 3.66777,
+      "r0_0t": 3.39588,
+      "r0_1f": 3.65066,
+      "r0_1t": 3.42711,
+      "r0_2f": 3.95674,
+      "r0_2t": 3.54412,
+      "r0_3f": 3.55952,
+      "r0_3t": 3.46969,
+      "r1_0f": 4.01403,
+      "r1_0t": 3.55754,
+      "r1_1f": 10.22885,
+      "r1_1t": 9.89787,
+      "r1_2f": 11.95773,
+      "r1_2t": 13.25084,
+      "r1_3f": 10.81422,
+      "r1_3t": 12.47683,
+      "s0f": 5.02941,
+      "s0t": 4.00576,
+      "s1f": 6.17545,
+      "s1t": 7.56114,
+      "s2f": 4.25873,
+      "s2t": 5.33923
+    },
+    "magic_drc_errors": 0,
+    "klayout_drc_items": 0,
+    "gds_roundtrip": true,
+    "mos_graph_match": true,
+    "rc_graph_match": true,
+    "cells": 52,
+    "width_um": 85.56,
+    "height_um": 32.98,
+    "footprint_um2": 2821.7688,
+    "cell_area_um2": 2247.1552,
+    "routed_nets": 69,
+    "signal_probes": 81,
+    "drawing_sha256": "5fbd4a8357a4f746e155fd4a3c80e25206a435f9dac306a79bf5f972e95b63d8",
+    "flat_sha256": "83e3514f4f464fb2b5423dfed00a750437c1f719e3c9f6a5cc8c9320d00ab603",
+    "rc_sha256": "dfab01bab850ce0c0e7fe317b44a54a9e8611f88dfd1a276ee67c42d75ff49be",
+    "body_sha256": "dddcdf9608e50c172e9679781cd591c2053b9f0fd3591e01c9d38c5eb5258dc3"
+  },
+  "runs": [
+    {
+      "name": "tt",
+      "launches": 16,
+      "period_ps": 680,
+      "step_ps": 5,
+      "corner": "tt",
+      "deck_sha256": "f09896a87fecc1981f1583d4dd33bcc134f8d5e4342b31b010eca37b86544809",
+      "supply_energy_pj_per_launch": 6.457268,
+      "voltage_range_v": {
+        "vdd": [
+          1.64368,
+          1.82918
+        ],
+        "vss": [
+          -0.13867,
+          0.1685
+        ],
+        "dynamic": [
+          -0.19193,
+          1.9951
+        ]
+      },
+      "output_words": [
+        0,
+        6,
+        1,
+        2,
+        3,
+        3,
+        2,
+        4,
+        2,
+        4,
+        5,
+        4,
+        5,
+        3,
+        1,
+        3
+      ],
+      "overlap_ps": 25.5843,
+      "result_rise_ps": [
+        784.019,
+        849.035
+      ],
+      "width_ps": [
+        247.904,
+        271.777
+      ],
+      "window_ps": [
+        927.5,
+        1002.5
+      ],
+      "result_range_v": [
+        -0.16417,
+        1.86869
+      ],
+      "min_active_peak_v": 1.8208,
+      "max_inactive_v": 0.31813,
+      "q_edges": 22,
+      "q_change_ps": [
+        1008.675,
+        1112.663
+      ],
+      "q_sample_ps": 1360,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.7685,
+      "half_adder_overlap_ps": [
+        28.26,
+        31.096,
+        36.46,
+        32.803,
+        30.553,
+        25.584,
+        32.546,
+        33.607,
+        36.433,
+        33.263,
+        26.929,
+        35.629,
+        26.581,
+        29.752,
+        28.796
+      ],
+      "old_arithmetic_high": [
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1t"
+        ],
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ],
+        [
+          "propf",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ]
+      ],
+      "q_window_ps": [
+        1157.5,
+        1647.5
+      ],
+      "tx_overlap_ps": [
+        127.288,
+        135.361,
+        137.246,
+        137.21,
+        131.416,
+        128.799,
+        133.974,
+        136.598,
+        133.602,
+        134.62,
+        130.345,
+        136.922,
+        129.702,
+        131.235,
+        130.175
+      ],
+      "before_first_old_output_ps": [
+        -123.4371,
+        -115.1881,
+        -113.1377,
+        -113.1938,
+        -118.5012,
+        -120.8066,
+        -116.6395,
+        -113.6249,
+        -116.9955,
+        -115.5979,
+        -119.5945,
+        -113.9966,
+        -120.3231,
+        -118.7548,
+        -119.6824
+      ],
+      "receiving_gates": {
+        "pins": 280,
+        "pulses": 2976,
+        "min_peak_v": 1.70197,
+        "max_low_v": 0.04428,
+        "relative_rise_ps": [
+          0.396,
+          2.032
+        ]
+      },
+      "tx_hold_ps": 168.218,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 0,
+      "trace_sha256": "7e6f81f053d130059f9863b45431d14cc30b9174fc7bc9d20669847f0d05fd74",
+      "samples_sha256": "7e144a3d5fcf5d75ec59e594ac42b6e7bcc65af62ef84213fad03ab6e0370e51",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    },
+    {
+      "name": "ff",
+      "launches": 16,
+      "period_ps": 430,
+      "step_ps": 3,
+      "corner": "ff",
+      "deck_sha256": "a7d096007f7b44c0883c4cbdb93a0db519f986e0ebd889a131963956ff78d5ea",
+      "supply_energy_pj_per_launch": 7.062449,
+      "voltage_range_v": {
+        "vdd": [
+          1.71381,
+          1.98198
+        ],
+        "vss": [
+          -0.16139,
+          0.21048
+        ],
+        "dynamic": [
+          -0.17012,
+          2.1535
+        ]
+      },
+      "output_words": [
+        0,
+        6,
+        1,
+        2,
+        3,
+        3,
+        2,
+        4,
+        2,
+        4,
+        5,
+        4,
+        5,
+        3,
+        1,
+        3
+      ],
+      "overlap_ps": 32.21,
+      "result_rise_ps": [
+        515.223,
+        569.453
+      ],
+      "width_ps": [
+        161.655,
+        176.711
+      ],
+      "window_ps": [
+        629.5,
+        652.5
+      ],
+      "result_range_v": [
+        -0.15464,
+        1.99195
+      ],
+      "min_active_peak_v": 1.93479,
+      "max_inactive_v": 0.35323,
+      "q_edges": 22,
+      "q_change_ps": [
+        668.599,
+        738.971
+      ],
+      "q_sample_ps": 860,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.90214,
+      "half_adder_overlap_ps": [
+        32.21,
+        41.933,
+        44.088,
+        42.54,
+        40.06,
+        37.302,
+        42.126,
+        43.097,
+        44.922,
+        43.113,
+        37.032,
+        44.275,
+        37.259,
+        39.698,
+        39.02
+      ],
+      "old_arithmetic_high": [
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ],
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ]
+      ],
+      "q_window_ps": [
+        772.0,
+        1070.5
+      ],
+      "tx_overlap_ps": [
+        99.425,
+        112.548,
+        112.393,
+        113.289,
+        108.78,
+        107.397,
+        110.894,
+        112.982,
+        111.101,
+        111.741,
+        107.541,
+        113.162,
+        107.311,
+        108.909,
+        108.225
+      ],
+      "before_first_old_output_ps": [
+        -64.1975,
+        -50.9118,
+        -51.2525,
+        -50.0847,
+        -54.6737,
+        -55.7538,
+        -52.7356,
+        -50.3756,
+        -52.4662,
+        -51.6572,
+        -55.9537,
+        -50.6549,
+        -56.2416,
+        -54.5667,
+        -55.2005
+      ],
+      "receiving_gates": {
+        "pins": 280,
+        "pulses": 2976,
+        "min_peak_v": 1.8144,
+        "max_low_v": 0.0775,
+        "relative_rise_ps": [
+          0.374,
+          2.156
+        ]
+      },
+      "tx_hold_ps": 86.036,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 0,
+      "trace_sha256": "d45034b23ee52c73d92c0314a3720368815ca24f27aec74251227e762bf41d43",
+      "samples_sha256": "d588f811457f874aa8a1c57ec51e9934ad3ae9df80ec4888a7df703dbcf6c860",
+      "models_sha256": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823"
+    },
+    {
+      "name": "ss",
+      "launches": 16,
+      "period_ps": 2040,
+      "step_ps": 14,
+      "corner": "ss",
+      "deck_sha256": "b056d9b62cdc153f387e523906b5a94dae1462946d1d6840705916fd93bf06c0",
+      "supply_energy_pj_per_launch": 4.45435,
+      "voltage_range_v": {
+        "vdd": [
+          1.33314,
+          1.41433
+        ],
+        "vss": [
+          -0.10338,
+          0.08214
+        ],
+        "dynamic": [
+          -0.2372,
+          1.56289
+        ]
+      },
+      "output_words": [
+        0,
+        6,
+        1,
+        2,
+        3,
+        3,
+        2,
+        4,
+        2,
+        4,
+        5,
+        4,
+        5,
+        3,
+        1,
+        3
+      ],
+      "overlap_ps": 118.9183,
+      "result_rise_ps": [
+        2323.871,
+        2564.295
+      ],
+      "width_ps": [
+        764.515,
+        835.318
+      ],
+      "window_ps": [
+        2776.0,
+        3030.0
+      ],
+      "result_range_v": [
+        -0.14191,
+        1.50233
+      ],
+      "min_active_peak_v": 1.37508,
+      "max_inactive_v": 0.18837,
+      "q_edges": 22,
+      "q_change_ps": [
+        3042.264,
+        3372.447
+      ],
+      "q_sample_ps": 4080,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.39111,
+      "half_adder_overlap_ps": [
+        132.392,
+        145.25,
+        157.6,
+        148.482,
+        134.11,
+        119.938,
+        147.374,
+        143.219,
+        156.54,
+        144.895,
+        118.918,
+        155.888,
+        122.104,
+        129.948,
+        128.315
+      ],
+      "old_arithmetic_high": [
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1t"
+        ],
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ],
+        [
+          "propf",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propf",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "genf",
+          "s1t"
+        ],
+        [
+          "propf",
+          "genf",
+          "s1f"
+        ]
+      ],
+      "q_window_ps": [
+        3488.0,
+        4998.0
+      ],
+      "tx_overlap_ps": [
+        436.133,
+        458.32,
+        463.752,
+        462.185,
+        440.473,
+        438.346,
+        455.522,
+        462.05,
+        456.032,
+        455.765,
+        438.516,
+        463.736,
+        438.513,
+        441.466,
+        439.413
+      ],
+      "before_first_old_output_ps": [
+        -344.4685,
+        -316.541,
+        -308.1003,
+        -312.4287,
+        -330.5906,
+        -331.6318,
+        -320.3482,
+        -312.3213,
+        -320.7498,
+        -318.1648,
+        -332.1769,
+        -312.7074,
+        -332.5041,
+        -329.1598,
+        -331.4248
+      ],
+      "receiving_gates": {
+        "pins": 280,
+        "pulses": 2976,
+        "min_peak_v": 1.34135,
+        "max_low_v": 0.00881,
+        "relative_rise_ps": [
+          0.274,
+          1.378
+        ]
+      },
+      "tx_hold_ps": 587.793,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 0,
+      "trace_sha256": "2d5382c0fc2f435f7a2b66c2f7fc4aa74075b9ee9c2cb7ff992a26ad3b9856e6",
+      "samples_sha256": "32b4865205ee7c37e5cc4c8065847bef41402606e46b7833234d70d14bc8591e",
+      "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3"
+    },
+    {
+      "name": "on_early",
+      "launches": 4,
+      "period_ps": 680,
+      "step_ps": 4,
+      "corner": "tt",
+      "deck_sha256": "a53ef501f6132a128eaba98399f98cdedcd0b865cd147e6de39824b3d1f1f700",
+      "supply_energy_pj_per_launch": 6.425615,
+      "voltage_range_v": {
+        "vdd": [
+          1.64504,
+          1.82926
+        ],
+        "vss": [
+          -0.13225,
+          0.13346
+        ],
+        "dynamic": [
+          -0.19273,
+          1.95893
+        ]
+      },
+      "output_words": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "overlap_ps": 31.797,
+      "result_rise_ps": [
+        779.697,
+        838.072
+      ],
+      "width_ps": [
+        248.455,
+        263.8
+      ],
+      "window_ps": [
+        913.0,
+        997.0
+      ],
+      "result_range_v": [
+        -0.16411,
+        1.85002
+      ],
+      "min_active_peak_v": 1.82738,
+      "max_inactive_v": 0.30359,
+      "q_edges": 1,
+      "q_change_ps": [
+        1084.16,
+        1084.16
+      ],
+      "q_sample_ps": 1360,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.76946,
+      "half_adder_overlap_ps": [
+        31.797,
+        38.036,
+        38.061
+      ],
+      "old_arithmetic_high": [
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ]
+      ],
+      "q_window_ps": [
+        1133.0,
+        2180.0
+      ],
+      "tx_overlap_ps": [
+        130.319,
+        136.611,
+        136.626
+      ],
+      "before_first_old_output_ps": [
+        -120.3428,
+        -113.8739,
+        -113.8567
+      ],
+      "receiving_gates": {
+        "pins": 280,
+        "pulses": 744,
+        "min_peak_v": 1.70224,
+        "max_low_v": 0.0466,
+        "relative_rise_ps": [
+          0.456,
+          1.905
+        ]
+      },
+      "tx_hold_ps": 168.594,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": -50,
+      "trace_sha256": "84c6754201a86102fa6c967bbd3799f258a1b8d7a3af80ec5676d34fecbb7c35",
+      "samples_sha256": "150bf8e7184d5defb49ee09f0c80e47677e52b0a23dd589b065cf0c5d4bc5025",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    },
+    {
+      "name": "on_late",
+      "launches": 4,
+      "period_ps": 680,
+      "step_ps": 4,
+      "corner": "tt",
+      "deck_sha256": "f200aa679873fa1770cd1ab0fbe9c7adef8235ef50658ac63f34a2795053a8bd",
+      "supply_energy_pj_per_launch": 6.413278,
+      "voltage_range_v": {
+        "vdd": [
+          1.6456,
+          1.82929
+        ],
+        "vss": [
+          -0.13251,
+          0.13346
+        ],
+        "dynamic": [
+          -0.19168,
+          1.96858
+        ]
+      },
+      "output_words": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "overlap_ps": 24.4338,
+      "result_rise_ps": [
+        786.006,
+        841.551
+      ],
+      "width_ps": [
+        248.439,
+        263.527
+      ],
+      "window_ps": [
+        917.0,
+        1001.0
+      ],
+      "result_range_v": [
+        -0.16411,
+        1.85202
+      ],
+      "min_active_peak_v": 1.82748,
+      "max_inactive_v": 0.30353,
+      "q_edges": 1,
+      "q_change_ps": [
+        1086.531,
+        1086.531
+      ],
+      "q_sample_ps": 1360,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.76965,
+      "half_adder_overlap_ps": [
+        24.434,
+        30.729,
+        30.755
+      ],
+      "old_arithmetic_high": [
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ],
+        [
+          "propt",
+          "gent",
+          "s1f"
+        ]
+      ],
+      "q_window_ps": [
+        1133.0,
+        2180.0
+      ],
+      "tx_overlap_ps": [
+        121.146,
+        127.458,
+        127.476
+      ],
+      "before_first_old_output_ps": [
+        -129.5946,
+        -123.0542,
+        -123.0293
+      ],
+      "receiving_gates": {
+        "pins": 280,
+        "pulses": 744,
+        "min_peak_v": 1.69887,
+        "max_low_v": 0.04507,
+        "relative_rise_ps": [
+          0.442,
+          1.928
+        ]
+      },
+      "tx_hold_ps": 169.551,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 50,
+      "trace_sha256": "6bcc1ac997706ef80928c696981cbe892eddd8eea7b8cd5af8536542896b32c6",
+      "samples_sha256": "704e7a5d66a7cb611841d3bf15dc538a3b05c1c22a63825bf60e49968ef64d69",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    },
+    {
+      "name": "off_early",
+      "launches": 4,
+      "period_ps": 680,
+      "step_ps": 4,
+      "corner": "tt",
+      "deck_sha256": "5df5dc8608a7a20412aae6e40cb2ae7f4895c95a0147aaadcba9aa5347cacf7b",
+      "supply_energy_pj_per_launch": 4.724299,
+      "voltage_range_v": {
+        "vdd": [
+          1.71136,
+          1.83003
+        ],
+        "vss": [
+          -0.14239,
+          0.13347
+        ],
+        "dynamic": [
+          -0.04512,
+          1.89589
+        ]
+      },
+      "output_words": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "overlap_ps": 43.1355,
+      "result_rise_ps": [
+        846.653,
+        914.235
+      ],
+      "width_ps": [
+        216.635,
+        224.525
+      ],
+      "window_ps": [
+        997.0,
+        1033.0
+      ],
+      "result_range_v": [
+        -0.16385,
+        1.84093
+      ],
+      "min_active_peak_v": 1.74043,
+      "max_inactive_v": 0.04158,
+      "q_edges": 1,
+      "q_change_ps": [
+        1157.714,
+        1157.714
+      ],
+      "q_sample_ps": 1360,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.77793,
+      "half_adder_overlap_ps": [
+        49.423,
+        43.431,
+        43.135
+      ],
+      "old_arithmetic_high": [
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "gent"
+        ]
+      ],
+      "q_window_ps": [
+        1205.0,
+        2180.0
+      ],
+      "tx_overlap_ps": [
+        157.357,
+        155.236,
+        155.289
+      ],
+      "before_first_old_output_ps": [
+        -44.9411,
+        -51.6121,
+        -51.9311
+      ],
+      "receiving_gates": {
+        "pins": 204,
+        "pulses": 440,
+        "min_peak_v": 1.64226,
+        "max_low_v": 0.01572,
+        "relative_rise_ps": [
+          0.616,
+          1.937
+        ]
+      },
+      "tx_hold_ps": 169.669,
+      "passed": true,
+      "assisted": false,
+      "shift_mv": -50,
+      "trace_sha256": "2edefbfa1c1f51002f81ee1935a88bfd715cb429db44150c085ba2d8ca508611",
+      "samples_sha256": "cb273581aa4583ec00c52a981b82e89f2cf75484fdf0c62a88d2c55549540251",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    },
+    {
+      "name": "off_late",
+      "launches": 4,
+      "period_ps": 680,
+      "step_ps": 4,
+      "corner": "tt",
+      "deck_sha256": "382001073f3e0f5280ee7af45dda714e5d1fca53d05266b15048fb2c46655b95",
+      "supply_energy_pj_per_launch": 4.710164,
+      "voltage_range_v": {
+        "vdd": [
+          1.71145,
+          1.82704
+        ],
+        "vss": [
+          -0.14286,
+          0.13347
+        ],
+        "dynamic": [
+          -0.04437,
+          1.8949
+        ]
+      },
+      "output_words": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "overlap_ps": 43.2055,
+      "result_rise_ps": [
+        864.831,
+        930.063
+      ],
+      "width_ps": [
+        215.913,
+        223.902
+      ],
+      "window_ps": [
+        1011.0,
+        1053.0
+      ],
+      "result_range_v": [
+        -0.16385,
+        1.84267
+      ],
+      "min_active_peak_v": 1.71834,
+      "max_inactive_v": 0.04176,
+      "q_edges": 1,
+      "q_change_ps": [
+        1173.634,
+        1173.634
+      ],
+      "q_sample_ps": 1360,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.77851,
+      "half_adder_overlap_ps": [
+        49.193,
+        43.498,
+        43.206
+      ],
+      "old_arithmetic_high": [
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "gent"
+        ]
+      ],
+      "q_window_ps": [
+        1219.0,
+        2180.0
+      ],
+      "tx_overlap_ps": [
+        158.828,
+        156.809,
+        156.883
+      ],
+      "before_first_old_output_ps": [
+        -42.4289,
+        -48.7506,
+        -49.0687
+      ],
+      "receiving_gates": {
+        "pins": 204,
+        "pulses": 440,
+        "min_peak_v": 1.63629,
+        "max_low_v": 0.01936,
+        "relative_rise_ps": [
+          0.613,
+          1.945
+        ]
+      },
+      "tx_hold_ps": 170.853,
+      "passed": true,
+      "assisted": false,
+      "shift_mv": 50,
+      "trace_sha256": "717aa0b5ffe992e64d80a06b20bb012888fb3163e18dfea0944054ab267cf6fb",
+      "samples_sha256": "91088ab32c274207ff6d06652576d726d74d9c33e4f38a89d577297319cf2366",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    }
+  ],
+  "stage_spread_ps": {
+    "on": [
+      15.5608,
+      14.4295,
+      10.6525,
+      8.2666,
+      7.4245,
+      6.3764
+    ],
+    "off": [
+      15.4076,
+      17.776,
+      17.6416,
+      17.7797,
+      17.7884,
+      18.2622
+    ]
+  },
+  "stage_relative_spread_ps": {
+    "on": [
+      16.1289,
+      14.3818,
+      11.3976,
+      7.6386,
+      7.6456,
+      6.3565
+    ],
+    "off": [
+      15.979,
+      17.0577,
+      17.8983,
+      18.1523,
+      18.4199,
+      18.0864
+    ]
+  }
+}

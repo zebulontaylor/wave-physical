@@ -1,0 +1,68 @@
+* Include ../../and.spice first. Set fo to the number of dual-rail sinks.
+* A rail fires when any evaluation branch discharges g.
+.subckt srail g fast y vdd wn=1 wp=2
+Xkeep g fast vdd pdev w=0.42
+Xboost vdd fast y ndev w=0.8
+Xon y g 0 ndev w={wn}
+Xop y g vdd pdev w={wp}
+Xr2 y r2 vdd inv
+Xr3 r2 r3 vdd inv
+Xr4 r3 pre vdd inv
+Xreset g pre vdd pdev w=1.5
+.ends
+
+* Each input drives one upper and one lower evaluation transistor.
+.subckt sized_pair g a b upper=1.5 lower=1.5
+Xtop g a mid ndev w={upper}
+Xbot mid b 0 ndev w={lower}
+.ends
+
+.subckt sbuf at af fast yt yf vdd fo=1
+.param wu={fo==1 ? 2.25 : 2.10}
+Xtt gt at at sized_pair upper={wu} lower={3-wu}
+Xff gf af af sized_pair upper={wu} lower={3-wu}
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends
+
+.subckt sxor at af bt bf fast yt yf vdd fo=1
+.param wu={fo==1 ? 2.10 : 1.95}
+X01 gt af bt sized_pair upper={wu} lower={3-wu}
+X10 gt at bf sized_pair upper={wu} lower={3-wu}
+X00 gf bf af sized_pair upper={wu} lower={3-wu}
+X11 gf bt at sized_pair upper={wu} lower={3-wu}
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends
+
+.subckt sand at af bt bf fast yt yf vdd fo=1
+.param wu={fo==1 ? 2.05 : 1.95}
+* The true rail has only one evaluation branch. Move part of its lower
+* transistor width to the branch enabled by at and bf.
+.param wa={fo==1 ? 2.25 : 2.10}
+X11 gt bt at sized_pair upper={wu} lower={3-wa}
+X00 gf bf af sized_pair upper={wu} lower={3-wu}
+X01 gf af bt sized_pair upper={wu} lower={3-wu}
+X10 gf at bf sized_pair upper={wa} lower={3-wu}
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends
+
+* Each rail's three evaluation paths share a current-limiting NMOS.
+.subckt mpair g a b tail
+Xtop g a mid ndev w=1.5
+Xbot mid b tail ndev w=1.5
+.ends
+
+.subckt smaj at af bt bf ct cf fast yt yf vdd fo=1
+Xabt gt at bt tt mpair
+Xbct gt bt ct tt mpair
+Xcat gt ct at tt mpair
+Xabf gf af bf tf mpair
+Xbcf gf bf cf tf mpair
+Xcaf gf cf af tf mpair
+Xft tt vdd 0 ndev w={fo==1 ? 0.90 : 1.15}
+Xff tf vdd 0 ndev w={fo==1 ? 0.90 : 1.15}
+Xt gt fast yt vdd srail wn=0.6 wp=1.7
+Xf gf fast yf vdd srail wn=0.6 wp=1.7
+.ends

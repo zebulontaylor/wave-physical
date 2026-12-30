@@ -1,0 +1,255 @@
+{
+  "source_sha256": {
+    "io/fanout.py": "1ba0be756917f0098cd25208b0366154f1d8d8951a060ddda8ba59ac872530b6",
+    "io/boundary.py": "e4940cbeac54aca5c585d31716d9ef2027701205668814c860962967497d0c11",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "pulses/sizing.py": "d3a8148f5c4b2723712b9a56544d11bfbb9c93a3a232b62acd39c3bcf8d48062",
+    "tree/tree.py": "5b433a9e9ad6a9f6a6efda147c73e5901ba88a4556b168305a60188d2da7219a",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "io/fanout.spice": "919f8d360e54fd4c089e4545953d836b9f5e628387e4c377d71eafc32b180438",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "layout/deck.py": "0f645579f29b5d77a0a18dc1f1a20108d765bb21cf4d551ecd28ebca16d46dd1",
+    "layout/rails.spice": "05a1cce0dc3e23a6cbf5b39947ca147eafef5416d4890f0119f88c61fce31da6",
+    "layout/support.spice": "338eb2941871061e82be162bd63eecf278fecf190a02c24da668fca90ee7f2ae",
+    "layout/fanout.spice": "4954c38e8ec41b1cb400af4dfa26c81ed977b4a0a14f8a353504f29dc586307f",
+    "pulses/fanout_ss_2450_1_15.json": "86c12b1ab9aacc30a7b797098e69962ce692df9c786228fe33c3a83f7e450bcc",
+    "io/accelerated.py": "fc4708322b4ca05b4a0d324579821f36aa85054b025d908bd5736b1e0379e4ae"
+  },
+  "revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "ngspice": "ngspice-45.2",
+  "words": [
+    0,
+    15,
+    15,
+    3,
+    12,
+    5
+  ],
+  "step_ps": {
+    "ss": 9
+  },
+  "cases": [
+    {
+      "corner": "ss",
+      "pairs": 4,
+      "shared": true,
+      "period_ps": 2450,
+      "wire_um": 0,
+      "extracted": false,
+      "deck_sha256": "f40ca5d03f9e4df890594697a63f9237c3d95e92d6c2fcefcedd61b96bbcce30",
+      "launch": {
+        "width_ps": [
+          572.326,
+          573.404
+        ],
+        "rise20_80_ps": [
+          140.471,
+          142.34
+        ],
+        "fall80_20_ps": [
+          89.363,
+          90.024
+        ]
+      },
+      "root_to_launch_ps": [
+        500.895,
+        502.48
+      ],
+      "d_hold_ps": 885.195,
+      "launch_to_data_ps": [
+        305.285,
+        310.668
+      ],
+      "data": {
+        "width_ps": [
+          801.304,
+          811.864
+        ],
+        "rise20_80_ps": [
+          118.167,
+          150.234
+        ],
+        "fall80_20_ps": [
+          97.519,
+          100.477
+        ]
+      },
+      "fast": {
+        "width_ps": [
+          821.773,
+          822.786
+        ],
+        "rise20_80_ps": [
+          168.321,
+          168.493
+        ],
+        "fall80_20_ps": [
+          93.66,
+          95.348
+        ]
+      },
+      "input_skew_ps": [
+        1.376,
+        3.953
+      ],
+      "input_overlap_ps": [
+        797.751,
+        808.528
+      ],
+      "data_minus_fast_ps": [
+        53.654,
+        55.919
+      ],
+      "and_delay_ps": [
+        207.479,
+        286.224
+      ],
+      "root_to_and_ps": [
+        1019.042,
+        1097.084
+      ],
+      "output": {
+        "width_ps": [
+          682.059,
+          723.007
+        ],
+        "rise20_80_ps": [
+          142.66,
+          235.627
+        ],
+        "fall80_20_ps": [
+          53.802,
+          80.774
+        ]
+      },
+      "min_recovery_margin_ps": 1134.202,
+      "root_charge_fc": 9.535,
+      "launch_charge_fc": [
+        7.976,
+        8.015
+      ],
+      "input_charge_fc": [
+        1.269,
+        2.401
+      ],
+      "supply_pj": 18.2468,
+      "timing_wire_ff": 489.341,
+      "timing_padding_ff": 4026.431,
+      "and_events": 96
+    },
+    {
+      "corner": "ss",
+      "pairs": 2,
+      "shared": true,
+      "period_ps": 2450,
+      "wire_um": 0,
+      "extracted": false,
+      "deck_sha256": "d7a2faf83be06597a14e494c42206f2e372c05b0779027719bdc388afeb528ec",
+      "launch": {
+        "width_ps": [
+          573.211,
+          574.332
+        ],
+        "rise20_80_ps": [
+          141.208,
+          143.149
+        ],
+        "fall80_20_ps": [
+          88.727,
+          89.404
+        ]
+      },
+      "root_to_launch_ps": [
+        500.702,
+        502.296
+      ],
+      "d_hold_ps": 884.493,
+      "launch_to_data_ps": [
+        252.651,
+        256.743
+      ],
+      "data": {
+        "width_ps": [
+          732.994,
+          742.514
+        ],
+        "rise20_80_ps": [
+          90.039,
+          113.461
+        ],
+        "fall80_20_ps": [
+          70.479,
+          72.847
+        ]
+      },
+      "fast": {
+        "width_ps": [
+          821.364,
+          822.367
+        ],
+        "rise20_80_ps": [
+          168.955,
+          169.347
+        ],
+        "fall80_20_ps": [
+          91.46,
+          94.485
+        ]
+      },
+      "input_skew_ps": [
+        0.865,
+        2.799
+      ],
+      "input_overlap_ps": [
+        731.019,
+        741.016
+      ],
+      "data_minus_fast_ps": [
+        0.506,
+        2.053
+      ],
+      "and_delay_ps": [
+        201.846,
+        275.95
+      ],
+      "root_to_and_ps": [
+        959.291,
+        1033.235
+      ],
+      "output": {
+        "width_ps": [
+          638.779,
+          699.962
+        ],
+        "rise20_80_ps": [
+          136.58,
+          222.381
+        ],
+        "fall80_20_ps": [
+          56.646,
+          82.802
+        ]
+      },
+      "min_recovery_margin_ps": 1171.381,
+      "root_charge_fc": 9.535,
+      "launch_charge_fc": [
+        8.071,
+        8.095
+      ],
+      "input_charge_fc": [
+        1.278,
+        2.412
+      ],
+      "supply_pj": 16.4725,
+      "timing_wire_ff": 478.442,
+      "timing_padding_ff": 4061.329,
+      "and_events": 48
+    }
+  ],
+  "wn_um": 1.15
+}

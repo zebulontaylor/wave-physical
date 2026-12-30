@@ -1,0 +1,137 @@
+{
+  "annotation": {
+    "ideal": true,
+    "ladder": {
+      "changed": 18,
+      "area_um2": 0,
+      "widths_nm": [
+        550,
+        550,
+        800,
+        950,
+        950,
+        800,
+        800,
+        800,
+        950,
+        1150
+      ]
+    },
+    "generated_masters": 334,
+    "variant": "balanced",
+    "cell_area_um2": 11696.2176,
+    "model": "nominal",
+    "logic_graph_sha256": "4ac69542e0eb01ae5843f4cdb4ddc9700ffe08a76dcd30eed7bf4d416fdc4b14"
+  },
+  "source": {
+    "rise_ps": 200,
+    "period_ps": 680,
+    "words": [
+      0,
+      4294967295,
+      201976051,
+      3083770367,
+      4221873135,
+      4221873135
+    ],
+    "stop_ps": 6000
+  },
+  "data_offset_ps": 70,
+  "corner": "tt",
+  "ngspice": "ngspice-45.2",
+  "step_ps": 5,
+  "samples_sha256": "c0dae52205fe31650edccdfb70613be396bf178cf784a2adfeb858d47ba02d3f",
+  "deck_sha256": "2cd4d103b33f1c4c24ca4b5a7ca74d7ef1f489433653f70d8e13f973c74c4b2d",
+  "includes_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+    "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b",
+    "tight.spice": "4e4745f763052bbf22a7656dfcb28a9987d92001927710bb7fb25d7562db92b5"
+  },
+  "coverage": {
+    "drivers": 268,
+    "gate_input_pairs": 496,
+    "receivers": 10,
+    "transmitters": 32,
+    "gates": {
+      "sand": 70,
+      "sxor": 6,
+      "smaj": 54,
+      "sxor3": 54,
+      "sbuf": 20
+    },
+    "assists": 236
+  },
+  "verdict": "pass",
+  "errors": {},
+  "data_extrema": {
+    "lowest_peak": {
+      "v": 1.81927,
+      "pin": "n169",
+      "pulse_on_pin": 0
+    },
+    "highest_trough": {
+      "v": 0.00826,
+      "pair": [
+        "t203",
+        "n203"
+      ],
+      "after_event": 1
+    }
+  },
+  "guarded_read_ps": [
+    1720
+  ],
+  "common_q_bands_ps": [
+    [
+      1567.5,
+      1882.5
+    ]
+  ],
+  "inputs_at_half_supply": {
+    "incomplete": [],
+    "all": {
+      "events": 1224,
+      "overlap": {
+        "ps": 207.676,
+        "gate": 264,
+        "word": 4
+      },
+      "gap": {
+        "ps": 60.568,
+        "gate": 264,
+        "word": 1
+      }
+    },
+    "same_tap": {
+      "events": 24,
+      "overlap": {
+        "ps": 211.638,
+        "gate": 249,
+        "word": 3
+      },
+      "gap": {
+        "ps": 121.977,
+        "gate": 249,
+        "word": 1
+      }
+    }
+  },
+  "energy_per_launch_pj": 56.212909,
+  "first_error": {},
+  "min_hold_ps": 224.431,
+  "min_setup_ps": 104.945,
+  "tx_lead_ps": 19.586,
+  "products_lead_ps": -68.217,
+  "min_old_arithmetic_high": 62,
+  "min_old_arithmetic_pending": 10,
+  "min_tx_before_last_old_output_ps": 184.955,
+  "read_words": [
+    0,
+    900,
+    123,
+    552,
+    471,
+    471
+  ]
+}

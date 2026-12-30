@@ -1,0 +1,52 @@
+* Include cells/dual.spice and the shared BSIM4 cards from tile/shared.py.
+* Multiplicity here is parallel copies of and.spice's inv wn=1.
+.subckt drail g fast y vdd strength=2 reset=1.5
+Xkeep g fast vdd pdev w=0.42
+Xboost vdd fast y ndev w=0.8
+Mn y g 0 0 sky130_fd_pr__nfet_01v8__model m={strength}
++ nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1 l=0.15 w=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Mp y g vdd vdd sky130_fd_pr__pfet_01v8__model m={strength}
++ nrd=0 nrs=0 sa=0 sb=0 sd=0 nf=1 l=0.15 w=2 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xr2 y r2 vdd inv
+Xr3 r2 r3 vdd inv
+Xr4 r3 pre vdd inv
+Xreset g pre vdd pdev w={reset}
+.ends
+
+* The two stacked buffer devices have identical inputs. Keep their total
+* channel width on the input and use one pull-down to switch the larger g.
+.subckt drive_sbuf at af fast yt yf vdd strength=2
+Xtt gt at 0 ndev w=3
+Xff gf af 0 ndev w=3
+Xt gt fast yt vdd drail strength={strength} reset=2.4
+Xf gf fast yf vdd drail strength={strength} reset=2.4
+.ends
+
+.subckt drive_sxor at af bt bf fast yt yf vdd strength=2
+X01 gt af bt spair
+X10 gt at bf spair
+X00 gf af bf spair
+X11 gf at bt spair
+Xt gt fast yt vdd drail strength={strength}
+Xf gf fast yf vdd drail strength={strength}
+.ends
+
+.subckt drive_sand at af bt bf fast yt yf vdd strength=2
+X11 gt at bt spair
+X00 gf af bf spair
+X01 gf af bt spair
+X10 gf at bf spair
+Xt gt fast yt vdd drail strength={strength}
+Xf gf fast yf vdd drail strength={strength}
+.ends
+
+.subckt drive_smaj at af bt bf ct cf fast yt yf vdd strength=2
+Xabt gt at bt spair
+Xbct gt bt ct spair
+Xcat gt ct at spair
+Xabf gf af bf spair
+Xbcf gf bf cf spair
+Xcaf gf cf af spair
+Xt gt fast yt vdd drail strength={strength}
+Xf gf fast yf vdd drail strength={strength}
+.ends

@@ -1,0 +1,216 @@
+{
+  "annotation": {
+    "resistors": 1978,
+    "ground_caps": 2556,
+    "coupling_caps": 6298,
+    "internal_nodes": 580,
+    "ground_ff": 2257.91382,
+    "coupling_ff": 1266.298249,
+    "connected_pins": 2022,
+    "external_ports": 44,
+    "route": "factor_balanced",
+    "coupled": true,
+    "spef_sha256": "03d601ac21ed52250379a56f053ff7012a044d5dc52313318bce5d03e9855e07",
+    "graph_sha256": "be14508a4fec03d4834cc0ff3361c02208eff1dcb01a857b78f96adce8471841",
+    "ideal_deck_sha256": "4de26e5d75c0a6085d076fe875b3d8e964bf18dc0307a04df6f472547b10f30f",
+    "substitutions": {
+      "xb0_clk12": [
+        "inv_115",
+        "inv_050"
+      ],
+      "xb0_clk6": [
+        "inv_080",
+        "inv_055"
+      ],
+      "xb0_clk7": [
+        "inv_080",
+        "inv_050"
+      ],
+      "xb0_clk8": [
+        "inv_080",
+        "inv_050"
+      ],
+      "xb0_clk9": [
+        "inv_095",
+        "inv_050"
+      ],
+      "xb0_neg11": [
+        "inv_115",
+        "inv_050"
+      ],
+      "xb0_neg5": [
+        "inv_080",
+        "inv_055"
+      ],
+      "xb0_neg6": [
+        "inv_080",
+        "inv_050"
+      ],
+      "xb0_neg7": [
+        "inv_080",
+        "inv_050"
+      ],
+      "xb0_neg8": [
+        "inv_095",
+        "inv_050"
+      ]
+    },
+    "source_variant": "balanced",
+    "placement_sha256": "273469a1a55ebf58fa0eb7d30d982bfcd92478c8d08148449a5dbb3f3cc4e5f3",
+    "ladder": {
+      "changed": 20,
+      "area_um2": 0,
+      "widths_nm": [
+        550,
+        550,
+        800,
+        950,
+        950,
+        550,
+        500,
+        500,
+        500,
+        1150,
+        1150,
+        500
+      ]
+    },
+    "generated_masters": 334,
+    "variant": "phase",
+    "cell_area_um2": 11696.2176,
+    "model": "coupled",
+    "logic_graph_sha256": "4ac69542e0eb01ae5843f4cdb4ddc9700ffe08a76dcd30eed7bf4d416fdc4b14"
+  },
+  "source": {
+    "rise_ps": 200,
+    "period_ps": 760,
+    "words": [
+      0,
+      4294967295,
+      352264191,
+      620699647,
+      352264191,
+      620699647
+    ],
+    "stop_ps": 6400
+  },
+  "data_offset_ps": 70,
+  "corner": "tt",
+  "ngspice": "ngspice-45.2",
+  "step_ps": 5,
+  "samples_sha256": "8d0a637b611b2d592769fb793c89764066837e494c2d1598154e8633d1e02482",
+  "deck_sha256": "cc29a5a8922308dcda7b56e3fc3c389fa2dd4b05a085060303098a9db66031a1",
+  "includes_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+    "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b",
+    "tight.spice": "4e4745f763052bbf22a7656dfcb28a9987d92001927710bb7fb25d7562db92b5"
+  },
+  "coverage": {
+    "drivers": 268,
+    "gate_input_pairs": 496,
+    "receivers": 10,
+    "transmitters": 32,
+    "gates": {
+      "sand": 70,
+      "sxor": 6,
+      "smaj": 54,
+      "sxor3": 54,
+      "sbuf": 20
+    },
+    "assists": 236
+  },
+  "verdict": "fail",
+  "errors": {
+    "data_overlap": 3,
+    "sink_overlap": 2,
+    "receiver_overlap": 2,
+    "input_separation": 1
+  },
+  "data_extrema": {
+    "lowest_peak": {
+      "v": 1.773,
+      "pin": "pin_xg217_at",
+      "pulse_on_pin": 0
+    },
+    "highest_trough": {
+      "v": 0.8458,
+      "pair": [
+        "t264",
+        "n264"
+      ],
+      "after_event": 0
+    }
+  },
+  "guarded_read_ps": [
+    2060,
+    2080,
+    2100,
+    2120
+  ],
+  "common_q_bands_ps": [
+    [
+      1962.5,
+      2147.5
+    ]
+  ],
+  "inputs_at_half_supply": {
+    "incomplete": [],
+    "all": {
+      "events": 1224,
+      "overlap": {
+        "ps": 132.982,
+        "gate": 264,
+        "word": 3
+      },
+      "gap": {
+        "ps": -58.802,
+        "gate": 264,
+        "word": 1
+      }
+    },
+    "same_tap": {
+      "events": 24,
+      "overlap": {
+        "ps": 182.769,
+        "gate": 259,
+        "word": 3
+      },
+      "gap": {
+        "ps": -18.817,
+        "gate": 259,
+        "word": 3
+      }
+    }
+  },
+  "energy_per_launch_pj": 65.222254,
+  "first_error": {
+    "data": {
+      "pin": 260,
+      "reason": "overlap"
+    },
+    "sink": {
+      "pin": "pin_xg264_at",
+      "reason": "overlap"
+    },
+    "receiver": {
+      "pin": 0,
+      "reason": "overlap"
+    }
+  },
+  "min_hold_ps": 253.402,
+  "min_setup_ps": 110.508,
+  "tx_lead_ps": 16.361,
+  "products_lead_ps": -90.349,
+  "min_old_arithmetic_high": 56,
+  "min_old_arithmetic_pending": 13,
+  "min_tx_before_last_old_output_ps": 331.682,
+  "read_words": [
+    0,
+    900,
+    511,
+    512,
+    511,
+    512
+  ]
+}

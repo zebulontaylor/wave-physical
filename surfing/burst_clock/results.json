@@ -1,0 +1,2268 @@
+{
+  "hardware": {
+    "counts": {
+      "clkinv_2": 4,
+      "and2_1": 3,
+      "dlxtn_1": 1,
+      "clkdlybuf4s25_1": 17,
+      "nor2_1": 1,
+      "nand2_1": 19,
+      "a22oi_1": 3,
+      "clkbuf_4": 2
+    },
+    "cell_um2": 336.5728,
+    "internal_ff": 150.28
+  },
+  "includes_sha256": {
+    "latch.spice": "fbe5be6e7af6d3ff69a1cb5ffceca30aeda66bcc8dd5fe8268f2208777b1900e",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+    "hd.spice": "5bd13969f41aa52934775571b22d8c08ba61a65673ceab682068fc8304a258fc"
+  },
+  "clock": {
+    "cap_ff": 64.7413,
+    "max_res_ohm": 170.361208,
+    "ground_ff": 53.390969,
+    "coupling_ff": 11.350287,
+    "sinks": 8,
+    "pin_names": [
+      "pin_xcappa_a",
+      "pin_xcaproot0_a",
+      "pin_xcaproot1_a",
+      "pin_xlc0_a",
+      "pin_xlc1_a",
+      "pin_xlc2_a",
+      "pin_xlc3_a",
+      "pin_xsp0_a"
+    ],
+    "total_with_pins_ff": 81.5893
+  },
+  "cases": {
+    "late_reset": {
+      "trial": {
+        "slots": "RAAIA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.42,
+          "taps": [
+            1.43,
+            15.64,
+            3.2,
+            9.19,
+            3.53,
+            14.4,
+            4.35,
+            8.19,
+            6.68,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 14.41
+        },
+        "wire_ohm": 0,
+        "reset_pre": 350,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {
+        "0": {
+          "clk": 0.0,
+          "port_clk": 0.0,
+          "select": 0.000932
+        },
+        "3": {
+          "clk": 0.0,
+          "port_clk": 0.0,
+          "select": 1e-06
+        }
+      },
+      "active": [
+        {
+          "slot": 1,
+          "generator_ps": [
+            1233.3,
+            1873.18,
+            2512.67,
+            3152.608,
+            3792.187
+          ],
+          "generator_high_ps": [
+            329.044,
+            330.058,
+            329.369,
+            330.945,
+            328.96
+          ],
+          "port_ps": [
+            1446.426,
+            2086.297,
+            2725.788,
+            3365.727,
+            4005.301
+          ],
+          "port_high_ps": [
+            301.793,
+            302.815,
+            302.14,
+            303.694,
+            301.725
+          ],
+          "select_ps": [
+            1482.918,
+            5125.218
+          ]
+        },
+        {
+          "slot": 2,
+          "generator_ps": [
+            1203.536,
+            1843.363,
+            2483.097,
+            3122.883,
+            3762.583
+          ],
+          "generator_high_ps": [
+            329.043,
+            329.242,
+            329.06,
+            329.313,
+            328.961
+          ],
+          "port_ps": [
+            1416.66,
+            2056.482,
+            2696.214,
+            3336.003,
+            3975.71
+          ],
+          "port_high_ps": [
+            301.793,
+            301.998,
+            301.825,
+            302.068,
+            301.723
+          ],
+          "select_ps": [
+            1453.194,
+            5095.596
+          ]
+        },
+        {
+          "slot": 4,
+          "generator_ps": [
+            1198.29,
+            1838.093,
+            2477.869,
+            3117.596,
+            3757.32
+          ],
+          "generator_high_ps": [
+            329.038,
+            328.997,
+            328.99,
+            328.878,
+            328.955
+          ],
+          "port_ps": [
+            1411.413,
+            2051.211,
+            2690.988,
+            3330.711,
+            3970.454
+          ],
+          "port_high_ps": [
+            301.792,
+            301.757,
+            301.751,
+            301.641,
+            301.699
+          ],
+          "select_ps": [
+            1448.169,
+            5090.345
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.124
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": -6.0,
+          "hold": 133.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        0.017706,
+        2.706008,
+        2.690604,
+        0.074735,
+        2.632717
+      ],
+      "root_pair_pj": [
+        1e-06,
+        2.865032,
+        2.865254,
+        -7.8e-05,
+        2.865184
+      ],
+      "port_slew_ps": [
+        34.706,
+        61.372
+      ],
+      "deck_sha256": "54f47bfc12d17126365f751f45e15d1db199f9bd3b58e14db8681d2de92d0d9d",
+      "samples_sha256": "8a0f18679777687040d0930bad7e80a4199638e1fd1acc940c6d22f032653a14",
+      "projected_slack_ps": {
+        "interval": 5.49,
+        "width": 3.634,
+        "capture_setup": 112.759,
+        "capture_hold": 6.625,
+        "read": 9.773,
+        "select_lead": 36.677,
+        "select_trail": 10.546,
+        "drain": 491.918
+      },
+      "passed": false
+    },
+    "nom": {
+      "trial": {
+        "slots": "RAAIA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.42,
+          "taps": [
+            1.43,
+            15.64,
+            3.2,
+            9.19,
+            3.53,
+            14.4,
+            4.35,
+            8.19,
+            6.68,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 14.41
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {
+        "0": {
+          "clk": 0.0,
+          "port_clk": 0.0,
+          "select": 0.000933
+        },
+        "3": {
+          "clk": 0.0,
+          "port_clk": 0.0,
+          "select": 1e-06
+        }
+      },
+      "active": [
+        {
+          "slot": 1,
+          "generator_ps": [
+            1207.144,
+            1846.981,
+            2486.69,
+            3126.485,
+            3766.164
+          ],
+          "generator_high_ps": [
+            329.048,
+            329.398,
+            329.091,
+            329.58,
+            328.962
+          ],
+          "port_ps": [
+            1420.272,
+            2060.103,
+            2699.811,
+            3339.607,
+            3979.288
+          ],
+          "port_high_ps": [
+            301.799,
+            302.155,
+            301.856,
+            302.333,
+            301.713
+          ],
+          "select_ps": [
+            1456.793,
+            5099.178
+          ]
+        },
+        {
+          "slot": 2,
+          "generator_ps": [
+            1203.536,
+            1843.363,
+            2483.097,
+            3122.883,
+            3762.583
+          ],
+          "generator_high_ps": [
+            329.043,
+            329.242,
+            329.06,
+            329.313,
+            328.961
+          ],
+          "port_ps": [
+            1416.66,
+            2056.482,
+            2696.214,
+            3336.003,
+            3975.71
+          ],
+          "port_high_ps": [
+            301.793,
+            301.998,
+            301.825,
+            302.068,
+            301.723
+          ],
+          "select_ps": [
+            1453.194,
+            5095.596
+          ]
+        },
+        {
+          "slot": 4,
+          "generator_ps": [
+            1198.29,
+            1838.093,
+            2477.869,
+            3117.596,
+            3757.32
+          ],
+          "generator_high_ps": [
+            329.038,
+            328.997,
+            328.99,
+            328.878,
+            328.955
+          ],
+          "port_ps": [
+            1411.413,
+            2051.211,
+            2690.988,
+            3330.711,
+            3970.454
+          ],
+          "port_high_ps": [
+            301.792,
+            301.757,
+            301.751,
+            301.641,
+            301.699
+          ],
+          "select_ps": [
+            1448.169,
+            5090.345
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.1
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 133.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        0.017706,
+        2.706135,
+        2.690423,
+        0.074735,
+        2.632717
+      ],
+      "root_pair_pj": [
+        1e-06,
+        2.865286,
+        2.865126,
+        -7.8e-05,
+        2.865184
+      ],
+      "port_slew_ps": [
+        34.707,
+        61.372
+      ],
+      "deck_sha256": "7a182691bfae9411c9f5065cf152be9e6dfd4e060d53880fc4796d2dcc4a6e1f",
+      "samples_sha256": "70a57f66fdf95d357b6092b792aa1b8524f25bac3d278669f25b7e2fff1cdc56",
+      "projected_slack_ps": {
+        "interval": 5.679,
+        "width": 5.099,
+        "capture_setup": 112.94,
+        "capture_hold": 6.625,
+        "read": 35.893,
+        "select_lead": 36.677,
+        "select_trail": 10.575,
+        "drain": 492.034
+      },
+      "passed": true
+    },
+    "held": {
+      "trial": {
+        "slots": "AARIA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.42,
+          "taps": [
+            1.43,
+            15.64,
+            3.2,
+            9.19,
+            3.53,
+            14.4,
+            4.35,
+            8.19,
+            6.68,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 14.41
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": true,
+        "count": 5
+      },
+      "inactive_peak_v": {
+        "2": {
+          "clk": 0.0,
+          "port_clk": 0.0,
+          "select": 0.000915
+        },
+        "3": {
+          "clk": 0.0,
+          "port_clk": 0.0,
+          "select": 1e-06
+        }
+      },
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1205.217,
+            1845.051,
+            2484.773,
+            3124.555,
+            3764.244
+          ],
+          "generator_high_ps": [
+            329.045,
+            329.314,
+            329.065,
+            329.449,
+            328.961
+          ],
+          "port_ps": [
+            1418.345,
+            2058.173,
+            2697.895,
+            3337.677,
+            3977.369
+          ],
+          "port_high_ps": [
+            301.795,
+            302.072,
+            301.829,
+            302.209,
+            301.724
+          ],
+          "select_ps": [
+            1454.863,
+            5097.263
+          ]
+        },
+        {
+          "slot": 1,
+          "generator_ps": [
+            1198.296,
+            1838.1,
+            2477.876,
+            3117.602,
+            3757.327
+          ],
+          "generator_high_ps": [
+            329.037,
+            328.997,
+            328.99,
+            328.878,
+            328.955
+          ],
+          "port_ps": [
+            1411.42,
+            2051.218,
+            2690.994,
+            3330.717,
+            3970.46
+          ],
+          "port_high_ps": [
+            301.79,
+            301.756,
+            301.752,
+            301.641,
+            301.7
+          ],
+          "select_ps": [
+            1447.94,
+            5090.351
+          ]
+        },
+        {
+          "slot": 4,
+          "generator_ps": [
+            1206.303,
+            1846.115,
+            2485.82,
+            3125.623,
+            3765.3
+          ],
+          "generator_high_ps": [
+            329.033,
+            329.357,
+            329.095,
+            329.504,
+            328.95
+          ],
+          "port_ps": [
+            1419.428,
+            2059.232,
+            2698.939,
+            3338.735,
+            3978.434
+          ],
+          "port_high_ps": [
+            301.785,
+            302.116,
+            301.855,
+            302.269,
+            301.695
+          ],
+          "select_ps": [
+            1456.184,
+            5098.322
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.946,
+          36.102
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 28.0,
+          "hold": 5468.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.672447,
+        2.617499,
+        0.082623,
+        0.123157,
+        2.637914
+      ],
+      "root_pair_pj": [
+        2.865004,
+        2.865377,
+        -8.7e-05,
+        1e-06,
+        2.865141
+      ],
+      "port_slew_ps": [
+        34.705,
+        61.371
+      ],
+      "deck_sha256": "dbcff06c517d2918250fec76c02d8cac2378d01f34c409281f76fb70dd9da5d3",
+      "samples_sha256": "73f0d3634dab68af0905b8cf9bb8fd632e8b12124b4ee9b17b0d68f7072379a1",
+      "projected_slack_ps": {
+        "interval": 5.677,
+        "width": 5.173,
+        "capture_setup": 112.951,
+        "capture_hold": 6.642,
+        "read": 36.765,
+        "select_lead": 36.683,
+        "select_trail": 10.572,
+        "drain": 492.019
+      },
+      "passed": true
+    },
+    "cpu": {
+      "trial": {
+        "slots": "AI",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 750,
+        "post": 485,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.42,
+          "taps": [
+            1.43,
+            15.64,
+            3.2,
+            9.19,
+            3.53,
+            14.4,
+            4.35,
+            8.19,
+            6.68,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 14.41
+        },
+        "wire_ohm": 0,
+        "reset_pre": 1100,
+        "request_ramp": 570,
+        "origin": 1200,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {
+        "1": {
+          "clk": 0.0,
+          "port_clk": 0.0,
+          "select": 1e-06
+        }
+      },
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1198.293,
+            1838.096,
+            2477.872,
+            3117.599,
+            3757.324
+          ],
+          "generator_high_ps": [
+            329.039,
+            328.998,
+            328.99,
+            328.88,
+            328.955
+          ],
+          "port_ps": [
+            1411.417,
+            2051.215,
+            2690.991,
+            3330.714,
+            3970.457
+          ],
+          "port_high_ps": [
+            301.792,
+            301.757,
+            301.751,
+            301.642,
+            301.7
+          ],
+          "select_ps": [
+            1447.969,
+            5090.349
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          30.135,
+          40.544
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 198,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 366.0,
+          "hold": 573.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.705915,
+        0.074901
+      ],
+      "root_pair_pj": [
+        2.865258,
+        -5.7e-05
+      ],
+      "port_slew_ps": [
+        34.714,
+        61.372
+      ],
+      "deck_sha256": "0f27c35adb76e0e6634c47d65ecbbe2b86cc165eda616bbf4e0d01378539a417",
+      "samples_sha256": "c4d51860dd756321fc12f12afb787b7ea35cf208256fbf89205eb619a4dfb4c1",
+      "projected_slack_ps": {
+        "interval": 5.723,
+        "width": 5.737,
+        "capture_setup": 112.997,
+        "capture_hold": 6.647,
+        "read": 44.786,
+        "select_lead": 36.881,
+        "select_trail": 10.606,
+        "drain": 492.056
+      },
+      "passed": true
+    },
+    "ramp80": {
+      "trial": {
+        "slots": "A",
+        "ramp": 80,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.42,
+          "taps": [
+            1.43,
+            15.64,
+            3.2,
+            9.19,
+            3.53,
+            14.4,
+            4.35,
+            8.19,
+            6.68,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 14.41
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1201.679,
+            1841.497,
+            2481.198,
+            3121.01,
+            3760.687
+          ],
+          "generator_high_ps": [
+            329.022,
+            329.4,
+            329.106,
+            329.57,
+            328.962
+          ],
+          "port_ps": [
+            1414.802,
+            2054.611,
+            2694.309,
+            3334.128,
+            3973.808
+          ],
+          "port_high_ps": [
+            301.773,
+            302.164,
+            301.876,
+            302.325,
+            301.723
+          ],
+          "select_ps": [
+            1451.314,
+            5093.687
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          48.0,
+          48.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 225
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5595
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.706731
+      ],
+      "root_pair_pj": [
+        2.865116
+      ],
+      "port_slew_ps": [
+        34.714,
+        61.369
+      ],
+      "deck_sha256": "f554255f9d6bc703e009a7584c41909cc9b2105b86904575b267bb08d357e43a",
+      "samples_sha256": "cd92bf7fbd63fdf724ba09051550baf506ca8af82287685e2646d664e6924336",
+      "projected_slack_ps": {
+        "interval": 5.677,
+        "width": 5.107,
+        "capture_setup": 112.952,
+        "capture_hold": 6.629,
+        "read": 41.372,
+        "select_lead": 36.932,
+        "select_trail": 10.566,
+        "drain": 492.008
+      },
+      "passed": true
+    },
+    "rc20": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.42,
+          "taps": [
+            1.43,
+            15.64,
+            3.2,
+            9.19,
+            3.53,
+            14.4,
+            4.35,
+            8.19,
+            6.68,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 14.41
+        },
+        "wire_ohm": 20,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1205.77,
+            1845.921,
+            2485.931,
+            3126.029,
+            3766.004
+          ],
+          "generator_high_ps": [
+            329.169,
+            329.444,
+            329.201,
+            329.595,
+            329.09
+          ],
+          "port_ps": [
+            1418.892,
+            2059.036,
+            2699.044,
+            3339.148,
+            3979.129
+          ],
+          "port_high_ps": [
+            301.921,
+            302.203,
+            301.96,
+            302.361,
+            301.84
+          ],
+          "select_ps": [
+            1455.666,
+            5099.491
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.947,
+          36.11
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.705406
+      ],
+      "root_pair_pj": [
+        2.865099
+      ],
+      "port_slew_ps": [
+        34.72,
+        61.371
+      ],
+      "deck_sha256": "28484e45a55ff3d8a357d3438b5a00de527d7ee9712590d98284d9b48ff39481",
+      "samples_sha256": "a2ff16b449130389dcf9f7a3b584e461053b21bbae3ee309521c4ed70b731f08",
+      "projected_slack_ps": {
+        "interval": 5.849,
+        "width": 5.38,
+        "capture_setup": 113.848,
+        "capture_hold": 6.034,
+        "read": 36.352,
+        "select_lead": 37.005,
+        "select_trail": 10.828,
+        "drain": 493.721
+      },
+      "passed": true
+    },
+    "q025": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.5,
+          "taps": [
+            1.5,
+            15.75,
+            3.25,
+            9.25,
+            3.5,
+            14.5,
+            4.25,
+            8.25,
+            6.75,
+            8.0,
+            4.0,
+            6.0,
+            3.0
+          ],
+          "select": 14.5
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1207.338,
+            1848.824,
+            2489.542,
+            3129.869,
+            3769.076
+          ],
+          "generator_high_ps": [
+            329.824,
+            329.863,
+            328.772,
+            328.399,
+            329.616
+          ],
+          "port_ps": [
+            1420.465,
+            2061.946,
+            2702.656,
+            3342.983,
+            3982.206
+          ],
+          "port_high_ps": [
+            302.57,
+            302.615,
+            301.542,
+            301.17,
+            302.36
+          ],
+          "select_ps": [
+            1457.946,
+            5102.731
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.973
+      ],
+      "generator_pj": [
+        2.707293
+      ],
+      "root_pair_pj": [
+        2.865122
+      ],
+      "port_slew_ps": [
+        34.712,
+        61.37
+      ],
+      "deck_sha256": "94a763d53976a7abedf74eb7a087ea8abc45d6dce5a05ceff34df388bab19f8f",
+      "samples_sha256": "4dbbab68e4eedd3f0d2783ae4b8cf39bca408190ceb3d35ff3ca8049161bc69a",
+      "projected_slack_ps": {
+        "interval": 4.514,
+        "width": 5.137,
+        "capture_setup": 114.015,
+        "capture_hold": 5.109,
+        "read": 32.517,
+        "select_lead": 37.635,
+        "select_trail": 11.535,
+        "drain": 495.393
+      },
+      "passed": true
+    },
+    "q050": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.5,
+          "taps": [
+            1.5,
+            15.5,
+            3.0,
+            9.0,
+            3.5,
+            14.5,
+            4.5,
+            8.0,
+            6.5,
+            8.0,
+            4.0,
+            6.0,
+            3.0
+          ],
+          "select": 14.5
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1207.338,
+            1846.752,
+            2482.879,
+            3123.18,
+            3762.725
+          ],
+          "generator_high_ps": [
+            329.824,
+            327.142,
+            328.717,
+            331.077,
+            327.216
+          ],
+          "port_ps": [
+            1420.465,
+            2059.869,
+            2696.002,
+            3336.298,
+            3975.848
+          ],
+          "port_high_ps": [
+            302.571,
+            299.918,
+            301.472,
+            303.829,
+            299.993
+          ],
+          "select_ps": [
+            1457.946,
+            5094.019
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.705312
+      ],
+      "root_pair_pj": [
+        2.865224
+      ],
+      "port_slew_ps": [
+        34.703,
+        61.366
+      ],
+      "deck_sha256": "809525fd760e870a382d0ac7d7dbf9ccb9eccaf7e20b0f3ff62a984237f671de",
+      "samples_sha256": "e485a49828ff6977802b2f2cc67cf8143aab7526d3c430d9e1713dc4cbedd31e",
+      "projected_slack_ps": {
+        "interval": 2.127,
+        "width": 3.468,
+        "capture_setup": 109.588,
+        "capture_hold": 6.3,
+        "read": 39.202,
+        "select_lead": 35.558,
+        "select_trail": 11.535,
+        "drain": 486.681
+      },
+      "passed": true
+    },
+    "q100": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3,
+          "taps": [
+            1,
+            16,
+            3,
+            9,
+            4,
+            14,
+            4,
+            8,
+            7,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 14
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1193.968,
+            1832.105,
+            2468.146,
+            3109.303,
+            3743.962
+          ],
+          "generator_high_ps": [
+            324.189,
+            327.308,
+            333.964,
+            325.53,
+            332.054
+          ],
+          "port_ps": [
+            1407.095,
+            2045.223,
+            2681.257,
+            3322.415,
+            3957.081
+          ],
+          "port_high_ps": [
+            296.964,
+            300.071,
+            306.704,
+            298.315,
+            304.807
+          ],
+          "select_ps": [
+            1437.98,
+            5080.016
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.701236
+      ],
+      "root_pair_pj": [
+        2.865267
+      ],
+      "port_slew_ps": [
+        34.701,
+        61.372
+      ],
+      "deck_sha256": "993ad452ea56561522c633d6c17fea6f1d0ca3c667b8cc95c88c905666bd5ff7",
+      "samples_sha256": "1ac89aa18fc6601ea59a0b5428449b82240df5848dfcc85a80ca6a6128121a2c",
+      "projected_slack_ps": {
+        "interval": 0.659,
+        "width": 1.036,
+        "capture_setup": 105.613,
+        "capture_hold": 8.954,
+        "read": 53.085,
+        "select_lead": 40.878,
+        "select_trail": 4.939,
+        "drain": 486.048
+      },
+      "passed": true
+    },
+    "q100_fine": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 1,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3,
+          "taps": [
+            1,
+            16,
+            3,
+            9,
+            4,
+            14,
+            4,
+            8,
+            7,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 14
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1193.845,
+            1831.929,
+            2467.928,
+            3109.016,
+            3743.634
+          ],
+          "generator_high_ps": [
+            324.161,
+            327.282,
+            333.925,
+            325.509,
+            332.023
+          ],
+          "port_ps": [
+            1406.954,
+            2045.023,
+            2681.017,
+            3322.104,
+            3956.728
+          ],
+          "port_high_ps": [
+            296.928,
+            300.047,
+            306.658,
+            298.29,
+            304.762
+          ],
+          "select_ps": [
+            1437.836,
+            5079.558
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.912,
+          36.066
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.5,
+          "hold": 156.5,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.973
+      ],
+      "generator_pj": [
+        2.701208
+      ],
+      "root_pair_pj": [
+        2.865112
+      ],
+      "port_slew_ps": [
+        34.675,
+        61.359
+      ],
+      "deck_sha256": "1554900100642287ccce00776fd3c85256d00a2abd8c4ff9d5bfcf205438d046",
+      "samples_sha256": "54ac8dcfb21b112bc85686d7dfae69431302dcb5afb59bad9f2f98aa8672deb4",
+      "projected_slack_ps": {
+        "interval": 0.618,
+        "width": 1.075,
+        "capture_setup": 105.46,
+        "capture_hold": 9.065,
+        "read": 53.396,
+        "select_lead": 40.822,
+        "select_trail": 4.936,
+        "drain": 485.713
+      },
+      "passed": true
+    },
+    "q025_rc_minus": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.465,
+          "taps": [
+            1.4849999999999999,
+            15.5925,
+            3.2175,
+            9.1575,
+            3.465,
+            14.355,
+            4.2075,
+            8.1675,
+            6.6825,
+            7.92,
+            3.96,
+            5.9399999999999995,
+            2.9699999999999998
+          ],
+          "select": 14.355
+        },
+        "wire_ohm": 20,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1206.963,
+            1847.311,
+            2487.228,
+            3126.292,
+            3764.683
+          ],
+          "generator_high_ps": [
+            329.778,
+            329.609,
+            328.516,
+            328.035,
+            329.115
+          ],
+          "port_ps": [
+            1420.095,
+            2060.43,
+            2700.347,
+            3339.408,
+            3977.808
+          ],
+          "port_high_ps": [
+            302.516,
+            302.366,
+            301.284,
+            300.804,
+            301.876
+          ],
+          "select_ps": [
+            1457.325,
+            5096.346
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.947,
+          36.11
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.704488
+      ],
+      "root_pair_pj": [
+        2.86517
+      ],
+      "port_slew_ps": [
+        34.713,
+        61.371
+      ],
+      "deck_sha256": "c5cc9019821c446e8ec95b51b85014e6d4654566ffdfcdc611b4862640b8b938",
+      "samples_sha256": "4f2f4a387df15f4a1badb2085d00eecb7090df149dcf8a01e7a39f708156f492",
+      "projected_slack_ps": {
+        "interval": 4.391,
+        "width": 5.035,
+        "capture_setup": 111.133,
+        "capture_hold": 7.168,
+        "read": 36.092,
+        "select_lead": 36.74,
+        "select_trail": 11.284,
+        "drain": 489.383
+      },
+      "passed": true
+    },
+    "q025_rc_plus": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.535,
+          "taps": [
+            1.5150000000000001,
+            15.9075,
+            3.2825,
+            9.3425,
+            3.535,
+            14.645,
+            4.2925,
+            8.3325,
+            6.8175,
+            8.08,
+            4.04,
+            6.0600000000000005,
+            3.0300000000000002
+          ],
+          "select": 14.645
+        },
+        "wire_ohm": 20,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1208.823,
+            1852.101,
+            2494.185,
+            3136.398,
+            3776.964
+          ],
+          "generator_high_ps": [
+            330.119,
+            330.348,
+            329.258,
+            329.04,
+            330.405
+          ],
+          "port_ps": [
+            1421.951,
+            2065.22,
+            2707.301,
+            3349.519,
+            3990.088
+          ],
+          "port_high_ps": [
+            302.856,
+            303.102,
+            302.015,
+            301.79,
+            303.154
+          ],
+          "select_ps": [
+            1460.186,
+            5113.582
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.947,
+          36.11
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.709277
+      ],
+      "root_pair_pj": [
+        2.864998
+      ],
+      "port_slew_ps": [
+        34.719,
+        61.371
+      ],
+      "deck_sha256": "3e30a721daff3d26a44d21b162de31710478647eebd1cc712f608b6ffdd00c02",
+      "samples_sha256": "932827f3d41b339cc90ff2f6ff451480e2b7cb4ed485e9e3159be23afbcd4e01",
+      "projected_slack_ps": {
+        "interval": 2.722,
+        "width": 3.841,
+        "capture_setup": 118.623,
+        "capture_hold": 1.847,
+        "read": 25.412,
+        "select_lead": 38.669,
+        "select_trail": 12.289,
+        "drain": 504.759
+      },
+      "passed": true
+    },
+    "cap_minus_1": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.3857999999999997,
+          "taps": [
+            1.4157,
+            15.483600000000001,
+            3.168,
+            9.098099999999999,
+            3.4947,
+            14.256,
+            4.3065,
+            8.1081,
+            6.6132,
+            7.92,
+            3.96,
+            5.9399999999999995,
+            2.9699999999999998
+          ],
+          "select": 14.2659
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1204.297,
+            1842.657,
+            2481.297,
+            3119.536,
+            3758.116
+          ],
+          "generator_high_ps": [
+            328.872,
+            328.946,
+            328.715,
+            328.904,
+            328.314
+          ],
+          "port_ps": [
+            1417.422,
+            2055.776,
+            2694.414,
+            3332.648,
+            3971.233
+          ],
+          "port_high_ps": [
+            301.627,
+            301.702,
+            301.488,
+            301.671,
+            301.079
+          ],
+          "select_ps": [
+            1453.434,
+            5088.635
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.70338
+      ],
+      "root_pair_pj": [
+        2.865208
+      ],
+      "port_slew_ps": [
+        34.705,
+        61.371
+      ],
+      "deck_sha256": "6f6865f2ac1eef68d93a932de267fd371fd04663378d1156bdfb63a50a2ca24c",
+      "samples_sha256": "cd6a2c3d3ed56c1cad1bb34b190e34ba21382fde296acaacf9227dcead2e503e",
+      "projected_slack_ps": {
+        "interval": 4.234,
+        "width": 4.488,
+        "capture_setup": 108.981,
+        "capture_hold": 9.274,
+        "read": 42.852,
+        "select_lead": 35.977,
+        "select_trail": 10.066,
+        "drain": 484.338
+      },
+      "passed": true
+    },
+    "cap_plus_1": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.4542,
+          "taps": [
+            1.4443,
+            15.7964,
+            3.232,
+            9.2819,
+            3.5652999999999997,
+            14.544,
+            4.3934999999999995,
+            8.271899999999999,
+            6.7467999999999995,
+            8.08,
+            4.04,
+            6.0600000000000005,
+            3.0300000000000002
+          ],
+          "select": 14.5541
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1206.124,
+            1847.394,
+            2488.186,
+            3129.549,
+            3770.313
+          ],
+          "generator_high_ps": [
+            329.194,
+            329.687,
+            329.452,
+            329.944,
+            329.604
+          ],
+          "port_ps": [
+            1419.247,
+            2060.515,
+            2701.296,
+            3342.664,
+            3983.437
+          ],
+          "port_high_ps": [
+            301.942,
+            302.44,
+            302.223,
+            302.698,
+            302.363
+          ],
+          "select_ps": [
+            1456.248,
+            5105.812
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.708174
+      ],
+      "root_pair_pj": [
+        2.865053
+      ],
+      "port_slew_ps": [
+        34.709,
+        61.373
+      ],
+      "deck_sha256": "f354827d2a30f7fd68329def7f3659518a31ad120e447ad4f4787a2fe5f407a3",
+      "samples_sha256": "77dee656f54976d559be3822ebae65b98b3539a3633590ecae4b7580a43e1e2b",
+      "projected_slack_ps": {
+        "interval": 4.632,
+        "width": 4.924,
+        "capture_setup": 116.677,
+        "capture_hold": 3.997,
+        "read": 32.063,
+        "select_lead": 37.902,
+        "select_trail": 11.055,
+        "drain": 499.688
+      },
+      "passed": true
+    },
+    "cap_minus_5": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.2489999999999997,
+          "taps": [
+            1.3584999999999998,
+            14.858,
+            3.04,
+            8.7305,
+            3.3534999999999995,
+            13.68,
+            4.132499999999999,
+            7.780499999999999,
+            6.345999999999999,
+            7.6,
+            3.8,
+            5.699999999999999,
+            2.8499999999999996
+          ],
+          "select": 13.689499999999999
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1200.647,
+            1833.192,
+            2467.545,
+            3099.494,
+            3733.688
+          ],
+          "generator_high_ps": [
+            328.237,
+            327.444,
+            327.213,
+            326.809,
+            325.728
+          ],
+          "port_ps": [
+            1413.775,
+            2046.307,
+            2680.656,
+            3312.6,
+            3946.804
+          ],
+          "port_high_ps": [
+            300.988,
+            300.216,
+            299.988,
+            299.596,
+            298.506
+          ],
+          "select_ps": [
+            1447.816,
+            5054.282
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.973
+      ],
+      "generator_pj": [
+        2.694344
+      ],
+      "root_pair_pj": [
+        2.865507
+      ],
+      "port_slew_ps": [
+        34.71,
+        61.369
+      ],
+      "deck_sha256": "b626732bca8e6591bd91e23e3640dee209e4d9a1c6233c85a343cf2ffbe97151",
+      "samples_sha256": "1fb9fd2969c0302e2720c481a4f298a7a841db17ac7bdd916ecee551324fc3af",
+      "projected_slack_ps": {
+        "interval": -2.056,
+        "width": -0.692,
+        "capture_setup": 92.58,
+        "capture_hold": 19.853,
+        "read": 62.9,
+        "select_lead": 32.126,
+        "select_trail": 8.095,
+        "drain": 453.635
+      },
+      "passed": false
+    },
+    "cap_plus_5": {
+      "trial": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 3.591,
+          "taps": [
+            1.5015,
+            16.422,
+            3.3600000000000003,
+            9.6495,
+            3.7065,
+            15.120000000000001,
+            4.5675,
+            8.599499999999999,
+            7.014,
+            8.4,
+            4.2,
+            6.300000000000001,
+            3.1500000000000004
+          ],
+          "select": 15.130500000000001
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5
+      },
+      "inactive_peak_v": {},
+      "active": [
+        {
+          "slot": 0,
+          "generator_ps": [
+            1209.748,
+            1856.811,
+            2501.896,
+            3149.489,
+            3794.642
+          ],
+          "generator_high_ps": [
+            329.828,
+            331.123,
+            330.935,
+            331.963,
+            332.169
+          ],
+          "port_ps": [
+            1422.87,
+            2069.935,
+            2715.017,
+            3362.611,
+            4007.767
+          ],
+          "port_high_ps": [
+            302.58,
+            303.878,
+            303.682,
+            304.701,
+            304.902
+          ],
+          "select_ps": [
+            1461.842,
+            5140.023
+          ]
+        }
+      ],
+      "checked_pins": 20,
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.0,
+          "hold": 157.0,
+          "low": 5581
+        }
+      },
+      "skew_ps": [
+        1.973,
+        1.974
+      ],
+      "generator_pj": [
+        2.717688
+      ],
+      "root_pair_pj": [
+        2.864773
+      ],
+      "port_slew_ps": [
+        34.711,
+        61.37
+      ],
+      "deck_sha256": "bf944887bb9d335ccac7511bfd268391b8aaa618af40ac0facf5de072d0bc721",
+      "samples_sha256": "6efaf4d60c3f2708d541cc31ff500f7a9987820c60d840f6b27fe53ddf4ae03e",
+      "projected_slack_ps": {
+        "interval": -1.594,
+        "width": -0.235,
+        "capture_setup": 131.587,
+        "capture_hold": -6.604,
+        "read": 7.733,
+        "select_lead": 41.728,
+        "select_trail": 13.026,
+        "drain": 530.275
+      },
+      "passed": false
+    }
+  }
+}

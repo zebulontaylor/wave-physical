@@ -1,0 +1,676 @@
+{
+  "words": [
+    0,
+    7,
+    7,
+    6,
+    7,
+    5,
+    7,
+    4,
+    7,
+    3,
+    7,
+    2,
+    7,
+    1,
+    7,
+    0,
+    6,
+    6,
+    5,
+    6,
+    4,
+    6,
+    3,
+    6,
+    2,
+    6,
+    1,
+    6,
+    0,
+    5,
+    5,
+    4,
+    5,
+    3,
+    5,
+    2,
+    5,
+    1,
+    5,
+    0,
+    4,
+    4,
+    3,
+    4,
+    2,
+    4,
+    1,
+    4,
+    0,
+    3,
+    3,
+    2,
+    3,
+    1,
+    3,
+    0,
+    2,
+    2,
+    1,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "resources": {
+    "v1": {
+      "cells": {
+        "sxor": 2,
+        "sbuf": 1,
+        "smaj": 1
+      },
+      "transistors": 120,
+      "width_um": 133.36,
+      "folded_um2": 237.728
+    },
+    "v1_aligned": {
+      "cells": {
+        "sxor": 2,
+        "sbuf": 2,
+        "smaj": 1
+      },
+      "transistors": 146,
+      "width_um": 160.7,
+      "folded_um2": 277.7664
+    },
+    "fused": {
+      "cells": {
+        "sxor3": 1,
+        "smaj": 1
+      },
+      "transistors": 66,
+      "width_um": 75.68,
+      "folded_um2": 145.1392
+    },
+    "keeper": {
+      "cells": {
+        "sxor3": 1,
+        "smaj": 1
+      },
+      "transistors": 68,
+      "width_um": 76.52,
+      "folded_um2": 145.1392
+    }
+  },
+  "runs": [
+    {
+      "mode": "keeper",
+      "corner": "tt",
+      "wn": 0.8,
+      "period_ps": 1000,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 3.731,
+      "deck_sha256": "a23f437c01707fc89b54b6a1e4f01a5a1e59f407f6f6682408dc5ea7b48e3a22",
+      "hop_ps": [
+        [
+          84.709,
+          85.052
+        ],
+        [
+          76.898,
+          77.291
+        ]
+      ],
+      "sum_ps": [
+        86.182,
+        97.172
+      ],
+      "carry_ps": [
+        61.351,
+        87.584
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            63.107,
+            64.015
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.74
+          ],
+          "width_ps": [
+            162.525,
+            166.133
+          ],
+          "recovery_ps": 266.957,
+          "wrong_peak_fraction": 0.1253
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            62.988,
+            64.287
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.74
+          ],
+          "width_ps": [
+            163.04,
+            166.645
+          ],
+          "recovery_ps": 266.995,
+          "wrong_peak_fraction": 0.125
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            61.26,
+            62.292
+          ],
+          "phase_ps": [
+            -22.743,
+            -22.74
+          ],
+          "width_ps": [
+            162.024,
+            165.158
+          ],
+          "recovery_ps": 265.074,
+          "wrong_peak_fraction": 0.1261
+        },
+        "s": {
+          "cell": "sxor3",
+          "delay_ps": [
+            86.182,
+            97.172
+          ],
+          "phase_ps": [
+            -44.518,
+            -43.293
+          ],
+          "width_ps": [
+            173.409,
+            174.822
+          ],
+          "recovery_ps": 275.745,
+          "wrong_peak_fraction": 0.2884
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            61.351,
+            87.584
+          ],
+          "phase_ps": [
+            -44.518,
+            -43.293
+          ],
+          "width_ps": [
+            178.073,
+            186.426
+          ],
+          "recovery_ps": 287.539,
+          "wrong_peak_fraction": 0.1791
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            67.846,
+            71.676
+          ],
+          "phase_ps": [
+            -35.166,
+            -23.922
+          ],
+          "width_ps": [
+            153.325,
+            155.186
+          ],
+          "recovery_ps": 258.662,
+          "wrong_peak_fraction": 0.128
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            67.846,
+            71.676
+          ],
+          "phase_ps": [
+            -35.166,
+            -23.922
+          ],
+          "width_ps": [
+            153.325,
+            155.186
+          ],
+          "recovery_ps": 258.662,
+          "wrong_peak_fraction": 0.128
+        },
+        "k0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            71.158,
+            82.072
+          ],
+          "phase_ps": [
+            -59.803,
+            -34.085
+          ],
+          "width_ps": [
+            153.451,
+            155.795
+          ],
+          "recovery_ps": 259.721,
+          "wrong_peak_fraction": 0.1258
+        },
+        "k1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            71.158,
+            82.072
+          ],
+          "phase_ps": [
+            -59.803,
+            -34.085
+          ],
+          "width_ps": [
+            153.451,
+            155.795
+          ],
+          "recovery_ps": 259.721,
+          "wrong_peak_fraction": 0.1258
+        }
+      }
+    },
+    {
+      "mode": "keeper",
+      "corner": "ff",
+      "wn": 0.8,
+      "period_ps": 700,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 2.451,
+      "deck_sha256": "5c01b64ca238dd6e7eee8c4dfefc7c498c2e4c3c42cd32fb1c86f56d79e4b892",
+      "hop_ps": [
+        [
+          54.529,
+          54.817
+        ],
+        [
+          49.225,
+          49.53
+        ]
+      ],
+      "sum_ps": [
+        52.784,
+        59.092
+      ],
+      "carry_ps": [
+        37.781,
+        53.742
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            38.369,
+            39.058
+          ],
+          "phase_ps": [
+            -13.244,
+            -13.242
+          ],
+          "width_ps": [
+            111.727,
+            113.884
+          ],
+          "recovery_ps": 176.533,
+          "wrong_peak_fraction": 0.1175
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            38.276,
+            39.172
+          ],
+          "phase_ps": [
+            -13.244,
+            -13.242
+          ],
+          "width_ps": [
+            111.845,
+            113.856
+          ],
+          "recovery_ps": 176.626,
+          "wrong_peak_fraction": 0.1175
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            37.341,
+            38.081
+          ],
+          "phase_ps": [
+            -13.244,
+            -13.242
+          ],
+          "width_ps": [
+            111.183,
+            113.386
+          ],
+          "recovery_ps": 175.11,
+          "wrong_peak_fraction": 0.1178
+        },
+        "s": {
+          "cell": "sxor3",
+          "delay_ps": [
+            52.784,
+            59.092
+          ],
+          "phase_ps": [
+            -29.556,
+            -28.679
+          ],
+          "width_ps": [
+            108.135,
+            110.51
+          ],
+          "recovery_ps": 174.819,
+          "wrong_peak_fraction": 0.2462
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            37.781,
+            53.742
+          ],
+          "phase_ps": [
+            -29.556,
+            -28.679
+          ],
+          "width_ps": [
+            113.415,
+            129.896
+          ],
+          "recovery_ps": 192.622,
+          "wrong_peak_fraction": 0.1675
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            42.334,
+            45.249
+          ],
+          "phase_ps": [
+            -26.049,
+            -19.468
+          ],
+          "width_ps": [
+            97.505,
+            98.707
+          ],
+          "recovery_ps": 164.019,
+          "wrong_peak_fraction": 0.1176
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            42.334,
+            45.249
+          ],
+          "phase_ps": [
+            -26.049,
+            -19.468
+          ],
+          "width_ps": [
+            97.505,
+            98.707
+          ],
+          "recovery_ps": 164.019,
+          "wrong_peak_fraction": 0.1176
+        },
+        "k0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            44.854,
+            51.53
+          ],
+          "phase_ps": [
+            -40.811,
+            -25.325
+          ],
+          "width_ps": [
+            99.894,
+            109.52
+          ],
+          "recovery_ps": 173.768,
+          "wrong_peak_fraction": 0.1158
+        },
+        "k1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            44.854,
+            51.53
+          ],
+          "phase_ps": [
+            -40.811,
+            -25.325
+          ],
+          "width_ps": [
+            99.894,
+            109.52
+          ],
+          "recovery_ps": 173.768,
+          "wrong_peak_fraction": 0.1158
+        }
+      }
+    },
+    {
+      "mode": "keeper",
+      "corner": "ss",
+      "wn": 0.8,
+      "period_ps": 3000,
+      "wire_ff": 1,
+      "extracted": false,
+      "step_ps": 10.871,
+      "deck_sha256": "ae665621b12e95695aed7f3365ffc489d8f032158a28926340590cf19e1c1401",
+      "hop_ps": [
+        [
+          248.521,
+          248.67
+        ],
+        [
+          226.034,
+          226.183
+        ]
+      ],
+      "sum_ps": [
+        266.766,
+        306.041
+      ],
+      "carry_ps": [
+        211.752,
+        274.449
+      ],
+      "stages": {
+        "a": {
+          "cell": "sbuf",
+          "delay_ps": [
+            199.315,
+            202.103
+          ],
+          "phase_ps": [
+            -28.645,
+            -28.586
+          ],
+          "width_ps": [
+            489.56,
+            511.788
+          ],
+          "recovery_ps": 819.864,
+          "wrong_peak_fraction": 0.1031
+        },
+        "b": {
+          "cell": "sbuf",
+          "delay_ps": [
+            199.366,
+            202.8
+          ],
+          "phase_ps": [
+            -28.645,
+            -28.586
+          ],
+          "width_ps": [
+            488.138,
+            512.916
+          ],
+          "recovery_ps": 819.795,
+          "wrong_peak_fraction": 0.103
+        },
+        "c": {
+          "cell": "sbuf",
+          "delay_ps": [
+            191.297,
+            194.462
+          ],
+          "phase_ps": [
+            -28.645,
+            -28.586
+          ],
+          "width_ps": [
+            479.911,
+            501.318
+          ],
+          "recovery_ps": 814.597,
+          "wrong_peak_fraction": 0.1036
+        },
+        "s": {
+          "cell": "sxor3",
+          "delay_ps": [
+            266.766,
+            306.041
+          ],
+          "phase_ps": [
+            -77.5,
+            -74.43
+          ],
+          "width_ps": [
+            562.501,
+            574.012
+          ],
+          "recovery_ps": 888.349,
+          "wrong_peak_fraction": 0.3144
+        },
+        "k": {
+          "cell": "smaj",
+          "delay_ps": [
+            211.752,
+            274.449
+          ],
+          "phase_ps": [
+            -77.5,
+            -74.43
+          ],
+          "width_ps": [
+            584.798,
+            597.193
+          ],
+          "recovery_ps": 908.566,
+          "wrong_peak_fraction": 0.1917
+        },
+        "s0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            223.679,
+            237.041
+          ],
+          "phase_ps": [
+            -35.079,
+            2.479
+          ],
+          "width_ps": [
+            486.166,
+            490.743
+          ],
+          "recovery_ps": 802.476,
+          "wrong_peak_fraction": 0.11
+        },
+        "s1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            223.679,
+            237.041
+          ],
+          "phase_ps": [
+            -35.079,
+            2.479
+          ],
+          "width_ps": [
+            486.166,
+            490.743
+          ],
+          "recovery_ps": 802.476,
+          "wrong_peak_fraction": 0.11
+        },
+        "k0": {
+          "cell": "sbuf",
+          "delay_ps": [
+            225.055,
+            243.403
+          ],
+          "phase_ps": [
+            -91.8,
+            -28.866
+          ],
+          "width_ps": [
+            494.703,
+            503.778
+          ],
+          "recovery_ps": 820.961,
+          "wrong_peak_fraction": 0.1086
+        },
+        "k1": {
+          "cell": "sbuf",
+          "delay_ps": [
+            225.055,
+            243.403
+          ],
+          "phase_ps": [
+            -91.8,
+            -28.866
+          ],
+          "width_ps": [
+            494.703,
+            503.778
+          ],
+          "recovery_ps": 820.961,
+          "wrong_peak_fraction": 0.1086
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "fused/parity.spice": "70c9a924708bc89a3846b7a0c3d4d9f11cc15156187fc9d0d942c587c98ee5dc",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "fused/keeper.spice": "6dc510b6898f5a45b918bdd761baf5919e8df286624d197d6a60987a71725a64",
+    "fused/candidate.py": "d2eda8e2a7713bec9f417841109edeb2b0d66a3dd0ae91369a3b7196c01a57c6",
+    "fused/run.py": "15ac6c975a285e5657c70b19da5310805d4ee8ef81bd33e5fb3a45e0c3c311be",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "area/count.py": "927d6bdc39e6dcb345996e077fb70f9cc4a1008c74e9df8901d424a9557fdf31",
+    "area/estimate.py": "6f1e33d9d77f1d9850724a198de59d3c888db15a560378fbe94505597074a8f0",
+    "area/hd.json": "165a79104858de807b11963fdb3046ac88fc61ad4bdd6403cd35aa7349cd131a"
+  }
+}

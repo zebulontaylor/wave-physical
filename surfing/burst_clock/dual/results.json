@@ -1,0 +1,1630 @@
+{
+  "hardware": {
+    "counts": {
+      "clkinv_2": 5,
+      "and2_1": 3,
+      "dlxtn_1": 1,
+      "clkdlybuf4s25_1": 14,
+      "nor2_1": 1,
+      "clkbuf_4": 3,
+      "nand2_1": 19,
+      "a22oi_1": 3,
+      "bufinv_16": 3
+    },
+    "cell_um2": 409.1424,
+    "internal_ff": 221.36
+  },
+  "short_hardware": {
+    "counts": {
+      "clkinv_2": 5,
+      "and2_1": 3,
+      "dlxtn_1": 1,
+      "clkdlybuf4s25_1": 14,
+      "nor2_1": 1,
+      "clkbuf_4": 3,
+      "nand2_1": 19,
+      "a22oi_1": 3,
+      "bufinv_16": 3
+    },
+    "cell_um2": 409.1424,
+    "internal_ff": 206.36
+  },
+  "macro_load_ff": 82.12,
+  "capture_load_ff": 121.408,
+  "mux_load_ff": 12,
+  "minimum_launch_ps": 832,
+  "guard_ps": 20,
+  "includes_sha256": {
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+    "hd.spice": "5bd13969f41aa52934775571b22d8c08ba61a65673ceab682068fc8304a258fc",
+    "latch.spice": "fbe5be6e7af6d3ff69a1cb5ffceca30aeda66bcc8dd5fe8268f2208777b1900e"
+  },
+  "cases": {
+    "shortQ": {
+      "inputs": {
+        "slots": "AA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 400,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.25,
+          "taps": [
+            10.0,
+            19.75,
+            12.5,
+            13.25,
+            12.75,
+            18.5,
+            13.75,
+            12.5,
+            16.5,
+            2.0,
+            1.0,
+            2.0,
+            1.0
+          ],
+          "select": 3.75
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": true,
+        "count": 5,
+        "period": 5200
+      },
+      "first_ps": [
+        992.804,
+        993.585
+      ],
+      "period_ps": [
+        759.414,
+        760.69
+      ],
+      "high_ps": [
+        379.007,
+        381.013
+      ],
+      "low_ps": [
+        380.348,
+        380.924
+      ],
+      "slew_ps": [
+        30.531,
+        50.922
+      ],
+      "select_from_first_ps": [
+        19.136,
+        19.307
+      ],
+      "select_rise_slew_ps": [
+        52.744,
+        52.747
+      ],
+      "select_end_ps": [
+        5036.29,
+        5037.083
+      ],
+      "select_low_ps": [
+        5076.428,
+        5077.208
+      ],
+      "clock_low_ps": [
+        4434.999,
+        4435.859
+      ],
+      "clear_to_set_ps": [
+        505.071,
+        1250.569
+      ],
+      "set_to_clear_ps": [
+        3397.168,
+        3397.943
+      ],
+      "enable": {
+        "data_slew_ps": [
+          36.095,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 81.0,
+          "hold": 6069.0,
+          "low": 4582
+        }
+      },
+      "slack_ps": {
+        "launch": 160.804,
+        "interval": 5.31,
+        "width": 4.987,
+        "select": 5.136,
+        "drain": 538.645,
+        "rearm": 102.792,
+        "latch": 485.071
+      },
+      "energy_pj": {
+        "burst_amps": 5.698038,
+        "feed_amps": 15.770613
+      },
+      "per_burst_pj": 10.734326,
+      "passed": true,
+      "deck_sha256": "b23aed66c06cbd436c9d9e19e1d84f06ddf01c7b5d083ffe04c43f06cd53f110",
+      "samples_sha256": "f23a1165d20e4580230ca04cb7be18cb6f0d5089227fdc5c6d3954458d002896"
+    },
+    "shortQplus1": {
+      "inputs": {
+        "slots": "AA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 400,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.3325,
+          "taps": [
+            10.1,
+            19.9475,
+            12.625,
+            13.3825,
+            12.8775,
+            18.685,
+            13.8875,
+            12.625,
+            16.665,
+            2.02,
+            1.01,
+            2.02,
+            1.01
+          ],
+          "select": 3.7875
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": true,
+        "count": 5,
+        "period": 5200
+      },
+      "first_ps": [
+        993.011,
+        993.795
+      ],
+      "period_ps": [
+        761.598,
+        762.88
+      ],
+      "high_ps": [
+        379.982,
+        382.438
+      ],
+      "low_ps": [
+        381.44,
+        382.485
+      ],
+      "slew_ps": [
+        30.531,
+        50.922
+      ],
+      "select_from_first_ps": [
+        20.182,
+        20.356
+      ],
+      "select_rise_slew_ps": [
+        52.742,
+        52.744
+      ],
+      "select_end_ps": [
+        5048.036,
+        5048.847
+      ],
+      "select_low_ps": [
+        5088.178,
+        5088.965
+      ],
+      "clock_low_ps": [
+        4446.259,
+        4447.003
+      ],
+      "clear_to_set_ps": [
+        494.344,
+        1251.757
+      ],
+      "set_to_clear_ps": [
+        3407.683,
+        3408.466
+      ],
+      "enable": {
+        "data_slew_ps": [
+          36.095,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 81.0,
+          "hold": 6069.0,
+          "low": 4582
+        }
+      },
+      "slack_ps": {
+        "launch": 161.011,
+        "interval": 3.12,
+        "width": 3.515,
+        "select": 5.644,
+        "drain": 539.2,
+        "rearm": 91.035,
+        "latch": 474.344
+      },
+      "energy_pj": {
+        "burst_amps": 5.707727,
+        "feed_amps": 15.770606
+      },
+      "per_burst_pj": 10.739166,
+      "passed": true,
+      "deck_sha256": "ab1d8de289909eaca49d89b82bfa43a78d30a946fad044095661b4fc05d61646",
+      "samples_sha256": "4a1fadf4d6be41ee2c56f8a179225d97dcbd826846ec6f67f685ac9e94bf556e"
+    },
+    "shortQminus1": {
+      "inputs": {
+        "slots": "AA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 400,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.1675,
+          "taps": [
+            9.9,
+            19.5525,
+            12.375,
+            13.1175,
+            12.6225,
+            18.315,
+            13.6125,
+            12.375,
+            16.335,
+            1.98,
+            0.99,
+            1.98,
+            0.99
+          ],
+          "select": 3.7125
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": true,
+        "count": 5,
+        "period": 5200
+      },
+      "first_ps": [
+        992.598,
+        993.373
+      ],
+      "period_ps": [
+        757.231,
+        758.476
+      ],
+      "high_ps": [
+        377.976,
+        379.591
+      ],
+      "low_ps": [
+        379.171,
+        379.731
+      ],
+      "slew_ps": [
+        30.53,
+        50.922
+      ],
+      "select_from_first_ps": [
+        18.087,
+        18.259
+      ],
+      "select_rise_slew_ps": [
+        52.741,
+        52.749
+      ],
+      "select_end_ps": [
+        5024.56,
+        5025.339
+      ],
+      "select_low_ps": [
+        5064.69,
+        5065.474
+      ],
+      "clock_low_ps": [
+        4423.867,
+        4424.655
+      ],
+      "clear_to_set_ps": [
+        515.799,
+        1249.374
+      ],
+      "set_to_clear_ps": [
+        3386.707,
+        3387.475
+      ],
+      "enable": {
+        "data_slew_ps": [
+          36.095,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 81.0,
+          "hold": 6069.0,
+          "low": 4582
+        }
+      },
+      "slack_ps": {
+        "launch": 160.598,
+        "interval": 3.231,
+        "width": 3.976,
+        "select": 4.087,
+        "drain": 538.11,
+        "rearm": 114.526,
+        "latch": 495.799
+      },
+      "energy_pj": {
+        "burst_amps": 5.688353,
+        "feed_amps": 15.77057
+      },
+      "per_burst_pj": 10.729461,
+      "passed": true,
+      "deck_sha256": "07ed2a761989deedcc86de07e83c2f2ee8c4fae9abdb36219956b91620c6fcf4",
+      "samples_sha256": "c3482c4ac7abdfa32c95ee124a16db5175eeab16a70e0dbdea09ebaae6780e4b"
+    },
+    "cpu5500": {
+      "inputs": {
+        "slots": "AAI",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 400,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.33,
+          "taps": [
+            10.08,
+            19.65,
+            12.6,
+            13.22,
+            12.8,
+            18.42,
+            13.75,
+            12.41,
+            16.38,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 3.72
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": true,
+        "count": 5,
+        "period": 5500
+      },
+      "first_ps": [
+        993.013,
+        993.789
+      ],
+      "period_ps": [
+        759.875,
+        760.067
+      ],
+      "high_ps": [
+        379.782,
+        380.016
+      ],
+      "low_ps": [
+        380.002,
+        380.099
+      ],
+      "slew_ps": [
+        30.534,
+        50.923
+      ],
+      "select_from_first_ps": [
+        19.862,
+        19.974
+      ],
+      "select_rise_slew_ps": [
+        52.743,
+        52.748
+      ],
+      "select_end_ps": [
+        5171.925,
+        5172.718
+      ],
+      "select_low_ps": [
+        5212.068,
+        5212.842
+      ],
+      "clock_low_ps": [
+        4433.913,
+        4434.666
+      ],
+      "clear_to_set_ps": [
+        664.687,
+        1251.488
+      ],
+      "set_to_clear_ps": [
+        3532.037,
+        3532.795
+      ],
+      "enable": {
+        "data_slew_ps": [
+          23.94,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 79.0,
+          "hold": 5158.0,
+          "low": 4882
+        }
+      },
+      "slack_ps": {
+        "launch": 161.013,
+        "interval": 5.875,
+        "width": 5.782,
+        "select": 5.862,
+        "drain": 675.437,
+        "rearm": 267.158,
+        "latch": 644.687
+      },
+      "energy_pj": {
+        "burst_amps": 5.846096,
+        "feed_amps": 15.770485
+      },
+      "per_burst_pj": 10.808291,
+      "passed": true,
+      "deck_sha256": "f2d2237e9466a8a07b9e0234b692f491f1a1716e33968a274cad1bde6aeab5ba",
+      "samples_sha256": "03acf06501c5f72d7580a9471a81f3e43d74fcf0bf0c441f296806036bde998e"
+    },
+    "stress5500": {
+      "inputs": {
+        "slots": "AA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.33,
+          "taps": [
+            10.08,
+            19.65,
+            12.6,
+            13.22,
+            12.8,
+            18.42,
+            13.75,
+            12.41,
+            16.38,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 3.72
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5,
+        "period": 5500
+      },
+      "first_ps": [
+        998.229,
+        999.927
+      ],
+      "period_ps": [
+        759.911,
+        760.071
+      ],
+      "high_ps": [
+        379.919,
+        380.045
+      ],
+      "low_ps": [
+        379.955,
+        380.059
+      ],
+      "slew_ps": [
+        30.538,
+        50.922
+      ],
+      "select_from_first_ps": [
+        19.874,
+        19.988
+      ],
+      "select_rise_slew_ps": [
+        52.743,
+        52.744
+      ],
+      "select_end_ps": [
+        5177.166,
+        5178.881
+      ],
+      "select_low_ps": [
+        5217.295,
+        5218.998
+      ],
+      "clock_low_ps": [
+        4439.147,
+        4440.868
+      ],
+      "clear_to_set_ps": [
+        669.184,
+        1257.642
+      ],
+      "set_to_clear_ps": [
+        3537.203,
+        3538.895
+      ],
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.096
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 31.0,
+          "hold": 158.0,
+          "low": 4882
+        }
+      },
+      "slack_ps": {
+        "launch": 166.229,
+        "interval": 5.911,
+        "width": 5.919,
+        "select": 5.874,
+        "drain": 675.432,
+        "rearm": 261.002,
+        "latch": 649.184
+      },
+      "energy_pj": {
+        "burst_amps": 5.900628,
+        "feed_amps": 15.770691
+      },
+      "per_burst_pj": 10.83566,
+      "passed": true,
+      "deck_sha256": "ebda97d99cd4e70c9f999d54a051f1a629be2b9126fa841267aa9f7f0f669c12",
+      "samples_sha256": "4c1f5a5f19bebcc986a3ff2e2b8548deb0b27f9a7e2daa4ee5a667ce7a92cc9e"
+    },
+    "cpu5300": {
+      "inputs": {
+        "slots": "AA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 400,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.33,
+          "taps": [
+            10.08,
+            19.65,
+            12.6,
+            13.22,
+            12.8,
+            18.42,
+            13.75,
+            12.41,
+            16.38,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 3.72
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": true,
+        "count": 5,
+        "period": 5300
+      },
+      "first_ps": [
+        993.001,
+        993.789
+      ],
+      "period_ps": [
+        759.875,
+        760.067
+      ],
+      "high_ps": [
+        379.782,
+        380.014
+      ],
+      "low_ps": [
+        380.003,
+        380.099
+      ],
+      "slew_ps": [
+        30.534,
+        50.923
+      ],
+      "select_from_first_ps": [
+        19.791,
+        19.974
+      ],
+      "select_rise_slew_ps": [
+        52.743,
+        52.749
+      ],
+      "select_end_ps": [
+        5171.917,
+        5172.718
+      ],
+      "select_low_ps": [
+        5212.06,
+        5212.842
+      ],
+      "clock_low_ps": [
+        4433.898,
+        4434.666
+      ],
+      "clear_to_set_ps": [
+        464.687,
+        1251.488
+      ],
+      "set_to_clear_ps": [
+        3532.026,
+        3532.795
+      ],
+      "enable": {
+        "data_slew_ps": [
+          36.095,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 81.0,
+          "hold": 6169.0,
+          "low": 4682
+        }
+      },
+      "slack_ps": {
+        "launch": 161.001,
+        "interval": 5.875,
+        "width": 5.782,
+        "select": 5.791,
+        "drain": 675.443,
+        "rearm": 67.158,
+        "latch": 444.687
+      },
+      "energy_pj": {
+        "burst_amps": 5.793749,
+        "feed_amps": 15.770527
+      },
+      "per_burst_pj": 10.782138,
+      "passed": true,
+      "deck_sha256": "3b1190767f6916b089646ee0ad40c4628328e9b0b8fa945acdb84f014076f036",
+      "samples_sha256": "6358fb453be4eb13efcaefcdf40daf2320bc9f4e845c7bd2cbabb2df6b1ff4b5"
+    },
+    "cpu5200": {
+      "inputs": {
+        "slots": "AA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 400,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.33,
+          "taps": [
+            10.08,
+            19.65,
+            12.6,
+            13.22,
+            12.8,
+            18.42,
+            13.75,
+            12.41,
+            16.38,
+            8,
+            4,
+            6,
+            3
+          ],
+          "select": 3.72
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": true,
+        "count": 5,
+        "period": 5200
+      },
+      "first_ps": [
+        993.01,
+        993.789
+      ],
+      "period_ps": [
+        759.875,
+        760.067
+      ],
+      "high_ps": [
+        379.788,
+        380.015
+      ],
+      "low_ps": [
+        380.002,
+        380.099
+      ],
+      "slew_ps": [
+        30.535,
+        50.923
+      ],
+      "select_from_first_ps": [
+        19.745,
+        19.974
+      ],
+      "select_rise_slew_ps": [
+        52.743,
+        52.749
+      ],
+      "select_end_ps": [
+        5171.931,
+        5172.718
+      ],
+      "select_low_ps": [
+        5212.074,
+        5212.843
+      ],
+      "clock_low_ps": [
+        4433.908,
+        4434.666
+      ],
+      "clear_to_set_ps": [
+        364.705,
+        1251.488
+      ],
+      "set_to_clear_ps": [
+        3532.039,
+        3532.795
+      ],
+      "enable": {
+        "data_slew_ps": [
+          36.095,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 81.0,
+          "hold": 6069.0,
+          "low": 4582
+        }
+      },
+      "slack_ps": {
+        "launch": 161.01,
+        "interval": 5.875,
+        "width": 5.788,
+        "select": 5.745,
+        "drain": 675.447,
+        "rearm": -32.843,
+        "latch": 344.705
+      },
+      "energy_pj": {
+        "burst_amps": 5.793723,
+        "feed_amps": 15.770529
+      },
+      "per_burst_pj": 10.782126,
+      "passed": false,
+      "deck_sha256": "317fba412b41f17a45c9fc5a2313118890f6188969f4d38bd200479d59a6992e",
+      "samples_sha256": "78387b40f15e7df6cdbe482c91019967bf1a072d86260ecbbc8611efdbb403fd"
+    },
+    "short5200": {
+      "inputs": {
+        "slots": "AAI",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 400,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.33,
+          "taps": [
+            10.08,
+            19.65,
+            12.6,
+            13.22,
+            12.8,
+            18.42,
+            13.75,
+            12.41,
+            16.38,
+            2,
+            1,
+            2,
+            1
+          ],
+          "select": 3.72
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": true,
+        "count": 5,
+        "period": 5200
+      },
+      "first_ps": [
+        993.004,
+        993.789
+      ],
+      "period_ps": [
+        759.875,
+        760.067
+      ],
+      "high_ps": [
+        379.782,
+        380.015
+      ],
+      "low_ps": [
+        380.003,
+        380.099
+      ],
+      "slew_ps": [
+        30.534,
+        50.922
+      ],
+      "select_from_first_ps": [
+        19.809,
+        19.974
+      ],
+      "select_rise_slew_ps": [
+        52.743,
+        52.749
+      ],
+      "select_end_ps": [
+        5035.139,
+        5035.933
+      ],
+      "select_low_ps": [
+        5075.267,
+        5076.075
+      ],
+      "clock_low_ps": [
+        4433.898,
+        4434.664
+      ],
+      "clear_to_set_ps": [
+        507.439,
+        1251.488
+      ],
+      "set_to_clear_ps": [
+        3395.244,
+        3396.048
+      ],
+      "enable": {
+        "data_slew_ps": [
+          23.941,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 79.0,
+          "hold": 4858.0,
+          "low": 4582
+        }
+      },
+      "slack_ps": {
+        "launch": 161.004,
+        "interval": 5.875,
+        "width": 5.782,
+        "select": 5.809,
+        "drain": 538.663,
+        "rearm": 103.925,
+        "latch": 487.439
+      },
+      "energy_pj": {
+        "burst_amps": 5.749445,
+        "feed_amps": 15.770472
+      },
+      "per_burst_pj": 10.759958,
+      "passed": true,
+      "deck_sha256": "df9367008b1a5ec8e165b9544b3dbf2decc36a9e8c7c1bc45d31229d7a02b9da",
+      "samples_sha256": "9abcaeb547c80f763f0d37812395a5c5ede6a12fd809f744478fba4fc2242d46"
+    },
+    "shortStress5200": {
+      "inputs": {
+        "slots": "AA",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.33,
+          "taps": [
+            10.08,
+            19.65,
+            12.6,
+            13.22,
+            12.8,
+            18.42,
+            13.75,
+            12.41,
+            16.38,
+            2,
+            1,
+            2,
+            1
+          ],
+          "select": 3.72
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5,
+        "period": 5200
+      },
+      "first_ps": [
+        998.207,
+        999.927
+      ],
+      "period_ps": [
+        759.911,
+        760.071
+      ],
+      "high_ps": [
+        379.92,
+        380.045
+      ],
+      "low_ps": [
+        379.955,
+        380.059
+      ],
+      "slew_ps": [
+        30.538,
+        50.922
+      ],
+      "select_from_first_ps": [
+        19.822,
+        19.988
+      ],
+      "select_rise_slew_ps": [
+        52.744,
+        52.744
+      ],
+      "select_end_ps": [
+        5040.37,
+        5042.107
+      ],
+      "select_low_ps": [
+        5080.506,
+        5082.248
+      ],
+      "clock_low_ps": [
+        4439.118,
+        4440.866
+      ],
+      "clear_to_set_ps": [
+        511.946,
+        1257.642
+      ],
+      "set_to_clear_ps": [
+        3400.426,
+        3402.155
+      ],
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 31.0,
+          "hold": 158.0,
+          "low": 4582
+        }
+      },
+      "slack_ps": {
+        "launch": 166.207,
+        "interval": 5.911,
+        "width": 5.92,
+        "select": 5.822,
+        "drain": 538.664,
+        "rearm": 97.752,
+        "latch": 491.946
+      },
+      "energy_pj": {
+        "burst_amps": 5.803969,
+        "feed_amps": 15.770675
+      },
+      "per_burst_pj": 10.787322,
+      "passed": true,
+      "deck_sha256": "67fa9a8a7af144b7b2a46e7a552a09a4ab7b743452685376ee7ded277cc15a26",
+      "samples_sha256": "c426dd9ed30ed40688b169607c054f1ecfc071c16bc4dd6fef88102aa2717084"
+    },
+    "minus1": {
+      "inputs": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.2467,
+          "taps": [
+            9.9792,
+            19.4535,
+            12.474,
+            13.0878,
+            12.672,
+            18.2358,
+            13.6125,
+            12.2859,
+            16.2162,
+            7.92,
+            3.96,
+            5.9399999999999995,
+            2.9699999999999998
+          ],
+          "select": 3.6828000000000003
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5,
+        "period": 5500
+      },
+      "first_ps": [
+        999.714,
+        999.714
+      ],
+      "period_ps": [
+        757.371,
+        757.86
+      ],
+      "high_ps": [
+        378.607,
+        378.985
+      ],
+      "low_ps": [
+        378.386,
+        378.95
+      ],
+      "slew_ps": [
+        30.535,
+        50.922
+      ],
+      "select_from_first_ps": [
+        18.93,
+        18.93
+      ],
+      "select_rise_slew_ps": [
+        52.749,
+        52.749
+      ],
+      "select_end_ps": [
+        5165.835,
+        5165.835
+      ],
+      "select_low_ps": [
+        5205.977,
+        5205.977
+      ],
+      "clock_low_ps": [
+        4429.685,
+        4429.685
+      ],
+      "clear_to_set_ps": [
+        1256.451,
+        1256.451
+      ],
+      "set_to_clear_ps": [
+        3527.098,
+        3527.098
+      ],
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 31.0,
+          "hold": 158.0,
+          "low": 4882
+        }
+      },
+      "slack_ps": {
+        "launch": 167.714,
+        "interval": 3.371,
+        "width": 4.386,
+        "select": 4.93,
+        "drain": 673.575,
+        "rearm": 274.023,
+        "latch": 1236.451
+      },
+      "energy_pj": {
+        "burst_amps": 2.942649,
+        "feed_amps": 7.88532
+      },
+      "per_burst_pj": 10.827969,
+      "passed": true,
+      "deck_sha256": "13020efed69a1ee64e6a33f5f5716a0df6e682ea59969b79ae681e2e506b210a",
+      "samples_sha256": "836942f56b05ecc08ce7ec94942e6b83c75811aa326506feeeae81b4de8b4a4a"
+    },
+    "plus1": {
+      "inputs": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.4133,
+          "taps": [
+            10.1808,
+            19.8465,
+            12.725999999999999,
+            13.352200000000002,
+            12.928,
+            18.604200000000002,
+            13.8875,
+            12.5341,
+            16.543799999999997,
+            8.08,
+            4.04,
+            6.0600000000000005,
+            3.0300000000000002
+          ],
+          "select": 3.7572
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5,
+        "period": 5500
+      },
+      "first_ps": [
+        1000.131,
+        1000.131
+      ],
+      "period_ps": [
+        762.118,
+        762.678
+      ],
+      "high_ps": [
+        380.945,
+        381.435
+      ],
+      "low_ps": [
+        380.97,
+        381.545
+      ],
+      "slew_ps": [
+        30.535,
+        50.922
+      ],
+      "select_from_first_ps": [
+        21.044,
+        21.044
+      ],
+      "select_rise_slew_ps": [
+        52.741,
+        52.741
+      ],
+      "select_end_ps": [
+        5191.888,
+        5191.888
+      ],
+      "select_low_ps": [
+        5232.031,
+        5232.031
+      ],
+      "clock_low_ps": [
+        4452.083,
+        4452.083
+      ],
+      "clear_to_set_ps": [
+        1258.829,
+        1258.829
+      ],
+      "set_to_clear_ps": [
+        3550.658,
+        3550.658
+      ],
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 31.0,
+          "hold": 158.0,
+          "low": 4882
+        }
+      },
+      "slack_ps": {
+        "launch": 168.131,
+        "interval": 3.322,
+        "width": 4.455,
+        "select": 4.956,
+        "drain": 677.23,
+        "rearm": 247.969,
+        "latch": 1238.829
+      },
+      "energy_pj": {
+        "burst_amps": 2.949369,
+        "feed_amps": 7.885331
+      },
+      "per_burst_pj": 10.8347,
+      "passed": true,
+      "deck_sha256": "e6b981eb0d5d2acd573238588790d96429cd600f56c2f46418e404cdc005589b",
+      "samples_sha256": "684a71a6b4118e63d49d5340491b7fd79b66c8a04d091af7158b993ae1817f50"
+    },
+    "minus5": {
+      "inputs": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 7.9135,
+          "taps": [
+            9.575999999999999,
+            18.667499999999997,
+            11.969999999999999,
+            12.559,
+            12.16,
+            17.499000000000002,
+            13.0625,
+            11.7895,
+            15.560999999999998,
+            7.6,
+            3.8,
+            5.699999999999999,
+            2.8499999999999996
+          ],
+          "select": 3.534
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5,
+        "period": 5500
+      },
+      "first_ps": [
+        998.858,
+        998.858
+      ],
+      "period_ps": [
+        746.901,
+        749.097
+      ],
+      "high_ps": [
+        372.933,
+        375.068
+      ],
+      "low_ps": [
+        372.115,
+        374.832
+      ],
+      "slew_ps": [
+        30.533,
+        50.92
+      ],
+      "select_from_first_ps": [
+        14.697,
+        14.697
+      ],
+      "select_rise_slew_ps": [
+        52.739,
+        52.739
+      ],
+      "select_end_ps": [
+        5113.679,
+        5113.679
+      ],
+      "select_low_ps": [
+        5153.821,
+        5153.821
+      ],
+      "clock_low_ps": [
+        4384.81,
+        4384.81
+      ],
+      "clear_to_set_ps": [
+        1251.637,
+        1251.637
+      ],
+      "set_to_clear_ps": [
+        3479.969,
+        3479.969
+      ],
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 31.0,
+          "hold": 158.0,
+          "low": 4882
+        }
+      },
+      "slack_ps": {
+        "launch": 166.858,
+        "interval": -7.099,
+        "width": -1.885,
+        "select": 0.697,
+        "drain": 666.297,
+        "rearm": 326.179,
+        "latch": 1231.637
+      },
+      "energy_pj": {
+        "burst_amps": 2.929423,
+        "feed_amps": 7.885228
+      },
+      "per_burst_pj": 10.814651,
+      "passed": false,
+      "deck_sha256": "8e5a0f99a6b8232820d2c591d9786f75bf81054b7ea5f35784da48dac83a8098",
+      "samples_sha256": "11a4cd8a490cfdde58499c3040d4dcf5292ec8df8c4ac260c0c12a63d8cd4509"
+    },
+    "plus5": {
+      "inputs": {
+        "slots": "A",
+        "ramp": 100,
+        "high": 380,
+        "step": 2,
+        "pre": 350,
+        "post": 100,
+        "supply": 1.8,
+        "trim": {
+          "start": 8.746500000000001,
+          "taps": [
+            10.584000000000001,
+            20.6325,
+            13.23,
+            13.881000000000002,
+            13.440000000000001,
+            19.341,
+            14.4375,
+            13.0305,
+            17.198999999999998,
+            8.4,
+            4.2,
+            6.300000000000001,
+            3.1500000000000004
+          ],
+          "select": 3.9060000000000006
+        },
+        "wire_ohm": 0,
+        "reset_pre": 600,
+        "request_ramp": 80,
+        "origin": 700,
+        "hold_request": false,
+        "count": 5,
+        "period": 5500
+      },
+      "first_ps": [
+        1000.979,
+        1000.979
+      ],
+      "period_ps": [
+        770.923,
+        773.147
+      ],
+      "high_ps": [
+        384.843,
+        387.043
+      ],
+      "low_ps": [
+        385.029,
+        387.769
+      ],
+      "slew_ps": [
+        30.539,
+        50.922
+      ],
+      "select_from_first_ps": [
+        25.256,
+        25.256
+      ],
+      "select_rise_slew_ps": [
+        52.746,
+        52.746
+      ],
+      "select_end_ps": [
+        5243.749,
+        5243.749
+      ],
+      "select_low_ps": [
+        5283.892,
+        5283.892
+      ],
+      "clock_low_ps": [
+        4496.651,
+        4496.651
+      ],
+      "clear_to_set_ps": [
+        1263.609,
+        1263.609
+      ],
+      "set_to_clear_ps": [
+        3597.533,
+        3597.533
+      ],
+      "enable": {
+        "data_slew_ps": [
+          23.942,
+          36.095
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 196,
+          "hold": 31,
+          "low": 238
+        },
+        "slack_ps": {
+          "setup": 31.0,
+          "hold": 158.0,
+          "low": 4882
+        }
+      },
+      "slack_ps": {
+        "launch": 168.979,
+        "interval": -7.147,
+        "width": -1.769,
+        "select": 0.744,
+        "drain": 684.525,
+        "rearm": 196.108,
+        "latch": 1243.609
+      },
+      "energy_pj": {
+        "burst_amps": 2.965162,
+        "feed_amps": 7.885404
+      },
+      "per_burst_pj": 10.850566,
+      "passed": false,
+      "deck_sha256": "27a7c4377a2c2986159a729783caeef58374c281c5b630e98a4720e1898dbded",
+      "samples_sha256": "d9a95f0fb219bc817eb177cf649657deb2e70fb627e2ccd064f67ed1c831f8e7"
+    }
+  }
+}

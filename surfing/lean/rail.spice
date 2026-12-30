@@ -1,0 +1,7 @@
+* A high tap releases g and biases the output. When the tap falls,
+* recharge starts and completes once the evaluation path turns off.
+.subckt srail g fast y vdd
+Xkeep g fast vdd pdev w=1.4
+Xboost vdd fast y ndev w=0.8
+Xout g y vdd inv wn=1
+.ends

@@ -1,0 +1,431 @@
+{
+  "design": "tile",
+  "topology": "local_tx2",
+  "profile": "tight",
+  "seed": "dot4_tight",
+  "ladder": [
+    55,
+    55,
+    80,
+    95,
+    115
+  ],
+  "control_profile": "narrow",
+  "narrow_spice_sha256": "5086b4bbbc46ebe03dfddf5eed0a89ebf0429424a5281ad657916113e801ab4f",
+  "counts": {
+    "pad3": 40,
+    "pad5": 8,
+    "pad10": 12,
+    "pad7": 28,
+    "pad4": 16,
+    "pad8": 4,
+    "pad2": 4,
+    "surf_tap_240": 48,
+    "inv_055": 16,
+    "inv_115": 80,
+    "inv_080": 8,
+    "inv_095": 8,
+    "inv_070": 16,
+    "sand": 280,
+    "smaj": 216,
+    "sxor3": 216,
+    "sbuf": 232,
+    "sxor": 24,
+    "inv_230": 64,
+    "inv_240": 172,
+    "surf_rx": 40,
+    "surf_tx2": 128
+  },
+  "widths": {
+    "pad3": 3,
+    "pad5": 5,
+    "pad10": 10,
+    "pad7": 7,
+    "pad4": 4,
+    "pad8": 8,
+    "pad2": 2,
+    "surf_tap_240": 9,
+    "inv_055": 4,
+    "inv_115": 4,
+    "inv_080": 4,
+    "inv_095": 4,
+    "inv_070": 4,
+    "sand": 13,
+    "smaj": 22,
+    "sxor3": 20,
+    "sbuf": 10,
+    "sxor": 18,
+    "inv_230": 5,
+    "inv_240": 5,
+    "surf_rx": 16,
+    "surf_tx2": 18
+  },
+  "occupied_um2": {
+    "io": 7367.0656,
+    "logic": 38697.1136,
+    "pad": 1451.392,
+    "timing": 5315.0976
+  },
+  "rows": 60,
+  "sites_per_row": 721,
+  "cell_area_um2": 52830.6688,
+  "clearance": {
+    "instances": 1660,
+    "patches": 732,
+    "required_nm": 140,
+    "violations_nm": {}
+  },
+  "placed_core_area_um2": 108253.824,
+  "utilization": 0.4880259,
+  "nets": {
+    "tap": 48,
+    "spine": 108,
+    "control": 2,
+    "input": 64,
+    "data": 2448,
+    "branch": 64,
+    "leaf": 172,
+    "output": 40
+  },
+  "matched_pin_spans": 2840,
+  "sink_pins": 6228,
+  "placed_hpwl_um": {
+    "tap": {
+      "n": 48,
+      "mean": 12.17,
+      "median": 11.29,
+      "p95": 15.76,
+      "maximum": 15.76
+    },
+    "spine": {
+      "n": 108,
+      "mean": 12.70148,
+      "median": 13.46,
+      "p95": 17.3,
+      "maximum": 17.3
+    },
+    "control": {
+      "n": 2,
+      "mean": 419.845,
+      "median": 419.845,
+      "p95": 583.99,
+      "maximum": 583.99
+    },
+    "input": {
+      "n": 64,
+      "mean": 249.86125,
+      "median": 231.35,
+      "p95": 411.437,
+      "maximum": 438.117
+    },
+    "data": {
+      "n": 2448,
+      "mean": 26.80542,
+      "median": 27.07,
+      "p95": 43.62,
+      "maximum": 56.88
+    },
+    "branch": {
+      "n": 64,
+      "mean": 48.8575,
+      "median": 52.34,
+      "p95": 76.78,
+      "maximum": 76.78
+    },
+    "leaf": {
+      "n": 172,
+      "mean": 70.14279,
+      "median": 72.38,
+      "p95": 93.1,
+      "maximum": 106.18
+    },
+    "output": {
+      "n": 40,
+      "mean": 44.4405,
+      "median": 45.427,
+      "p95": 70.317,
+      "maximum": 80.617
+    }
+  },
+  "die_um": [
+    351.84,
+    351.84
+  ],
+  "seed_sha256": "2e3435b5a9bebe72d1bb91712965fba4c0a4df887f951e7c624790dab602edd7",
+  "seed_spef_sha256": "ac5b339a1c30693db0b16d7f5a88b4c8732a5365649fc2562332018859f67986",
+  "deck_sha256": "f88157755046cf659821b92c4e8727c2a98aa9fdfae255aa86a5f845b379431f",
+  "dense_spice_sha256": "937f54e2aaeccd62a724554305a8e4d90771c3be412f27020fbb1461e59e14e4",
+  "rail_loads": {
+    "wire_ff": {
+      "tx": {
+        "n": 512,
+        "mean": 6.65419,
+        "median": 6.55354,
+        "p95": 10.2939,
+        "maximum": 18.837
+      },
+      "logic": {
+        "n": 1936,
+        "mean": 6.14194,
+        "median": 5.97451,
+        "p95": 11.8057,
+        "maximum": 20.4998
+      }
+    },
+    "worst_wire": {
+      "tx": "t144",
+      "logic": "n331"
+    },
+    "pair_delta_ff": {
+      "n": 1224,
+      "mean": 1.2865,
+      "median": 0.98644,
+      "p95": 3.32164,
+      "maximum": 11.56427
+    }
+  },
+  "fanout_sha256": "fb3301d91f01dc6c0e952281c8c27e395eda182ab08c04c34a3d9723e40dfb27",
+  "results_sha256": "799938e5e34138287e3e7bc4417c0e81f59443bfbc216140cf0e2738c2d6bba8",
+  "routed": true,
+  "router_violations": 0,
+  "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+  "sha256": {
+    "graph.v": "0c494378cb5a2bd52837324f7455fc08c4b94427916ee8003188a3f82b1d71c2",
+    "graph.json": "e8c87c76d30ce77d9ac9fd8f087bf95c5c6ba3aecd81fa9c8a192711d10012b0",
+    "logic.lib": "38c4e07ac5073b3fb3877c18801a05bc734b71d54263652e955238e2cabb720e",
+    "cells.lef": "c9ffc4321baa62854c0bd32c0ae5928f175108447c273dd54bca4d775ada30eb",
+    "route.tcl": "94b7523761a19748538bb08ef90ec8559797bd5f206b7640b6e64e5e7f53ff00",
+    "floorplan.tcl": "088305cb3ee42d5a1c70077dfbc2e7cbc00103bf215ca5a0616c1967fd633616",
+    "placed.def": "fc48f7644f48b69099251cfa880807f84aa81ef0d10ecc950601d20fc86e7a42",
+    "routed.spef": "29d88d839ab6802fc6d0dbb89227af0baa612c106eb9059cec496f72c23edf48",
+    "routed.def": "75bfcf760921b50ca3f66b89d097383dadae32b8aeee95f6cf656797f6cc8ad8",
+    "openroad.log": "6c25fedf3de1a89d60d7e05df3912e485c2bf795be80d7877c239a5da8411c68",
+    "rc.json": "e932f0580a0eaea924e167bd8479be19dcbd908d5ed723b84aa7b1afa5180337",
+    "branches.json": "2e1548854e118cbfce7465e5241a76c2bc30b8f224c4953bdf4be1ebe4a10eaa",
+    "sink_r.json": "2ef90b46f6ae00857bde094e280d09b5156522dc5869882c9a7b45abc09c5019",
+    "placement.tcl": "744a025928205e2ac35b78bcbc6925278ac2c696fd483fca421631601512388d",
+    "layout.lef": "657c4dedccb1a5ecdee2bd1714cf19a5d57bf8708a9c16046c2018a9ceaed624",
+    "support.lef": "554e488fb75c9ff711018d63e6a3937fd888f8ca2c83543722827a8615175112",
+    "alternate.lef": "f7d7e13bb0943b73ea1fc00823f9ef9ef3fa13726434ce69025f0efb952d8865",
+    "source.spice": "f88157755046cf659821b92c4e8727c2a98aa9fdfae255aa86a5f845b379431f",
+    "inputs.json": "fe70df1ea18a44687027ce6fcafee182d1bf0e0d9e873f16118bb7e00c8502b1",
+    "clearance.py": "eff91a9f9aaa43b1e58e9d4eb6c44d7cc2a3fd2b8f827e17fa8da9b56e37c7ce",
+    "clearance.json": "53fd6a671d6855c4487acdb79a3a71793c6a92edb7bd2cac1eeaa4fdd93fc05d",
+    "routing_reserve": "a6311009c6c322ca8ac2e620cff5204f0c3af23115d403293a0cb5be36796688",
+    "guides.py": "d17e387d35cc53eb633e91555c258e1c4878ce235b3060ee73748dc4091ffbe2",
+    "guides.tcl": "19a1bed69a87da8966e48860b5f48958c8f9b303d72c794aaa7ffc48ebd745ab",
+    "repairs.json": "08d3558f861643033ad8511d317e9454a6feacfc0fbeab6bb92568426c4d59ac",
+    "capacity.tsv": "ee96a26980c3affeec71a11db5f9731d2b613dceb969528baed37fdd9135ad98",
+    "route.guide": "178634ab47f96fe510d79468464849de920415d76e31eabdf7121af7dc8fcfe7",
+    "repaired.guide": "405611d06db1aa23e328b12aecde5f17b60f273750d48df83be0bc1c24e00397",
+    "imported.guide": "68fb95e1580277a01c38684de3cf27b3a544918192caef2ec2e0a239440e00f5"
+  },
+  "statistics": {
+    "branch": {
+      "cap_ff": {
+        "n": 64,
+        "mean": 12.12618,
+        "median": 12.0625,
+        "p95": 19.829,
+        "maximum": 26.6307
+      },
+      "max_res_ohm": {
+        "n": 64,
+        "mean": 23.47052,
+        "median": 21.20278,
+        "p95": 49.5005,
+        "maximum": 73.9733
+      },
+      "coupling_ff": {
+        "n": 64,
+        "mean": 6.75305,
+        "median": 6.65061,
+        "p95": 11.38093,
+        "maximum": 14.10851
+      }
+    },
+    "control": {
+      "cap_ff": {
+        "n": 2,
+        "mean": 102.88125,
+        "median": 102.88125,
+        "p95": 146.64,
+        "maximum": 146.64
+      },
+      "max_res_ohm": {
+        "n": 2,
+        "mean": 166.60352,
+        "median": 166.60352,
+        "p95": 299.20946,
+        "maximum": 299.20946
+      },
+      "coupling_ff": {
+        "n": 2,
+        "mean": 28.49692,
+        "median": 28.49692,
+        "p95": 35.49443,
+        "maximum": 35.49443
+      }
+    },
+    "data": {
+      "cap_ff": {
+        "n": 2448,
+        "mean": 6.24908,
+        "median": 6.14363,
+        "p95": 11.6326,
+        "maximum": 20.4998
+      },
+      "max_res_ohm": {
+        "n": 2448,
+        "mean": 13.14223,
+        "median": 11.45165,
+        "p95": 28.53902,
+        "maximum": 74.7611
+      },
+      "coupling_ff": {
+        "n": 2448,
+        "mean": 3.32788,
+        "median": 3.14594,
+        "p95": 7.04708,
+        "maximum": 11.62633
+      }
+    },
+    "input": {
+      "cap_ff": {
+        "n": 64,
+        "mean": 44.26109,
+        "median": 40.62625,
+        "p95": 80.1154,
+        "maximum": 94.8364
+      },
+      "max_res_ohm": {
+        "n": 64,
+        "mean": 115.52419,
+        "median": 119.15726,
+        "p95": 245.13459,
+        "maximum": 269.57889
+      },
+      "coupling_ff": {
+        "n": 64,
+        "mean": 19.46633,
+        "median": 17.31677,
+        "p95": 38.01673,
+        "maximum": 62.11839
+      }
+    },
+    "leaf": {
+      "cap_ff": {
+        "n": 172,
+        "mean": 19.23003,
+        "median": 18.68855,
+        "p95": 32.2043,
+        "maximum": 41.9491
+      },
+      "max_res_ohm": {
+        "n": 172,
+        "mean": 35.58832,
+        "median": 32.81964,
+        "p95": 57.98135,
+        "maximum": 71.7218
+      },
+      "coupling_ff": {
+        "n": 172,
+        "mean": 10.09722,
+        "median": 10.11115,
+        "p95": 17.51734,
+        "maximum": 21.47179
+      }
+    },
+    "output": {
+      "cap_ff": {
+        "n": 40,
+        "mean": 5.41275,
+        "median": 5.60546,
+        "p95": 9.41339,
+        "maximum": 14.783
+      },
+      "max_res_ohm": {
+        "n": 40,
+        "mean": 47.51414,
+        "median": 47.35355,
+        "p95": 75.64914,
+        "maximum": 102.6772
+      },
+      "coupling_ff": {
+        "n": 40,
+        "mean": 1.70547,
+        "median": 1.10083,
+        "p95": 5.86836,
+        "maximum": 8.82093
+      }
+    },
+    "spine": {
+      "cap_ff": {
+        "n": 108,
+        "mean": 2.34495,
+        "median": 2.50283,
+        "p95": 3.40272,
+        "maximum": 4.07537
+      },
+      "max_res_ohm": {
+        "n": 108,
+        "mean": 12.88058,
+        "median": 13.48345,
+        "p95": 22.09381,
+        "maximum": 23.92588
+      },
+      "coupling_ff": {
+        "n": 108,
+        "mean": 1.18095,
+        "median": 1.3604,
+        "p95": 1.92562,
+        "maximum": 2.23316
+      }
+    },
+    "tap": {
+      "cap_ff": {
+        "n": 48,
+        "mean": 2.64059,
+        "median": 2.56431,
+        "p95": 3.73454,
+        "maximum": 4.35064
+      },
+      "max_res_ohm": {
+        "n": 48,
+        "mean": 8.84785,
+        "median": 7.88339,
+        "p95": 17.98405,
+        "maximum": 19.79165
+      },
+      "coupling_ff": {
+        "n": 48,
+        "mean": 1.61924,
+        "median": 1.5987,
+        "p95": 2.64433,
+        "maximum": 2.94612
+      }
+    }
+  },
+  "wire_length_um": {
+    "met2": 32553.59,
+    "met3": 54701.4,
+    "met4": 28693.54,
+    "met5": 2993.4
+  },
+  "target_utilization": 0.47976508528700385,
+  "routing_reserve": 0.1,
+  "routed_nets": 2946,
+  "physical_cells": 1660,
+  "iteration_reports": true,
+  "repaired_guides": [
+    "n180",
+    "n283",
+    "n332",
+    "n574",
+    "n660",
+    "n931",
+    "t1173",
+    "t650",
+    "t76"
+  ]
+}

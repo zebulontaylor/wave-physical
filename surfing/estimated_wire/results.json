@@ -1,0 +1,2972 @@
+{
+  "seed": {
+    "changed": 163,
+    "tx_changed": 26,
+    "terminals": 274,
+    "original_sha256": "d438631d61d43c980e8f42456b2131da2a2387a91cfbecfce208ee1e73d3fe0a",
+    "assigned_sha256": "6c018e7e04c5c6d839328de8fa58a2af579755d6a9b4cd7c1592d8373b839dfa"
+  },
+  "trials": {
+    "720": {
+      "tiny": {
+        "q_ps": [
+          [
+            1677.5,
+            1977.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1830
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 329.642,
+          "tx_width": 277.656,
+          "tx_gap": 432.05,
+          "gates_rise": 378.872,
+          "gates_width": 300.222,
+          "gates_gap": 208.043,
+          "logic_inputs_rise": 329.642,
+          "logic_inputs_width": 277.656,
+          "logic_inputs_gap": 208.043,
+          "receivers_rise": 1085.505,
+          "receivers_width": 300.222,
+          "receivers_gap": 284.177,
+          "assist_rise": 231.302,
+          "assist_width": 238.307,
+          "assist_gap": 404.34,
+          "taps_rise": 85.303,
+          "taps_width": 230.985,
+          "taps_gap": 401.25,
+          "assist_overlap": 218.168,
+          "enable_minus_assist": -244.606
+        },
+        "d_guard_ps": [
+          104.86,
+          264.758
+        ],
+        "sample_sha256": "9b817e466ea625297ae0eb9fcae6158e6c2d07abb031b9510bcf9c31dedc3d63",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1830,
+            "bad_bits": [
+              3,
+              1,
+              1
+            ],
+            "failures": [
+              [
+                -20,
+                "q8 wrong at read 1, 2730.0 ps"
+              ],
+              [
+                0,
+                "q8 wrong at read 4, 4910.0 ps"
+              ],
+              [
+                20,
+                "q8 wrong at read 4, 4930.0 ps"
+              ]
+            ]
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -29.783,
+            "mae_ps": 29.783,
+            "worst": {
+              "pin": "52",
+              "launch": 1,
+              "actual_ps": 399.077,
+              "forecast_ps": 334.152,
+              "delta_ps": -64.925
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": -11.065,
+            "mae_ps": 11.065,
+            "worst": {
+              "pin": "16",
+              "launch": 0,
+              "actual_ps": 303.071,
+              "forecast_ps": 283.247,
+              "delta_ps": -19.824
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": 11.68,
+            "mae_ps": 11.68,
+            "worst": {
+              "pin": "43",
+              "launch": 1,
+              "actual_ps": 416.255,
+              "forecast_ps": 440.936,
+              "delta_ps": 24.681
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -85.025,
+            "mae_ps": 85.025,
+            "worst": {
+              "pin": "302",
+              "launch": 0,
+              "actual_ps": 1296.409,
+              "forecast_ps": 1098.869,
+              "delta_ps": -197.54
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": -12.964,
+            "mae_ps": 16.042,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 526.214,
+              "forecast_ps": 434.931,
+              "delta_ps": -91.283
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": 12.862,
+            "mae_ps": 16.08,
+            "worst": {
+              "pin": "294",
+              "launch": 2,
+              "actual_ps": 207.212,
+              "forecast_ps": 295.073,
+              "delta_ps": 87.861
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -67.96,
+            "mae_ps": 67.96,
+            "worst": {
+              "pin": "304.0",
+              "launch": 0,
+              "actual_ps": 1296.447,
+              "forecast_ps": 1098.869,
+              "delta_ps": -197.578
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": -10.115,
+            "mae_ps": 12.832,
+            "worst": {
+              "pin": "294.0",
+              "launch": 0,
+              "actual_ps": 515.381,
+              "forecast_ps": 433.63,
+              "delta_ps": -81.751
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": 10.188,
+            "mae_ps": 13.039,
+            "worst": {
+              "pin": "294.0",
+              "launch": 2,
+              "actual_ps": 217.554,
+              "forecast_ps": 296.85,
+              "delta_ps": 79.296
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": -126.541,
+            "mae_ps": 126.541,
+            "worst": {
+              "pin": "305",
+              "launch": 2,
+              "actual_ps": 1539.91,
+              "forecast_ps": 1376.317,
+              "delta_ps": -163.593
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -49.408,
+            "mae_ps": 49.408,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 526.214,
+              "forecast_ps": 434.931,
+              "delta_ps": -91.283
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 49.267,
+            "mae_ps": 49.267,
+            "worst": {
+              "pin": "294",
+              "launch": 2,
+              "actual_ps": 207.214,
+              "forecast_ps": 295.073,
+              "delta_ps": 87.859
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -57.514,
+            "mae_ps": 57.514,
+            "worst": {
+              "pin": "f304",
+              "launch": 1,
+              "actual_ps": 1499.497,
+              "forecast_ps": 1320.108,
+              "delta_ps": -179.389
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": -23.027,
+            "mae_ps": 23.027,
+            "worst": {
+              "pin": "f281",
+              "launch": 3,
+              "actual_ps": 289.508,
+              "forecast_ps": 245.615,
+              "delta_ps": -43.893
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": 23.279,
+            "mae_ps": 23.279,
+            "worst": {
+              "pin": "f281",
+              "launch": 2,
+              "actual_ps": 426.47,
+              "forecast_ps": 473.424,
+              "delta_ps": 46.954
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -77.023,
+            "mae_ps": 77.023,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 1,
+              "actual_ps": 1319.836,
+              "forecast_ps": 1165.141,
+              "delta_ps": -154.695
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": -29.61,
+            "mae_ps": 29.61,
+            "worst": {
+              "pin": "b0_8",
+              "launch": 1,
+              "actual_ps": 290.07,
+              "forecast_ps": 251.173,
+              "delta_ps": -38.897
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": 29.823,
+            "mae_ps": 29.823,
+            "worst": {
+              "pin": "b0_8",
+              "launch": 2,
+              "actual_ps": 423.425,
+              "forecast_ps": 468.858,
+              "delta_ps": 45.433
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": -25.599,
+            "mae_ps": 25.949,
+            "worst": {
+              "pin": "104",
+              "launch": 3,
+              "actual_ps": 271.837,
+              "forecast_ps": 223.033,
+              "delta_ps": -48.804
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": -8.617,
+            "mae_ps": 15.67,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": -216.697,
+              "forecast_ps": -159.032,
+              "delta_ps": 57.665
+            }
+          }
+        },
+        "q_error_ps": [
+          -175.0,
+          -85.0
+        ],
+        "guarded_on_actual_ps": []
+      },
+      "placed": {
+        "q_ps": [
+          [
+            1857.5,
+            2087.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1970
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 336.887,
+          "tx_width": 292.802,
+          "tx_gap": 413.582,
+          "gates_rise": 412.714,
+          "gates_width": 313.204,
+          "gates_gap": 201.261,
+          "logic_inputs_rise": 336.906,
+          "logic_inputs_width": 292.802,
+          "logic_inputs_gap": 201.25,
+          "receivers_rise": 1186.986,
+          "receivers_width": 331.915,
+          "receivers_gap": 216.939,
+          "assist_rise": 229.707,
+          "assist_width": 253.241,
+          "assist_gap": 397.194,
+          "taps_rise": 87.199,
+          "taps_width": 247.243,
+          "taps_gap": 387.938,
+          "assist_overlap": 224.089,
+          "enable_minus_assist": -197.546
+        },
+        "d_guard_ps": [
+          103.329,
+          220.964
+        ],
+        "sample_sha256": "4073e7883f17ff5bcb16168163ccd0885940395b73f897473d9638c66cbb0010",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1970,
+            "bad_bits": [
+              0,
+              0,
+              0
+            ],
+            "failures": []
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -7.013,
+            "mae_ps": 7.213,
+            "worst": {
+              "pin": "52",
+              "launch": 3,
+              "actual_ps": 399.067,
+              "forecast_ps": 379.026,
+              "delta_ps": -20.041
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": 5.11,
+            "mae_ps": 5.169,
+            "worst": {
+              "pin": "51",
+              "launch": 2,
+              "actual_ps": 287.149,
+              "forecast_ps": 299.43,
+              "delta_ps": 12.281
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": -4.595,
+            "mae_ps": 5.009,
+            "worst": {
+              "pin": "43",
+              "launch": 2,
+              "actual_ps": 431.609,
+              "forecast_ps": 416.8,
+              "delta_ps": -14.809
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -1.642,
+            "mae_ps": 5.063,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 1167.282,
+              "forecast_ps": 1193.845,
+              "delta_ps": 26.563
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": -1.925,
+            "mae_ps": 4.666,
+            "worst": {
+              "pin": "294",
+              "launch": 1,
+              "actual_ps": 519.326,
+              "forecast_ps": 492.899,
+              "delta_ps": -26.427
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": 1.743,
+            "mae_ps": 5.085,
+            "worst": {
+              "pin": "154",
+              "launch": 1,
+              "actual_ps": 269.846,
+              "forecast_ps": 297.646,
+              "delta_ps": 27.8
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -3.278,
+            "mae_ps": 5.487,
+            "worst": {
+              "pin": "282.0",
+              "launch": 5,
+              "actual_ps": 1127.18,
+              "forecast_ps": 1102.221,
+              "delta_ps": -24.959
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": 0.037,
+            "mae_ps": 4.618,
+            "worst": {
+              "pin": "197.2",
+              "launch": 2,
+              "actual_ps": 469.424,
+              "forecast_ps": 447.681,
+              "delta_ps": -21.743
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": -0.01,
+            "mae_ps": 4.935,
+            "worst": {
+              "pin": "184.1",
+              "launch": 1,
+              "actual_ps": 269.657,
+              "forecast_ps": 297.652,
+              "delta_ps": 27.995
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": 5.294,
+            "mae_ps": 5.754,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 1167.289,
+              "forecast_ps": 1193.878,
+              "delta_ps": 26.589
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -6.443,
+            "mae_ps": 7.16,
+            "worst": {
+              "pin": "294",
+              "launch": 1,
+              "actual_ps": 519.325,
+              "forecast_ps": 492.898,
+              "delta_ps": -26.427
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 5.919,
+            "mae_ps": 6.577,
+            "worst": {
+              "pin": "295",
+              "launch": 2,
+              "actual_ps": 239.112,
+              "forecast_ps": 262.021,
+              "delta_ps": 22.909
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -4.538,
+            "mae_ps": 5.61,
+            "worst": {
+              "pin": "f153",
+              "launch": 5,
+              "actual_ps": 595.065,
+              "forecast_ps": 576.114,
+              "delta_ps": -18.951
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": 0.873,
+            "mae_ps": 4.139,
+            "worst": {
+              "pin": "f305",
+              "launch": 5,
+              "actual_ps": 270.162,
+              "forecast_ps": 286.23,
+              "delta_ps": 16.068
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": -0.747,
+            "mae_ps": 4.663,
+            "worst": {
+              "pin": "f192",
+              "launch": 3,
+              "actual_ps": 447.203,
+              "forecast_ps": 429.993,
+              "delta_ps": -17.21
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -1.837,
+            "mae_ps": 3.04,
+            "worst": {
+              "pin": "b0_10",
+              "launch": 1,
+              "actual_ps": 1222.605,
+              "forecast_ps": 1214.708,
+              "delta_ps": -7.897
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": 1.595,
+            "mae_ps": 2.857,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 5,
+              "actual_ps": 272.958,
+              "forecast_ps": 280.456,
+              "delta_ps": 7.498
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": -1.682,
+            "mae_ps": 4.215,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 1,
+              "actual_ps": 445.559,
+              "forecast_ps": 434.806,
+              "delta_ps": -10.753
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": 0.92,
+            "mae_ps": 4.661,
+            "worst": {
+              "pin": "154",
+              "launch": 0,
+              "actual_ps": 269.822,
+              "forecast_ps": 290.587,
+              "delta_ps": 20.765
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": 0.586,
+            "mae_ps": 6.886,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": -216.697,
+              "forecast_ps": -190.091,
+              "delta_ps": 26.606
+            }
+          }
+        },
+        "q_error_ps": [
+          5.0,
+          25.0
+        ],
+        "guarded_on_actual_ps": [
+          1970
+        ]
+      },
+      "raw": {
+        "q_ps": [
+          [
+            1812.5,
+            2052.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1930
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 338.535,
+          "tx_width": 285.721,
+          "tx_gap": 419.989,
+          "gates_rise": 406.571,
+          "gates_width": 306.751,
+          "gates_gap": 210.25,
+          "logic_inputs_rise": 338.56,
+          "logic_inputs_width": 285.721,
+          "logic_inputs_gap": 210.243,
+          "receivers_rise": 1150.065,
+          "receivers_width": 315.512,
+          "receivers_gap": 233.356,
+          "assist_rise": 231.743,
+          "assist_width": 246.176,
+          "assist_gap": 399.555,
+          "taps_rise": 86.875,
+          "taps_width": 241.097,
+          "taps_gap": 391.373,
+          "assist_overlap": 222.396,
+          "enable_minus_assist": -204.627
+        },
+        "d_guard_ps": [
+          104.144,
+          227.544
+        ],
+        "sample_sha256": "a43262bbf967521a98ff6cf193c7c5353b095d34e32c291d75c99c830b8bed3e",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1930,
+            "bad_bits": [
+              0,
+              0,
+              0
+            ],
+            "failures": []
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -9.58,
+            "mae_ps": 9.63,
+            "worst": {
+              "pin": "52",
+              "launch": 1,
+              "actual_ps": 399.077,
+              "forecast_ps": 372.217,
+              "delta_ps": -26.86
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": -1.595,
+            "mae_ps": 2.034,
+            "worst": {
+              "pin": "52",
+              "launch": 0,
+              "actual_ps": 301.072,
+              "forecast_ps": 292.224,
+              "delta_ps": -8.848
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": 2.125,
+            "mae_ps": 2.692,
+            "worst": {
+              "pin": "43",
+              "launch": 4,
+              "actual_ps": 417.507,
+              "forecast_ps": 432.213,
+              "delta_ps": 14.706
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -22.911,
+            "mae_ps": 22.956,
+            "worst": {
+              "pin": "270",
+              "launch": 5,
+              "actual_ps": 1127.162,
+              "forecast_ps": 1061.339,
+              "delta_ps": -65.823
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": -8.616,
+            "mae_ps": 9.648,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 526.214,
+              "forecast_ps": 483.862,
+              "delta_ps": -42.352
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": 8.37,
+            "mae_ps": 9.678,
+            "worst": {
+              "pin": "295",
+              "launch": 2,
+              "actual_ps": 239.114,
+              "forecast_ps": 278.367,
+              "delta_ps": 39.253
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -18.343,
+            "mae_ps": 18.394,
+            "worst": {
+              "pin": "282.0",
+              "launch": 5,
+              "actual_ps": 1127.18,
+              "forecast_ps": 1061.388,
+              "delta_ps": -65.792
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": -6.114,
+            "mae_ps": 7.117,
+            "worst": {
+              "pin": "197.2",
+              "launch": 2,
+              "actual_ps": 469.424,
+              "forecast_ps": 434.494,
+              "delta_ps": -34.93
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": 6.078,
+            "mae_ps": 7.337,
+            "worst": {
+              "pin": "184.1",
+              "launch": 1,
+              "actual_ps": 269.657,
+              "forecast_ps": 307.656,
+              "delta_ps": 37.999
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": -36.869,
+            "mae_ps": 36.869,
+            "worst": {
+              "pin": "305",
+              "launch": 1,
+              "actual_ps": 1537.368,
+              "forecast_ps": 1481.663,
+              "delta_ps": -55.705
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -21.049,
+            "mae_ps": 21.049,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 526.214,
+              "forecast_ps": 483.861,
+              "delta_ps": -42.353
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 20.791,
+            "mae_ps": 20.791,
+            "worst": {
+              "pin": "295",
+              "launch": 2,
+              "actual_ps": 239.112,
+              "forecast_ps": 278.361,
+              "delta_ps": 39.249
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -20.156,
+            "mae_ps": 20.283,
+            "worst": {
+              "pin": "f305",
+              "launch": 1,
+              "actual_ps": 1499.481,
+              "forecast_ps": 1434.098,
+              "delta_ps": -65.383
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": -8.386,
+            "mae_ps": 8.483,
+            "worst": {
+              "pin": "f279",
+              "launch": 3,
+              "actual_ps": 289.504,
+              "forecast_ps": 266.618,
+              "delta_ps": -22.886
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": 8.482,
+            "mae_ps": 8.568,
+            "worst": {
+              "pin": "f277",
+              "launch": 2,
+              "actual_ps": 426.564,
+              "forecast_ps": 452.583,
+              "delta_ps": 26.019
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -28.547,
+            "mae_ps": 28.547,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 1,
+              "actual_ps": 1319.836,
+              "forecast_ps": 1260.851,
+              "delta_ps": -58.985
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": -9.326,
+            "mae_ps": 9.326,
+            "worst": {
+              "pin": "b0_7",
+              "launch": 5,
+              "actual_ps": 289.811,
+              "forecast_ps": 274.202,
+              "delta_ps": -15.609
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": 9.315,
+            "mae_ps": 9.315,
+            "worst": {
+              "pin": "b0_7",
+              "launch": 2,
+              "actual_ps": 423.748,
+              "forecast_ps": 445.834,
+              "delta_ps": 22.086
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": -8.341,
+            "mae_ps": 10.352,
+            "worst": {
+              "pin": "261",
+              "launch": 3,
+              "actual_ps": 265.603,
+              "forecast_ps": 239.62,
+              "delta_ps": -25.983
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": 1.887,
+            "mae_ps": 8.515,
+            "worst": {
+              "pin": "153",
+              "launch": 5,
+              "actual_ps": -148.164,
+              "forecast_ps": -115.826,
+              "delta_ps": 32.338
+            }
+          }
+        },
+        "q_error_ps": [
+          -40.0,
+          -10.0
+        ],
+        "guarded_on_actual_ps": [
+          1930
+        ]
+      },
+      "coupled": {
+        "q_ps": [
+          [
+            1852.5,
+            2062.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1960
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 342.543,
+          "tx_width": 286.066,
+          "tx_gap": 413.011,
+          "gates_rise": 411.881,
+          "gates_width": 304.869,
+          "gates_gap": 191.274,
+          "logic_inputs_rise": 342.554,
+          "logic_inputs_width": 286.066,
+          "logic_inputs_gap": 191.23,
+          "receivers_rise": 1167.289,
+          "receivers_width": 336.153,
+          "receivers_gap": 202.372,
+          "assist_rise": 235.289,
+          "assist_width": 246.08,
+          "assist_gap": 389.225,
+          "taps_rise": 88.066,
+          "taps_width": 244.716,
+          "taps_gap": 385.968,
+          "assist_overlap": 217.508,
+          "enable_minus_assist": -216.697
+        },
+        "d_guard_ps": [
+          106.809,
+          207.739
+        ],
+        "sample_sha256": "1c4902769a1cb5e056c46d48bd54f7600ef0bdb77882ab221edd7e268b01a6aa"
+      }
+    },
+    "640": {
+      "tiny": {
+        "q_ps": [
+          [
+            1672.5,
+            1892.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1780
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 329.722,
+          "tx_width": 277.199,
+          "tx_gap": 352.659,
+          "gates_rise": 378.891,
+          "gates_width": 299.522,
+          "gates_gap": 141.005,
+          "logic_inputs_rise": 329.722,
+          "logic_inputs_width": 277.199,
+          "logic_inputs_gap": 141.005,
+          "receivers_rise": 1085.245,
+          "receivers_width": 299.522,
+          "receivers_gap": 202.508,
+          "assist_rise": 231.407,
+          "assist_width": 237.78,
+          "assist_gap": 351.334,
+          "taps_rise": 85.303,
+          "taps_width": 229.762,
+          "taps_gap": 346.198,
+          "assist_overlap": 213.685,
+          "enable_minus_assist": -244.119
+        },
+        "d_guard_ps": [
+          104.966,
+          183.723
+        ],
+        "sample_sha256": "6388925ee32c1f0ce26e68704b4b37832387d90359551f84a86d8326b1bb0ce8",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1780,
+            "bad_bits": [
+              6,
+              4,
+              3
+            ],
+            "failures": [
+              [
+                -20,
+                "q7 wrong at read 1, 2600.0 ps"
+              ],
+              [
+                0,
+                "q8 wrong at read 1, 2620.0 ps"
+              ],
+              [
+                20,
+                "q8 wrong at read 1, 2640.0 ps"
+              ]
+            ]
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -28.039,
+            "mae_ps": 28.039,
+            "worst": {
+              "pin": "52",
+              "launch": 1,
+              "actual_ps": 397.693,
+              "forecast_ps": 334.196,
+              "delta_ps": -63.497
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": -10.272,
+            "mae_ps": 10.272,
+            "worst": {
+              "pin": "16",
+              "launch": 0,
+              "actual_ps": 301.627,
+              "forecast_ps": 284.237,
+              "delta_ps": -17.39
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": 11.149,
+            "mae_ps": 11.15,
+            "worst": {
+              "pin": "43",
+              "launch": 1,
+              "actual_ps": 334.703,
+              "forecast_ps": 360.028,
+              "delta_ps": 25.325
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -86.322,
+            "mae_ps": 86.322,
+            "worst": {
+              "pin": "302",
+              "launch": 0,
+              "actual_ps": 1295.138,
+              "forecast_ps": 1098.862,
+              "delta_ps": -196.276
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": -2.981,
+            "mae_ps": 12.26,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 512.741,
+              "forecast_ps": 434.129,
+              "delta_ps": -78.612
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": 2.732,
+            "mae_ps": 12.596,
+            "worst": {
+              "pin": "294",
+              "launch": 2,
+              "actual_ps": 141.934,
+              "forecast_ps": 216.454,
+              "delta_ps": 74.52
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -68.715,
+            "mae_ps": 68.715,
+            "worst": {
+              "pin": "304.0",
+              "launch": 0,
+              "actual_ps": 1295.176,
+              "forecast_ps": 1098.862,
+              "delta_ps": -196.314
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": -2.544,
+            "mae_ps": 10.545,
+            "worst": {
+              "pin": "294.0",
+              "launch": 1,
+              "actual_ps": 493.736,
+              "forecast_ps": 426.001,
+              "delta_ps": -67.735
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": 2.547,
+            "mae_ps": 11.086,
+            "worst": {
+              "pin": "294.0",
+              "launch": 2,
+              "actual_ps": 152.209,
+              "forecast_ps": 218.238,
+              "delta_ps": 66.029
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": -125.715,
+            "mae_ps": 125.715,
+            "worst": {
+              "pin": "305",
+              "launch": 1,
+              "actual_ps": 1532.907,
+              "forecast_ps": 1371.473,
+              "delta_ps": -161.434
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -37.795,
+            "mae_ps": 37.795,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 512.741,
+              "forecast_ps": 434.129,
+              "delta_ps": -78.612
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 37.811,
+            "mae_ps": 37.811,
+            "worst": {
+              "pin": "294",
+              "launch": 2,
+              "actual_ps": 141.936,
+              "forecast_ps": 216.454,
+              "delta_ps": 74.518
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -60.288,
+            "mae_ps": 60.288,
+            "worst": {
+              "pin": "f304",
+              "launch": 1,
+              "actual_ps": 1491.656,
+              "forecast_ps": 1317.008,
+              "delta_ps": -174.648
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": -11.151,
+            "mae_ps": 16.21,
+            "worst": {
+              "pin": "f281",
+              "launch": 3,
+              "actual_ps": 279.987,
+              "forecast_ps": 245.199,
+              "delta_ps": -34.788
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": 10.861,
+            "mae_ps": 16.583,
+            "worst": {
+              "pin": "f281",
+              "launch": 2,
+              "actual_ps": 354.953,
+              "forecast_ps": 393.871,
+              "delta_ps": 38.918
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -76.578,
+            "mae_ps": 76.578,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 0,
+              "actual_ps": 1317.455,
+              "forecast_ps": 1166.19,
+              "delta_ps": -151.265
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": -20.046,
+            "mae_ps": 21.207,
+            "worst": {
+              "pin": "b0_9",
+              "launch": 1,
+              "actual_ps": 281.356,
+              "forecast_ps": 251.95,
+              "delta_ps": -29.406
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": 20.236,
+            "mae_ps": 21.575,
+            "worst": {
+              "pin": "b0_9",
+              "launch": 2,
+              "actual_ps": 349.859,
+              "forecast_ps": 388.147,
+              "delta_ps": 38.288
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": -11.726,
+            "mae_ps": 16.119,
+            "worst": {
+              "pin": "97",
+              "launch": 0,
+              "actual_ps": 268.423,
+              "forecast_ps": 226.719,
+              "delta_ps": -41.704
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": -5.735,
+            "mae_ps": 15.131,
+            "worst": {
+              "pin": "174",
+              "launch": 2,
+              "actual_ps": -103.721,
+              "forecast_ps": -165.351,
+              "delta_ps": -61.63
+            }
+          }
+        },
+        "q_error_ps": [
+          -175.0,
+          -90.0
+        ],
+        "guarded_on_actual_ps": []
+      },
+      "placed": {
+        "q_ps": [
+          [
+            1852.5,
+            2007.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1920,
+          1930.0
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 336.853,
+          "tx_width": 290.367,
+          "tx_gap": 336.045,
+          "gates_rise": 412.671,
+          "gates_width": 299.283,
+          "gates_gap": 146.524,
+          "logic_inputs_rise": 336.873,
+          "logic_inputs_width": 290.366,
+          "logic_inputs_gap": 146.511,
+          "receivers_rise": 1185.236,
+          "receivers_width": 321.157,
+          "receivers_gap": 148.128,
+          "assist_rise": 229.958,
+          "assist_width": 250.909,
+          "assist_gap": 348.153,
+          "taps_rise": 87.199,
+          "taps_width": 246.069,
+          "taps_gap": 350.28,
+          "assist_overlap": 201.266,
+          "enable_minus_assist": -196.706
+        },
+        "d_guard_ps": [
+          103.569,
+          141.432
+        ],
+        "sample_sha256": "a74a10bddd4219feec078f4ebdfcf03beca1215e6877a8da2e7bff66c8314a1b",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1920,
+            "bad_bits": [
+              0,
+              0,
+              0
+            ],
+            "failures": []
+          },
+          {
+            "delay_ps": 1930.0,
+            "bad_bits": [
+              0,
+              0,
+              0
+            ],
+            "failures": []
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -5.167,
+            "mae_ps": 5.842,
+            "worst": {
+              "pin": "52",
+              "launch": 1,
+              "actual_ps": 397.693,
+              "forecast_ps": 379.251,
+              "delta_ps": -18.442
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": 4.012,
+            "mae_ps": 4.042,
+            "worst": {
+              "pin": "49",
+              "launch": 1,
+              "actual_ps": 289.563,
+              "forecast_ps": 297.598,
+              "delta_ps": 8.035
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": -3.234,
+            "mae_ps": 4.037,
+            "worst": {
+              "pin": "43",
+              "launch": 2,
+              "actual_ps": 353.104,
+              "forecast_ps": 339.291,
+              "delta_ps": -13.813
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -1.081,
+            "mae_ps": 5.138,
+            "worst": {
+              "pin": "130",
+              "launch": 2,
+              "actual_ps": 574.684,
+              "forecast_ps": 548.068,
+              "delta_ps": -26.616
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": -2.211,
+            "mae_ps": 5.109,
+            "worst": {
+              "pin": "154",
+              "launch": 0,
+              "actual_ps": 447.093,
+              "forecast_ps": 422.371,
+              "delta_ps": -24.722
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": 2.234,
+            "mae_ps": 5.695,
+            "worst": {
+              "pin": "154",
+              "launch": 1,
+              "actual_ps": 206.929,
+              "forecast_ps": 241.248,
+              "delta_ps": 34.319
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -2.405,
+            "mae_ps": 5.209,
+            "worst": {
+              "pin": "173.0",
+              "launch": 2,
+              "actual_ps": 574.97,
+              "forecast_ps": 548.149,
+              "delta_ps": -26.821
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": -0.678,
+            "mae_ps": 4.8,
+            "worst": {
+              "pin": "184.1",
+              "launch": 0,
+              "actual_ps": 447.136,
+              "forecast_ps": 422.38,
+              "delta_ps": -24.756
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": 0.929,
+            "mae_ps": 5.247,
+            "worst": {
+              "pin": "184.1",
+              "launch": 1,
+              "actual_ps": 206.729,
+              "forecast_ps": 241.257,
+              "delta_ps": 34.528
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": 5.658,
+            "mae_ps": 6.231,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 1167.187,
+              "forecast_ps": 1193.592,
+              "delta_ps": 26.405
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -3.521,
+            "mae_ps": 5.57,
+            "worst": {
+              "pin": "294",
+              "launch": 1,
+              "actual_ps": 505.175,
+              "forecast_ps": 482.165,
+              "delta_ps": -23.01
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 3.23,
+            "mae_ps": 5.915,
+            "worst": {
+              "pin": "295",
+              "launch": 2,
+              "actual_ps": 172.132,
+              "forecast_ps": 192.544,
+              "delta_ps": 20.412
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -4.349,
+            "mae_ps": 5.328,
+            "worst": {
+              "pin": "f199",
+              "launch": 4,
+              "actual_ps": 699.913,
+              "forecast_ps": 681.362,
+              "delta_ps": -18.551
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": 1.413,
+            "mae_ps": 3.304,
+            "worst": {
+              "pin": "f305",
+              "launch": 5,
+              "actual_ps": 265.047,
+              "forecast_ps": 281.873,
+              "delta_ps": 16.826
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": -1.213,
+            "mae_ps": 4.412,
+            "worst": {
+              "pin": "f199",
+              "launch": 3,
+              "actual_ps": 385.46,
+              "forecast_ps": 367.578,
+              "delta_ps": -17.882
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -0.925,
+            "mae_ps": 2.701,
+            "worst": {
+              "pin": "b0_8",
+              "launch": 2,
+              "actual_ps": 1001.267,
+              "forecast_ps": 1009.4,
+              "delta_ps": 8.133
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": 2.618,
+            "mae_ps": 3.022,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 0,
+              "actual_ps": 266.961,
+              "forecast_ps": 276.986,
+              "delta_ps": 10.025
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": -2.511,
+            "mae_ps": 5.205,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 1,
+              "actual_ps": 367.777,
+              "forecast_ps": 354.213,
+              "delta_ps": -13.564
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": 2.015,
+            "mae_ps": 4.27,
+            "worst": {
+              "pin": "154",
+              "launch": 0,
+              "actual_ps": 246.265,
+              "forecast_ps": 266.731,
+              "delta_ps": 20.466
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": 1.531,
+            "mae_ps": 6.277,
+            "worst": {
+              "pin": "162",
+              "launch": 4,
+              "actual_ps": -146.28,
+              "forecast_ps": -118.037,
+              "delta_ps": 28.243
+            }
+          }
+        },
+        "q_error_ps": [
+          5.0,
+          25.0
+        ],
+        "guarded_on_actual_ps": [
+          1920,
+          1930.0
+        ]
+      },
+      "raw": {
+        "q_ps": [
+          [
+            1807.5,
+            1967.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1890,
+          1920
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 338.489,
+          "tx_width": 284.388,
+          "tx_gap": 341.431,
+          "gates_rise": 406.542,
+          "gates_width": 297.265,
+          "gates_gap": 151.303,
+          "logic_inputs_rise": 338.515,
+          "logic_inputs_width": 284.386,
+          "logic_inputs_gap": 151.302,
+          "receivers_rise": 1148.336,
+          "receivers_width": 310.283,
+          "receivers_gap": 160.12,
+          "assist_rise": 231.924,
+          "assist_width": 244.831,
+          "assist_gap": 355.002,
+          "taps_rise": 86.875,
+          "taps_width": 239.934,
+          "taps_gap": 347.756,
+          "assist_overlap": 207.933,
+          "enable_minus_assist": -203.868
+        },
+        "d_guard_ps": [
+          104.323,
+          147.049
+        ],
+        "sample_sha256": "d3a3a82c46ed5c6417449c8e3db50d661574a385b971e611b5673d421f99c667",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1890,
+            "bad_bits": [
+              0,
+              0,
+              0
+            ],
+            "failures": []
+          },
+          {
+            "delay_ps": 1920,
+            "bad_bits": [
+              0,
+              0,
+              0
+            ],
+            "failures": []
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -7.786,
+            "mae_ps": 7.913,
+            "worst": {
+              "pin": "52",
+              "launch": 1,
+              "actual_ps": 397.693,
+              "forecast_ps": 372.279,
+              "delta_ps": -25.414
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": -1.617,
+            "mae_ps": 1.799,
+            "worst": {
+              "pin": "23",
+              "launch": 0,
+              "actual_ps": 300.037,
+              "forecast_ps": 293.214,
+              "delta_ps": -6.823
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": 2.402,
+            "mae_ps": 2.98,
+            "worst": {
+              "pin": "43",
+              "launch": 1,
+              "actual_ps": 334.703,
+              "forecast_ps": 350.212,
+              "delta_ps": 15.509
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -23.239,
+            "mae_ps": 23.27,
+            "worst": {
+              "pin": "270",
+              "launch": 5,
+              "actual_ps": 1124.687,
+              "forecast_ps": 1059.359,
+              "delta_ps": -65.328
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": -5.207,
+            "mae_ps": 7.531,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 512.741,
+              "forecast_ps": 477.587,
+              "delta_ps": -35.154
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": 5.01,
+            "mae_ps": 7.83,
+            "worst": {
+              "pin": "154",
+              "launch": 1,
+              "actual_ps": 206.929,
+              "forecast_ps": 247.241,
+              "delta_ps": 40.312
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -18.258,
+            "mae_ps": 18.315,
+            "worst": {
+              "pin": "282.0",
+              "launch": 5,
+              "actual_ps": 1124.705,
+              "forecast_ps": 1059.409,
+              "delta_ps": -65.296
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": -3.835,
+            "mae_ps": 5.808,
+            "worst": {
+              "pin": "197.2",
+              "launch": 0,
+              "actual_ps": 455.966,
+              "forecast_ps": 422.476,
+              "delta_ps": -33.49
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": 3.886,
+            "mae_ps": 6.34,
+            "worst": {
+              "pin": "184.1",
+              "launch": 1,
+              "actual_ps": 206.729,
+              "forecast_ps": 247.253,
+              "delta_ps": 40.524
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": -36.135,
+            "mae_ps": 36.135,
+            "worst": {
+              "pin": "305",
+              "launch": 1,
+              "actual_ps": 1532.907,
+              "forecast_ps": 1478.417,
+              "delta_ps": -54.49
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -14.062,
+            "mae_ps": 14.062,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 512.741,
+              "forecast_ps": 477.586,
+              "delta_ps": -35.155
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 14.058,
+            "mae_ps": 14.058,
+            "worst": {
+              "pin": "295",
+              "launch": 2,
+              "actual_ps": 172.132,
+              "forecast_ps": 204.396,
+              "delta_ps": 32.264
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -21.308,
+            "mae_ps": 21.308,
+            "worst": {
+              "pin": "f305",
+              "launch": 1,
+              "actual_ps": 1491.641,
+              "forecast_ps": 1430.008,
+              "delta_ps": -61.633
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": -3.469,
+            "mae_ps": 5.755,
+            "worst": {
+              "pin": "f279",
+              "launch": 3,
+              "actual_ps": 279.98,
+              "forecast_ps": 261.315,
+              "delta_ps": -18.665
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": 3.378,
+            "mae_ps": 6.205,
+            "worst": {
+              "pin": "f277",
+              "launch": 2,
+              "actual_ps": 355.003,
+              "forecast_ps": 378.112,
+              "delta_ps": 23.109
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -27.708,
+            "mae_ps": 27.708,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 1,
+              "actual_ps": 1312.193,
+              "forecast_ps": 1256.936,
+              "delta_ps": -55.257
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": -4.28,
+            "mae_ps": 5.099,
+            "worst": {
+              "pin": "b0_1",
+              "launch": 2,
+              "actual_ps": 278.28,
+              "forecast_ps": 289.089,
+              "delta_ps": 10.809
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": 4.418,
+            "mae_ps": 5.832,
+            "worst": {
+              "pin": "b0_9",
+              "launch": 2,
+              "actual_ps": 349.859,
+              "forecast_ps": 368.17,
+              "delta_ps": 18.311
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": -1.902,
+            "mae_ps": 7.548,
+            "worst": {
+              "pin": "154",
+              "launch": 2,
+              "actual_ps": 238.99,
+              "forecast_ps": 267.15,
+              "delta_ps": 28.16
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": 3.67,
+            "mae_ps": 7.804,
+            "worst": {
+              "pin": "153",
+              "launch": 4,
+              "actual_ps": -146.7,
+              "forecast_ps": -113.103,
+              "delta_ps": 33.597
+            }
+          }
+        },
+        "q_error_ps": [
+          -40.0,
+          -15.0
+        ],
+        "guarded_on_actual_ps": [
+          1890,
+          1920
+        ]
+      },
+      "coupled": {
+        "q_ps": [
+          [
+            1847.5,
+            1982.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1920
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 341.576,
+          "tx_width": 284.519,
+          "tx_gap": 333.186,
+          "gates_rise": 411.881,
+          "gates_width": 288.548,
+          "gates_gap": 133.846,
+          "logic_inputs_rise": 341.591,
+          "logic_inputs_width": 284.52,
+          "logic_inputs_gap": 134.823,
+          "receivers_rise": 1167.187,
+          "receivers_width": 320.686,
+          "receivers_gap": 133.846,
+          "assist_rise": 233.65,
+          "assist_width": 244.799,
+          "assist_gap": 348.876,
+          "taps_rise": 87.744,
+          "taps_width": 242.921,
+          "taps_gap": 348.776,
+          "assist_overlap": 189.181,
+          "enable_minus_assist": -215.372
+        },
+        "d_guard_ps": [
+          106.015,
+          128.98
+        ],
+        "sample_sha256": "7e8a612a7c8b16451f3783953c29772a8d77d55dd132b3d79b62b7ced53a5cb1"
+      }
+    },
+    "600": {
+      "tiny": {
+        "q_ps": [
+          [
+            1672.5,
+            1852.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1760,
+          1780,
+          1800
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 329.772,
+          "tx_width": 275.279,
+          "tx_gap": 314.772,
+          "gates_rise": 378.925,
+          "gates_width": 296.273,
+          "gates_gap": 112.527,
+          "logic_inputs_rise": 329.772,
+          "logic_inputs_width": 275.279,
+          "logic_inputs_gap": 112.527,
+          "receivers_rise": 1085.121,
+          "receivers_width": 296.29,
+          "receivers_gap": 164.481,
+          "assist_rise": 231.468,
+          "assist_width": 235.794,
+          "assist_gap": 331.792,
+          "taps_rise": 85.303,
+          "taps_width": 229.712,
+          "taps_gap": 326.394,
+          "assist_overlap": 204.238,
+          "enable_minus_assist": -243.66
+        },
+        "d_guard_ps": [
+          105.007,
+          145.174
+        ],
+        "sample_sha256": "cab6db5722466f899dd97446b5f86b3c5b7e595a627970d1a77c120bee75aa4c",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1760,
+            "bad_bits": [
+              8,
+              6,
+              4
+            ],
+            "failures": [
+              [
+                -20,
+                "q7 wrong at read 1, 2540.0 ps"
+              ],
+              [
+                0,
+                "q7 wrong at read 1, 2560.0 ps"
+              ],
+              [
+                20,
+                "q8 wrong at read 1, 2580.0 ps"
+              ]
+            ]
+          },
+          {
+            "delay_ps": 1780,
+            "bad_bits": [
+              6,
+              4,
+              3
+            ],
+            "failures": [
+              [
+                -20,
+                "q7 wrong at read 1, 2560.0 ps"
+              ],
+              [
+                0,
+                "q8 wrong at read 1, 2580.0 ps"
+              ],
+              [
+                20,
+                "q8 wrong at read 1, 2600.0 ps"
+              ]
+            ]
+          },
+          {
+            "delay_ps": 1800,
+            "bad_bits": [
+              4,
+              3,
+              1
+            ],
+            "failures": [
+              [
+                -20,
+                "q8 wrong at read 1, 2580.0 ps"
+              ],
+              [
+                0,
+                "q8 wrong at read 1, 2600.0 ps"
+              ],
+              [
+                20,
+                "q8 wrong at read 4, 4420.0 ps"
+              ]
+            ]
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -27.506,
+            "mae_ps": 27.506,
+            "worst": {
+              "pin": "52",
+              "launch": 1,
+              "actual_ps": 397.314,
+              "forecast_ps": 334.285,
+              "delta_ps": -63.029
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": -8.683,
+            "mae_ps": 8.683,
+            "worst": {
+              "pin": "54",
+              "launch": 0,
+              "actual_ps": 298.577,
+              "forecast_ps": 282.881,
+              "delta_ps": -15.696
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": 9.597,
+            "mae_ps": 9.6,
+            "worst": {
+              "pin": "43",
+              "launch": 4,
+              "actual_ps": 300.988,
+              "forecast_ps": 324.442,
+              "delta_ps": 23.454
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -88.115,
+            "mae_ps": 88.115,
+            "worst": {
+              "pin": "302",
+              "launch": 0,
+              "actual_ps": 1294.311,
+              "forecast_ps": 1098.969,
+              "delta_ps": -195.342
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": 2.258,
+            "mae_ps": 12.024,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 499.141,
+              "forecast_ps": 430.155,
+              "delta_ps": -68.986
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": -2.823,
+            "mae_ps": 12.338,
+            "worst": {
+              "pin": "294",
+              "launch": 1,
+              "actual_ps": 106.4,
+              "forecast_ps": 170.921,
+              "delta_ps": 64.521
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -70.028,
+            "mae_ps": 70.028,
+            "worst": {
+              "pin": "304.0",
+              "launch": 0,
+              "actual_ps": 1294.349,
+              "forecast_ps": 1098.969,
+              "delta_ps": -195.38
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": 1.47,
+            "mae_ps": 10.553,
+            "worst": {
+              "pin": "294.0",
+              "launch": 1,
+              "actual_ps": 479.893,
+              "forecast_ps": 422.123,
+              "delta_ps": -57.77
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": -1.702,
+            "mae_ps": 11.083,
+            "worst": {
+              "pin": "294.0",
+              "launch": 2,
+              "actual_ps": 127.061,
+              "forecast_ps": 182.206,
+              "delta_ps": 55.145
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": -126.162,
+            "mae_ps": 126.162,
+            "worst": {
+              "pin": "305",
+              "launch": 1,
+              "actual_ps": 1529.422,
+              "forecast_ps": 1369.515,
+              "delta_ps": -159.907
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -28.563,
+            "mae_ps": 28.563,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 499.14,
+              "forecast_ps": 430.155,
+              "delta_ps": -68.985
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 28.304,
+            "mae_ps": 28.327,
+            "worst": {
+              "pin": "294",
+              "launch": 1,
+              "actual_ps": 106.401,
+              "forecast_ps": 170.921,
+              "delta_ps": 64.52
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -62.62,
+            "mae_ps": 62.62,
+            "worst": {
+              "pin": "f304",
+              "launch": 0,
+              "actual_ps": 1490.509,
+              "forecast_ps": 1320.07,
+              "delta_ps": -170.439
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": -4.918,
+            "mae_ps": 14.209,
+            "worst": {
+              "pin": "f116",
+              "launch": 2,
+              "actual_ps": 226.204,
+              "forecast_ps": 266.944,
+              "delta_ps": 40.74
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": 4.167,
+            "mae_ps": 14.57,
+            "worst": {
+              "pin": "f116",
+              "launch": 4,
+              "actual_ps": 369.349,
+              "forecast_ps": 335.856,
+              "delta_ps": -33.493
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -76.808,
+            "mae_ps": 76.808,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 0,
+              "actual_ps": 1314.624,
+              "forecast_ps": 1165.798,
+              "delta_ps": -148.826
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": -13.789,
+            "mae_ps": 15.991,
+            "worst": {
+              "pin": "b0_9",
+              "launch": 3,
+              "actual_ps": 272.532,
+              "forecast_ps": 250.32,
+              "delta_ps": -22.212
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": 13.807,
+            "mae_ps": 16.381,
+            "worst": {
+              "pin": "b0_9",
+              "launch": 2,
+              "actual_ps": 320.449,
+              "forecast_ps": 349.923,
+              "delta_ps": 29.474
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": -4.05,
+            "mae_ps": 13.777,
+            "worst": {
+              "pin": "97",
+              "launch": 0,
+              "actual_ps": 263.049,
+              "forecast_ps": 225.388,
+              "delta_ps": -37.661
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": -4.257,
+            "mae_ps": 17.1,
+            "worst": {
+              "pin": "174",
+              "launch": 2,
+              "actual_ps": -101.572,
+              "forecast_ps": -163.383,
+              "delta_ps": -61.811
+            }
+          }
+        },
+        "q_error_ps": [
+          -170.0,
+          -95.0
+        ],
+        "guarded_on_actual_ps": []
+      },
+      "placed": {
+        "q_ps": [
+          [
+            1852.5,
+            1967.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1910.0
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 336.873,
+          "tx_width": 285.669,
+          "tx_gap": 300.937,
+          "gates_rise": 412.662,
+          "gates_width": 285.993,
+          "gates_gap": 119.415,
+          "logic_inputs_rise": 336.893,
+          "logic_inputs_width": 285.669,
+          "logic_inputs_gap": 124.093,
+          "receivers_rise": 1183.796,
+          "receivers_width": 309.066,
+          "receivers_gap": 119.415,
+          "assist_rise": 230.074,
+          "assist_width": 237.031,
+          "assist_gap": 318.116,
+          "taps_rise": 87.199,
+          "taps_width": 242.884,
+          "taps_gap": 320.267,
+          "assist_overlap": 181.543,
+          "enable_minus_assist": -195.921
+        },
+        "d_guard_ps": [
+          103.688,
+          106.31
+        ],
+        "sample_sha256": "e90ccb2a6db69067af8d527d1dbeef6ea4968e02f1e084f9160ccf3369ba5e64",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1910.0,
+            "bad_bits": [
+              0,
+              0,
+              0
+            ],
+            "failures": []
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -4.654,
+            "mae_ps": 5.599,
+            "worst": {
+              "pin": "52",
+              "launch": 3,
+              "actual_ps": 397.078,
+              "forecast_ps": 378.871,
+              "delta_ps": -18.207
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": 2.729,
+            "mae_ps": 2.894,
+            "worst": {
+              "pin": "58",
+              "launch": 3,
+              "actual_ps": 286.372,
+              "forecast_ps": 293.634,
+              "delta_ps": 7.262
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": -1.894,
+            "mae_ps": 3.041,
+            "worst": {
+              "pin": "43",
+              "launch": 4,
+              "actual_ps": 300.988,
+              "forecast_ps": 312.991,
+              "delta_ps": 12.003
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -1.184,
+            "mae_ps": 5.247,
+            "worst": {
+              "pin": "130",
+              "launch": 2,
+              "actual_ps": 578.501,
+              "forecast_ps": 550.253,
+              "delta_ps": -28.248
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": -2.512,
+            "mae_ps": 5.441,
+            "worst": {
+              "pin": "154",
+              "launch": 0,
+              "actual_ps": 434.577,
+              "forecast_ps": 409.775,
+              "delta_ps": -24.802
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": 2.546,
+            "mae_ps": 5.971,
+            "worst": {
+              "pin": "154",
+              "launch": 1,
+              "actual_ps": 181.894,
+              "forecast_ps": 217.697,
+              "delta_ps": 35.803
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -2.36,
+            "mae_ps": 5.239,
+            "worst": {
+              "pin": "173.0",
+              "launch": 2,
+              "actual_ps": 578.832,
+              "forecast_ps": 550.334,
+              "delta_ps": -28.498
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": -1.293,
+            "mae_ps": 4.804,
+            "worst": {
+              "pin": "184.1",
+              "launch": 0,
+              "actual_ps": 434.62,
+              "forecast_ps": 409.785,
+              "delta_ps": -24.835
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": 1.567,
+            "mae_ps": 5.25,
+            "worst": {
+              "pin": "184.1",
+              "launch": 1,
+              "actual_ps": 181.695,
+              "forecast_ps": 217.707,
+              "delta_ps": 36.012
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": 5.615,
+            "mae_ps": 6.247,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 1167.236,
+              "forecast_ps": 1193.473,
+              "delta_ps": 26.237
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -2.294,
+            "mae_ps": 5.463,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 499.14,
+              "forecast_ps": 477.959,
+              "delta_ps": -21.181
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 1.962,
+            "mae_ps": 5.604,
+            "worst": {
+              "pin": "295",
+              "launch": 2,
+              "actual_ps": 146.755,
+              "forecast_ps": 164.587,
+              "delta_ps": 17.832
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -4.44,
+            "mae_ps": 5.276,
+            "worst": {
+              "pin": "f199",
+              "launch": 4,
+              "actual_ps": 700.628,
+              "forecast_ps": 682.123,
+              "delta_ps": -18.505
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": 1.168,
+            "mae_ps": 3.211,
+            "worst": {
+              "pin": "f305",
+              "launch": 5,
+              "actual_ps": 259.848,
+              "forecast_ps": 275.493,
+              "delta_ps": 15.645
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": -0.979,
+            "mae_ps": 4.152,
+            "worst": {
+              "pin": "f191",
+              "launch": 3,
+              "actual_ps": 359.224,
+              "forecast_ps": 342.252,
+              "delta_ps": -16.972
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -0.423,
+            "mae_ps": 2.469,
+            "worst": {
+              "pin": "b0_8",
+              "launch": 2,
+              "actual_ps": 998.817,
+              "forecast_ps": 1007.265,
+              "delta_ps": 8.448
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": 2.145,
+            "mae_ps": 2.764,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 0,
+              "actual_ps": 256.2,
+              "forecast_ps": 267.414,
+              "delta_ps": 11.214
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": -1.983,
+            "mae_ps": 4.803,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 1,
+              "actual_ps": 335.162,
+              "forecast_ps": 320.731,
+              "delta_ps": -14.431
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": 1.863,
+            "mae_ps": 4.264,
+            "worst": {
+              "pin": "169",
+              "launch": 2,
+              "actual_ps": 229.642,
+              "forecast_ps": 250.124,
+              "delta_ps": 20.482
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": 1.75,
+            "mae_ps": 6.167,
+            "worst": {
+              "pin": "153",
+              "launch": 4,
+              "actual_ps": -146.649,
+              "forecast_ps": -119.004,
+              "delta_ps": 27.645
+            }
+          }
+        },
+        "q_error_ps": [
+          10.0,
+          20.0
+        ],
+        "guarded_on_actual_ps": [
+          1910.0
+        ]
+      },
+      "raw": {
+        "q_ps": [
+          [
+            1802.5,
+            1927.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1840,
+          1860
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 338.517,
+          "tx_width": 280.536,
+          "tx_gap": 305.281,
+          "gates_rise": 406.534,
+          "gates_width": 286.413,
+          "gates_gap": 127.217,
+          "logic_inputs_rise": 338.543,
+          "logic_inputs_width": 280.535,
+          "logic_inputs_gap": 127.211,
+          "receivers_rise": 1146.687,
+          "receivers_width": 300.904,
+          "receivers_gap": 129.216,
+          "assist_rise": 232.042,
+          "assist_width": 241.039,
+          "assist_gap": 324.87,
+          "taps_rise": 86.875,
+          "taps_width": 238.218,
+          "taps_gap": 326.932,
+          "assist_overlap": 190.763,
+          "enable_minus_assist": -203.284
+        },
+        "d_guard_ps": [
+          104.397,
+          110.753
+        ],
+        "sample_sha256": "c3a3d7dc917f095fac3da19854d8402718f8c6c10159d291227e8522c781c154",
+        "coupled_q_reads": [
+          {
+            "delay_ps": 1840,
+            "bad_bits": [
+              1,
+              1,
+              0
+            ],
+            "failures": [
+              [
+                -20,
+                "q8 wrong at read 4, 4420.0 ps"
+              ],
+              [
+                0,
+                "q8 wrong at read 4, 4440.0 ps"
+              ]
+            ]
+          },
+          {
+            "delay_ps": 1860,
+            "bad_bits": [
+              1,
+              0,
+              0
+            ],
+            "failures": [
+              [
+                -20,
+                "q8 wrong at read 4, 4440.0 ps"
+              ]
+            ]
+          }
+        ],
+        "residuals": {
+          "tx_rise": {
+            "paired": 384,
+            "bias_ps": -7.297,
+            "mae_ps": 7.479,
+            "worst": {
+              "pin": "52",
+              "launch": 3,
+              "actual_ps": 397.078,
+              "forecast_ps": 372.004,
+              "delta_ps": -25.074
+            }
+          },
+          "tx_width": {
+            "paired": 384,
+            "bias_ps": -1.934,
+            "mae_ps": 2.221,
+            "worst": {
+              "pin": "54",
+              "launch": 0,
+              "actual_ps": 298.577,
+              "forecast_ps": 289.322,
+              "delta_ps": -9.255
+            }
+          },
+          "tx_gap": {
+            "paired": 320,
+            "bias_ps": 2.756,
+            "mae_ps": 3.227,
+            "worst": {
+              "pin": "43",
+              "launch": 4,
+              "actual_ps": 300.988,
+              "forecast_ps": 317.659,
+              "delta_ps": 16.671
+            }
+          },
+          "gates_rise": {
+            "paired": 1452,
+            "bias_ps": -24.093,
+            "mae_ps": 24.116,
+            "worst": {
+              "pin": "270",
+              "launch": 5,
+              "actual_ps": 1123.888,
+              "forecast_ps": 1058.272,
+              "delta_ps": -65.616
+            }
+          },
+          "gates_width": {
+            "paired": 1452,
+            "bias_ps": -4.048,
+            "mae_ps": 6.824,
+            "worst": {
+              "pin": "164",
+              "launch": 0,
+              "actual_ps": 443.58,
+              "forecast_ps": 410.359,
+              "delta_ps": -33.221
+            }
+          },
+          "gates_gap": {
+            "paired": 1210,
+            "bias_ps": 3.7,
+            "mae_ps": 7.176,
+            "worst": {
+              "pin": "154",
+              "launch": 1,
+              "actual_ps": 181.894,
+              "forecast_ps": 221.929,
+              "delta_ps": 40.035
+            }
+          },
+          "logic_inputs_rise": {
+            "paired": 3204,
+            "bias_ps": -18.793,
+            "mae_ps": 18.857,
+            "worst": {
+              "pin": "282.0",
+              "launch": 5,
+              "actual_ps": 1123.906,
+              "forecast_ps": 1058.323,
+              "delta_ps": -65.583
+            }
+          },
+          "logic_inputs_width": {
+            "paired": 3204,
+            "bias_ps": -3.23,
+            "mae_ps": 5.512,
+            "worst": {
+              "pin": "197.2",
+              "launch": 0,
+              "actual_ps": 443.591,
+              "forecast_ps": 410.362,
+              "delta_ps": -33.229
+            }
+          },
+          "logic_inputs_gap": {
+            "paired": 2670,
+            "bias_ps": 3.179,
+            "mae_ps": 6.041,
+            "worst": {
+              "pin": "184.1",
+              "launch": 1,
+              "actual_ps": 181.695,
+              "forecast_ps": 221.943,
+              "delta_ps": 40.248
+            }
+          },
+          "receivers_rise": {
+            "paired": 60,
+            "bias_ps": -36.819,
+            "mae_ps": 36.819,
+            "worst": {
+              "pin": "305",
+              "launch": 1,
+              "actual_ps": 1529.422,
+              "forecast_ps": 1475.292,
+              "delta_ps": -54.13
+            }
+          },
+          "receivers_width": {
+            "paired": 60,
+            "bias_ps": -10.143,
+            "mae_ps": 10.43,
+            "worst": {
+              "pin": "294",
+              "launch": 0,
+              "actual_ps": 499.14,
+              "forecast_ps": 468.335,
+              "delta_ps": -30.805
+            }
+          },
+          "receivers_gap": {
+            "paired": 50,
+            "bias_ps": 9.892,
+            "mae_ps": 10.418,
+            "worst": {
+              "pin": "295",
+              "launch": 2,
+              "actual_ps": 146.755,
+              "forecast_ps": 173.671,
+              "delta_ps": 26.916
+            }
+          },
+          "assist_rise": {
+            "paired": 1644,
+            "bias_ps": -22.328,
+            "mae_ps": 22.335,
+            "worst": {
+              "pin": "f305",
+              "launch": 1,
+              "actual_ps": 1484.635,
+              "forecast_ps": 1425.216,
+              "delta_ps": -59.419
+            }
+          },
+          "assist_width": {
+            "paired": 1644,
+            "bias_ps": -1.908,
+            "mae_ps": 5.42,
+            "worst": {
+              "pin": "f116",
+              "launch": 2,
+              "actual_ps": 226.204,
+              "forecast_ps": 245.854,
+              "delta_ps": 19.65
+            }
+          },
+          "assist_gap": {
+            "paired": 1370,
+            "bias_ps": 1.603,
+            "mae_ps": 5.874,
+            "worst": {
+              "pin": "f277",
+              "launch": 2,
+              "actual_ps": 327.384,
+              "forecast_ps": 346.012,
+              "delta_ps": 18.628
+            }
+          },
+          "taps_rise": {
+            "paired": 72,
+            "bias_ps": -27.929,
+            "mae_ps": 27.929,
+            "worst": {
+              "pin": "b0_11",
+              "launch": 1,
+              "actual_ps": 1305.986,
+              "forecast_ps": 1252.406,
+              "delta_ps": -53.58
+            }
+          },
+          "taps_width": {
+            "paired": 72,
+            "bias_ps": -2.485,
+            "mae_ps": 3.914,
+            "worst": {
+              "pin": "b0_1",
+              "launch": 2,
+              "actual_ps": 249.916,
+              "forecast_ps": 261.965,
+              "delta_ps": 12.049
+            }
+          },
+          "taps_gap": {
+            "paired": 60,
+            "bias_ps": 2.481,
+            "mae_ps": 5.158,
+            "worst": {
+              "pin": "b0_9",
+              "launch": 2,
+              "actual_ps": 320.449,
+              "forecast_ps": 334.663,
+              "delta_ps": 14.214
+            }
+          },
+          "assist_overlap": {
+            "paired": 1452,
+            "bias_ps": 0.222,
+            "mae_ps": 7.017,
+            "worst": {
+              "pin": "154",
+              "launch": 2,
+              "actual_ps": 220.432,
+              "forecast_ps": 249.912,
+              "delta_ps": 29.48
+            }
+          },
+          "enable_minus_assist": {
+            "paired": 1452,
+            "bias_ps": 4.367,
+            "mae_ps": 8.464,
+            "worst": {
+              "pin": "153",
+              "launch": 4,
+              "actual_ps": -146.649,
+              "forecast_ps": -111.847,
+              "delta_ps": 34.802
+            }
+          }
+        },
+        "q_error_ps": [
+          -40.0,
+          -20.0
+        ],
+        "guarded_on_actual_ps": []
+      },
+      "coupled": {
+        "q_ps": [
+          [
+            1842.5,
+            1947.5
+          ]
+        ],
+        "guarded_read_ps": [
+          1900
+        ],
+        "verdict": "pass",
+        "errors": {},
+        "invalid_pairs": {},
+        "min_ps": {
+          "tx_rise": 340.691,
+          "tx_width": 281.537,
+          "tx_gap": 297.043,
+          "gates_rise": 411.891,
+          "gates_width": 274.765,
+          "gates_gap": 106.4,
+          "logic_inputs_rise": 340.706,
+          "logic_inputs_width": 274.768,
+          "logic_inputs_gap": 112.452,
+          "receivers_rise": 1167.236,
+          "receivers_width": 306.195,
+          "receivers_gap": 106.401,
+          "assist_rise": 233.287,
+          "assist_width": 226.204,
+          "assist_gap": 320.313,
+          "taps_rise": 88.541,
+          "taps_width": 240.705,
+          "taps_gap": 320.449,
+          "assist_overlap": 168.816,
+          "enable_minus_assist": -214.074
+        },
+        "d_guard_ps": [
+          105.367,
+          94.425
+        ],
+        "sample_sha256": "d4424b9f3131d0aaad441a84419bc1b3018efb3958af435fbbdb48a34ff5738d"
+      }
+    }
+  }
+}

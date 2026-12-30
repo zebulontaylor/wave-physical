@@ -1,0 +1,63 @@
+.subckt psbuf at af fast yt yf vdd
+X0 xtt_g fast xtt_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.19447 ps=1.62 ad=0.24 pd=2.2
+X1 xtt_g at vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.42 as=0.126 ps=1.44 ad=0.0693 pd=0.75
+X2 vdd fast xtt_g vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.42 as=0.0693 ps=0.75 ad=0.126 pd=1.44
+X3 0 af xff_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.29 as=0.387 ps=3.18 ad=0.19995 pd=1.6
+X4 yf xff_g 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.24 ps=2.2 ad=0.24 pd=2.2
+X5 xtt_mid at 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.29 as=0.19995 ps=1.6 ad=0.19447 pd=1.62
+X6 yf xff_g vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.6 ps=4.6 ad=0.6 pd=4.6
+X7 xff_g fast xff_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.19447 ps=1.62 ad=0.24 pd=2.2
+X8 xff_mid af 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.29 as=0.19995 ps=1.6 ad=0.19447 pd=1.62
+X9 xff_g af vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.42 as=0.126 ps=1.44 ad=0.0693 pd=0.75
+X10 vdd fast xff_g vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.42 as=0.0693 ps=0.75 ad=0.126 pd=1.44
+X11 0 at xtt_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.29 as=0.387 ps=3.18 ad=0.19995 pd=1.6
+X12 yt xtt_g 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.24 ps=2.2 ad=0.24 pd=2.2
+X13 yt xtt_g vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.6 ps=4.6 ad=0.6 pd=4.6
+C0 vdd at 0.20715f
+C1 vdd fast 0.58793f
+C2 vdd xtt_g 0.36815f
+C3 vdd af 0.21654f
+C4 vdd xff_g 0.35807f
+C5 vdd yt 0.25874f
+C6 vdd xtt_mid 0.01339f
+C7 vdd yf 0.19963f
+C8 vdd xff_mid 0.01339f
+C9 at fast 0.15167f
+C10 at xtt_g 0.06845f
+C11 at af 0.00468f
+C12 at yt 0.00271f
+C13 at xtt_mid 0.07056f
+C15 fast xtt_g 0.3017f
+C16 fast af 0.17295f
+C17 fast xff_g 0.21646f
+C18 fast yt 0.04713f
+C19 fast xtt_mid 0.01216f
+C20 fast yf 0.01045f
+C21 fast xff_mid 0.01531f
+C22 xtt_g af 0.02619f
+C23 xtt_g xff_g 0.01943f
+C24 xtt_g yt 0.0979f
+C25 xtt_g xtt_mid 0.05479f
+C26 xtt_g xff_mid 0.0017f
+C27 af xff_g 0.06829f
+C28 af yt 0.00738f
+C30 af yf 0.00271f
+C31 af xff_mid 0.07056f
+C32 xff_g yt 0.00719f
+C33 xff_g yf 0.09799f
+C34 xff_g xff_mid 0.05479f
+C35 yt xtt_mid 0.00478f
+C36 yt yf 0.01256f
+C37 yt xff_mid 0.0081f
+C38 yf xff_mid 0.00478f
+C39 xff_mid 0 0.20109f
+C40 yf 0 0.26156f
+C41 xtt_mid 0 0.21103f
+C42 yt 0 0.16418f
+C43 xff_g 0 0.46619f
+C44 af 0 0.24401f
+C45 xtt_g 0 0.39401f
+C46 fast 0 0.4817f
+C47 at 0 0.29619f
+C48 vdd 0 3.45849f
+.ends

@@ -1,0 +1,232 @@
+{
+  "source": {
+    "rise_ps": 200,
+    "period_ps": 304,
+    "words": [
+      0,
+      4294967295,
+      201976051,
+      3083770367,
+      4221873135,
+      4221873135
+    ],
+    "stop_ps": 3400
+  },
+  "step_ps": 3,
+  "supply_v": 1.95,
+  "temperature_c": -40,
+  "ngspice": "ngspice-45.2",
+  "samples": 1243,
+  "samples_sha256": "ce35bcb91a1c442ae76cf4e252eed9e828b23b4d61dac8b141460c6c315faa79",
+  "deck_sha256": "4e27209b24580734aae6b23a885e5e4728e05f8b9a639e9d3b6367b60363e10a",
+  "includes_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "dual.spice": "7bd3e77dff666270ff689fa4f58ffcb62c79ec35401016008098512ed450686a",
+    "fanout.spice": "919f8d360e54fd4c089e4545953d836b9f5e628387e4c377d71eafc32b180438",
+    "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "keeper.spice": "e28d40fac00c5fc99540a5b5966282acd679dd5f04af778ece5ca0c0d3842533",
+    "models.spice": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823"
+  },
+  "graph_sha256": "7d3c6c6f8dcaa90f8f42c4dbd4a4cca08cc23e22b6afc9ec72e04ebd3e21c6c6",
+  "supply_energy_pj": 359.300508,
+  "accepted": false,
+  "failure": {
+    "kind": "reset",
+    "reason": "no return to zero on ('t302', 'n302') before 2373.62 ps",
+    "nodes": [
+      "t302",
+      "n302"
+    ]
+  },
+  "launch_guard_passed": true,
+  "corner": "ff",
+  "code": "w0.85",
+  "offset_ps": 40,
+  "q": {
+    "raw_read_ps": [
+      901.5,
+      973.5
+    ],
+    "center_ps": 937.5,
+    "three_period_guard_ps": [
+      10.5,
+      61.5
+    ],
+    "stored_words": [
+      0,
+      900,
+      123,
+      552,
+      471,
+      471
+    ],
+    "q_passed": true,
+    "guarded_read_ps": [
+      921.5,
+      953.5
+    ]
+  },
+  "clocks": {
+    "root": {
+      "pulses": 6,
+      "delay_ps": [
+        0.0,
+        0.0
+      ],
+      "width_ps": [
+        152.0,
+        152.0
+      ],
+      "low_10_ps": [
+        128.0,
+        128.0
+      ],
+      "rise_10_90_ps": [
+        24.0,
+        24.0
+      ],
+      "fall_90_10_ps": [
+        24.0,
+        24.0
+      ]
+    },
+    "taps": {
+      "pulses": 72,
+      "delay_ps": [
+        48.468,
+        637.686
+      ],
+      "width_ps": [
+        96.483,
+        143.606
+      ],
+      "low_10_ps": [
+        131.995,
+        176.329
+      ],
+      "rise_10_90_ps": [
+        33.907,
+        36.767
+      ],
+      "fall_90_10_ps": [
+        25.581,
+        35.709
+      ]
+    },
+    "leaves": {
+      "pulses": 1644,
+      "delay_ps": [
+        128.92,
+        734.655
+      ],
+      "width_ps": [
+        94.341,
+        142.41
+      ],
+      "low_10_ps": [
+        90.833,
+        163.549
+      ],
+      "rise_10_90_ps": [
+        51.467,
+        96.583
+      ],
+      "fall_90_10_ps": [
+        49.37,
+        84.793
+      ]
+    }
+  },
+  "assist_from_root_ps": {
+    "b0_0": {
+      "rise_ps": [
+        48.468,
+        48.5,
+        48.49,
+        48.495,
+        48.492,
+        48.487
+      ],
+      "fall_ps": [
+        145.281,
+        144.983,
+        144.988,
+        144.988,
+        144.988,
+        144.995
+      ]
+    },
+    "b0_2": {
+      "rise_ps": [
+        156.666,
+        158.307,
+        158.347,
+        158.346,
+        158.346,
+        158.353
+      ],
+      "fall_ps": [
+        296.426,
+        296.016,
+        296.03,
+        296.03,
+        296.03,
+        296.036
+      ]
+    },
+    "b0_10": {
+      "rise_ps": [
+        583.219,
+        584.41,
+        584.823,
+        584.812,
+        584.814,
+        584.838
+      ],
+      "fall_ps": [
+        726.709,
+        725.449,
+        725.47,
+        725.465,
+        725.495,
+        726.378
+      ]
+    },
+    "f301": {
+      "rise_ps": [
+        685.066,
+        685.001,
+        685.759,
+        685.939,
+        685.977,
+        685.968
+      ],
+      "fall_ps": [
+        825.568,
+        824.364,
+        824.195,
+        824.267,
+        824.265,
+        825.241
+      ]
+    }
+  },
+  "wrong_sequences": {},
+  "missed_reset": {
+    "sbuf": 1
+  },
+  "worst_reset": {
+    "residual_v": 0.200141,
+    "time_ps": 2344.5,
+    "gate": 302,
+    "launch": 5,
+    "pair": [
+      "t302",
+      "n302"
+    ],
+    "fall_ps": 2316.558,
+    "next_rise_ps": 2373.62
+  },
+  "pulses_passed": false
+}

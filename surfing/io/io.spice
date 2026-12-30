@@ -1,0 +1,32 @@
+* Include ../and.spice for ndev, pdev and inv.
+.subckt io_nand a b y vdd wn=1 wp=1
+Xn1 y a mid ndev w={wn}
+Xn2 mid b 0 ndev w={wn}
+Xp1 y a vdd pdev w={wp}
+Xp2 y b vdd pdev w={wp}
+.ends
+
+* Hold d through the launch pulse. While launch is low both rails are low.
+.subckt surf_tx d launch one zero vdd
+Xd d db vdd inv
+Xtrue launch d tb vdd io_nand wn=1.35 wp=1.15
+Xfalse launch db fb vdd io_nand wn=1.35 wp=1.15
+Xt tb one vdd inv wn=1.6
+Xf fb zero vdd inv wn=1.6
+.ends
+
+* Cross-coupled NANDs hold the result between pulses. Clear only while
+* both input rails are low. A separate inverter drives the external load.
+.subckt surf_rx one zero clear q vdd
+Xt one setb vdd inv
+Xf zero resetb vdd inv
+Xc clear clearb vdd inv
+Xs setb qb qint vdd io_nand
+Xn1 qb resetb mid1 ndev w=1.4
+Xn2 mid1 clearb mid2 ndev w=1.4
+Xn3 mid2 qint 0 ndev w=1.4
+Xp1 qb resetb vdd pdev w=1
+Xp2 qb clearb vdd pdev w=1
+Xp3 qb qint vdd pdev w=1
+Xq qb q vdd inv wn=1
+.ends

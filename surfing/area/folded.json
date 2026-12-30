@@ -1,0 +1,326 @@
+{
+  "capture": {
+    "registered-tile": {
+      "corner": "tt",
+      "deck_sha256": "4093bbfc5544a3dd173f36e74f66aebc0e967bb17342b51826ebdb187ade14dc",
+      "die_um": [
+        351.84,
+        368.16
+      ],
+      "die_um2": 129533.4144,
+      "errors": {},
+      "hold_budget_ps": 38,
+      "hold_misses": [],
+      "launches": 6,
+      "margin_ps": {
+        "clock_slew": 3.022,
+        "data_slew": 4.997,
+        "high": 102.449,
+        "hold": 8.241,
+        "low": 54.2,
+        "setup": 76.463
+      },
+      "occupied_um2": 57845.4784,
+      "passed": true,
+      "period_ps": 624,
+      "read_ps": 2656,
+      "route": "tile_reg",
+      "rows_um2": 113666.5152,
+      "source_clocks": 9,
+      "spef_sha256": "e32a718bef05db2e22799aa48efc5671e78819329dd09838062f41cc6881e9e2"
+    },
+    "registered-tile-640": {
+      "corner": "tt",
+      "deck_sha256": "08b9f5047cbcb562c6789f04ae3baff5ee0c9b89d4e53adcd0f81424fa16cd32",
+      "die_um": [
+        351.84,
+        368.16
+      ],
+      "die_um2": 129533.4144,
+      "errors": {
+        "capture": "negative capture margin"
+      },
+      "hold_budget_ps": 38,
+      "hold_misses": [
+        0,
+        10,
+        20,
+        30
+      ],
+      "launches": 6,
+      "margin_ps": {
+        "clock_slew": 3.011,
+        "data_slew": 4.961,
+        "high": 102.712,
+        "hold": -19.632,
+        "low": 70.501,
+        "setup": 124.964
+      },
+      "occupied_um2": 57845.4784,
+      "passed": false,
+      "period_ps": 640,
+      "read_ps": 2720,
+      "route": "tile_reg",
+      "rows_um2": 113666.5152,
+      "source_clocks": 9,
+      "spef_sha256": "e32a718bef05db2e22799aa48efc5671e78819329dd09838062f41cc6881e9e2"
+    }
+  },
+  "dots": {
+    "cut2_folded": {
+      "by_group_um2": {
+        "arithmetic": 6501.2352,
+        "interface": 1841.7664,
+        "relays": 1306.2528,
+        "timing": 1328.7744
+      },
+      "die_um": [
+        154.0,
+        154.0
+      ],
+      "die_um2": 23716.0,
+      "occupied_um2": 10978.0288,
+      "relays": 58,
+      "rows_um2": 17476.7616
+    },
+    "factor_folded": {
+      "by_group_um2": {
+        "arithmetic": 6501.2352,
+        "interface": 1841.7664,
+        "relays": 563.04,
+        "timing": 1143.5968
+      },
+      "die_um": [
+        156.0,
+        156.0
+      ],
+      "die_um2": 24336.0,
+      "occupied_um2": 10049.6384,
+      "relays": 25,
+      "rows_um2": 17716.992
+    }
+  },
+  "excluded": {
+    "guide640_extremes": {
+      "deck_sha256": "70d642f62a3bad57c224ac5ab6115a9374c419897ccc0491c2578fe8a965eceb",
+      "worst_reset": {
+        "pin": "n331",
+        "pulse_index": 8,
+        "volts": 0.2217
+      }
+    },
+    "tile650_neighbor": {
+      "deck_sha256": "8c4ab1dba85e01f303675eee5592e400f1ff20ee4b147eb0a61705479556f811",
+      "worst_reset": {
+        "pin": "n574",
+        "pulse_index": 5,
+        "volts": 0.34281
+      }
+    }
+  },
+  "folded_dot": {
+    "640": {
+      "common_read_ps": [],
+      "distributed": {
+        "deck_sha256": "1a65ef51b02b5263d5f4c037d6213a7fa6b67168e4e76161c28f6d2c9b5ba110",
+        "errors": {},
+        "period_ps": 640,
+        "read_ps": [
+          1920
+        ],
+        "spef_sha256": "229bf4815f2dab8133c983cd77c2d54eedd921d405615b5d73b7f8d3e3c64e43",
+        "verdict": "pass",
+        "words": 6
+      },
+      "flat_deck_sha256": "32f549501fee5495e0558c7e6c101f9868ca0657fd10ff1190fe557a2617e984",
+      "flat_errors": {
+        "data_overlap": 1,
+        "fast_runt": 8,
+        "fixed_read": 1,
+        "sink_overlap": 2
+      },
+      "flat_verdict": "fail"
+    },
+    "680": {
+      "common_read_ps": [
+        1960
+      ],
+      "distributed": {
+        "deck_sha256": "5bab7e9921667a741e34e85ea1f3238d0ca0d60c890219692be416e9e0d7f63a",
+        "errors": {},
+        "period_ps": 680,
+        "read_ps": [
+          1940,
+          1960
+        ],
+        "spef_sha256": "229bf4815f2dab8133c983cd77c2d54eedd921d405615b5d73b7f8d3e3c64e43",
+        "verdict": "pass",
+        "words": 6
+      },
+      "flat_deck_sha256": "315ce8904a7c185021176ae3bf2ee43dfda851a6a26c70c0edd94d42e364387b",
+      "flat_errors": {},
+      "flat_verdict": "pass"
+    }
+  },
+  "nominal_factor": {
+    "deck_sha256": {
+      "folded680": "e90823a5ae2cc3fc96a34bfea51d6b9ea3bfec84244179c94cb0d44f313577c5",
+      "foldedcarry": "e10ae69489e81da14e26ee101c5eaa58c4deb7e3cf5a887193c752925395008f",
+      "foldedtile": "fb45cb543c62699227665a6cd42e210d839fa5ab6e7c6ea53cb390782f3b3ff8"
+    },
+    "period_ps": 680,
+    "read_ps": 1790,
+    "tile_graph_sha256": "4ab1df7da4cd789c6d705c1ea37954195ca5681468bd71dbacba8fe4730d4d78"
+  },
+  "registered": {
+    "by_group_um2": {
+      "arithmetic": 32891.5456,
+      "clock": 770.7392,
+      "input_drivers": 2482.3808,
+      "interface": 7367.0656,
+      "pads": 1451.392,
+      "relays": 5805.568,
+      "storage": 1761.6896,
+      "timing": 5315.0976
+    },
+    "die_um": [
+      351.84,
+      368.16
+    ],
+    "die_um2": 129533.4144,
+    "occupied_budget_um2": {
+      "pipe2d": 41968.8572,
+      "pipe8": 56707.4318
+    },
+    "occupied_um2": 57845.4784,
+    "parity_period_ps": {
+      "pipe2d": {
+        "die": 1443.5194,
+        "occupied": 452.7332,
+        "rows": 1406.6475
+      },
+      "pipe8": {
+        "die": 823.139,
+        "occupied": 611.7235,
+        "rows": 802.1135
+      }
+    },
+    "period_ps": 624,
+    "relative_density": {
+      "pipe2d": {
+        "die": 2.3133,
+        "occupied": 0.7255,
+        "rows": 2.2542
+      },
+      "pipe8": {
+        "die": 1.3191,
+        "occupied": 0.9803,
+        "rows": 1.2854
+      }
+    },
+    "rows_um2": 113666.5152
+  },
+  "split_counts": {
+    "bufinv_16": 64,
+    "clkbuf_4": 32,
+    "clkinv_4": 128,
+    "dfxtp_1": 40,
+    "dlxtn_1": 64
+  },
+  "tiles": {
+    "cut2_folded": {
+      "by_group_um2": {
+        "arithmetic": 26004.9408,
+        "interface": 7367.0656,
+        "relays": 5225.0112,
+        "timing": 5315.0976
+      },
+      "die_um": [
+        286.0,
+        286.0
+      ],
+      "die_um2": 81796.0,
+      "occupied_um2": 43912.1152,
+      "parity_period_ps": {
+        "pipe2d": {
+          "die": 2285.9798,
+          "occupied": 596.3859,
+          "rows": 2302.9898
+        },
+        "pipe8": {
+          "die": 1303.5356,
+          "occupied": 805.824,
+          "rows": 1313.2353
+        }
+      },
+      "rows_um2": 69426.5856
+    },
+    "cut2_folded_split": {
+      "by_group_um2": {
+        "arithmetic": 26004.9408,
+        "clock": 800.768,
+        "input_drivers": 2482.3808,
+        "interface": 7367.0656,
+        "relays": 5225.0112,
+        "storage": 1761.6896,
+        "timing": 5315.0976
+      },
+      "die_um": [
+        286.0,
+        324.08
+      ],
+      "die_um2": 92686.88,
+      "occupied_um2": 48956.9536,
+      "parity_period_ps": {
+        "pipe2d": {
+          "die": 2017.3729,
+          "occupied": 534.9305,
+          "rows": 2009.882
+        },
+        "pipe8": {
+          "die": 1150.3678,
+          "occupied": 722.7868,
+          "rows": 1146.0963
+        }
+      },
+      "rows_um2": 79551.296
+    },
+    "factor_folded": {
+      "by_group_um2": {
+        "arithmetic": 26004.9408,
+        "interface": 7367.0656,
+        "relays": 2252.16,
+        "timing": 4574.3872
+      },
+      "occupied_um2": 40198.5536,
+      "parity_period_ps": {
+        "pipe2d": {
+          "occupied": 651.4803
+        },
+        "pipe8": {
+          "occupied": 880.2664
+        }
+      }
+    },
+    "factor_folded_split": {
+      "by_group_um2": {
+        "arithmetic": 26004.9408,
+        "clock": 800.768,
+        "input_drivers": 2482.3808,
+        "interface": 7367.0656,
+        "relays": 2252.16,
+        "storage": 1761.6896,
+        "timing": 4574.3872
+      },
+      "occupied_um2": 45243.392,
+      "parity_period_ps": {
+        "pipe2d": {
+          "occupied": 578.8374
+        },
+        "pipe8": {
+          "occupied": 782.1128
+        }
+      }
+    }
+  }
+}

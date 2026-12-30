@@ -1,0 +1,69 @@
+{
+  "source_sha256": {
+    "io/fanout.py": "1ba0be756917f0098cd25208b0366154f1d8d8951a060ddda8ba59ac872530b6",
+    "io/boundary.py": "e4940cbeac54aca5c585d31716d9ef2027701205668814c860962967497d0c11",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "pulses/sizing.py": "d3a8148f5c4b2723712b9a56544d11bfbb9c93a3a232b62acd39c3bcf8d48062",
+    "tree/tree.py": "5b433a9e9ad6a9f6a6efda147c73e5901ba88a4556b168305a60188d2da7219a",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "io/fanout.spice": "919f8d360e54fd4c089e4545953d836b9f5e628387e4c377d71eafc32b180438",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "layout/deck.py": "0f645579f29b5d77a0a18dc1f1a20108d765bb21cf4d551ecd28ebca16d46dd1",
+    "layout/rails.spice": "05a1cce0dc3e23a6cbf5b39947ca147eafef5416d4890f0119f88c61fce31da6",
+    "layout/support.spice": "338eb2941871061e82be162bd63eecf278fecf190a02c24da668fca90ee7f2ae",
+    "layout/fanout.spice": "4954c38e8ec41b1cb400af4dfa26c81ed977b4a0a14f8a353504f29dc586307f",
+    "io/margin.py": "f1fff527320d5c6e2ae7e7f2ad4d56d78cf3b3f775f06e59b7c0582140abc721",
+    "io/wire.py": "b7ed6a4e31c67c74a035ee7feeb25bffcf6e9e16e1db7f0e7c4df030466c95b0"
+  },
+  "revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "ngspice": "ngspice-45.2",
+  "words": [
+    0,
+    15,
+    15,
+    3,
+    12,
+    5
+  ],
+  "step_ps": {
+    "tt": 5,
+    "ff": 3,
+    "ss": 14
+  },
+  "cases": [
+    {
+      "corner": "tt",
+      "period_ps": 1000,
+      "wire_um": 140,
+      "wire_ff": 19.07262,
+      "wire_ohm": 125.006,
+      "initial_wn_um": 0.95,
+      "step_ps": 5,
+      "deck_sha256": "8b5aa229466dcc64e4459c602b27ee2cd47d94d184d769b95610ac4390d5ad84",
+      "tx": {
+        "count": 96,
+        "weak": 6,
+        "min_peak_vdd": 0.627414,
+        "pin": "u0_0t",
+        "launch": 2
+      },
+      "and": {
+        "count": 96,
+        "weak": 0,
+        "min_peak_vdd": 0.978578,
+        "pin": "y1f",
+        "launch": 3
+      },
+      "launch_width_ps": [
+        133.481,
+        133.667
+      ],
+      "reject": "u0_0t runt"
+    }
+  ]
+}

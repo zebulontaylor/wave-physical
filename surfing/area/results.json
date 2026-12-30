@@ -1,0 +1,1295 @@
+{
+  "adders": {
+    "tt_add2": {
+      "deck_sha256": "bf5191f657d1ff784d45e9728e7d3fe7192acf694373784ba5eaf23659ce8d1b",
+      "deck_um2": 1062.2688,
+      "gate_width_um": 406.34,
+      "instances": {
+        "sand": 1,
+        "sbuf": 6,
+        "smaj": 1,
+        "spine_inv_wn0.7": 4,
+        "spine_inv_wn0.8": 10,
+        "surf_tap": 3,
+        "sxor": 3
+      },
+      "pad_um2": 6.256,
+      "transistor_count": 356
+    },
+    "tt_links": {
+      "deck_sha256": "78d232fd0b2c81b11669ad12c9fd5bfd265bbb1b6f087108cba2309a35edf20d",
+      "deck_um2": 3479.5872,
+      "gate_width_um": 1335.46,
+      "instances": {
+        "sand": 1,
+        "sbuf": 34,
+        "smaj": 1,
+        "spine_inv_wn0.7": 4,
+        "spine_inv_wn1.4": 24,
+        "surf_tap": 10,
+        "sxor": 3
+      },
+      "pad_um2": 6.256,
+      "transistor_count": 1154
+    },
+    "tt_ports": {
+      "deck_sha256": "9ee9108d78fa262abba0dbd79b0624e92309eaed10214b4152dc485d9b75a7a9",
+      "deck_um2": 3714.8128,
+      "gate_width_um": 1498.71,
+      "instances": {
+        "sand": 1,
+        "sbuf": 34,
+        "smaj": 1,
+        "spine_inv_wn0.7": 4,
+        "spine_inv_wn1.4": 26,
+        "surf_rx": 3,
+        "surf_tap": 11,
+        "surf_tx": 4,
+        "sxor": 3
+      },
+      "pad_um2": 6.256,
+      "transistor_count": 1274
+    }
+  },
+  "backbones": {
+    "10": {
+      "clocked": {
+        "area_um2": 296.5344,
+        "gate_width_um": 190.0,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 116
+      },
+      "clocked_wide": {
+        "area_um2": 296.5344,
+        "gate_width_um": 233.2,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 116
+      },
+      "gasp": {
+        "area_um2": 341.5776,
+        "gate_width_um": 243.36,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 171
+      }
+    },
+    "11": {
+      "clocked": {
+        "area_um2": 321.5584,
+        "gate_width_um": 207.2,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 126
+      },
+      "clocked_wide": {
+        "area_um2": 321.5584,
+        "gate_width_um": 254.0,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 126
+      },
+      "gasp": {
+        "area_um2": 371.6064,
+        "gate_width_um": 265.18,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 186
+      }
+    },
+    "16": {
+      "clocked": {
+        "area_um2": 440.4224,
+        "gate_width_um": 293.2,
+        "pad_ff": 0,
+        "pad_um2": 0.0,
+        "transistor_count": 176
+      },
+      "gasp": {
+        "area_um2": 515.4944,
+        "gate_width_um": 374.28,
+        "pad_ff": 0,
+        "pad_um2": 0.0,
+        "transistor_count": 261
+      }
+    },
+    "17": {
+      "clocked": {
+        "area_um2": 465.4464,
+        "gate_width_um": 310.4,
+        "pad_ff": 0,
+        "pad_um2": 0.0,
+        "transistor_count": 186
+      },
+      "gasp": {
+        "area_um2": 545.5232,
+        "gate_width_um": 396.1,
+        "pad_ff": 0,
+        "pad_um2": 0.0,
+        "transistor_count": 276
+      }
+    },
+    "3": {
+      "clocked": {
+        "area_um2": 121.3664,
+        "gate_width_um": 69.6,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 46
+      },
+      "gasp": {
+        "area_um2": 131.376,
+        "gate_width_um": 90.62,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 66
+      }
+    },
+    "4": {
+      "clocked": {
+        "area_um2": 146.3904,
+        "gate_width_um": 86.8,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 56
+      },
+      "gasp": {
+        "area_um2": 161.4048,
+        "gate_width_um": 112.44,
+        "pad_ff": 5.0,
+        "pad_um2": 6.256,
+        "transistor_count": 81
+      }
+    }
+  },
+  "designs": {
+    "dot4": {
+      "all_folded_um2": {
+        "high": 38713.3792,
+        "low": 23824.0992,
+        "median": 29454.4992
+      },
+      "boundary_clock": {
+        "area_um2": 66.3136,
+        "counts": {
+          "clkbuf_4": 5,
+          "clkinv_4": 1,
+          "inv_6": 1,
+          "inv_8": 1
+        },
+        "fingers": 88,
+        "gate_width_um": 66.28
+      },
+      "boundary_flops": {
+        "area_um2": 840.8064,
+        "counts": {
+          "dfxtp_1": 42
+        },
+        "fingers": 1008,
+        "gate_width_um": 522.9
+      },
+      "by_group": {
+        "sand": {
+          "area_um2": 6306.048,
+          "cell": "sand",
+          "folded_estimate_um2": {
+            "high": 5605.376,
+            "low": 3328.192,
+            "median": 4204.032
+          },
+          "gate_width_um": 2333.8,
+          "instances": 70,
+          "measured_footprint": true,
+          "n_width_um": 1323.0,
+          "p_width_um": 1010.8,
+          "transistor_count": 2100
+        },
+        "sbuf": {
+          "area_um2": 17136.4352,
+          "cell": "sbuf",
+          "folded_estimate_um2": {
+            "high": 11781.2992,
+            "low": 6961.6768,
+            "median": 8568.2176
+          },
+          "gate_width_um": 5850.76,
+          "instances": 214,
+          "measured_footprint": true,
+          "n_width_um": 2760.6,
+          "p_width_um": 3090.16,
+          "transistor_count": 5564
+        },
+        "smaj": {
+          "area_um2": 5405.184,
+          "cell": "smaj",
+          "folded_estimate_um2": {
+            "high": 5675.4432,
+            "low": 3243.1104,
+            "median": 4189.0176
+          },
+          "gate_width_um": 2124.36,
+          "instances": 54,
+          "measured_footprint": true,
+          "n_width_um": 1344.6,
+          "p_width_um": 779.76,
+          "transistor_count": 1836
+        },
+        "spine_inv_wn0.7": {
+          "area_um2": 40.0384,
+          "cell": "spine_inv",
+          "folded_estimate_um2": {
+            "high": 20.0192,
+            "low": 10.0096,
+            "median": 20.0192
+          },
+          "gate_width_um": 8.4,
+          "instances": 4,
+          "measured_footprint": true,
+          "n_width_um": 2.8,
+          "p_width_um": 5.6,
+          "transistor_count": 8
+        },
+        "spine_inv_wn0.8": {
+          "area_um2": 360.3456,
+          "cell": "spine_inv",
+          "folded_estimate_um2": {
+            "high": 180.1728,
+            "low": 90.0864,
+            "median": 180.1728
+          },
+          "gate_width_um": 86.4,
+          "instances": 36,
+          "measured_footprint": true,
+          "n_width_um": 28.8,
+          "p_width_um": 57.6,
+          "transistor_count": 72
+        },
+        "surf_rx": {
+          "area_um2": 500.48,
+          "cell": "surf_rx",
+          "folded_estimate_um2": {
+            "high": 375.36,
+            "low": 225.216,
+            "median": 300.288
+          },
+          "gate_width_um": 191.5,
+          "instances": 10,
+          "measured_footprint": true,
+          "n_width_um": 88.5,
+          "p_width_um": 103.0,
+          "transistor_count": 180
+        },
+        "surf_tap": {
+          "area_um2": 360.3456,
+          "cell": "surf_tap",
+          "folded_estimate_um2": {
+            "high": 320.3072,
+            "low": 200.192,
+            "median": 240.2304
+          },
+          "gate_width_um": 198.4,
+          "instances": 16,
+          "measured_footprint": true,
+          "n_width_um": 80.0,
+          "p_width_um": 118.4,
+          "transistor_count": 96
+        },
+        "surf_tx": {
+          "area_um2": 1441.3824,
+          "cell": "surf_tx",
+          "folded_estimate_um2": {
+            "high": 1281.2288,
+            "low": 800.768,
+            "median": 960.9216
+          },
+          "gate_width_um": 680.0,
+          "instances": 32,
+          "measured_footprint": true,
+          "n_width_um": 292.8,
+          "p_width_um": 387.2,
+          "transistor_count": 448
+        },
+        "sxor": {
+          "area_um2": 10269.8496,
+          "cell": "sxor",
+          "folded_estimate_um2": {
+            "high": 9128.7552,
+            "low": 5420.1984,
+            "median": 6846.5664
+          },
+          "gate_width_um": 3800.76,
+          "instances": 114,
+          "measured_footprint": true,
+          "n_width_um": 2154.6,
+          "p_width_um": 1646.16,
+          "transistor_count": 3420
+        },
+        "tree_inv_wn2.3": {
+          "area_um2": 400.384,
+          "cell": "tree_inv",
+          "folded_estimate_um2": {
+            "high": 400.384,
+            "low": 240.2304,
+            "median": 320.3072
+          },
+          "gate_width_um": 220.8,
+          "instances": 32,
+          "measured_footprint": true,
+          "n_width_um": 73.6,
+          "p_width_um": 147.2,
+          "transistor_count": 64
+        },
+        "tree_inv_wn2.4": {
+          "area_um2": 1601.536,
+          "cell": "tree_inv",
+          "folded_estimate_um2": {
+            "high": 1601.536,
+            "low": 960.9216,
+            "median": 1281.2288
+          },
+          "gate_width_um": 921.6,
+          "instances": 128,
+          "measured_footprint": true,
+          "n_width_um": 307.2,
+          "p_width_um": 614.4,
+          "transistor_count": 256
+        }
+      },
+      "channel_and_flop_floor_um2": 3303.3234,
+      "channel_area_um2": 2462.517,
+      "data_gates": 452,
+      "data_layout_um2": 39117.5168,
+      "data_rails": 968,
+      "data_sink_pins": 1508,
+      "deck_um2": 45265.9136,
+      "drawn_cells_um2": 43822.0288,
+      "fixed_layout_sensitivity_um2": {
+        "high": 46173.0336,
+        "low": 46173.0336,
+        "median": 46173.0336
+      },
+      "gate_width_um": 16416.78,
+      "input_bits": 32,
+      "levels": 15,
+      "output_bits": 10,
+      "pad_um2": 1443.8848,
+      "pads": {
+        "tree_pad": {
+          "area_um2": 1436.3776,
+          "counts": {
+            "inv_16": 1,
+            "inv_2": 2,
+            "inv_4": 5,
+            "inv_6": 3,
+            "inv_8": 120
+          },
+          "double_height_um2": 1443.8848,
+          "fingers": 2036,
+          "gate_width_um": 1679.7,
+          "loads": 69,
+          "proxy_ff": 2245.556,
+          "target_ff": 2216.06364
+        }
+      },
+      "prefill_um2": 46173.0336,
+      "q_load_ff": 60.0,
+      "source_sha256": {
+        "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+        "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+        "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+        "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+        "run.sp": "32862114a34c34ec65977d4edf0ed9de6e59e87ab1d08145559c63c3c6fd382e"
+      },
+      "spine_wn_um": 0.8,
+      "transistor_count": 14044,
+      "variant": "v1",
+      "vs_reference_x": {
+        "compact_mix1": 13.688056
+      },
+      "wires": {
+        "data_wire": {
+          "cap_ff": 1008.0,
+          "equivalent_track_um2": 3403.5806,
+          "equivalent_um": 7399.0883,
+          "layer": "met2",
+          "lumped_caps": 968
+        },
+        "spine_wire": {
+          "cap_ff": 52.0,
+          "equivalent_track_um2": 175.5815,
+          "equivalent_um": 381.699,
+          "layer": "met2",
+          "lumped_caps": 52
+        },
+        "tree_branch": {
+          "cap_ff": 474.0096,
+          "equivalent_track_um2": 2944.0,
+          "equivalent_um": 3200.0,
+          "layer": "met4",
+          "lumped_caps": 256
+        },
+        "tree_leaf": {
+          "cap_ff": 659.36772,
+          "equivalent_track_um2": 2226.4,
+          "equivalent_um": 4840.0,
+          "layer": "met2",
+          "lumped_caps": 968
+        }
+      }
+    },
+    "tile": {
+      "all_folded_um2": {
+        "high": 159271.504,
+        "low": 97542.3008,
+        "median": 120834.64
+      },
+      "boundary_clock": {
+        "area_um2": 138.8832,
+        "counts": {
+          "bufinv_16": 1,
+          "clkbuf_4": 10,
+          "clkinvlp_4": 1,
+          "inv_6": 3
+        },
+        "fingers": 194,
+        "gate_width_um": 148.15
+      },
+      "boundary_flops": {
+        "area_um2": 2081.9968,
+        "counts": {
+          "dfxtp_1": 104
+        },
+        "fingers": 2496,
+        "gate_width_um": 1294.8
+      },
+      "by_group": {
+        "sand": {
+          "area_um2": 25224.192,
+          "cell": "sand",
+          "folded_estimate_um2": {
+            "high": 22421.504,
+            "low": 13312.768,
+            "median": 16816.128
+          },
+          "gate_width_um": 9335.2,
+          "instances": 280,
+          "measured_footprint": true,
+          "n_width_um": 5292.0,
+          "p_width_um": 4043.2,
+          "transistor_count": 8400
+        },
+        "sbuf": {
+          "area_um2": 78795.5712,
+          "cell": "sbuf",
+          "folded_estimate_um2": {
+            "high": 54171.9552,
+            "low": 32010.7008,
+            "median": 39397.7856
+          },
+          "gate_width_um": 26902.56,
+          "instances": 984,
+          "measured_footprint": true,
+          "n_width_um": 12693.6,
+          "p_width_um": 14208.96,
+          "transistor_count": 25584
+        },
+        "smaj": {
+          "area_um2": 21620.736,
+          "cell": "smaj",
+          "folded_estimate_um2": {
+            "high": 22701.7728,
+            "low": 12972.4416,
+            "median": 16756.0704
+          },
+          "gate_width_um": 8497.44,
+          "instances": 216,
+          "measured_footprint": true,
+          "n_width_um": 5378.4,
+          "p_width_um": 3119.04,
+          "transistor_count": 7344
+        },
+        "spine_inv_wn0.7": {
+          "area_um2": 160.1536,
+          "cell": "spine_inv",
+          "folded_estimate_um2": {
+            "high": 80.0768,
+            "low": 40.0384,
+            "median": 80.0768
+          },
+          "gate_width_um": 33.6,
+          "instances": 16,
+          "measured_footprint": true,
+          "n_width_um": 11.2,
+          "p_width_um": 22.4,
+          "transistor_count": 32
+        },
+        "spine_inv_wn0.8": {
+          "area_um2": 1521.4592,
+          "cell": "spine_inv",
+          "folded_estimate_um2": {
+            "high": 760.7296,
+            "low": 380.3648,
+            "median": 760.7296
+          },
+          "gate_width_um": 364.8,
+          "instances": 152,
+          "measured_footprint": true,
+          "n_width_um": 121.6,
+          "p_width_um": 243.2,
+          "transistor_count": 304
+        },
+        "surf_rx": {
+          "area_um2": 2001.92,
+          "cell": "surf_rx",
+          "folded_estimate_um2": {
+            "high": 1501.44,
+            "low": 900.864,
+            "median": 1201.152
+          },
+          "gate_width_um": 766.0,
+          "instances": 40,
+          "measured_footprint": true,
+          "n_width_um": 354.0,
+          "p_width_um": 412.0,
+          "transistor_count": 720
+        },
+        "surf_tap": {
+          "area_um2": 1531.4688,
+          "cell": "surf_tap",
+          "folded_estimate_um2": {
+            "high": 1361.3056,
+            "low": 850.816,
+            "median": 1020.9792
+          },
+          "gate_width_um": 843.2,
+          "instances": 68,
+          "measured_footprint": true,
+          "n_width_um": 340.0,
+          "p_width_um": 503.2,
+          "transistor_count": 408
+        },
+        "surf_tx": {
+          "area_um2": 2882.7648,
+          "cell": "surf_tx",
+          "folded_estimate_um2": {
+            "high": 2562.4576,
+            "low": 1601.536,
+            "median": 1921.8432
+          },
+          "gate_width_um": 1360.0,
+          "instances": 64,
+          "measured_footprint": true,
+          "n_width_um": 585.6,
+          "p_width_um": 774.4,
+          "transistor_count": 896
+        },
+        "sxor": {
+          "area_um2": 41079.3984,
+          "cell": "sxor",
+          "folded_estimate_um2": {
+            "high": 36515.0208,
+            "low": 21680.7936,
+            "median": 27386.2656
+          },
+          "gate_width_um": 15203.04,
+          "instances": 456,
+          "measured_footprint": true,
+          "n_width_um": 8618.4,
+          "p_width_um": 6584.64,
+          "transistor_count": 13680
+        },
+        "tree_inv_wn2.3": {
+          "area_um2": 1701.632,
+          "cell": "tree_inv",
+          "folded_estimate_um2": {
+            "high": 1701.632,
+            "low": 1020.9792,
+            "median": 1361.3056
+          },
+          "gate_width_um": 938.4,
+          "instances": 136,
+          "measured_footprint": true,
+          "n_width_um": 312.8,
+          "p_width_um": 625.6,
+          "transistor_count": 272
+        },
+        "tree_inv_wn2.4": {
+          "area_um2": 6806.528,
+          "cell": "tree_inv",
+          "folded_estimate_um2": {
+            "high": 6806.528,
+            "low": 4083.9168,
+            "median": 5445.2224
+          },
+          "gate_width_um": 3916.8,
+          "instances": 544,
+          "measured_footprint": true,
+          "n_width_um": 1305.6,
+          "p_width_um": 2611.2,
+          "transistor_count": 1088
+        }
+      },
+      "channel_and_flop_floor_um2": 12306.1528,
+      "channel_area_um2": 10224.156,
+      "data_gates": 1936,
+      "data_layout_um2": 166719.8976,
+      "data_rails": 4000,
+      "data_sink_pins": 6288,
+      "deck_um2": 189822.0544,
+      "drawn_cells_um2": 183325.824,
+      "fixed_layout_sensitivity_um2": {
+        "high": 192042.9344,
+        "low": 192042.9344,
+        "median": 192042.9344
+      },
+      "gate_width_um": 68161.04,
+      "input_bits": 64,
+      "levels": 16,
+      "output_bits": 40,
+      "pad_um2": 6496.2304,
+      "pads": {
+        "tree_pad": {
+          "area_um2": 6466.2016,
+          "counts": {
+            "inv_16": 4,
+            "inv_2": 8,
+            "inv_4": 20,
+            "inv_6": 12,
+            "inv_8": 544
+          },
+          "double_height_um2": 6496.2304,
+          "fingers": 9168,
+          "gate_width_um": 7563.6,
+          "loads": 308,
+          "proxy_ff": 10112.016,
+          "target_ff": 9981.01104
+        }
+      },
+      "prefill_um2": 192042.9344,
+      "q_load_ff": 240.0,
+      "source_sha256": {
+        "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+        "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+        "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+        "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+        "run.sp": "3e66ee2a9fabbc5cdf9be80971ea6debe54dc997c0355d36988e64d474149d56"
+      },
+      "spine_wn_um": 0.8,
+      "transistor_count": 58728,
+      "variant": "v1",
+      "vs_reference_x": {
+        "compact_cut15": 18.372875,
+        "tile_cm2700": 15.65076,
+        "tile_cm3100": 15.903741
+      },
+      "wires": {
+        "data_wire": {
+          "cap_ff": 4160.0,
+          "equivalent_track_um2": 14046.5232,
+          "equivalent_um": 30535.9201,
+          "layer": "met2",
+          "lumped_caps": 4000
+        },
+        "spine_wire": {
+          "cap_ff": 220.0,
+          "equivalent_track_um2": 742.845,
+          "equivalent_um": 1614.8804,
+          "layer": "met2",
+          "lumped_caps": 220
+        },
+        "tree_branch": {
+          "cap_ff": 2014.5408,
+          "equivalent_track_um2": 12512.0,
+          "equivalent_um": 13600.0,
+          "layer": "met4",
+          "lumped_caps": 1088
+        },
+        "tree_leaf": {
+          "cap_ff": 2724.66,
+          "equivalent_track_um2": 9200.0,
+          "equivalent_um": 20000.0,
+          "layer": "met2",
+          "lumped_caps": 4000
+        }
+      }
+    }
+  },
+  "dual_rail_footprints": {
+    "sand": {
+      "area_um2": 90.0864,
+      "height_um": 5.44,
+      "macro": "sand",
+      "width_um": 16.56
+    },
+    "sbuf": {
+      "area_um2": 80.0768,
+      "height_um": 5.44,
+      "macro": "sbuf",
+      "width_um": 14.72
+    },
+    "smaj": {
+      "area_um2": 100.096,
+      "height_um": 5.44,
+      "macro": "smaj",
+      "width_um": 18.4
+    },
+    "sxor": {
+      "area_um2": 90.0864,
+      "height_um": 5.44,
+      "macro": "sxor",
+      "width_um": 16.56
+    }
+  },
+  "grouped_tile": {
+    "all_folded_um2": {
+      "high": 159271.504,
+      "low": 97542.3008,
+      "median": 120834.64
+    },
+    "boundary_clock": {
+      "area_um2": 138.8832,
+      "counts": {
+        "bufinv_16": 1,
+        "clkbuf_4": 10,
+        "clkinvlp_4": 1,
+        "inv_6": 3
+      },
+      "fingers": 194,
+      "gate_width_um": 148.15
+    },
+    "boundary_flops": {
+      "area_um2": 2081.9968,
+      "counts": {
+        "dfxtp_1": 104
+      },
+      "fingers": 2496,
+      "gate_width_um": 1294.8
+    },
+    "by_group": {
+      "sand": {
+        "area_um2": 25224.192,
+        "cell": "sand",
+        "folded_estimate_um2": {
+          "high": 22421.504,
+          "low": 13312.768,
+          "median": 16816.128
+        },
+        "gate_width_um": 9335.2,
+        "instances": 280,
+        "measured_footprint": true,
+        "n_width_um": 5292.0,
+        "p_width_um": 4043.2,
+        "transistor_count": 8400
+      },
+      "sbuf": {
+        "area_um2": 78795.5712,
+        "cell": "sbuf",
+        "folded_estimate_um2": {
+          "high": 54171.9552,
+          "low": 32010.7008,
+          "median": 39397.7856
+        },
+        "gate_width_um": 26902.56,
+        "instances": 984,
+        "measured_footprint": true,
+        "n_width_um": 12693.6,
+        "p_width_um": 14208.96,
+        "transistor_count": 25584
+      },
+      "smaj": {
+        "area_um2": 21620.736,
+        "cell": "smaj",
+        "folded_estimate_um2": {
+          "high": 22701.7728,
+          "low": 12972.4416,
+          "median": 16756.0704
+        },
+        "gate_width_um": 8497.44,
+        "instances": 216,
+        "measured_footprint": true,
+        "n_width_um": 5378.4,
+        "p_width_um": 3119.04,
+        "transistor_count": 7344
+      },
+      "spine_inv_wn0.7": {
+        "area_um2": 160.1536,
+        "cell": "spine_inv",
+        "folded_estimate_um2": {
+          "high": 80.0768,
+          "low": 40.0384,
+          "median": 80.0768
+        },
+        "gate_width_um": 33.6,
+        "instances": 16,
+        "measured_footprint": true,
+        "n_width_um": 11.2,
+        "p_width_um": 22.4,
+        "transistor_count": 32
+      },
+      "spine_inv_wn0.95": {
+        "area_um2": 1521.4592,
+        "cell": "spine_inv",
+        "folded_estimate_um2": {
+          "high": 760.7296,
+          "low": 380.3648,
+          "median": 760.7296
+        },
+        "gate_width_um": 433.2,
+        "instances": 152,
+        "measured_footprint": true,
+        "n_width_um": 144.4,
+        "p_width_um": 288.8,
+        "transistor_count": 304
+      },
+      "surf_rx": {
+        "area_um2": 2001.92,
+        "cell": "surf_rx",
+        "folded_estimate_um2": {
+          "high": 1501.44,
+          "low": 900.864,
+          "median": 1201.152
+        },
+        "gate_width_um": 766.0,
+        "instances": 40,
+        "measured_footprint": true,
+        "n_width_um": 354.0,
+        "p_width_um": 412.0,
+        "transistor_count": 720
+      },
+      "surf_tap": {
+        "area_um2": 1531.4688,
+        "cell": "surf_tap",
+        "folded_estimate_um2": {
+          "high": 1361.3056,
+          "low": 850.816,
+          "median": 1020.9792
+        },
+        "gate_width_um": 843.2,
+        "instances": 68,
+        "measured_footprint": true,
+        "n_width_um": 340.0,
+        "p_width_um": 503.2,
+        "transistor_count": 408
+      },
+      "surf_tx": {
+        "area_um2": 2882.7648,
+        "cell": "surf_tx",
+        "folded_estimate_um2": {
+          "high": 2562.4576,
+          "low": 1601.536,
+          "median": 1921.8432
+        },
+        "gate_width_um": 1360.0,
+        "instances": 64,
+        "measured_footprint": true,
+        "n_width_um": 585.6,
+        "p_width_um": 774.4,
+        "transistor_count": 896
+      },
+      "sxor": {
+        "area_um2": 41079.3984,
+        "cell": "sxor",
+        "folded_estimate_um2": {
+          "high": 36515.0208,
+          "low": 21680.7936,
+          "median": 27386.2656
+        },
+        "gate_width_um": 15203.04,
+        "instances": 456,
+        "measured_footprint": true,
+        "n_width_um": 8618.4,
+        "p_width_um": 6584.64,
+        "transistor_count": 13680
+      },
+      "tree_inv_wn2.3": {
+        "area_um2": 1701.632,
+        "cell": "tree_inv",
+        "folded_estimate_um2": {
+          "high": 1701.632,
+          "low": 1020.9792,
+          "median": 1361.3056
+        },
+        "gate_width_um": 938.4,
+        "instances": 136,
+        "measured_footprint": true,
+        "n_width_um": 312.8,
+        "p_width_um": 625.6,
+        "transistor_count": 272
+      },
+      "tree_inv_wn2.4": {
+        "area_um2": 6806.528,
+        "cell": "tree_inv",
+        "folded_estimate_um2": {
+          "high": 6806.528,
+          "low": 4083.9168,
+          "median": 5445.2224
+        },
+        "gate_width_um": 3916.8,
+        "instances": 544,
+        "measured_footprint": true,
+        "n_width_um": 1305.6,
+        "p_width_um": 2611.2,
+        "transistor_count": 1088
+      }
+    },
+    "channel_and_flop_floor_um2": 12316.4128,
+    "channel_area_um2": 10234.416,
+    "data_gates": 1936,
+    "data_layout_um2": 166719.8976,
+    "data_rails": 4000,
+    "data_sink_pins": 6288,
+    "deck_um2": 189822.0544,
+    "drawn_cells_um2": 183325.824,
+    "fixed_layout_sensitivity_um2": {
+      "high": 192042.9344,
+      "low": 192042.9344,
+      "median": 192042.9344
+    },
+    "gate_width_um": 68229.44,
+    "input_bits": 64,
+    "levels": 16,
+    "output_bits": 40,
+    "pad_um2": 6496.2304,
+    "pads": {
+      "tree_pad": {
+        "area_um2": 6466.2016,
+        "counts": {
+          "inv_16": 4,
+          "inv_2": 8,
+          "inv_4": 20,
+          "inv_6": 12,
+          "inv_8": 544
+        },
+        "double_height_um2": 6496.2304,
+        "fingers": 9168,
+        "gate_width_um": 7563.6,
+        "loads": 308,
+        "proxy_ff": 10112.016,
+        "target_ff": 9981.01104
+      }
+    },
+    "prefill_um2": 192042.9344,
+    "q_load_ff": 240.0,
+    "source_sha256": {
+      "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+      "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+      "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+      "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+      "run.sp": "1680d0b75a9724e30350710225a45a7a9b8be68ec0bd6227895b53277c23729d"
+    },
+    "spine_wn_um": 0.95,
+    "transistor_count": 58728,
+    "variant": "v1b",
+    "vs_reference_x": {
+      "compact_cut15": 18.372875,
+      "tile_cm2700": 15.65076,
+      "tile_cm3100": 15.903741
+    },
+    "wires": {
+      "data_wire": {
+        "cap_ff": 4160.0,
+        "equivalent_track_um2": 14046.5232,
+        "equivalent_um": 30535.9201,
+        "layer": "met2",
+        "lumped_caps": 4000
+      },
+      "spine_wire": {
+        "cap_ff": 220.0,
+        "equivalent_track_um2": 742.845,
+        "equivalent_um": 1614.8804,
+        "layer": "met2",
+        "lumped_caps": 220
+      },
+      "tree_branch": {
+        "cap_ff": 2014.5408,
+        "equivalent_track_um2": 12512.0,
+        "equivalent_um": 13600.0,
+        "layer": "met4",
+        "lumped_caps": 1088
+      },
+      "tree_leaf": {
+        "cap_ff": 2724.66,
+        "equivalent_track_um2": 9200.0,
+        "equivalent_um": 20000.0,
+        "layer": "met2",
+        "lumped_caps": 4000
+      }
+    }
+  },
+  "optional_control_um2": {
+    "sensor": 315.0,
+    "wave_clock": 1027.0,
+    "wave_clock_bridge": 164.0
+  },
+  "references": {
+    "compact_cut15": {
+      "area_um2": 10452.5248,
+      "clock": {
+        "area_um2": 297.7856,
+        "counts": {
+          "bufinv_16": 2,
+          "clkbuf_4": 17,
+          "clkinv_2": 2,
+          "clkinv_4": 4,
+          "clkinvlp_4": 1,
+          "inv_6": 4,
+          "inv_8": 2
+        },
+        "fingers": 408,
+        "gate_width_um": 313.8
+      },
+      "clock_sinks": 164,
+      "core_um": 260,
+      "counts": {
+        "a22oi_1": 108,
+        "and2_1": 128,
+        "bufinv_16": 2,
+        "clkbuf_4": 17,
+        "clkinv_2": 2,
+        "clkinv_4": 4,
+        "clkinvlp_4": 1,
+        "dfxtp_1": 164,
+        "diode_2": 8,
+        "inv_6": 4,
+        "inv_8": 2,
+        "nand2_1": 140,
+        "nor2_1": 12,
+        "o22ai_1": 108,
+        "xnor2_1": 208,
+        "xor2_1": 248
+      },
+      "fingers": 12008,
+      "gate_width_um": 8471.04,
+      "routed_area_um2": 10453.0,
+      "routed_v_sha256": "ed704d0ee3b4f5a43957e1222e84df7a14d9264d0047cc07fca2ee078df871ec"
+    },
+    "compact_mix1": {
+      "area_um2": 3373.2352,
+      "clock": {
+        "area_um2": 66.3136,
+        "counts": {
+          "clkbuf_4": 5,
+          "clkinv_4": 1,
+          "inv_6": 1,
+          "inv_8": 1
+        },
+        "fingers": 88,
+        "gate_width_um": 66.28
+      },
+      "clock_sinks": 42,
+      "core_um": 130,
+      "counts": {
+        "a22oi_1": 27,
+        "and2_1": 32,
+        "clkbuf_4": 5,
+        "clkdlybuf4s25_1": 44,
+        "clkinv_4": 1,
+        "dfxtp_1": 42,
+        "diode_2": 1,
+        "dlygate4sd3_1": 31,
+        "inv_6": 1,
+        "inv_8": 1,
+        "nand2_1": 35,
+        "nor2_1": 3,
+        "o22ai_1": 27,
+        "xnor2_1": 52,
+        "xor2_1": 62
+      },
+      "fingers": 3612,
+      "gate_width_um": 2501.63,
+      "routed_area_um2": 3373.0,
+      "routed_v_sha256": "b46e3e00cd3715e31f9c0780cd9339504a454330c62789d8021c75e030e9061a"
+    },
+    "tile_cm2700": {
+      "area_um2": 12270.5184,
+      "clock": {
+        "area_um2": 196.4384,
+        "counts": {
+          "bufinv_16": 4,
+          "clkbuf_4": 9,
+          "inv_6": 1
+        },
+        "fingers": 302,
+        "gate_width_um": 238.8
+      },
+      "clock_sinks": 104,
+      "core_um": 260,
+      "counts": {
+        "a22oi_1": 108,
+        "and2_1": 128,
+        "bufinv_16": 4,
+        "clkbuf_4": 9,
+        "clkdlybuf4s25_1": 176,
+        "dfxtp_1": 40,
+        "dfxtp_2": 64,
+        "diode_2": 23,
+        "dlygate4sd3_1": 124,
+        "inv_6": 1,
+        "nand2_1": 140,
+        "nor2_1": 12,
+        "o22ai_1": 108,
+        "xnor2_1": 208,
+        "xor2_1": 248
+      },
+      "fingers": 12990,
+      "gate_width_um": 9289.0,
+      "routed_area_um2": 12271.0,
+      "routed_v_sha256": "d5c1ee7e644cf29e69cfb4d99ce728c1af277f036239ca460ef3e44ded939adb"
+    },
+    "tile_cm3100": {
+      "area_um2": 12075.3312,
+      "clock": {
+        "area_um2": 138.8832,
+        "counts": {
+          "bufinv_16": 1,
+          "clkbuf_4": 10,
+          "clkinvlp_4": 1,
+          "inv_6": 3
+        },
+        "fingers": 194,
+        "gate_width_um": 148.15
+      },
+      "clock_sinks": 104,
+      "core_um": 260,
+      "counts": {
+        "a22oi_1": 108,
+        "and2_1": 128,
+        "bufinv_16": 1,
+        "clkbuf_4": 10,
+        "clkdlybuf4s25_1": 64,
+        "clkinvlp_4": 1,
+        "dfxtp_1": 40,
+        "dfxtp_2": 64,
+        "diode_2": 16,
+        "dlygate4sd3_1": 224,
+        "inv_6": 3,
+        "nand2_1": 140,
+        "nor2_1": 12,
+        "o22ai_1": 108,
+        "xnor2_1": 208,
+        "xor2_1": 248
+      },
+      "fingers": 12786,
+      "gate_width_um": 8967.99,
+      "routed_area_um2": 12075.0,
+      "routed_v_sha256": "c0b3eead93f3c6e8a5826f19153b78cf48aefa7aac23dff7c9fb45678e5ae5ea"
+    }
+  },
+  "registered_tile": {
+    "boundary_clock": {
+      "area_um2": 138.8832,
+      "counts": {
+        "bufinv_16": 1,
+        "clkbuf_4": 10,
+        "clkinvlp_4": 1,
+        "inv_6": 3
+      },
+      "fingers": 194,
+      "gate_width_um": 148.15
+    },
+    "boundary_flops": {
+      "area_um2": 2081.9968,
+      "counts": {
+        "dfxtp_1": 104
+      },
+      "fingers": 2496,
+      "gate_width_um": 1294.8
+    },
+    "deck_um2": 192113.0016,
+    "gate_width_um": 69723.91,
+    "prefill_um2": 192113.0016,
+    "root_drivers": {
+      "area_um2": 70.0672,
+      "counts": {
+        "clkbuf_4": 4,
+        "clkdlybuf4s25_1": 4
+      },
+      "fingers": 72,
+      "gate_width_um": 51.52
+    },
+    "source_sha256": {
+      "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+      "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+      "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+      "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+      "run.sp": "5113090d0037706f4dd509dada22e2d24e050dbe86dae6d36ff1494833f874f4"
+    },
+    "spine_wn_um": 0.95,
+    "transistor_count": 61490,
+    "vs_reference_x": {
+      "compact_cut15": 18.379579,
+      "tile_cm2700": 15.65647,
+      "tile_cm3100": 15.909543
+    }
+  },
+  "sha256": {
+    "clock/results.json": "dae29dc11936940d0e5a52312bcf906434fe7486128162e53b8ff6ce37a3f93a",
+    "sensor/results.json": "e595d82680bc795f43a0b149c00b5864717bd9d232f7052a66445fb2f865e17a",
+    "surfing/area/count.py": "927d6bdc39e6dcb345996e077fb70f9cc4a1008c74e9df8901d424a9557fdf31",
+    "surfing/area/estimate.py": "6f1e33d9d77f1d9850724a198de59d3c888db15a560378fbe94505597074a8f0",
+    "surfing/area/hd.json": "165a79104858de807b11963fdb3046ac88fc61ad4bdd6403cd35aa7349cd131a",
+    "surfing/gasp/chain.py": "f909989fb2e7f5b80920b733786003eb5921246c2a2f183670f8ac0f90541b8f",
+    "surfing/gasp/gasp.spice": "890bb85fb97229b76e4a3381c4bf65b8e2ad9600f85fd60b4d9dbc96ba0705d6",
+    "surfing/layout/cells.lef": "599575c0f5c928c2d6648373558b8582ae89df6b4692a71affd02097fda68ea4",
+    "surfing/layout/support.lef": "b68b9a14ecede03ac61254d5a7e00cfa52293edb0b4b392809a4f69258a21689",
+    "surfing/pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "surfing/sync/clock.json": "3348dd9b1907141a171bf3e9d8a95c588c3bbd9cad683b25843bca5a85de9c92"
+  },
+  "sites_per_column": {
+    "high": 1.6666666666666667,
+    "low": 0.96,
+    "median": 1.225,
+    "sample_count": 50
+  },
+  "support_footprints": {
+    "spine_inv_wn0.7": {
+      "area_um2": 10.0096,
+      "height_um": 5.44,
+      "macro": "inv",
+      "width_um": 1.84
+    },
+    "spine_inv_wn0.8": {
+      "area_um2": 10.0096,
+      "height_um": 5.44,
+      "macro": "inv",
+      "width_um": 1.84
+    },
+    "spine_inv_wn0.95": {
+      "area_um2": 10.0096,
+      "height_um": 5.44,
+      "macro": "inv",
+      "width_um": 1.84
+    },
+    "surf_rx": {
+      "area_um2": 50.048,
+      "height_um": 5.44,
+      "macro": "surf_rx",
+      "width_um": 9.2
+    },
+    "surf_tap": {
+      "area_um2": 22.5216,
+      "height_um": 5.44,
+      "macro": "surf_tap",
+      "width_um": 4.14
+    },
+    "surf_tx": {
+      "area_um2": 45.0432,
+      "height_um": 5.44,
+      "macro": "surf_tx",
+      "width_um": 8.28
+    },
+    "tree_inv_wn2.3": {
+      "area_um2": 12.512,
+      "height_um": 5.44,
+      "macro": "tree_inv",
+      "width_um": 2.3
+    },
+    "tree_inv_wn2.4": {
+      "area_um2": 12.512,
+      "height_um": 5.44,
+      "macro": "tree_inv",
+      "width_um": 2.3
+    }
+  }
+}

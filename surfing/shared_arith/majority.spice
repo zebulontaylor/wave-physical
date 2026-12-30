@@ -1,0 +1,15 @@
+* A and (B or C), or B and C, evaluated on like-polarity inputs.
+.subckt smaj at af bt bf ct cf fast yt yf vdd
+Xat gt at mt ndev w=1.5
+Xbt mt bt 0 ndev w=1.5
+Xct mt ct 0 ndev w=1.5
+Xbct gt bt nt ndev w=1.5
+Xtc nt ct 0 ndev w=1.5
+Xaf gf af mf ndev w=1.5
+Xbf mf bf 0 ndev w=1.5
+Xcf mf cf 0 ndev w=1.5
+Xbcf gf bf nf ndev w=1.5
+Xfc nf cf 0 ndev w=1.5
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends

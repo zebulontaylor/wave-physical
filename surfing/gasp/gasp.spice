@@ -1,0 +1,45 @@
+* Include ../and.spice for ndev, pdev and inv. Dimensions in micrometres.
+* The empty detector also holds an idle link low. Two series devices keep
+* the pull-down weak enough for the sender to override at low supply.
+.subckt link p empty rst vdd
+Xi p empty vdd inv wn=0.6
+Xkeep p empty h ndev w=0.42
+Xhold h empty 0 ndev w=0.42
+Xreset p rst 0 ndev w=0.42
+Cwire p 0 1f
+.ends
+
+* Backwards GasP, Winters and Greenstreet Fig. 12. A low fire_n both
+* fills the next link and starts an acknowledgement to the previous link.
+.subckt gasp prev next fast rst vdd
+Xstate next empty rst vdd link
+Xn1 fire_n prev mid ndev w=1.8
+Xn2 mid empty 0 ndev w=1.8
+Xp1 fire_n prev vdd pdev w=0.5
+Xp2 fire_n empty vdd pdev w=0.5
+Xsend next fire_n vdd pdev w=3
+Xack fire_n ack vdd inv wn=0.42
+Xclear prev ack 0 ndev w=1.2
+Xout fire_n fast vdd inv wn=2.9
+.ends
+
+* Qualify the incoming rising edge with a delayed inverted copy. Release
+* the link before the first stage finishes clearing it.
+.subckt inject clk p rst vdd
+Xi1 clk q1 vdd inv
+Xi2 q1 q2 vdd inv
+Xi3 q2 q3 vdd inv
+Xn1 fire_n clk mid ndev w=2
+Xn2 mid q3 0 ndev w=2
+Xp1 fire_n clk vdd pdev w=2
+Xp2 fire_n q3 vdd pdev w=2
+Xsend p fire_n vdd pdev w=3
+Xstate p empty rst vdd link
+.ends
+
+* Permanently ready receiver at the end of the timing chain.
+.subckt drain p vdd
+Xi1 p sink vdd inv wn=1
+Xi2 sink clear vdd inv wn=0.65
+Xdone p clear 0 ndev w=1.2
+.ends

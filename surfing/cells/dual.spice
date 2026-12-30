@@ -1,0 +1,54 @@
+* Include ../and.spice first for ndev, pdev and inv.
+* A rail fires when any evaluation branch discharges g.
+.subckt srail g fast y vdd
+Xkeep g fast vdd pdev w=0.42
+Xboost vdd fast y ndev w=0.8
+Xout g y vdd inv wn=1
+Xr2 y r2 vdd inv
+Xr3 r2 r3 vdd inv
+Xr4 r3 pre vdd inv
+Xreset g pre vdd pdev w=1.5
+.ends
+
+.subckt spair g a b
+Xtop g a mid ndev w=1.5
+Xbot mid b 0 ndev w=1.5
+.ends
+
+* Each input rail drives two evaluation devices.
+.subckt sxor at af bt bf fast yt yf vdd
+X01 gt af bt spair
+X10 gt at bf spair
+X00 gf af bf spair
+X11 gf at bt spair
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends
+
+* Require both operands, even when the first operand is zero.
+.subckt sand at af bt bf fast yt yf vdd
+X11 gt at bt spair
+X00 gf af bf spair
+X01 gf af bt spair
+X10 gf at bf spair
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends
+
+.subckt smaj at af bt bf ct cf fast yt yf vdd
+Xabt gt at bt spair
+Xbct gt bt ct spair
+Xcat gt ct at spair
+Xabf gf af bf spair
+Xbcf gf bf cf spair
+Xcaf gf cf af spair
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends
+
+.subckt sbuf at af fast yt yf vdd
+Xtt gt at at spair
+Xff gf af af spair
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends

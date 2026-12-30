@@ -1,0 +1,2175 @@
+{
+  "model_revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "source_sha256": {
+    "fixture.py": "c21fd756ad4b50a817e1838898166c93d1dfc00efeaba62fd6f7645c99c4ab65",
+    "run.py": "61cae7693d9e7e0d2cec03601cd2b3a85e0075433e96c3f0e01e94b4e22d726b",
+    "measure.py": "e9aa82ff9988d73d4f8a9379f5c182033b5ba95a719885577c491d57f251de33",
+    "collect.py": "6eedb4014673175657971a8c71f13d3c88ef099b17ab6e786937765d8b77ec39",
+    "width.spice": "bfc3912c263ce85f8fb846a05a7449c14b3eca37b74e623b23952b62a0a66aa2",
+    "../dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "../../and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "../../io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "../characterize.py": "b71955ed48960401af3301d5346f73151bbab32928309716c8d192a983672fbc",
+    "../../sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "../../tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "../../tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "../../layout/deck.py": "0f645579f29b5d77a0a18dc1f1a20108d765bb21cf4d551ecd28ebca16d46dd1",
+    "../../layout/rails.spice": "05a1cce0dc3e23a6cbf5b39947ca147eafef5416d4890f0119f88c61fce31da6",
+    "../../layout/support.spice": "338eb2941871061e82be162bd63eecf278fecf190a02c24da668fca90ee7f2ae",
+    "../../drive/wsbuf.spice": "508dffbc36334307b2c6163a2a8b5f4aff4d33673a75dc0ebee5754b0cf9403a",
+    "../../drive/wsxor.spice": "eda19fc0bef82511c2dc24721133117adec59a19ce503c0508b2bbed1933dd15",
+    "../../layout/sense2.spice": "2c7fccce0e709b68bf88215debf0b7e17c28da8b61e9575ce4832043b1c0d671"
+  },
+  "fixture_sha256": "47be50452a45b10ebe3ffa2260badeb701910d1ece58ca9dac852b5310dbf97f",
+  "widened": {
+    "base": [],
+    "wide": [
+      1603,
+      1604,
+      1648,
+      1651,
+      1652,
+      1697,
+      1740,
+      1751,
+      1752
+    ],
+    "selected": [
+      1603,
+      1604,
+      1648,
+      1651,
+      1652,
+      1697,
+      1699,
+      1740,
+      1751,
+      1752
+    ],
+    "skew_base": [],
+    "skew_selected": [
+      1603,
+      1604,
+      1648,
+      1651,
+      1652,
+      1697,
+      1699,
+      1740,
+      1751,
+      1752
+    ],
+    "extracted_base": [],
+    "extracted_selected": [
+      1603,
+      1604,
+      1648,
+      1651,
+      1652,
+      1697,
+      1699,
+      1740,
+      1751,
+      1752
+    ],
+    "single": [
+      1604
+    ],
+    "extracted_single": [
+      1604
+    ],
+    "extracted_sense2": [],
+    "extracted_selected_sense2": [
+      1603,
+      1604,
+      1648,
+      1651,
+      1652,
+      1697,
+      1699,
+      1740,
+      1751,
+      1752
+    ],
+    "extracted_single_sense2": [
+      1604
+    ]
+  },
+  "skew_ps": {
+    "tt": {
+      "1": 19,
+      "3": 45,
+      "6": 95
+    },
+    "ff": {
+      "1": 9,
+      "3": 25,
+      "6": 55
+    },
+    "ss": {
+      "1": 88,
+      "3": 180,
+      "6": 265
+    }
+  },
+  "cases": {
+    "tt": {
+      "base": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.00662,
+        "quiet_max": 0.16415,
+        "ready_min_ps": 303.694,
+        "majority_overlap_ps": [
+          90.29,
+          90.246,
+          90.25
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -207.47,
+              425.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "0f7c2f8ebb707c04f169f3c4a21e421278d2ee26a4c683e8883cc330d996ac04",
+        "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "73b58e32d1ead5b87d0329e49ea7da6c3d4312b0dfa640f0658347c64f014b4a"
+      },
+      "wide": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.01672,
+        "quiet_max": 0.15617,
+        "ready_min_ps": 302.209,
+        "majority_overlap_ps": [
+          147.237,
+          147.174,
+          147.175
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -207.47,
+              425.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "3515e34f9c6aebe99bdef52fca2076d8cb773bd85e62ab6bd740a7072f727fa1",
+        "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "c19b5fd3de30012410dd606df06b02b5f9eabe7b19495f0fd7fd07e6da8da342",
+        "changes": {
+          "width_gain_min_pct": 32.7075,
+          "width_gain_max_pct": 39.4618,
+          "added_recovery_per_added_high_max": 0.86855,
+          "rise_shift_max_ps": 1.297,
+          "other_rise_shift_max_ps": 0.665,
+          "other_recovery_increase_max_ps": 38.225
+        }
+      },
+      "selected": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.01671,
+        "quiet_max": 0.15617,
+        "ready_min_ps": 301.35,
+        "majority_overlap_ps": [
+          147.236,
+          147.174,
+          147.175
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -207.47,
+              425.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "c4a9232fd253a8aa09042a3027cc59cf966de1aa939ce3359396bd1758708614",
+        "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "8abfb9e3e23980f5088255487b4b83874e0998a3969e2c0d6f0ccbbc3a7c0fcd",
+        "changes": {
+          "width_gain_min_pct": 27.0754,
+          "width_gain_max_pct": 38.2103,
+          "added_recovery_per_added_high_max": 0.88965,
+          "rise_shift_max_ps": 1.12,
+          "other_rise_shift_max_ps": 0.817,
+          "other_recovery_increase_max_ps": 38.067
+        }
+      },
+      "skew_base": {
+        "events": 136,
+        "failed_events": 3,
+        "pulse_errors": 3,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 0.11942,
+        "quiet_max": 0.16159,
+        "ready_min_ps": 234.159,
+        "majority_overlap_ps": [
+          77.565,
+          55.559,
+          7.384
+        ],
+        "vdd": {
+          "initial_clear_na": 17.974,
+          "tail_mean_na": 653.261,
+          "total_pj": 26.925442
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -131.324,
+              425.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "3d5ef7355bd39887ab6c4495f7a68108b425bd46274e4431762ee1ba3b9e4b24",
+        "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "c719ad6d23ee4e3b870a1c9090a632af2f8f89bd1741b709cb1709ec81712efd"
+      },
+      "skew_selected": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 0.99954,
+        "quiet_max": 0.15471,
+        "ready_min_ps": 232.69,
+        "majority_overlap_ps": [
+          134.883,
+          112.527,
+          60.952
+        ],
+        "vdd": {
+          "initial_clear_na": 15.278,
+          "tail_mean_na": 772.368,
+          "total_pj": 27.250043
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -157.441,
+              425.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "67703ad3c09ae067fb66bbca6d764b55da71dac1e517fc4b892ee74fdab9e7e5",
+        "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "18771619c04654770679c0f5433ea3bdb837c768385b04d74558840b9b2e0bc3"
+      }
+    },
+    "ff": {
+      "base": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 0.99541,
+        "quiet_max": 0.15498,
+        "ready_min_ps": 246.044,
+        "majority_overlap_ps": [
+          51.37,
+          51.377,
+          51.371
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -262.853,
+              250.488
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "afbf0011a0815f90f8d0e1f5b04cecbf5d7749f53e73864d6cf80849006bb159",
+        "models_sha256": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "cb3d5beec8d2b90f8787c2bf8bd6f957c306b61e28201fdebac2bf0bfca7b98e"
+      },
+      "wide": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.00438,
+        "quiet_max": 0.14623,
+        "ready_min_ps": 243.593,
+        "majority_overlap_ps": [
+          86.569,
+          86.54,
+          86.54
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -262.853,
+              248.258
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "30bc0bf06562d227be9df96111a138a11b6d03284c3a3d412c04b3fae128731f",
+        "models_sha256": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "da309f4e0c88743f2ccca9cbe4c728fb36cedc85ce0f5b0d73515bc1e53871bb",
+        "changes": {
+          "width_gain_min_pct": 31.2893,
+          "width_gain_max_pct": 39.7171,
+          "added_recovery_per_added_high_max": 0.84952,
+          "rise_shift_max_ps": 0.744,
+          "other_rise_shift_max_ps": 0.417,
+          "other_recovery_increase_max_ps": 25.464
+        }
+      },
+      "selected": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.00438,
+        "quiet_max": 0.14623,
+        "ready_min_ps": 244.423,
+        "majority_overlap_ps": [
+          86.569,
+          86.54,
+          86.54
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -262.853,
+              248.258
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "e0284270af41001d1e403e09b270926ca6bc726600f274246b9965656afd29cc",
+        "models_sha256": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "1cc027c249c04a3eead772379c068934f2f293335d97b0778f21fccf06479b15",
+        "changes": {
+          "width_gain_min_pct": 23.3983,
+          "width_gain_max_pct": 39.6805,
+          "added_recovery_per_added_high_max": 0.84952,
+          "rise_shift_max_ps": 0.713,
+          "other_rise_shift_max_ps": 0.509,
+          "other_recovery_increase_max_ps": 25.461
+        }
+      },
+      "skew_base": {
+        "events": 136,
+        "failed_events": 4,
+        "pulse_errors": 4,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 0.1124,
+        "quiet_max": 0.15304,
+        "ready_min_ps": 205.104,
+        "majority_overlap_ps": [
+          45.553,
+          33.511,
+          5.552
+        ],
+        "vdd": {
+          "initial_clear_na": 10.175,
+          "tail_mean_na": 399.188,
+          "total_pj": 30.840419
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -238.34,
+              250.733
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "e17b5af95dd88a270ca286e7f9db326e9cb24a34260f3187f81418a67cca799a",
+        "models_sha256": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "542b26cc9f3094f029234699823a5552e35c7432d0b880a6d66d0b736121d63b"
+      },
+      "skew_selected": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 0.97207,
+        "quiet_max": 0.14624,
+        "ready_min_ps": 205.104,
+        "majority_overlap_ps": [
+          80.773,
+          68.315,
+          38.265
+        ],
+        "vdd": {
+          "initial_clear_na": 7.843,
+          "tail_mean_na": 662.933,
+          "total_pj": 30.776953
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -238.34,
+              250.488
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "2c8973ae6359fc8fa715addd46cbc0fa266e6ad1698872160ddfa7f6d31667b5",
+        "models_sha256": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "a46d17ec9c82c42746e8a8c937e0184d7d1964fd94d53b8d29276ee3e11fa6ea"
+      }
+    },
+    "ss": {
+      "base": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.00876,
+        "quiet_max": 0.17057,
+        "ready_min_ps": 692.319,
+        "majority_overlap_ps": [
+          257.928,
+          257.796,
+          257.726
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -600.671,
+              1300.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "3067cff874b15d771021304668e8b7c9c2757ce2537efdcac073d955be4ddd32",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "8e213fb56c363ceac6de35f4703962bbe734b2317e4a309419c56a0bb7f089fa"
+      },
+      "wide": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.03413,
+        "quiet_max": 0.13511,
+        "ready_min_ps": 613.353,
+        "majority_overlap_ps": [
+          529.86,
+          529.793,
+          529.735
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -600.671,
+              1300.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "1136674e3e37ccb799cddb9dd18df45cf2d1a980fdc4da5288d4a0a7e809f7e0",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "adc2b08231c4193ee9d21620186d9bbb4bf0fae1346e937ab7f1c47bb0d91d66",
+        "changes": {
+          "width_gain_min_pct": 47.0755,
+          "width_gain_max_pct": 57.7078,
+          "added_recovery_per_added_high_max": 0.9054,
+          "rise_shift_max_ps": 10.247,
+          "other_rise_shift_max_ps": 13.416,
+          "other_recovery_increase_max_ps": 203.78
+        }
+      },
+      "selected": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.03209,
+        "quiet_max": 0.13511,
+        "ready_min_ps": 610.684,
+        "majority_overlap_ps": [
+          529.859,
+          529.791,
+          529.733
+        ],
+        "vdd": null,
+        "aperture": {
+          "common_ps": [
+            [
+              -600.671,
+              1300.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "2d0bddfcfd3456740acdc5a836dc2f8dea07b7fa3926f6726cf720aadc7ef741",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "d75e5da704a3fa2fe007d23cb452e3cbba607bca0c9f279692b2a2ebbda88ac9",
+        "changes": {
+          "width_gain_min_pct": 39.7609,
+          "width_gain_max_pct": 57.7078,
+          "added_recovery_per_added_high_max": 0.89703,
+          "rise_shift_max_ps": 11.053,
+          "other_rise_shift_max_ps": 5.154,
+          "other_recovery_increase_max_ps": 203.761
+        }
+      },
+      "skew_base": {
+        "events": 136,
+        "failed_events": 13,
+        "pulse_errors": 13,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [
+          [
+            1751,
+            3
+          ],
+          [
+            1751,
+            6
+          ]
+        ],
+        "peak_min": 0.08316,
+        "quiet_max": 0.17122,
+        "ready_min_ps": 379.738,
+        "majority_overlap_ps": [
+          168.207,
+          77.339,
+          -7.598
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 44.284,
+          "total_pj": 20.422489
+        },
+        "aperture": {
+          "common_ps": [],
+          "misses": [
+            {
+              "gate": 1751,
+              "launch": 3,
+              "bit": 1,
+              "windows_ps": [],
+              "sample_offsets_ps": [
+                -3.925,
+                6.947
+              ],
+              "samples": [
+                0.0,
+                0.0
+              ],
+              "interpolated": 0.0
+            },
+            {
+              "gate": 1751,
+              "launch": 6,
+              "bit": 1,
+              "windows_ps": [],
+              "sample_offsets_ps": [
+                -9.002,
+                1.869
+              ],
+              "samples": [
+                0.0,
+                0.0
+              ],
+              "interpolated": 0.0
+            }
+          ]
+        },
+        "reset_overruns": [],
+        "deck_sha256": "15a9df8ffeef1ab8022d835a1a3ec8b3577825864a9e806fc6c573511457710a",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "d4c34ab06f11a4df96f317855e1e9dc5a775c1494a1203b76453d002b9fe4a63"
+      },
+      "skew_selected": {
+        "events": 136,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 24,
+        "wrong_reads": [],
+        "peak_min": 1.00849,
+        "quiet_max": 0.13566,
+        "ready_min_ps": 404.165,
+        "majority_overlap_ps": [
+          440.848,
+          346.713,
+          258.314
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 130.974,
+          "total_pj": 21.508424
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -342.471,
+              1300.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "7bbb819350cf29c4ad2b91bf6a370d0c04ca9500db457a16d8de76f8cf30c610",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "396d4798b312dbb7289f43f73c1799d2198b94b9210c1911a92b2e961ecf1ad1"
+      }
+    },
+    "strong": {
+      "base": {
+        "events": 85,
+        "failed_events": 6,
+        "pulse_errors": 6,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            3
+          ]
+        ],
+        "peak_min": 0.08332,
+        "quiet_max": 0.14452,
+        "ready_min_ps": 547.176,
+        "majority_overlap_ps": [
+          123.628,
+          127.585
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 233.486,
+          "total_pj": 12.884918
+        },
+        "aperture": {
+          "common_ps": [],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                1.0,
+                1.0
+              ],
+              "interpolated": 1.0
+            }
+          ]
+        },
+        "reset_overruns": [],
+        "deck_sha256": "8c0c9ceae2ae4a9d3b45749dfe1bd9b84d1fe199ad1084466ac052c427bde637",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "69cdb90b4b539bcaecf3c2c528069fda61f330e4b064d5487564370f0271e296"
+      },
+      "selected": {
+        "events": 85,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.03061,
+        "quiet_max": 0.12402,
+        "ready_min_ps": 465.638,
+        "majority_overlap_ps": [
+          395.277,
+          397.001
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 210.916,
+          "total_pj": 13.345472
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -259.919,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "050d5b307833d0601bd0293ad95b116ee78d293fd746c3fd81fe7fc00533f506",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "675636f72f6942a8cd64eb1f95d60d5946ab124132f6ad01c99dead776594ff0"
+      },
+      "extracted_base": {
+        "events": 85,
+        "failed_events": 3,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            2
+          ],
+          [
+            1740,
+            3
+          ],
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 0.99969,
+        "quiet_max": 0.09786,
+        "ready_min_ps": 106.202,
+        "majority_overlap_ps": [
+          449.253,
+          452.603
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 154.08,
+          "total_pj": 15.998282
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              123.826,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 2,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  58.707,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.68219,
+                0.72996
+              ],
+              "interpolated": 0.72564
+            },
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [
+                [
+                  85.954,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                0.73322,
+                0.66437
+              ],
+              "interpolated": 0.67047
+            },
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  123.826,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.37116,
+                0.42959
+              ],
+              "interpolated": 0.42429
+            }
+          ]
+        },
+        "reset_overruns": [],
+        "deck_sha256": "84bb7f20313fdbdc0788e197ab2f15033c90be41d619463c4ba24e258d0d412e",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "24fc08637dff3e2c0584ffb5877a5a12696791384ebc98122f34ea2513c98d5a"
+      },
+      "extracted_selected": {
+        "events": 85,
+        "failed_events": 7,
+        "pulse_errors": 0,
+        "reset_warnings": 6,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            2
+          ],
+          [
+            1740,
+            3
+          ],
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 1.01439,
+        "quiet_max": 0.09786,
+        "ready_min_ps": -92.423,
+        "majority_overlap_ps": [
+          713.516,
+          713.277
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 148.863,
+          "total_pj": 16.43602
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              123.826,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 2,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  58.707,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.67727,
+                0.72576
+              ],
+              "interpolated": 0.72137
+            },
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [
+                [
+                  96.825,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                0.77282,
+                0.70739
+              ],
+              "interpolated": 0.71319
+            },
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  123.826,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.34281,
+                0.40156
+              ],
+              "interpolated": 0.39623
+            }
+          ]
+        },
+        "reset_overruns": [
+          {
+            "gate": 1699,
+            "launch": 1,
+            "overrun_ps": 59.778,
+            "before_next_trigger_ps": 701.082
+          },
+          {
+            "gate": 1699,
+            "launch": 3,
+            "overrun_ps": 59.779,
+            "before_next_trigger_ps": 640.962
+          },
+          {
+            "gate": 1740,
+            "launch": 1,
+            "overrun_ps": 89.972,
+            "before_next_trigger_ps": 756.677
+          },
+          {
+            "gate": 1740,
+            "launch": 3,
+            "overrun_ps": 92.423,
+            "before_next_trigger_ps": 686.742
+          },
+          {
+            "gate": 1751,
+            "launch": 1,
+            "overrun_ps": 1.853,
+            "before_next_trigger_ps": 901.734
+          },
+          {
+            "gate": 1751,
+            "launch": 3,
+            "overrun_ps": 6.58,
+            "before_next_trigger_ps": 796.481
+          }
+        ],
+        "deck_sha256": "7b0bd403f20ceb54f6845d30cfd02cadfe4ff6aaf2f837d676e63cb851c236fa",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "d2a26785dd84a6f933038f04388a6662e8ac55f1ef3fd7b15fa48c35e4710e6b"
+      },
+      "extracted_sense2": {
+        "events": 85,
+        "failed_events": 2,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            3
+          ],
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 0.99969,
+        "quiet_max": 0.09786,
+        "ready_min_ps": 106.202,
+        "majority_overlap_ps": [
+          449.253,
+          452.603
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 281.513,
+          "total_pj": 16.010682
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              58.6,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [
+                [
+                  4.422,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                0.18162,
+                0.11149
+              ],
+              "interpolated": 0.1177
+            },
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  58.6,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.69946,
+                0.74663
+              ],
+              "interpolated": 0.74236
+            }
+          ]
+        },
+        "reset_overruns": [],
+        "deck_sha256": "6fed5bda8582fdc33f50433e69f4865bd5c391ed7964ae831c79e720aaa9e722",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "91a88f7f9c2f60c40a0a5fcd08ec56e055d60d0c5bf88d8a09bf188fcc90e490"
+      },
+      "extracted_selected_sense2": {
+        "events": 85,
+        "failed_events": 7,
+        "pulse_errors": 0,
+        "reset_warnings": 7,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            3
+          ],
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 1.01439,
+        "quiet_max": 0.09786,
+        "ready_min_ps": -103.294,
+        "majority_overlap_ps": [
+          713.516,
+          713.277
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 533.132,
+          "total_pj": 16.451432
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              58.6,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [
+                [
+                  7.683,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                0.21181,
+                0.13682
+              ],
+              "interpolated": 0.14346
+            },
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  58.6,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.67755,
+                0.72577
+              ],
+              "interpolated": 0.7214
+            }
+          ]
+        },
+        "reset_overruns": [
+          {
+            "gate": 1699,
+            "launch": 1,
+            "overrun_ps": 59.778,
+            "before_next_trigger_ps": 701.081
+          },
+          {
+            "gate": 1699,
+            "launch": 3,
+            "overrun_ps": 59.779,
+            "before_next_trigger_ps": 640.961
+          },
+          {
+            "gate": 1740,
+            "launch": 1,
+            "overrun_ps": 89.972,
+            "before_next_trigger_ps": 756.677
+          },
+          {
+            "gate": 1740,
+            "launch": 2,
+            "overrun_ps": 4.572,
+            "before_next_trigger_ps": 981.378
+          },
+          {
+            "gate": 1740,
+            "launch": 3,
+            "overrun_ps": 103.294,
+            "before_next_trigger_ps": 675.87
+          },
+          {
+            "gate": 1751,
+            "launch": 1,
+            "overrun_ps": 12.724,
+            "before_next_trigger_ps": 890.863
+          },
+          {
+            "gate": 1751,
+            "launch": 3,
+            "overrun_ps": 6.58,
+            "before_next_trigger_ps": 796.481
+          }
+        ],
+        "deck_sha256": "1f3a49f4265926e8292ff1f130830cf4800c6c37003433491b4cc0fb7c4d1f38",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "4c427565968284bf81f969cf9e2b5f3a18065d84ba3460f003a6e2de4769b5d4"
+      },
+      "single": {
+        "events": 85,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.00212,
+        "quiet_max": 0.13555,
+        "ready_min_ps": 536.305,
+        "majority_overlap_ps": [
+          394.207,
+          396.629
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 171.97,
+          "total_pj": 12.950509
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -259.919,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "a263e695b122001710898332279240d8da9e97fa3edc1df1240ad57c993d8d4f",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "4e2faa168bc64da1e5551a3ac906d20c005c09be7ce0b2137ec7f73a2c59418d"
+      },
+      "extracted_single": {
+        "events": 85,
+        "failed_events": 3,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            2
+          ],
+          [
+            1740,
+            3
+          ],
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 0.99967,
+        "quiet_max": 0.09786,
+        "ready_min_ps": 100.95,
+        "majority_overlap_ps": [
+          713.238,
+          713.251
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 155.047,
+          "total_pj": 16.029235
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              123.826,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 2,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  58.707,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.68117,
+                0.729
+              ],
+              "interpolated": 0.72467
+            },
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [
+                [
+                  85.954,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                0.73416,
+                0.66539
+              ],
+              "interpolated": 0.67148
+            },
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  123.826,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.37241,
+                0.43081
+              ],
+              "interpolated": 0.42552
+            }
+          ]
+        },
+        "reset_overruns": [],
+        "deck_sha256": "270c3f002178a9b4d962e1a34f7afb756ab179596ec773c395e2773deb6adc34",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "1fa7e48894e6935edb4d6909636d24dea1078ee39ea097f606c5a0b832d5db7c"
+      },
+      "extracted_single_sense2": {
+        "events": 85,
+        "failed_events": 2,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            3
+          ],
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 0.99967,
+        "quiet_max": 0.09786,
+        "ready_min_ps": 100.95,
+        "majority_overlap_ps": [
+          713.238,
+          713.251
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 282.489,
+          "total_pj": 16.041696
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              58.6,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [
+                [
+                  4.422,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                0.18276,
+                0.11242
+              ],
+              "interpolated": 0.11865
+            },
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  58.6,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.70048,
+                0.74758
+              ],
+              "interpolated": 0.74332
+            }
+          ]
+        },
+        "reset_overruns": [],
+        "deck_sha256": "202868034278b11ed22128c0a762908031adba3f4724a7507e018f23fc86d84f",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "a5fda8f7ca6170a8c7cd73a4c32ad95bd609d6a459e7d733ac583d167fdee1c4"
+      }
+    },
+    "seven": {
+      "base": {
+        "events": 85,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.01072,
+        "quiet_max": 0.16599,
+        "ready_min_ps": 590.66,
+        "majority_overlap_ps": [
+          232.432,
+          235.852
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 169.197,
+          "total_pj": 12.667712
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -311.529,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "f91b4be84e5faa59af0a7982b17f7c24ccca2e6d167ca70bb1fa8a26f317380a",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "2e32706340c39db91db8f05e618c0b8051f9183b140ec41f45ca981b878c36f0"
+      },
+      "selected": {
+        "events": 85,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.03251,
+        "quiet_max": 0.13187,
+        "ready_min_ps": 509.122,
+        "majority_overlap_ps": [
+          505.138,
+          507.387
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 206.663,
+          "total_pj": 13.093566
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -311.529,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "601ef8938b0a2fe997f1989e8ed980746937e515246447806bdf6ddb6658f033",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "0ab4bb43bfaa66eb509d1733360c4f56ab448edf1e4a870d0ee8638bd976b6f8"
+      },
+      "extracted_base": {
+        "events": 85,
+        "failed_events": 3,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            2
+          ],
+          [
+            1740,
+            3
+          ],
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 1.0139,
+        "quiet_max": 0.09818,
+        "ready_min_ps": 147.694,
+        "majority_overlap_ps": [
+          539.796,
+          543.804
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 153.758,
+          "total_pj": 15.574592
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              66.211,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 2,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  11.856,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.85522,
+                0.8838
+              ],
+              "interpolated": 0.88121
+            },
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [
+                [
+                  33.576,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                0.41148,
+                0.32886
+              ],
+              "interpolated": 0.33617
+            },
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  66.211,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.66239,
+                0.7107
+              ],
+              "interpolated": 0.70632
+            }
+          ]
+        },
+        "reset_overruns": [],
+        "deck_sha256": "d6c7079c99eec06efdaa349d009bb4320ed053256e93aaa396f14c4ad3bbd55d",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "73429ad4892d9323f614286c4747e5db90050634cf7474698622d29d8ee903a3"
+      },
+      "extracted_selected": {
+        "events": 85,
+        "failed_events": 6,
+        "pulse_errors": 0,
+        "reset_warnings": 4,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1740,
+            2
+          ],
+          [
+            1740,
+            3
+          ],
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 1.02816,
+        "quiet_max": 0.09818,
+        "ready_min_ps": -52.284,
+        "majority_overlap_ps": [
+          729.759,
+          729.338
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 154.167,
+          "total_pj": 16.03989
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              66.211,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1740,
+              "launch": 2,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  11.856,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.85241,
+                0.88185
+              ],
+              "interpolated": 0.87918
+            },
+            {
+              "gate": 1740,
+              "launch": 3,
+              "bit": 0,
+              "windows_ps": [
+                [
+                  44.447,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.908,
+                0.963
+              ],
+              "samples": [
+                0.43097,
+                0.34941
+              ],
+              "interpolated": 0.35664
+            },
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  66.211,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.64044,
+                0.69071
+              ],
+              "interpolated": 0.68615
+            }
+          ]
+        },
+        "reset_overruns": [
+          {
+            "gate": 1699,
+            "launch": 1,
+            "overrun_ps": 14.841,
+            "before_next_trigger_ps": 701.073
+          },
+          {
+            "gate": 1699,
+            "launch": 3,
+            "overrun_ps": 13.471,
+            "before_next_trigger_ps": 632.479
+          },
+          {
+            "gate": 1740,
+            "launch": 1,
+            "overrun_ps": 46.828,
+            "before_next_trigger_ps": 755.04
+          },
+          {
+            "gate": 1740,
+            "launch": 3,
+            "overrun_ps": 52.284,
+            "before_next_trigger_ps": 669.986
+          }
+        ],
+        "deck_sha256": "4e95617673f4fd0a56593ebee88f2a197749a4399236bea3002d79f05ccfbfa2",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "37ae9a9c7f8ebce1da4efa92c7a2fe58ff0a2dba029e67e2e23d6b73840cdc06"
+      },
+      "extracted_sense2": {
+        "events": 85,
+        "failed_events": 1,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 1.01387,
+        "quiet_max": 0.09818,
+        "ready_min_ps": 146.619,
+        "majority_overlap_ps": [
+          539.796,
+          543.804
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 267.636,
+          "total_pj": 15.586699
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              0.985,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  0.985,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.89569,
+                0.91728
+              ],
+              "interpolated": 0.91533
+            }
+          ]
+        },
+        "reset_overruns": [],
+        "deck_sha256": "23580e0af0c7325247b6348c86df6864146c25a88b97b7733dfdb40b53477b25",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "b8f4e07fee7b9ec92555f482a0e94add778981208b85c49aedcdee09997ea15a"
+      },
+      "extracted_selected_sense2": {
+        "events": 85,
+        "failed_events": 5,
+        "pulse_errors": 0,
+        "reset_warnings": 4,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 1.02816,
+        "quiet_max": 0.09818,
+        "ready_min_ps": -58.807,
+        "majority_overlap_ps": [
+          729.759,
+          729.338
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 459.646,
+          "total_pj": 16.055284
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              0.985,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  0.985,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.88481,
+                0.90846
+              ],
+              "interpolated": 0.90631
+            }
+          ]
+        },
+        "reset_overruns": [
+          {
+            "gate": 1699,
+            "launch": 1,
+            "overrun_ps": 14.841,
+            "before_next_trigger_ps": 701.073
+          },
+          {
+            "gate": 1699,
+            "launch": 3,
+            "overrun_ps": 13.471,
+            "before_next_trigger_ps": 632.479
+          },
+          {
+            "gate": 1740,
+            "launch": 1,
+            "overrun_ps": 55.356,
+            "before_next_trigger_ps": 746.512
+          },
+          {
+            "gate": 1740,
+            "launch": 3,
+            "overrun_ps": 58.807,
+            "before_next_trigger_ps": 663.463
+          }
+        ],
+        "deck_sha256": "ef1b3c4f9c381f0c69ff34df94a5161064dbb1aef4c3c1250258a49fb8b8ccc3",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "f77e56dafd414e42de451ad28f0e58585a9cb883587645584095e2ab6cbf86b8"
+      }
+    },
+    "nominal": {
+      "base": {
+        "events": 85,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.03131,
+        "quiet_max": 0.16849,
+        "ready_min_ps": 645.015,
+        "majority_overlap_ps": [
+          378.311,
+          380.845
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 167.912,
+          "total_pj": 12.440221
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -376.755,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "e0bcb880cd72db177ee03856601f79462c89366e2b4ff48dcba7e3c0b3930c65",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "1efec8a48fff943e0f548895bd333a121d5d3dc3dba5714462950c6ea0f7bab0"
+      },
+      "selected": {
+        "events": 85,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.03157,
+        "quiet_max": 0.13547,
+        "ready_min_ps": 563.477,
+        "majority_overlap_ps": [
+          569.985,
+          569.519
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 205.339,
+          "total_pj": 12.897058
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -376.755,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "5d7dc4522ac0bff6dacfa8a300eab3f9c14ff8ea9269f9be177f39e5d5185135",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "694e8c38859aeda256af9421c68786bb3b6b5b38f595f0730e5badfb0193ae29"
+      },
+      "extracted_base": {
+        "events": 85,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.01746,
+        "quiet_max": 0.09829,
+        "ready_min_ps": 202.049,
+        "majority_overlap_ps": [
+          650.226,
+          653.643
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 154.372,
+          "total_pj": 15.342833
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -9.886,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "638ab792acc42bfb9a8852a3041b988bef6a31360d67e1c91da8bb2e06841a41",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "4798cf08ba2c5f3518eacdb709e496608a4eb5e48bf2732281cb31e731f2202f"
+      },
+      "extracted_selected": {
+        "events": 85,
+        "failed_events": 2,
+        "pulse_errors": 0,
+        "reset_warnings": 1,
+        "reads": 15,
+        "wrong_reads": [
+          [
+            1751,
+            1
+          ]
+        ],
+        "peak_min": 1.02614,
+        "quiet_max": 0.09829,
+        "ready_min_ps": -0.714,
+        "majority_overlap_ps": [
+          756.414,
+          755.641
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 151.132,
+          "total_pj": 15.833338
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              0.985,
+              1225.0
+            ]
+          ],
+          "misses": [
+            {
+              "gate": 1751,
+              "launch": 1,
+              "bit": 1,
+              "windows_ps": [
+                [
+                  0.985,
+                  1225.0
+                ]
+              ],
+              "sample_offsets_ps": [
+                -9.886,
+                0.985
+              ],
+              "samples": [
+                0.89821,
+                0.91944
+              ],
+              "interpolated": 0.91752
+            }
+          ]
+        },
+        "reset_overruns": [
+          {
+            "gate": 1740,
+            "launch": 3,
+            "overrun_ps": 0.714,
+            "before_next_trigger_ps": 728.012
+          }
+        ],
+        "deck_sha256": "26747f00f2cba4c79ebd0867c37b41c0fe0d87c449ef7c704706cf9e2c4dfd35",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "c77419f4b5ace00ef10fe894153001a90a2322b4bd4c8f7c7d2c81235939dbed"
+      },
+      "extracted_sense2": {
+        "events": 85,
+        "failed_events": 0,
+        "pulse_errors": 0,
+        "reset_warnings": 0,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.01746,
+        "quiet_max": 0.09829,
+        "ready_min_ps": 195.074,
+        "majority_overlap_ps": [
+          650.226,
+          653.643
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 268.434,
+          "total_pj": 15.354748
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -75.112,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [],
+        "deck_sha256": "4bb22ff1a8d179a6a16739f62403a7b47f5879cfc196e3819173e2c997b183c1",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "f68b360cda3d6c38483382068820d9cfb81cb54a5c4a93f7956056d83828d6f2"
+      },
+      "extracted_selected_sense2": {
+        "events": 85,
+        "failed_events": 1,
+        "pulse_errors": 0,
+        "reset_warnings": 1,
+        "reads": 15,
+        "wrong_reads": [],
+        "peak_min": 1.02614,
+        "quiet_max": 0.09829,
+        "ready_min_ps": -11.585,
+        "majority_overlap_ps": [
+          756.414,
+          755.641
+        ],
+        "vdd": {
+          "initial_clear_na": 0.347,
+          "tail_mean_na": 460.301,
+          "total_pj": 15.84865
+        },
+        "aperture": {
+          "common_ps": [
+            [
+              -64.241,
+              1225.0
+            ]
+          ],
+          "misses": []
+        },
+        "reset_overruns": [
+          {
+            "gate": 1740,
+            "launch": 3,
+            "overrun_ps": 11.585,
+            "before_next_trigger_ps": 717.14
+          }
+        ],
+        "deck_sha256": "0d95a9bbe15d6ad9b0e56719cd5bf4f6669459cf995d8d0a35839728629a8646",
+        "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "devices_sha256": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+        "trace_sha256": "458c33229fd719e9b825e0e4eb4902cecf8bbab7828f84f316725909c3a7fdda"
+      }
+    }
+  },
+  "simulator": "ngspice-45.2",
+  "samples_sha256": "056d4a7ee78b07c63c7db8f1a05566f4a71e2eef8ee4c144680449bef75c8c47"
+}

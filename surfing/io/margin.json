@@ -1,0 +1,187 @@
+{
+  "source_sha256": {
+    "io/fanout.py": "1ba0be756917f0098cd25208b0366154f1d8d8951a060ddda8ba59ac872530b6",
+    "io/boundary.py": "e4940cbeac54aca5c585d31716d9ef2027701205668814c860962967497d0c11",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "pulses/sizing.py": "d3a8148f5c4b2723712b9a56544d11bfbb9c93a3a232b62acd39c3bcf8d48062",
+    "tree/tree.py": "5b433a9e9ad6a9f6a6efda147c73e5901ba88a4556b168305a60188d2da7219a",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "io/fanout.spice": "919f8d360e54fd4c089e4545953d836b9f5e628387e4c377d71eafc32b180438",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "layout/deck.py": "0f645579f29b5d77a0a18dc1f1a20108d765bb21cf4d551ecd28ebca16d46dd1",
+    "layout/rails.spice": "05a1cce0dc3e23a6cbf5b39947ca147eafef5416d4890f0119f88c61fce31da6",
+    "layout/support.spice": "338eb2941871061e82be162bd63eecf278fecf190a02c24da668fca90ee7f2ae",
+    "layout/fanout.spice": "4954c38e8ec41b1cb400af4dfa26c81ed977b4a0a14f8a353504f29dc586307f",
+    "io/margin.py": "f1fff527320d5c6e2ae7e7f2ad4d56d78cf3b3f775f06e59b7c0582140abc721"
+  },
+  "revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "ngspice": "ngspice-45.2",
+  "words": [
+    0,
+    15,
+    15,
+    3,
+    12,
+    5
+  ],
+  "step_ps": {
+    "tt": 5,
+    "ff": 3,
+    "ss": 14
+  },
+  "cases": [
+    {
+      "initial_wn_um": 0.95,
+      "step_ps": 5,
+      "deck_sha256": "ce36dd90fb8086eec03ddb2b2008d25a52519bf13b92a506289f64329876832d",
+      "tx": {
+        "count": 96,
+        "weak": 20,
+        "min_peak_vdd": 0.891821,
+        "pin": "u1_1f",
+        "launch": 5
+      },
+      "and": {
+        "count": 96,
+        "weak": 0,
+        "min_peak_vdd": 1.027677,
+        "pin": "y1t",
+        "launch": 2
+      },
+      "launch_width_ps": [
+        158.414,
+        159.061
+      ],
+      "reject": "u0_0f runt"
+    },
+    {
+      "initial_wn_um": 0.8,
+      "step_ps": 5,
+      "deck_sha256": "0678ccd11b08b5f471978860c9100662084c284a023cd62105437bbebced1b45",
+      "tx": {
+        "count": 96,
+        "weak": 0,
+        "min_peak_vdd": 0.950003,
+        "pin": "u0_0f",
+        "launch": 0
+      },
+      "and": {
+        "count": 96,
+        "weak": 0,
+        "min_peak_vdd": 1.024742,
+        "pin": "y1f",
+        "launch": 5
+      },
+      "launch_width_ps": [
+        178.223,
+        178.624
+      ],
+      "timing": {
+        "launch": {
+          "width_ps": [
+            178.223,
+            178.624
+          ],
+          "rise20_80_ps": [
+            61.069,
+            61.943
+          ],
+          "fall80_20_ps": [
+            57.749,
+            58.364
+          ]
+        },
+        "root_to_launch_ps": [
+          222.258,
+          222.647
+        ],
+        "d_hold_ps": 398.803,
+        "launch_to_data_ps": [
+          130.268,
+          136.873
+        ],
+        "data": {
+          "width_ps": [
+            228.292,
+            234.682
+          ],
+          "rise20_80_ps": [
+            52.177,
+            68.418
+          ],
+          "fall80_20_ps": [
+            59.606,
+            68.511
+          ]
+        },
+        "fast": {
+          "width_ps": [
+            271.445,
+            277.132
+          ],
+          "rise20_80_ps": [
+            85.007,
+            95.289
+          ],
+          "fall80_20_ps": [
+            70.701,
+            75.119
+          ]
+        },
+        "input_skew_ps": [
+          0.041,
+          5.733
+        ],
+        "input_overlap_ps": [
+          225.939,
+          231.678
+        ],
+        "data_minus_fast_ps": [
+          10.344,
+          15.96
+        ],
+        "and_delay_ps": [
+          81.295,
+          104.618
+        ],
+        "root_to_and_ps": [
+          439.789,
+          462.179
+        ],
+        "output": {
+          "width_ps": [
+            210.961,
+            239.704
+          ],
+          "rise20_80_ps": [
+            51.243,
+            76.743
+          ],
+          "fall80_20_ps": [
+            35.657,
+            49.946
+          ]
+        },
+        "min_recovery_margin_ps": 506.184,
+        "root_charge_fc": 15.764,
+        "launch_charge_fc": [
+          12.947,
+          13.089
+        ],
+        "input_charge_fc": [
+          2.594,
+          4.62
+        ],
+        "supply_pj": 8.6891,
+        "timing_wire_ff": 86.498,
+        "timing_padding_ff": 453.682,
+        "and_events": 96
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+* Cross or preserve the residual parity at each dual-rail input.
+* A valid word selects one path to ground and leaves the other open at c.
+.subckt sxor3 at af bt bf ct cf fast yt yf vdd
+Xat1 gt at u0 ndev w=1.5
+Xat0 gf at u1 ndev w=1.5
+Xaf1 gt af u1 ndev w=1.5
+Xaf0 gf af u0 ndev w=1.5
+Xbt1 u1 bt v0 ndev w=1.5
+Xbt0 u0 bt v1 ndev w=1.5
+Xbf1 u1 bf v1 ndev w=1.5
+Xbf0 u0 bf v0 ndev w=1.5
+Xct v1 ct 0 ndev w=1.5
+Xcf v0 cf 0 ndev w=1.5
+Xt gt fast yt vdd srail
+Xf gf fast yf vdd srail
+.ends

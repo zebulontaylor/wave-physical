@@ -1,0 +1,1087 @@
+{
+  "versions": {
+    "magic": "8.3.722",
+    "klayout": "KLayout 0.29.8",
+    "ngspice": "ngspice-45.2"
+  },
+  "model_revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "sources_sha256": {
+    "macro/route.py": "95f287932425ab9035eb482cbc193778a83423d5a96284386c677df4188a93be",
+    "macro/extract.py": "09988ba7eb56726cd0347396e33b5491f43f58a2baa53347ed81b2a7d4c4afe7",
+    "macro/run.py": "610e3cec46708ec5cad730eb1c4b425c0bad3505fb6eafeacb049d316ef04b43",
+    "macro/measure.py": "46da3e0cd07dfc93e28db8f067185190c5a05536bda68386eaececd4cb0bde5b",
+    "layout/build.py": "e61ce5c822f8cb755b34d92e6be9775816677657b6802e558e99e845303a3319",
+    "layout/cells.py": "c59ad8768cef995a6682ca4c31438f6f4b65ad4d19a863db94b0c4ea52ac7218",
+    "layout/support.py": "b75350368a97081bd6d44a2d03cae57bffd2b7eb1ddc5320558cf2adc7c62265",
+    "layout/deck.py": "0f645579f29b5d77a0a18dc1f1a20108d765bb21cf4d551ecd28ebca16d46dd1",
+    "layout/compare.py": "b39262939e78e5156bb5bb937dba8440a8282de0c1fc3372c8dd54b886802b1f",
+    "layout/setup.sh": "726aeff39246d1dd0e93f7624d8479cd5d733ca6a77c043e6a954564e1786156",
+    "arithmetic/add2.py": "50f8f61e90713388fbb548d11af71aaed042d6e131710bbc77ab91c1f1fc9063",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d"
+  },
+  "rules_sha256": {
+    "sky130A-cifin.tech": "40f66da5cd9513f94ec9d9f9ad3f31f1b73f3672be61a0967dcb494cee865c99",
+    "sky130A-cifout.tech": "283b4e0ce512518d4c1bcfacb967f08d6ed5d266ce4afa3463c52ea86521d3b5",
+    "sky130A-drc.tech": "4497b06a8cdae7ce41b3c996fde8154ef82067c2e705031f581d2fa8be0f4d01",
+    "sky130A-extract.tech": "b276dcdf0e381434bd6a6bdf72027551f3cc7f6fc69a9d0f7d6dc44fda91fe99",
+    "sky130A.tech": "531ec7a192b8b4f32c904dd1c28b0e8fb841240d399cdb6b4a5d286707970796",
+    "sky130.lydrc": "6c3b2cd6d691965a858af4e4ccc716447118f25dcb6e22dad3f35fcc9ccdf66b"
+  },
+  "geometry": {
+    "fets": 1080,
+    "schematic_fets": 1046,
+    "nodes": 500,
+    "rc_nodes": 5210,
+    "resistors": 7002,
+    "capacitors": 9041,
+    "total_ff": 1068.85251,
+    "coupling_ff": 353.25008,
+    "flat_total_ff": 1064.53286,
+    "incident_ff": {
+      "a0f": 8.10817,
+      "a0t": 9.16429,
+      "a1f": 3.31477,
+      "a1t": 2.55595,
+      "axf": 4.24249,
+      "axt": 4.78929,
+      "b0f": 8.08591,
+      "b0t": 7.49599,
+      "b1f": 3.46165,
+      "b1t": 2.82985,
+      "bxf": 3.76616,
+      "bxt": 4.02936,
+      "cinf": 11.39923,
+      "cint": 13.38688,
+      "clear": 17.39124,
+      "clk": 2.71267,
+      "cyf": 3.98479,
+      "cyt": 3.91162,
+      "d0": 1.39045,
+      "d1": 1.4327,
+      "d2": 1.46942,
+      "d3": 1.46404,
+      "f0": 13.89963,
+      "f1": 20.61728,
+      "f2": 17.23133,
+      "f3": 18.02212,
+      "f4": 17.9692,
+      "f5": 20.86995,
+      "f6": 17.69706,
+      "f7": 26.18067,
+      "f8": 20.29933,
+      "fclk1": 4.59435,
+      "fclk10": 3.35889,
+      "fclk11": 0.66174,
+      "fclk2": 4.60564,
+      "fclk3": 4.1805,
+      "fclk4": 4.91232,
+      "fclk5": 4.63665,
+      "fclk6": 4.63813,
+      "fclk7": 4.83779,
+      "fclk8": 5.66914,
+      "fclk9": 5.75319,
+      "fneg0": 3.07279,
+      "fneg1": 3.23961,
+      "fneg10": 5.29186,
+      "fneg2": 4.06373,
+      "fneg3": 5.10076,
+      "fneg4": 5.00663,
+      "fneg5": 5.74881,
+      "fneg6": 5.63762,
+      "fneg7": 5.62204,
+      "fneg8": 5.52292,
+      "fneg9": 5.49435,
+      "funused0": 0.64441,
+      "funused1": 0.67807,
+      "funused2": 0.67937,
+      "funused3": 0.68283,
+      "genf": 5.81972,
+      "gent": 6.43443,
+      "lof": 4.68381,
+      "lot": 4.64476,
+      "lowf": 3.71517,
+      "lowt": 3.72966,
+      "propf": 7.34886,
+      "propt": 9.19527,
+      "q0": 0.66327,
+      "q1": 0.62153,
+      "q2": 0.66327,
+      "r0_0f": 3.67779,
+      "r0_0t": 3.51922,
+      "r0_1f": 3.88498,
+      "r0_1t": 3.43926,
+      "r0_2f": 3.66885,
+      "r0_2t": 3.73039,
+      "r0_3f": 3.72399,
+      "r0_3t": 3.39239,
+      "r1_0f": 3.56246,
+      "r1_0t": 3.55491,
+      "r1_1f": 3.77503,
+      "r1_1t": 3.45024,
+      "r1_2f": 3.56246,
+      "r1_2t": 3.67908,
+      "r1_3f": 3.61909,
+      "r1_3t": 3.33881,
+      "r2_0f": 3.67242,
+      "r2_0t": 3.85403,
+      "r2_1f": 4.05694,
+      "r2_1t": 3.70929,
+      "r2_2f": 3.67242,
+      "r2_2t": 4.02866,
+      "r2_3f": 3.72168,
+      "r2_3t": 3.57867,
+      "r3_0f": 3.33794,
+      "r3_0t": 3.94963,
+      "r3_1f": 3.75276,
+      "r3_1t": 3.34833,
+      "r3_2f": 3.33885,
+      "r3_2t": 3.99163,
+      "r3_3f": 3.61956,
+      "r3_3t": 3.30803,
+      "r4_0f": 3.95948,
+      "r4_0t": 3.51661,
+      "r4_1f": 11.5631,
+      "r4_1t": 9.0081,
+      "r4_2f": 12.96189,
+      "r4_2t": 14.22611,
+      "r4_3f": 12.1309,
+      "r4_3t": 13.95788,
+      "s0f": 5.02589,
+      "s0t": 3.46993,
+      "s1f": 6.03894,
+      "s1t": 6.40866,
+      "s2f": 3.86731,
+      "s2t": 5.17151
+    },
+    "magic_drc_errors": 0,
+    "klayout_drc_items": 0,
+    "gds_roundtrip": true,
+    "mos_graph_match": true,
+    "rc_graph_match": true,
+    "cells": 73,
+    "width_um": 85.56,
+    "height_um": 49.3,
+    "footprint_um2": 4218.108,
+    "cell_area_um2": 3335.6992,
+    "routed_nets": 102,
+    "signal_probes": 114,
+    "drawing_sha256": "3723efb178348d95af022e8ec3de257b89ec2ab6c66544fc0f5649a07c40eba4",
+    "flat_sha256": "45b4c9e793b70f59043cc95b2794c3bf46b41dc56d8ed224e9bf29597e4d2067",
+    "rc_sha256": "eb88ccd80e0b1a62897740ad5d67fe409e749e51af8929bafb5643fdf30cbd07",
+    "body_sha256": "3c41f67f2ecf37f61be97d2b9290ccb146a24239c44fd86fc5b7f8f98a25c35d"
+  },
+  "runs": [
+    {
+      "name": "eight_tt",
+      "launches": 16,
+      "period_ps": 915,
+      "step_ps": 7,
+      "corner": "tt",
+      "deck_sha256": "b1fe74386e7dc814aad6a0e33679f9543047763e597a4a00551a5cee8531ee1e",
+      "supply_energy_pj_per_launch": 11.580214,
+      "voltage_range_v": {
+        "vdd": [
+          1.62277,
+          1.82272
+        ],
+        "vss": [
+          -0.07405,
+          0.13303
+        ],
+        "dynamic": [
+          -0.1489,
+          2.00555
+        ]
+      },
+      "output_words": [
+        0,
+        6,
+        1,
+        2,
+        3,
+        3,
+        2,
+        4,
+        2,
+        4,
+        5,
+        4,
+        5,
+        3,
+        1,
+        3
+      ],
+      "overlap_ps": 162.9849,
+      "result_rise_ps": [
+        1164.162,
+        1264.706
+      ],
+      "width_ps": [
+        253.552,
+        284.104
+      ],
+      "window_ps": [
+        1346.5,
+        1386.0
+      ],
+      "result_range_v": [
+        -0.10152,
+        1.87518
+      ],
+      "min_active_peak_v": 1.82039,
+      "max_inactive_v": 0.30604,
+      "q_edges": 22,
+      "q_change_ps": [
+        1403.724,
+        1536.365
+      ],
+      "q_sample_ps": 1830,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.76403,
+      "half_adder_overlap_ps": [
+        178.189,
+        183.83,
+        174.181,
+        187.812,
+        164.361,
+        163.247,
+        180.57,
+        181.519,
+        172.052,
+        181.292,
+        167.22,
+        181.512,
+        167.341,
+        162.985,
+        163.941
+      ],
+      "old_arithmetic_high": [
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propf",
+          "genf"
+        ]
+      ],
+      "q_window_ps": [
+        1586.25,
+        2277.4
+      ],
+      "tx_overlap_ps": [
+        131.101,
+        135.781,
+        122.55,
+        135.829,
+        126.112,
+        127.34,
+        129.312,
+        131.773,
+        123.53,
+        132.233,
+        127.582,
+        129.142,
+        129.824,
+        126.419,
+        127.538
+      ],
+      "before_first_old_output_ps": [
+        29.9093,
+        32.6383,
+        37.8127,
+        35.5591,
+        26.5293,
+        23.9594,
+        33.7114,
+        33.7105,
+        31.2859,
+        32.9184,
+        27.012,
+        35.6661,
+        25.5291,
+        24.9819,
+        24.5506
+      ],
+      "receiving_gates": {
+        "pins": 424,
+        "pulses": 4512,
+        "min_peak_v": 1.67217,
+        "max_low_v": 0.03513,
+        "relative_rise_ps": [
+          0.28,
+          2.053
+        ]
+      },
+      "tx_hold_ps": 340.214,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 0,
+      "trace_sha256": "d36a1e622692d20171f170698b11669f573da1dce8f56ba3984fdf406d37feeb",
+      "samples_sha256": "73a4cc82a486caf43f1031f2d3cdf85d6d071bbffbe6ed8ff47f5e66e437c0e9",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    },
+    {
+      "name": "eight_ff",
+      "launches": 16,
+      "period_ps": 608,
+      "step_ps": 4,
+      "corner": "ff",
+      "deck_sha256": "23fa30b46aee52186dae665b8176bb7143e317bb385bf6bb329c489013e9631b",
+      "supply_energy_pj_per_launch": 13.215761,
+      "voltage_range_v": {
+        "vdd": [
+          1.68437,
+          1.97781
+        ],
+        "vss": [
+          -0.07183,
+          0.1912
+        ],
+        "dynamic": [
+          -0.11691,
+          2.17786
+        ]
+      },
+      "output_words": [
+        0,
+        6,
+        1,
+        2,
+        3,
+        3,
+        2,
+        4,
+        2,
+        4,
+        5,
+        4,
+        5,
+        3,
+        1,
+        3
+      ],
+      "overlap_ps": 99.8293,
+      "result_rise_ps": [
+        767.266,
+        840.569
+      ],
+      "width_ps": [
+        165.993,
+        186.861
+      ],
+      "window_ps": [
+        903.0,
+        909.0
+      ],
+      "result_range_v": [
+        -0.09383,
+        1.99762
+      ],
+      "min_active_peak_v": 1.94085,
+      "max_inactive_v": 0.3657,
+      "q_edges": 22,
+      "q_change_ps": [
+        925.412,
+        1017.447
+      ],
+      "q_sample_ps": 1216,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.89336,
+      "half_adder_overlap_ps": [
+        110.836,
+        115.985,
+        107.454,
+        118.247,
+        100.542,
+        99.97,
+        112.255,
+        114.555,
+        106.966,
+        114.362,
+        102.3,
+        113.189,
+        102.495,
+        99.829,
+        100.33
+      ],
+      "old_arithmetic_high": [
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propf",
+          "genf"
+        ]
+      ],
+      "q_window_ps": [
+        1055.0,
+        1501.0
+      ],
+      "tx_overlap_ps": [
+        94.229,
+        95.985,
+        85.906,
+        95.514,
+        88.237,
+        89.355,
+        90.166,
+        93.12,
+        86.425,
+        93.493,
+        89.278,
+        90.077,
+        90.777,
+        88.52,
+        89.212
+      ],
+      "before_first_old_output_ps": [
+        13.1262,
+        18.0645,
+        20.8784,
+        20.0272,
+        13.3508,
+        11.5603,
+        18.3037,
+        18.7159,
+        17.3167,
+        18.397,
+        12.8612,
+        20.2129,
+        12.3968,
+        12.5389,
+        12.1399
+      ],
+      "receiving_gates": {
+        "pins": 424,
+        "pulses": 4512,
+        "min_peak_v": 1.79713,
+        "max_low_v": 0.05666,
+        "relative_rise_ps": [
+          0.269,
+          2.216
+        ]
+      },
+      "tx_hold_ps": 215.584,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 0,
+      "trace_sha256": "66232d27d1955cd8fe9907f5e5d30c8cfd93faf3402b7d10e8893076382477b8",
+      "samples_sha256": "169c04ab551685f5c8cd1bbc29d7c12fca5933a96bab21ca688517ef36d110ba",
+      "models_sha256": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823"
+    },
+    {
+      "name": "eight_ss",
+      "launches": 16,
+      "period_ps": 2760,
+      "step_ps": 18,
+      "corner": "ss",
+      "deck_sha256": "319d91c2526f94d7d531c7fe7d869f193ec0d071f6a7280f6f79482b7d5fd242",
+      "supply_energy_pj_per_launch": 8.442609,
+      "voltage_range_v": {
+        "vdd": [
+          1.3267,
+          1.41535
+        ],
+        "vss": [
+          -0.09163,
+          0.08818
+        ],
+        "dynamic": [
+          -0.24396,
+          1.55524
+        ]
+      },
+      "output_words": [
+        0,
+        6,
+        1,
+        2,
+        3,
+        3,
+        2,
+        4,
+        2,
+        4,
+        5,
+        4,
+        5,
+        3,
+        1,
+        3
+      ],
+      "overlap_ps": 454.9431,
+      "result_rise_ps": [
+        3446.886,
+        3797.18
+      ],
+      "width_ps": [
+        778.363,
+        896.572
+      ],
+      "window_ps": [
+        4008.0,
+        4158.0
+      ],
+      "result_range_v": [
+        -0.08994,
+        1.50649
+      ],
+      "min_active_peak_v": 1.46843,
+      "max_inactive_v": 0.18982,
+      "q_edges": 22,
+      "q_change_ps": [
+        4189.306,
+        4628.171
+      ],
+      "q_sample_ps": 5520,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.3894,
+      "half_adder_overlap_ps": [
+        490.159,
+        536.478,
+        491.929,
+        548.166,
+        459.996,
+        465.764,
+        500.796,
+        529.02,
+        480.834,
+        526.546,
+        456.965,
+        492.574,
+        459.798,
+        459.011,
+        454.943
+      ],
+      "old_arithmetic_high": [
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propf",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propf",
+          "gent"
+        ],
+        [
+          "propt",
+          "genf"
+        ],
+        [
+          "propf",
+          "genf"
+        ]
+      ],
+      "q_window_ps": [
+        4758.0,
+        6858.0
+      ],
+      "tx_overlap_ps": [
+        382.304,
+        431.944,
+        369.325,
+        440.684,
+        382.788,
+        390.645,
+        394.052,
+        423.858,
+        375.117,
+        423.087,
+        380.987,
+        382.192,
+        384.866,
+        382.73,
+        378.565
+      ],
+      "before_first_old_output_ps": [
+        88.4553,
+        88.0419,
+        110.4374,
+        91.1183,
+        68.152,
+        67.2555,
+        86.6044,
+        91.7109,
+        84.1715,
+        87.4074,
+        68.5705,
+        92.9095,
+        66.7607,
+        67.1606,
+        66.3653
+      ],
+      "receiving_gates": {
+        "pins": 424,
+        "pulses": 4512,
+        "min_peak_v": 1.35657,
+        "max_low_v": 0.00444,
+        "relative_rise_ps": [
+          0.135,
+          1.723
+        ]
+      },
+      "tx_hold_ps": 1113.2,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 0,
+      "trace_sha256": "ef8718c3fe13d83459e3a24b782aac5f90812e055feb4fde7d714534543094db",
+      "samples_sha256": "367f7d5959fda449104d354efcb2a87f7afd02146764315e72e7977e3c705d48",
+      "models_sha256": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3"
+    },
+    {
+      "name": "eight_on_early",
+      "launches": 4,
+      "period_ps": 915,
+      "step_ps": 6,
+      "corner": "tt",
+      "deck_sha256": "944c545fadf6fd870eb20d7defee0fce2abe7f2301cc89e39027fb95fffec4a1",
+      "supply_energy_pj_per_launch": 11.605104,
+      "voltage_range_v": {
+        "vdd": [
+          1.62234,
+          1.82276
+        ],
+        "vss": [
+          -0.06781,
+          0.12927
+        ],
+        "dynamic": [
+          -0.14777,
+          1.96829
+        ]
+      },
+      "output_words": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "overlap_ps": 182.9563,
+      "result_rise_ps": [
+        1168.468,
+        1249.496
+      ],
+      "width_ps": [
+        257.375,
+        279.774
+      ],
+      "window_ps": [
+        1329.0,
+        1393.5
+      ],
+      "result_range_v": [
+        -0.10144,
+        1.86956
+      ],
+      "min_active_peak_v": 1.83647,
+      "max_inactive_v": 0.29663,
+      "q_edges": 1,
+      "q_change_ps": [
+        1506.658,
+        1506.658
+      ],
+      "q_sample_ps": 1830,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.76393,
+      "half_adder_overlap_ps": [
+        187.224,
+        182.956,
+        183.016
+      ],
+      "old_arithmetic_high": [
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "gent"
+        ]
+      ],
+      "q_window_ps": [
+        1558.5,
+        3315.0
+      ],
+      "tx_overlap_ps": [
+        134.487,
+        127.932,
+        127.941
+      ],
+      "before_first_old_output_ps": [
+        33.1801,
+        34.8298,
+        34.9082
+      ],
+      "receiving_gates": {
+        "pins": 424,
+        "pulses": 1128,
+        "min_peak_v": 1.69531,
+        "max_low_v": 0.03498,
+        "relative_rise_ps": [
+          0.396,
+          1.948
+        ]
+      },
+      "tx_hold_ps": 340.602,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": -50,
+      "trace_sha256": "85c690b80f5b5bb4b8e40712b4a2ad5b28783dae825769a48b4a40f0c26c8f74",
+      "samples_sha256": "f802bcb065c1607f36b5268f41cb53706e7cdcbf20a0521fdbf0dea02da26220",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    },
+    {
+      "name": "eight_on_late",
+      "launches": 4,
+      "period_ps": 915,
+      "step_ps": 6,
+      "corner": "tt",
+      "deck_sha256": "30083c0f05426ca188f11db2b4833ee8ef2e09ec2969a7c16473e7621a149961",
+      "supply_energy_pj_per_launch": 11.52921,
+      "voltage_range_v": {
+        "vdd": [
+          1.62267,
+          1.82276
+        ],
+        "vss": [
+          -0.06216,
+          0.12927
+        ],
+        "dynamic": [
+          -0.14822,
+          1.97642
+        ]
+      },
+      "output_words": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "overlap_ps": 184.4776,
+      "result_rise_ps": [
+        1173.149,
+        1252.513
+      ],
+      "width_ps": [
+        256.855,
+        279.722
+      ],
+      "window_ps": [
+        1329.0,
+        1393.5
+      ],
+      "result_range_v": [
+        -0.10144,
+        1.86775
+      ],
+      "min_active_peak_v": 1.83456,
+      "max_inactive_v": 0.29646,
+      "q_edges": 1,
+      "q_change_ps": [
+        1509.868,
+        1509.868
+      ],
+      "q_sample_ps": 1830,
+      "q_guard_ps": 20,
+      "q_min_swing_v": 1.76408,
+      "half_adder_overlap_ps": [
+        188.352,
+        184.478,
+        184.53
+      ],
+      "old_arithmetic_high": [
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "gent"
+        ],
+        [
+          "propt",
+          "gent"
+        ]
+      ],
+      "q_window_ps": [
+        1564.5,
+        3315.0
+      ],
+      "tx_overlap_ps": [
+        150.317,
+        143.86,
+        143.872
+      ],
+      "before_first_old_output_ps": [
+        22.3339,
+        24.2912,
+        24.3609
+      ],
+      "receiving_gates": {
+        "pins": 424,
+        "pulses": 1128,
+        "min_peak_v": 1.6937,
+        "max_low_v": 0.03468,
+        "relative_rise_ps": [
+          0.415,
+          1.951
+        ]
+      },
+      "tx_hold_ps": 341.684,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 50,
+      "trace_sha256": "b3e421ee204fef966944fee78e6b371f6447dd101a1a8593680b66a3a0d017c0",
+      "samples_sha256": "ff180ca56e9644603864bcf459d48c878a94062fabeee00e11f57fc9aa5c5fb1",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    },
+    {
+      "name": "eight_off_early",
+      "launches": 4,
+      "period_ps": 915,
+      "step_ps": 6,
+      "corner": "tt",
+      "deck_sha256": "99916bcef316102ba66c1fa690731af2256e4a986ba6caa28a2b0a54e823af8b",
+      "supply_energy_pj_per_launch": 7.122722,
+      "voltage_range_v": {
+        "vdd": [
+          1.70588,
+          1.82731
+        ],
+        "vss": [
+          -0.07398,
+          0.11411
+        ],
+        "dynamic": [
+          -0.06625,
+          1.89071
+        ]
+      },
+      "passed": false,
+      "reason": "r4_2: runt at launch 0, peak 1.572 V",
+      "assisted": false,
+      "shift_mv": -50,
+      "trace_sha256": "9e44863720997984f2b84566567f59f802df66bcf0cfdb6b3c615c8ea52bd556",
+      "samples_sha256": "79648891cf9302d8355b290c44ccd0bd28df46fb4e15a5f4fb44b268488eb54c",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    },
+    {
+      "name": "eight_off_late",
+      "launches": 4,
+      "period_ps": 915,
+      "step_ps": 6,
+      "corner": "tt",
+      "deck_sha256": "0bddc12411c4c09c23902ac082f35a88924b69b987849ddf1bd06785433b69bf",
+      "supply_energy_pj_per_launch": 7.105622,
+      "voltage_range_v": {
+        "vdd": [
+          1.70593,
+          1.82814
+        ],
+        "vss": [
+          -0.06952,
+          0.11361
+        ],
+        "dynamic": [
+          -0.06493,
+          1.89366
+        ]
+      },
+      "passed": false,
+      "reason": "r4_2: runt at launch 0, peak 1.570 V",
+      "assisted": false,
+      "shift_mv": 50,
+      "trace_sha256": "1eb9ebd75b8504a1072ffec53fbe1ef3706392c2865f97d1ad25e5c1319d3036",
+      "samples_sha256": "aa9a2045fd8f51617b88de7a46646ac0174e2dd3230c53c9dc9afcc7f6e7d1ae",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    }
+  ],
+  "stage_spread_ps": {
+    "on": [
+      15.5273,
+      14.6068,
+      10.6216,
+      8.3811,
+      7.4333,
+      6.5923,
+      5.6431,
+      5.2993,
+      5.011
+    ]
+  },
+  "stage_relative_spread_ps": {
+    "on": [
+      16.1361,
+      14.5183,
+      11.3498,
+      8.0243,
+      7.2876,
+      6.6434,
+      5.7478,
+      5.3205,
+      5.3864
+    ]
+  }
+}

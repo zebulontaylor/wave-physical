@@ -1,0 +1,26 @@
+.subckt wrail g fast y vdd
+Xkeep g fast vdd pdev w=0.42
+Xboost vdd fast y ndev w=0.8
+Xout g y vdd inv wn=1
+Xr2 y r2 vdd inv
+Xr3n r3 r2 0 ndev w=0.55
+Xr3p r3 r2 vdd pdev w=0.42
+Xr4 r3 pre vdd inv wn=1.25
+Xreset g pre vdd pdev w=1.5
+.ends
+
+.subckt wsbuf at af fast yt yf vdd
+Xtt gt at at spair
+Xff gf af af spair
+Xt gt fast yt vdd wrail
+Xf gf fast yf vdd wrail
+.ends
+
+.subckt wsxor at af bt bf fast yt yf vdd
+X01 gt af bt spair
+X10 gt at bf spair
+X00 gf af bf spair
+X11 gf at bt spair
+Xt gt fast yt vdd wrail
+Xf gf fast yf vdd wrail
+.ends

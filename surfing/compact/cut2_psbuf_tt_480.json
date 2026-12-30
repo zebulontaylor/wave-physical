@@ -1,0 +1,87 @@
+{
+  "design": "cut2_psbuf",
+  "period_ps": 480,
+  "read_ps": 1440,
+  "input_margins": {
+    "data_center_ps": -96,
+    "ramp_ps": 30,
+    "tx_10pct": {
+      "rising_ps": [
+        164.836,
+        165.255
+      ],
+      "falling_ps": [
+        380.373,
+        381.384
+      ],
+      "changed_bits": 164,
+      "ramp_end_to_rise": {
+        "ps": 245.93,
+        "bit": 8,
+        "new_word": 3
+      },
+      "fall_to_next_ramp": {
+        "ps": -12.384,
+        "bit": 32,
+        "new_word": 1
+      }
+    },
+    "tx_50pct": {
+      "rising_ps": [
+        199.087,
+        199.821
+      ],
+      "falling_ps": [
+        348.557,
+        349.155
+      ],
+      "changed_bits": 164,
+      "ramp_end_to_rise": {
+        "ps": 280.268,
+        "bit": 8,
+        "new_word": 3
+      },
+      "fall_to_next_ramp": {
+        "ps": 19.849,
+        "bit": 53,
+        "new_word": 3
+      }
+    }
+  },
+  "passed": true,
+  "deck_sha256": "3d8a8335a18cee840b6ef741f3b272b5eea83feeb45d410c7aa3680990f0c8b8",
+  "samples_sha256": "d706005cc792f3ec04796675824e4233a0b4109aea021fbbb2caac7281d12e8c",
+  "launches": 6,
+  "energy_pj_per_tile": 211.663066,
+  "tile_giga_per_s": 2.083333,
+  "data_pulses": 7344,
+  "timing_leaf_pulses": 6192,
+  "q_bits": 240,
+  "min_q_before_ps": 97.5,
+  "min_q_after_ps": 112.5,
+  "min_lead_ps": 175.354,
+  "min_product_lead_ps": 105.208,
+  "min_arithmetic_high": 104,
+  "min_lead_two_back_ps": -304.594,
+  "min_peak_v": 1.74015,
+  "min_data_width_ps": 148.067,
+  "max_inactive_v": 0.76998,
+  "trials": [
+    {
+      "cycles": 2,
+      "shift_ps": 0,
+      "passed": false
+    },
+    {
+      "cycles": 2,
+      "shift_ps": 240,
+      "passed": false
+    },
+    {
+      "cycles": 3,
+      "shift_ps": 0,
+      "passed": true
+    }
+  ],
+  "trace_sha256": "7abd40648924a25329d512cc5f755df6155f122bb5db157df5611fcd77c3e84b"
+}

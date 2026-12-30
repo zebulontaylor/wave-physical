@@ -1,0 +1,80 @@
+.subckt surf_rx_sense2 one zero clear q vdd
+X0 resetb zero vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.45 as=0.135 ps=1.5 ad=0.135 pd=1.5
+X1 q qb vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.6 ps=4.6 ad=0.6 pd=4.6
+X2 mid2 qint 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.4 as=0.42 ps=3.4 ad=0.217 pd=1.71
+X3 clearb clear vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.1 as=0.33 ps=2.8 ad=0.33 pd=2.8
+X4 qint qb vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1 as=0.3 ps=2.6 ad=0.155 pd=1.31
+X5 qb qint vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1 as=0.3 ps=2.6 ad=0.155 pd=1.31
+X6 qint setb xs_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.155 ps=1.31 ad=0.3 pd=2.6
+X7 vdd setb qint vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1 as=0.155 ps=1.31 ad=0.3 pd=2.6
+X8 setb one vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.45 as=0.135 ps=1.5 ad=0.135 pd=1.5
+X9 vdd clearb qb vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1 as=0.155 ps=1.31 ad=0.155 pd=1.31
+X10 mid1 clearb mid2 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.4 as=0.217 ps=1.71 ad=0.217 pd=1.71
+X11 qb resetb mid1 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.4 as=0.217 ps=1.71 ad=0.42 pd=3.4
+X12 setb one 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.2 as=0.36 ps=3 ad=0.36 pd=3
+X13 q qb 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.3 ps=2.6 ad=0.3 pd=2.6
+X14 resetb zero 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.2 as=0.36 ps=3 ad=0.36 pd=3
+X15 clearb clear 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.55 as=0.165 ps=1.7 ad=0.165 pd=1.7
+X16 xs_mid qb 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.3 ps=2.6 ad=0.155 pd=1.31
+X17 qb resetb vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1 as=0.155 ps=1.31 ad=0.3 pd=2.6
+C0 vdd one 0.24009f
+C1 vdd zero 0.23872f
+C2 vdd clear 0.18174f
+C3 vdd qb 0.7729f
+C4 vdd setb 0.29724f
+C5 vdd qint 0.39603f
+C6 vdd clearb 0.35996f
+C7 vdd resetb 0.30634f
+C8 vdd q 0.19936f
+C10 one zero 0.10933f
+C13 one setb 0.12134f
+C18 zero clear 0.10693f
+C19 zero qb 0.00179f
+C20 zero setb 0.11583f
+C22 zero clearb 0.00132f
+C23 zero resetb 0.12603f
+C25 clear qb 0.05004f
+C26 clear setb 0.08994f
+C27 clear qint 0.01398f
+C28 clear clearb 0.0958f
+C29 clear resetb 0.09731f
+C31 clear xs_mid 0.00249f
+C34 qb setb 0.2405f
+C35 qb qint 0.28899f
+C36 qb clearb 0.19609f
+C37 qb resetb 0.17039f
+C38 qb q 0.12047f
+C40 qb mid2 0.01127f
+C41 qb mid1 0.01548f
+C42 setb qint 0.21234f
+C43 setb clearb 0.05316f
+C44 setb resetb 0.30541f
+C46 setb xs_mid 0.00401f
+C49 qint clearb 0.31292f
+C50 qint resetb 0.08837f
+C51 qint q 0.00226f
+C52 qint xs_mid 0.00894f
+C53 qint mid2 0.00513f
+C54 qint mid1 0.00278f
+C55 clearb resetb 0.4476f
+C56 clearb q 0.009f
+C57 clearb xs_mid 0.00113f
+C58 clearb mid2 0.00103f
+C59 clearb mid1 0.00103f
+C60 resetb q 0.00412f
+C61 resetb mid2 0.00363f
+C62 resetb mid1 0.0051f
+C63 mid1 0 0.0119f
+C64 mid2 0 0.01572f
+C65 xs_mid 0 0.01016f
+C66 q 0 0.26027f
+C67 resetb 0 0.3558f
+C68 clearb 0 0.23838f
+C69 qint 0 0.26898f
+C70 setb 0 0.49448f
+C71 qb 0 0.68505f
+C72 clear 0 0.31013f
+C73 zero 0 0.23196f
+C74 one 0 0.37101f
+C75 vdd 0 3.78017f
+.ends

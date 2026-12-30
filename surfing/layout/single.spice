@@ -1,0 +1,61 @@
+.subckt surf a b fast y vdd
+X0 pre r3 vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.1 as=0.297 ps=1.64 ad=0.4565 pd=3.03
+X1 g a mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.45 pd=3.6
+X2 y fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.332 ps=2.43 ad=0.3955 pd=1.885
+X3 vdd g y vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.83 ps=4.83 ad=0.4185 pd=2.54
+X4 vdd pre g vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.5 as=0.45 ps=3.6 ad=0.45 pd=3.6
+X5 pre r3 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.55 as=0.1485 ps=1.09 ad=0.22825 pd=1.93
+X6 r2 y 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.55 as=0.20925 ps=1.54 ad=0.22825 pd=1.93
+X7 g fast vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.42 as=0.126 ps=1.44 ad=0.126 pd=1.44
+X8 mid b 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.45 ps=3.6 ad=0.2325 pd=1.81
+X9 r2 y vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.1 as=0.4185 ps=2.54 ad=0.4565 pd=3.03
+X10 vdd r2 r3 vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.1 as=0.4565 ps=3.03 ad=0.297 pd=1.64
+X11 0 r2 r3 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.55 as=0.22825 ps=1.93 ad=0.1485 pd=1.09
+X12 0 g y 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.3955 ps=1.885 ad=0.20925 pd=1.54
+C0 vdd pre 0.33738f
+C1 vdd fast 0.32136f
+C2 vdd g 0.68277f
+C3 vdd y 0.37469f
+C4 vdd r2 0.272f
+C5 vdd r3 0.24215f
+C6 vdd a 0.07626f
+C7 vdd b 0.01374f
+C9 pre fast 0.04842f
+C10 pre g 0.1316f
+C11 pre y 0.04315f
+C12 pre r2 0.04698f
+C13 pre r3 0.14226f
+C14 pre a 0.01386f
+C15 pre b 0.03159f
+C16 pre mid 0.00175f
+C17 fast g 0.08717f
+C18 fast y 0.04545f
+C19 fast r2 0.00139f
+C21 fast a 0.03415f
+C23 g y 0.30412f
+C24 g r2 0.02952f
+C25 g r3 0.00238f
+C26 g a 0.11475f
+C27 g b 0.09703f
+C28 g mid 0.02173f
+C29 y r2 0.15395f
+C30 y r3 0.01891f
+C31 y a 0.017f
+C32 y b 0.00209f
+C33 r2 r3 0.39369f
+C34 r2 a 0.00289f
+C36 r3 a 0.00138f
+C38 a b 0.16514f
+C39 a mid 0.00998f
+C40 b mid 0.00809f
+C41 mid 0 0.01146f
+C42 b 0 0.19016f
+C43 a 0 0.24272f
+C44 r3 0 0.37859f
+C45 r2 0 0.30373f
+C46 y 0 0.35464f
+C47 g 0 0.48935f
+C48 fast 0 0.22868f
+C49 pre 0 0.48694f
+C50 vdd 0 2.84509f
+.ends

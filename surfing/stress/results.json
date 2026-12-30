@@ -1,0 +1,1984 @@
+{
+  "ngspice": "ngspice-45.2",
+  "model_revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "source_sha256": {
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "arithmetic/add2.py": "50f8f61e90713388fbb548d11af71aaed042d6e131710bbc77ab91c1f1fc9063",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "stress/run.py": "a80ef9ca5e54b8c9243d401172320f75c97e1b6f3839ea09e3281c0b94a905df"
+  },
+  "links": 7,
+  "words": [
+    0,
+    15,
+    1,
+    5,
+    3
+  ],
+  "settings": {
+    "tt": {
+      "period": 550,
+      "delay": 50,
+      "width": 180,
+      "step": 4
+    },
+    "ff": {
+      "period": 360,
+      "delay": 35,
+      "width": 120,
+      "step": 3
+    },
+    "ss": {
+      "period": 1600,
+      "delay": 130,
+      "width": 500,
+      "step": 8
+    }
+  },
+  "pvt": {
+    "tt": [
+      1.8,
+      25
+    ],
+    "ff": [
+      1.95,
+      -40
+    ],
+    "ss": [
+      1.4,
+      -40
+    ]
+  },
+  "trials": {
+    "tt_on_all_0_0": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": 0,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        61.244,
+        74.137
+      ],
+      "relay_change_pct": [
+        0.0,
+        0.0
+      ],
+      "prop_cin_skew_ps": [
+        -1.967,
+        -1.009
+      ],
+      "prop_cin_overlap_ps": [
+        145.838,
+        147.308
+      ],
+      "root": {
+        "window_ps": [
+          715.781,
+          850.233
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 67.226,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 113.603,
+      "output_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "data_delay_ps": [
+        648.677,
+        665.781
+      ],
+      "data_change_pct": [
+        0.0,
+        0.0
+      ],
+      "tap": {
+        "window_ps": [
+          35.016,
+          169.468
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 67.226,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "spine_delay_ps": [
+        610.073,
+        610.232
+      ],
+      "spine_change_pct": [
+        0.0,
+        0.0
+      ],
+      "deck_sha256": "92df872eeda668565f125ab05fe7f5b83dea1a5d3859f55137256d86aa1bae1f",
+      "trace_sha256": "ed7a5e8107ab72628ca3db567abbdc48b1ae01b7b043aaa3f74b1c715251a353",
+      "devices_shifted": 0
+    },
+    "tt_off_all_0_0": {
+      "corner": "tt",
+      "assisted": false,
+      "data_mv": 0,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        72.478,
+        83.482
+      ],
+      "relay_change_pct": [
+        0.0,
+        0.0
+      ],
+      "prop_cin_skew_ps": [
+        -2.431,
+        10.119
+      ],
+      "prop_cin_overlap_ps": [
+        118.685,
+        130.411
+      ],
+      "root": {
+        "window_ps": [
+          820.896,
+          904.499
+        ],
+        "sample_ps": 862.697,
+        "margin_ps": 41.801,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 0,
+      "output_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "data_delay_ps": [
+        718.059,
+        770.896
+      ],
+      "data_change_pct": [
+        0.0,
+        0.0
+      ],
+      "deck_sha256": "17971b1878e606c0b46a9e1350565fd16d97bc57818217d4c4762c2daa8f5714",
+      "trace_sha256": "f11f180d8572cea2fede5bd95ce9e7385251bc7042307403960214a375318850",
+      "devices_shifted": 0
+    },
+    "tt_on_all_25_-25": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": 25,
+      "clock_mv": -25,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        60.984,
+        71.065
+      ],
+      "relay_change_pct": [
+        -4.144,
+        0.156
+      ],
+      "prop_cin_skew_ps": [
+        -2.394,
+        -1.393
+      ],
+      "prop_cin_overlap_ps": [
+        145.495,
+        147.054
+      ],
+      "root": {
+        "window_ps": [
+          700.12,
+          836.521
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 53.514,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 128.743,
+      "output_shift_ps": [
+        -16.419,
+        -12.574
+      ],
+      "data_delay_ps": [
+        636.103,
+        650.12
+      ],
+      "data_change_pct": [
+        -2.498,
+        -1.938
+      ],
+      "tap": {
+        "window_ps": [
+          41.214,
+          177.615
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 61.028,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        -21.975,
+        -21.859
+      ],
+      "spine_delay_ps": [
+        588.241,
+        588.31
+      ],
+      "spine_change_pct": [
+        -3.597,
+        -3.579
+      ],
+      "deck_sha256": "6b5e46fbb3cba4062a98cac6ebfd8fa22d6c5cd969c5544f9e124158de9dacb3",
+      "trace_sha256": "1de72c6462e7b38de297f760515fdfe1d7f9d0bd971c0e733e226d45e1082332",
+      "devices_shifted": 228
+    },
+    "tt_off_all_25_0": {
+      "corner": "tt",
+      "assisted": false,
+      "data_mv": 25,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        74.221,
+        85.184
+      ],
+      "relay_change_pct": [
+        1.982,
+        2.714
+      ],
+      "prop_cin_skew_ps": [
+        -2.691,
+        10.27
+      ],
+      "prop_cin_overlap_ps": [
+        117.218,
+        129.165
+      ],
+      "root": {
+        "window_ps": [
+          839.673,
+          921.354
+        ],
+        "sample_ps": 862.697,
+        "margin_ps": 23.024,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 0,
+      "output_shift_ps": [
+        17.652,
+        18.777
+      ],
+      "data_delay_ps": [
+        735.711,
+        789.673
+      ],
+      "data_change_pct": [
+        2.409,
+        2.505
+      ],
+      "deck_sha256": "df121f6b3fac04bc66f6f74352f405214f07c89c5a7130316bb9c40ca81de090",
+      "trace_sha256": "570aeb4bcd2d34e120ca964b1543e0e3ad05816fa3d75149cac30dd6ff03ebec",
+      "devices_shifted": 180
+    },
+    "tt_on_all_25_0": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": 25,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        61.842,
+        73.944
+      ],
+      "relay_change_pct": [
+        -0.277,
+        1.324
+      ],
+      "prop_cin_skew_ps": [
+        -2.253,
+        -1.322
+      ],
+      "prop_cin_overlap_ps": [
+        145.369,
+        146.857
+      ],
+      "root": {
+        "window_ps": [
+          718.342,
+          854.669
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 64.665,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 110.492,
+      "output_shift_ps": [
+        2.422,
+        4.573
+      ],
+      "data_delay_ps": [
+        653.25,
+        668.342
+      ],
+      "data_change_pct": [
+        0.366,
+        0.705
+      ],
+      "tap": {
+        "window_ps": [
+          37.42,
+          173.759
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 64.822,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        0.109,
+        0.157
+      ],
+      "spine_delay_ps": [
+        610.249,
+        610.368
+      ],
+      "spine_change_pct": [
+        0.021,
+        0.029
+      ],
+      "deck_sha256": "e0316aee9d068c949e960c0393308114f20405732918fc99963772c90f354804",
+      "trace_sha256": "88cc39310dec817fdc439250f7f59d7040f06125036eec38d6432c591a89aef8",
+      "devices_shifted": 180
+    },
+    "tt_on_all_-25_25": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": -25,
+      "clock_mv": 25,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        61.686,
+        76.398
+      ],
+      "relay_change_pct": [
+        0.218,
+        3.697
+      ],
+      "prop_cin_skew_ps": [
+        -2.235,
+        -0.465
+      ],
+      "prop_cin_overlap_ps": [
+        145.424,
+        147.248
+      ],
+      "root": {
+        "window_ps": [
+          732.159,
+          855.442
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 50.848,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 97.843,
+      "output_shift_ps": [
+        4.318,
+        16.434
+      ],
+      "data_delay_ps": [
+        652.995,
+        682.159
+      ],
+      "data_change_pct": [
+        0.666,
+        2.473
+      ],
+      "tap": {
+        "window_ps": [
+          28.294,
+          151.577
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 49.335,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        22.954,
+        23.1
+      ],
+      "spine_delay_ps": [
+        633.068,
+        633.158
+      ],
+      "spine_change_pct": [
+        3.757,
+        3.781
+      ],
+      "deck_sha256": "1e7db7913f516859753b27f95b175ed24abb07357df27b9a04efa22d09cd8a91",
+      "trace_sha256": "fd89adbcc5251d945e5d2e2edc51edb8cfbde8e8e213ba46bf347de65a5ef0e6",
+      "devices_shifted": 228
+    },
+    "tt_off_all_-25_0": {
+      "corner": "tt",
+      "assisted": false,
+      "data_mv": -25,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        70.801,
+        81.79
+      ],
+      "relay_change_pct": [
+        -2.545,
+        -1.916
+      ],
+      "prop_cin_skew_ps": [
+        -2.2,
+        10.046
+      ],
+      "prop_cin_overlap_ps": [
+        120.0,
+        131.643
+      ],
+      "root": {
+        "window_ps": [
+          803.125,
+          888.466
+        ],
+        "sample_ps": 862.697,
+        "margin_ps": 25.769,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 16.469,
+      "output_shift_ps": [
+        -17.771,
+        -16.688
+      ],
+      "data_delay_ps": [
+        701.371,
+        753.125
+      ],
+      "data_change_pct": [
+        -2.378,
+        -2.291
+      ],
+      "deck_sha256": "c11a03aebebaecf917efb0ab9bd4749413b1fc471124f202c254c33b53a82392",
+      "trace_sha256": "9308567b39ec5c83251fa83f53c8845923774d1270d5e0c06f910f0e5064bf0f",
+      "devices_shifted": 180
+    },
+    "tt_on_all_-25_0": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": -25,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        60.723,
+        74.042
+      ],
+      "relay_change_pct": [
+        -1.3,
+        0.499
+      ],
+      "prop_cin_skew_ps": [
+        -1.639,
+        -0.561
+      ],
+      "prop_cin_overlap_ps": [
+        146.212,
+        147.772
+      ],
+      "root": {
+        "window_ps": [
+          713.291,
+          844.065
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 61.058,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 116.63,
+      "output_shift_ps": [
+        -6.179,
+        -2.39
+      ],
+      "data_delay_ps": [
+        642.8,
+        663.291
+      ],
+      "data_change_pct": [
+        -0.949,
+        -0.36
+      ],
+      "tap": {
+        "window_ps": [
+          32.722,
+          163.496
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 61.254,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        -0.196,
+        -0.167
+      ],
+      "spine_delay_ps": [
+        609.857,
+        610.023
+      ],
+      "spine_change_pct": [
+        -0.035,
+        -0.03
+      ],
+      "deck_sha256": "77c2a48be6771f2f7ba2491d94b53f2c0e33ada4cda3dcee4b3ed89c3aa46eba",
+      "trace_sha256": "5e8dc182597b47df4877bd333a4e19a2913641634d56310b8b8b9989885c5a35",
+      "devices_shifted": 180
+    },
+    "ff_on_all_0_0": {
+      "corner": "ff",
+      "assisted": true,
+      "data_mv": 0,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        35.873,
+        46.843
+      ],
+      "relay_change_pct": [
+        0.0,
+        0.0
+      ],
+      "prop_cin_skew_ps": [
+        -0.794,
+        -0.175
+      ],
+      "prop_cin_overlap_ps": [
+        90.804,
+        91.716
+      ],
+      "root": {
+        "window_ps": [
+          448.136,
+          530.065
+        ],
+        "sample_ps": 489.101,
+        "margin_ps": 40.964,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 81.929,
+      "output_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "data_delay_ps": [
+        400.618,
+        413.136
+      ],
+      "data_change_pct": [
+        0.0,
+        0.0
+      ],
+      "tap": {
+        "window_ps": [
+          19.154,
+          101.083
+        ],
+        "sample_ps": 60.118,
+        "margin_ps": 40.964,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "spine_delay_ps": [
+        383.92,
+        384.043
+      ],
+      "spine_change_pct": [
+        0.0,
+        0.0
+      ],
+      "deck_sha256": "f42ba8fc1ff51c02c1b433af748be6346935397f8f181933457291a4a1f235f9",
+      "trace_sha256": "178be8dd3420d201861c45f67d8ec4f35647bdb91409361a0fec4d7da67cfb1e",
+      "devices_shifted": 0
+    },
+    "ff_off_all_0_0": {
+      "corner": "ff",
+      "assisted": false,
+      "data_mv": 0,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        43.738,
+        51.03
+      ],
+      "relay_change_pct": [
+        0.0,
+        0.0
+      ],
+      "prop_cin_skew_ps": [
+        -1.353,
+        5.95
+      ],
+      "prop_cin_overlap_ps": [
+        74.772,
+        81.757
+      ],
+      "root": {
+        "window_ps": [
+          504.311,
+          557.447
+        ],
+        "sample_ps": 530.879,
+        "margin_ps": 26.568,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 36.412,
+      "output_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "data_delay_ps": [
+        437.109,
+        469.311
+      ],
+      "data_change_pct": [
+        0.0,
+        0.0
+      ],
+      "deck_sha256": "f772d968b6d53630d089b83d0049e9548a9a1d7350c7b637cb0f7678d90eb6a9",
+      "trace_sha256": "698a64c256dfbe3998e272279bcbf9db4b3c77ca3268d70e42268fe042552104",
+      "devices_shifted": 0
+    },
+    "ff_on_all_25_-25": {
+      "corner": "ff",
+      "assisted": true,
+      "data_mv": 25,
+      "clock_mv": -25,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        35.748,
+        45.185
+      ],
+      "relay_change_pct": [
+        -3.697,
+        0.159
+      ],
+      "prop_cin_skew_ps": [
+        -1.072,
+        -0.561
+      ],
+      "prop_cin_overlap_ps": [
+        90.67,
+        91.531
+      ],
+      "root": {
+        "window_ps": [
+          439.321,
+          524.952
+        ],
+        "sample_ps": 489.101,
+        "margin_ps": 35.851,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 85.631,
+      "output_shift_ps": [
+        -8.941,
+        -4.57
+      ],
+      "data_delay_ps": [
+        396.048,
+        404.321
+      ],
+      "data_change_pct": [
+        -2.168,
+        -1.141
+      ],
+      "tap": {
+        "window_ps": [
+          21.624,
+          107.255
+        ],
+        "sample_ps": 60.118,
+        "margin_ps": 38.494,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        -11.313,
+        -11.281
+      ],
+      "spine_delay_ps": [
+        372.649,
+        372.76
+      ],
+      "spine_change_pct": [
+        -2.941,
+        -2.933
+      ],
+      "deck_sha256": "883533e0b280c08cc8d852261875dc1bc239a3ed3e12a81db1cf37d572f41954",
+      "trace_sha256": "7e83e659ffee36af5ba324343dc743d179a66c82befb88dfe38a82979a09d996",
+      "devices_shifted": 228
+    },
+    "ff_off_all_25_0": {
+      "corner": "ff",
+      "assisted": false,
+      "data_mv": 25,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        44.62,
+        51.833
+      ],
+      "relay_change_pct": [
+        1.499,
+        2.248
+      ],
+      "prop_cin_skew_ps": [
+        -1.449,
+        6.102
+      ],
+      "prop_cin_overlap_ps": [
+        74.061,
+        81.183
+      ],
+      "root": {
+        "window_ps": [
+          513.697,
+          565.619
+        ],
+        "sample_ps": 530.879,
+        "margin_ps": 17.182,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 26.447,
+      "output_shift_ps": [
+        8.588,
+        9.386
+      ],
+      "data_delay_ps": [
+        445.697,
+        478.697
+      ],
+      "data_change_pct": [
+        1.939,
+        2.015
+      ],
+      "deck_sha256": "d99ab8152dcf0526da5f66212cb61971c3180883a7d4c0c6e9ab59e2a8a9bdf9",
+      "trace_sha256": "16eafb5d19bf5f972c1b98a5bca37c75fcb7c7497093ba81ee9abf4773c447cd",
+      "devices_shifted": 180
+    },
+    "ff_on_all_-25_25": {
+      "corner": "ff",
+      "assisted": true,
+      "data_mv": -25,
+      "clock_mv": 25,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        36.11,
+        47.911
+      ],
+      "relay_change_pct": [
+        -0.385,
+        2.439
+      ],
+      "prop_cin_skew_ps": [
+        -1.238,
+        -0.184
+      ],
+      "prop_cin_overlap_ps": [
+        90.55,
+        91.475
+      ],
+      "root": {
+        "window_ps": [
+          456.691,
+          531.48
+        ],
+        "sample_ps": 489.101,
+        "margin_ps": 32.41,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 74.789,
+      "output_shift_ps": [
+        0.684,
+        8.555
+      ],
+      "data_delay_ps": [
+        401.302,
+        421.691
+      ],
+      "data_change_pct": [
+        0.171,
+        2.071
+      ],
+      "tap": {
+        "window_ps": [
+          15.648,
+          90.437
+        ],
+        "sample_ps": 60.118,
+        "margin_ps": 30.319,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        11.904,
+        12.061
+      ],
+      "spine_delay_ps": [
+        395.885,
+        395.967
+      ],
+      "spine_change_pct": [
+        3.095,
+        3.138
+      ],
+      "deck_sha256": "387935e1ee58ebfbf6dbea98baf6446a2afe50e30e9a910127d525dc6d90e2d0",
+      "trace_sha256": "55eaf64f48c8eab55b37d3221eff2e700edf938b3b890ea07b4d9379b2acc903",
+      "devices_shifted": 228
+    },
+    "ff_off_all_-25_0": {
+      "corner": "ff",
+      "assisted": false,
+      "data_mv": -25,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        42.877,
+        50.307
+      ],
+      "relay_change_pct": [
+        -2.11,
+        -1.417
+      ],
+      "prop_cin_skew_ps": [
+        -1.186,
+        5.967
+      ],
+      "prop_cin_overlap_ps": [
+        75.352,
+        82.19
+      ],
+      "root": {
+        "window_ps": [
+          495.434,
+          549.748
+        ],
+        "sample_ps": 530.879,
+        "margin_ps": 18.869,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 45.831,
+      "output_shift_ps": [
+        -8.877,
+        -8.128
+      ],
+      "data_delay_ps": [
+        428.981,
+        460.434
+      ],
+      "data_change_pct": [
+        -1.913,
+        -1.859
+      ],
+      "deck_sha256": "47615a6a1e132e3a838db1a17644728d98c7a634af1de0ce7d559322e197b38c",
+      "trace_sha256": "3fe408bbf925e9044b7d2265d219f207d9549056f18b539d08d15551bad7f52f",
+      "devices_shifted": 180
+    },
+    "ss_on_all_0_0": {
+      "corner": "ss",
+      "assisted": true,
+      "data_mv": 0,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        196.768,
+        217.854
+      ],
+      "relay_change_pct": [
+        0.0,
+        0.0
+      ],
+      "prop_cin_skew_ps": [
+        -12.063,
+        -6.397
+      ],
+      "prop_cin_overlap_ps": [
+        461.041,
+        466.085
+      ],
+      "root": {
+        "window_ps": [
+          2134.792,
+          2561.268
+        ],
+        "sample_ps": 2348.03,
+        "margin_ps": 213.238,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 257.673,
+      "output_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "data_delay_ps": [
+        1949.793,
+        2004.792
+      ],
+      "data_change_pct": [
+        0.0,
+        0.0
+      ],
+      "tap": {
+        "window_ps": [
+          187.082,
+          613.592
+        ],
+        "sample_ps": 400.337,
+        "margin_ps": 213.255,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "spine_delay_ps": [
+        1777.944,
+        1778.411
+      ],
+      "spine_change_pct": [
+        0.0,
+        0.0
+      ],
+      "deck_sha256": "c6fcc976d37fe6b35f302dea09be3f3248d1c2daa3b8151f5a4d62a2eef7af4a",
+      "trace_sha256": "e78a2f1b22851d4932ddbbf2d0095d9918e358877f0f147ee2f482d6232abca9",
+      "devices_shifted": 0
+    },
+    "ss_off_all_0_0": {
+      "corner": "ss",
+      "assisted": false,
+      "data_mv": 0,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        237.031,
+        271.841
+      ],
+      "relay_change_pct": [
+        0.0,
+        0.0
+      ],
+      "prop_cin_skew_ps": [
+        -8.834,
+        24.143
+      ],
+      "prop_cin_overlap_ps": [
+        401.435,
+        416.229
+      ],
+      "root": {
+        "window_ps": [
+          2613.354,
+          2884.235
+        ],
+        "sample_ps": 2748.794,
+        "margin_ps": 135.44,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 0,
+      "output_shift_ps": [
+        0.0,
+        0.0
+      ],
+      "data_delay_ps": [
+        2326.897,
+        2483.354
+      ],
+      "data_change_pct": [
+        0.0,
+        0.0
+      ],
+      "deck_sha256": "b664754ded62efaae92cb9807bc0de0adc7cf893cfe38f40ea99ce9a4379f78d",
+      "trace_sha256": "bb8306b69c9691ca37bd2149b667accf684334af79e6b5b7656ea5fc861ae62e",
+      "devices_shifted": 0
+    },
+    "ss_on_all_25_-25": {
+      "corner": "ss",
+      "assisted": true,
+      "data_mv": 25,
+      "clock_mv": -25,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        185.587,
+        207.767
+      ],
+      "relay_change_pct": [
+        -7.133,
+        -0.08
+      ],
+      "prop_cin_skew_ps": [
+        -15.2,
+        0.181
+      ],
+      "prop_cin_overlap_ps": [
+        452.261,
+        459.97
+      ],
+      "root": {
+        "window_ps": [
+          2115.767,
+          2470.916
+        ],
+        "sample_ps": 2348.03,
+        "margin_ps": 122.886,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 271.378,
+      "output_shift_ps": [
+        -89.755,
+        -15.36
+      ],
+      "data_delay_ps": [
+        1860.047,
+        1985.767
+      ],
+      "data_change_pct": [
+        -4.603,
+        -0.768
+      ],
+      "tap": {
+        "window_ps": [
+          310.494,
+          665.647
+        ],
+        "sample_ps": 400.337,
+        "margin_ps": 89.843,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        -142.451,
+        -142.094
+      ],
+      "spine_delay_ps": [
+        1635.978,
+        1636.145
+      ],
+      "spine_change_pct": [
+        -8.003,
+        -7.985
+      ],
+      "deck_sha256": "5bd3800b540488d3479952567a31c6740b84ebe5c719cc63c491a16685cd711d",
+      "trace_sha256": "c768be758282efd1c71cdcd36534ebf9e3bc21367310bf335fdf5e91a463cf0f",
+      "devices_shifted": 228
+    },
+    "ss_off_all_25_0": {
+      "corner": "ss",
+      "assisted": false,
+      "data_mv": 25,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        245.511,
+        280.369
+      ],
+      "relay_change_pct": [
+        3.137,
+        3.631
+      ],
+      "prop_cin_skew_ps": [
+        -9.68,
+        25.336
+      ],
+      "prop_cin_overlap_ps": [
+        395.348,
+        411.618
+      ],
+      "root": {
+        "window_ps": [
+          2698.375,
+          2962.106
+        ],
+        "sample_ps": 2748.794,
+        "margin_ps": 50.419,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 0,
+      "output_shift_ps": [
+        79.125,
+        85.021
+      ],
+      "data_delay_ps": [
+        2407.968,
+        2568.375
+      ],
+      "data_change_pct": [
+        3.347,
+        3.489
+      ],
+      "deck_sha256": "a3adfb12b45f907746753a18838ac3c98abc2ecf1f3d2f5c4a27c669a724f169",
+      "trace_sha256": "972cb622c6d2d2fa9bc5664843d17901789eb95f77c326767c33156e44624f12",
+      "devices_shifted": 180
+    },
+    "ss_on_all_-25_25": {
+      "corner": "ss",
+      "assisted": true,
+      "data_mv": -25,
+      "clock_mv": 25,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        204.54,
+        238.885
+      ],
+      "relay_change_pct": [
+        1.707,
+        10.266
+      ],
+      "prop_cin_skew_ps": [
+        -6.45,
+        -3.737
+      ],
+      "prop_cin_overlap_ps": [
+        468.002,
+        470.473
+      ],
+      "root": {
+        "window_ps": [
+          2250.316,
+          2672.464
+        ],
+        "sample_ps": 2348.03,
+        "margin_ps": 97.714,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 143.906,
+      "output_shift_ps": [
+        110.673,
+        132.357
+      ],
+      "data_delay_ps": [
+        2060.707,
+        2120.316
+      ],
+      "data_change_pct": [
+        5.675,
+        6.729
+      ],
+      "tap": {
+        "window_ps": [
+          135.635,
+          557.783
+        ],
+        "sample_ps": 400.337,
+        "margin_ps": 157.446,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        165.661,
+        167.175
+      ],
+      "spine_delay_ps": [
+        1943.479,
+        1945.428
+      ],
+      "spine_change_pct": [
+        9.31,
+        9.391
+      ],
+      "deck_sha256": "9e7560db78390b9fdffd0481df1c1f34fada49e0cfecac8ffe8a3f76620c0089",
+      "trace_sha256": "a1c0b5698fad04392cb5d957ff418a8fbd67f0db5aa075f6e9dcd31a24599eb7",
+      "devices_shifted": 228
+    },
+    "ss_off_all_-25_0": {
+      "corner": "ss",
+      "assisted": false,
+      "data_mv": -25,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        229.373,
+        263.975
+      ],
+      "relay_change_pct": [
+        -3.356,
+        -2.854
+      ],
+      "prop_cin_skew_ps": [
+        -8.35,
+        23.356
+      ],
+      "prop_cin_overlap_ps": [
+        406.357,
+        420.324
+      ],
+      "root": {
+        "window_ps": [
+          2535.189,
+          2813.007
+        ],
+        "sample_ps": 2748.794,
+        "margin_ps": 64.213,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 0,
+      "output_shift_ps": [
+        -78.165,
+        -72.491
+      ],
+      "data_delay_ps": [
+        2252.828,
+        2405.189
+      ],
+      "data_change_pct": [
+        -3.21,
+        -3.092
+      ],
+      "deck_sha256": "68151d3d707bc1090b573b776a27896592312f4115f9ec679bcba4e0424542d0",
+      "trace_sha256": "76781cd64b045635d1fde0f86370831830fad0526f8f0742be68309f2fe491d0",
+      "devices_shifted": 180
+    },
+    "tt_on_all_50_0": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": 50,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        62.53,
+        73.589
+      ],
+      "relay_change_pct": [
+        -0.739,
+        2.776
+      ],
+      "prop_cin_skew_ps": [
+        -2.545,
+        -1.557
+      ],
+      "prop_cin_overlap_ps": [
+        144.925,
+        146.355
+      ],
+      "root": {
+        "window_ps": [
+          721.168,
+          857.342
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 61.839,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 107.038,
+      "output_shift_ps": [
+        4.69,
+        8.019
+      ],
+      "data_delay_ps": [
+        656.696,
+        671.168
+      ],
+      "data_change_pct": [
+        0.713,
+        1.236
+      ],
+      "tap": {
+        "window_ps": [
+          40.139,
+          176.327
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 62.103,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        0.166,
+        0.264
+      ],
+      "spine_delay_ps": [
+        610.335,
+        610.446
+      ],
+      "spine_change_pct": [
+        0.033,
+        0.05
+      ],
+      "deck_sha256": "db102ff3134cf5d46bee992bc85d9d11b6af70bd5adf4e1fda395ed452299fc0",
+      "trace_sha256": "f58975a60fdcd9a86aaded9004f86aa2733eab9b4c2fa46563c95918c5cc85f7",
+      "devices_shifted": 180
+    },
+    "tt_on_all_50_-50": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": 50,
+      "clock_mv": -50,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        60.931,
+        68.458
+      ],
+      "relay_change_pct": [
+        -7.66,
+        0.725
+      ],
+      "prop_cin_skew_ps": [
+        -2.811,
+        -1.497
+      ],
+      "prop_cin_overlap_ps": [
+        145.117,
+        146.707
+      ],
+      "root": {
+        "window_ps": [
+          688.23,
+          820.987
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 37.98,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 132.757,
+      "output_shift_ps": [
+        -30.927,
+        -27.551
+      ],
+      "data_delay_ps": [
+        620.783,
+        638.23
+      ],
+      "data_change_pct": [
+        -4.705,
+        -4.138
+      ],
+      "tap": {
+        "window_ps": [
+          50.019,
+          182.776
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 52.223,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        -42.671,
+        -42.516
+      ],
+      "spine_delay_ps": [
+        567.561,
+        567.681
+      ],
+      "spine_change_pct": [
+        -6.984,
+        -6.961
+      ],
+      "deck_sha256": "17aeaf93a46f0d22a6c5334f4eea178e4baf82e2784d02cd3cf7ff2d0d4f7630",
+      "trace_sha256": "46410207bcbd09539ada5d8d33a91bb0a6b4a1bfe07c7ca41efebb79144dbb53",
+      "devices_shifted": 228
+    },
+    "tt_off_all_50_0": {
+      "corner": "tt",
+      "assisted": false,
+      "data_mv": 50,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        76.193,
+        87.149
+      ],
+      "relay_change_pct": [
+        4.296,
+        5.493
+      ],
+      "prop_cin_skew_ps": [
+        -2.978,
+        10.404
+      ],
+      "prop_cin_overlap_ps": [
+        115.549,
+        127.772
+      ],
+      "root": {
+        "window_ps": [
+          859.409,
+          939.191
+        ],
+        "sample_ps": 862.697,
+        "margin_ps": 3.288,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 0,
+      "output_shift_ps": [
+        36.287,
+        38.513
+      ],
+      "data_delay_ps": [
+        754.346,
+        809.409
+      ],
+      "data_change_pct": [
+        4.952,
+        5.156
+      ],
+      "deck_sha256": "0d2b653160898ee97cd94c6d4a2a0641f563ea9462345e53534d03a2a9cb7560",
+      "trace_sha256": "af77ece94cac346d3c3efa6e9e6aa9a0054065e9a77d5274ca1e0ab757a6fe76",
+      "devices_shifted": 180
+    },
+    "tt_on_all_-50_0": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": -50,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        60.213,
+        74.211
+      ],
+      "relay_change_pct": [
+        -2.465,
+        0.729
+      ],
+      "prop_cin_skew_ps": [
+        -1.846,
+        -0.418
+      ],
+      "prop_cin_overlap_ps": [
+        146.196,
+        148.109
+      ],
+      "root": {
+        "window_ps": [
+          710.618,
+          837.397
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 54.39,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 119.894,
+      "output_shift_ps": [
+        -12.943,
+        -5.037
+      ],
+      "data_delay_ps": [
+        635.788,
+        660.618
+      ],
+      "data_change_pct": [
+        -1.987,
+        -0.758
+      ],
+      "tap": {
+        "window_ps": [
+          30.264,
+          157.043
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 54.801,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        -0.475,
+        -0.401
+      ],
+      "spine_delay_ps": [
+        609.609,
+        609.726
+      ],
+      "spine_change_pct": [
+        -0.083,
+        -0.072
+      ],
+      "deck_sha256": "95e342aa6e2ec4573d3a31a96519039130886c7a591184225064332eb29e8935",
+      "trace_sha256": "143e4b9dbf880a8adcf81a1b59dfd4dc633c9dd4788354474bc20496a8a6ac03",
+      "devices_shifted": 180
+    },
+    "tt_on_all_-50_50": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": -50,
+      "clock_mv": 50,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        62.237,
+        77.385
+      ],
+      "relay_change_pct": [
+        0.419,
+        5.037
+      ],
+      "prop_cin_skew_ps": [
+        -1.91,
+        0.157
+      ],
+      "prop_cin_overlap_ps": [
+        146.051,
+        147.656
+      ],
+      "root": {
+        "window_ps": [
+          738.582,
+          856.45
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 44.425,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 92.156,
+      "output_shift_ps": [
+        4.022,
+        22.801
+      ],
+      "data_delay_ps": [
+        652.699,
+        688.582
+      ],
+      "data_change_pct": [
+        0.62,
+        3.428
+      ],
+      "tap": {
+        "window_ps": [
+          9.806,
+          127.674
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 25.432,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        47.626,
+        48.011
+      ],
+      "spine_delay_ps": [
+        657.715,
+        658.012
+      ],
+      "spine_change_pct": [
+        7.8,
+        7.858
+      ],
+      "deck_sha256": "7593addcb1d696680a5e9638ca7a53aaa569c625d3a5413fe942480d71579ffb",
+      "trace_sha256": "63b1a58e8f8793e30ce96b1743a68eba8cb70f611aa668c40415b8f13f66db1e",
+      "devices_shifted": 228
+    },
+    "tt_off_all_-50_0": {
+      "corner": "tt",
+      "assisted": false,
+      "data_mv": -50,
+      "clock_mv": 0,
+      "split": false,
+      "failures": [],
+      "relay_delay_ps": [
+        69.156,
+        80.196
+      ],
+      "relay_change_pct": [
+        -4.806,
+        -3.744
+      ],
+      "prop_cin_skew_ps": [
+        -2.005,
+        9.999
+      ],
+      "prop_cin_overlap_ps": [
+        121.181,
+        132.658
+      ],
+      "root": {
+        "window_ps": [
+          786.186,
+          873.386
+        ],
+        "sample_ps": 862.697,
+        "margin_ps": 10.689,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 34.193,
+      "output_shift_ps": [
+        -34.71,
+        -32.489
+      ],
+      "data_delay_ps": [
+        685.57,
+        736.186
+      ],
+      "data_change_pct": [
+        -4.622,
+        -4.479
+      ],
+      "deck_sha256": "ddcb75e8fe28e35fbcb337be7507dda046f8c5e166558e66f612755cc0018ff1",
+      "trace_sha256": "3f0d14e0f890cf77ec4811e1646bc7335eb62e27aa969cdbaba2aeec3593b927",
+      "devices_shifted": 180
+    },
+    "tt_on_split_100_0": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": 100,
+      "clock_mv": 0,
+      "split": true,
+      "failures": [],
+      "relay_delay_ps": [
+        60.474,
+        73.853
+      ],
+      "relay_change_pct": [
+        -5.152,
+        6.768
+      ],
+      "prop_cin_skew_ps": [
+        14.755,
+        18.742
+      ],
+      "prop_cin_overlap_ps": [
+        128.531,
+        132.87
+      ],
+      "root": {
+        "window_ps": [
+          717.25,
+          845.639
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 62.632,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 112.399,
+      "output_shift_ps": [
+        -7.955,
+        1.469
+      ],
+      "data_delay_ps": [
+        643.885,
+        667.25
+      ],
+      "data_change_pct": [
+        -1.202,
+        0.221
+      ],
+      "tap": {
+        "window_ps": [
+          36.572,
+          164.962
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 62.72,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        -0.188,
+        -0.044
+      ],
+      "spine_delay_ps": [
+        609.986,
+        610.188
+      ],
+      "spine_change_pct": [
+        -0.031,
+        -0.007
+      ],
+      "deck_sha256": "f66ee5755fbf949b26e6f334fb05bdbbbbc800e196162de2d00c0367d3e3cb7e",
+      "trace_sha256": "c0681b2f8bd4caaa482427e37af40694a46dee55302f2867331e5c186fb3b2fb",
+      "devices_shifted": 84
+    },
+    "tt_off_split_100_0": {
+      "corner": "tt",
+      "assisted": false,
+      "data_mv": 100,
+      "clock_mv": 0,
+      "split": true,
+      "failures": [
+        "gen has 4 events",
+        "s1 has 0 events",
+        "s2 has 4 events"
+      ],
+      "relay_delay_ps": [
+        66.205,
+        93.639
+      ],
+      "relay_change_pct": [
+        -9.078,
+        13.392
+      ],
+      "prop_cin_skew_ps": [
+        100.799,
+        114.853
+      ],
+      "prop_cin_overlap_ps": [
+        12.406,
+        25.942
+      ],
+      "deck_sha256": "007a7d4875789f402383e50c9ee9c55c2878b28126a01f7ecbc419147de1b083",
+      "trace_sha256": "90e530b3948382ed7731b09a60c31f2e4c6ead8e76dc60d1319487fa03b8847a",
+      "devices_shifted": 84
+    },
+    "tt_on_split_-100_0": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": -100,
+      "clock_mv": 0,
+      "split": true,
+      "failures": [],
+      "relay_delay_ps": [
+        58.219,
+        74.29
+      ],
+      "relay_change_pct": [
+        -5.402,
+        5.951
+      ],
+      "prop_cin_skew_ps": [
+        -22.517,
+        -17.795
+      ],
+      "prop_cin_overlap_ps": [
+        125.112,
+        129.58
+      ],
+      "root": {
+        "window_ps": [
+          715.658,
+          850.148
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 67.141,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 112.874,
+      "output_shift_ps": [
+        -0.715,
+        4.255
+      ],
+      "data_delay_ps": [
+        651.224,
+        665.658
+      ],
+      "data_change_pct": [
+        -0.108,
+        0.656
+      ],
+      "tap": {
+        "window_ps": [
+          34.841,
+          169.331
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 67.089,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        0.001,
+        0.082
+      ],
+      "spine_delay_ps": [
+        610.125,
+        610.255
+      ],
+      "spine_change_pct": [
+        0.0,
+        0.013
+      ],
+      "deck_sha256": "f54badf0fe92b776580d98bc9a09a11d9329ca3d0cf3bc3de94fa4491da9ee9b",
+      "trace_sha256": "f9d7aedcedb8cd612e149f70e8888b6d8e370a19f546973bcb4f1048e9db54d2",
+      "devices_shifted": 84
+    },
+    "tt_off_split_-100_0": {
+      "corner": "tt",
+      "assisted": false,
+      "data_mv": -100,
+      "clock_mv": 0,
+      "split": true,
+      "failures": [
+        "gen has 4 events",
+        "s1 has 0 events",
+        "s2 has 4 events"
+      ],
+      "relay_delay_ps": [
+        66.267,
+        92.653
+      ],
+      "relay_change_pct": [
+        -8.978,
+        11.395
+      ],
+      "prop_cin_skew_ps": [
+        -109.198,
+        -95.044
+      ],
+      "prop_cin_overlap_ps": [
+        23.056,
+        38.042
+      ],
+      "deck_sha256": "25716c0435881b23dc741213fc6dcf052d5700999aadf1e0925394b789610f77",
+      "trace_sha256": "c3d221ad14e14311191c13d3455ef3e2b3fbd47bffd658ce86c6282622a0b8d1",
+      "devices_shifted": 84
+    },
+    "tt_on_split_200_0": {
+      "corner": "tt",
+      "assisted": true,
+      "data_mv": 200,
+      "clock_mv": 0,
+      "split": true,
+      "failures": [],
+      "relay_delay_ps": [
+        57.105,
+        76.811
+      ],
+      "relay_change_pct": [
+        -10.44,
+        15.834
+      ],
+      "prop_cin_skew_ps": [
+        47.398,
+        56.981
+      ],
+      "prop_cin_overlap_ps": [
+        88.62,
+        98.533
+      ],
+      "root": {
+        "window_ps": [
+          729.495,
+          835.869
+        ],
+        "sample_ps": 783.007,
+        "margin_ps": 52.862,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "next_half_adder_overlap_ps": 97.792,
+      "output_shift_ps": [
+        -25.522,
+        15.019
+      ],
+      "data_delay_ps": [
+        636.491,
+        679.495
+      ],
+      "data_change_pct": [
+        -3.855,
+        2.26
+      ],
+      "tap": {
+        "window_ps": [
+          49.072,
+          155.469
+        ],
+        "sample_ps": 102.242,
+        "margin_ps": 53.17,
+        "missed_bits": 0,
+        "first_miss": null
+      },
+      "tap_shift_ps": [
+        -0.511,
+        -0.07
+      ],
+      "spine_delay_ps": [
+        609.72,
+        610.162
+      ],
+      "spine_change_pct": [
+        -0.084,
+        -0.011
+      ],
+      "deck_sha256": "9ec750ff28209c9a3707ab9018b6df06be8557ab74023712ee41100d126ad920",
+      "trace_sha256": "3dcacb03bacbe09ce14402b78fe9e977e525de2c8f9b045700800e48d3daa54e",
+      "devices_shifted": 84
+    },
+    "tt_off_split_200_0": {
+      "corner": "tt",
+      "assisted": false,
+      "data_mv": 200,
+      "clock_mv": 0,
+      "split": true,
+      "failures": [
+        "r6_1t peak 1.53211 V at pulse 0",
+        "r6_1t peak 1.59646 V at pulse 1",
+        "r6_1f peak 1.53259 V at pulse 0",
+        "r6_1f peak 1.5989 V at pulse 2"
+      ],
+      "deck_sha256": "7039c638c32871dcbc642da51c42b042a0cf4a9b232553a3dc762034d87704dc",
+      "trace_sha256": "68b3682f9e9e6a9f34ce986a82e6380f31ced17ee08ecd374bc5acddfcae3cb1",
+      "devices_shifted": 84
+    }
+  }
+}

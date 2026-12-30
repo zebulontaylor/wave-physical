@@ -1,0 +1,2682 @@
+{
+  "source_sha256": {
+    "tree/tree.py": "5b433a9e9ad6a9f6a6efda147c73e5901ba88a4556b168305a60188d2da7219a",
+    "tree/measure.py": "2d984a5f77ce09e7c9fa588e1dbc4bdbe3c2ea10c40d48e0abcaf1925552962b",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0"
+  },
+  "revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "ngspice": "ngspice-45.2",
+  "words": [
+    0,
+    4294967295,
+    2779096485
+  ],
+  "cases": {
+    "tt": {
+      "nominal": {
+        "roots_ps": [
+          200,
+          1200,
+          2200
+        ],
+        "step_ps": 4,
+        "stop_ps": 3451.0,
+        "supply_v": 1.8,
+        "temperature_c": 25,
+        "period_ps": 1000,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "8c2725adfa97466cbbdcc6046248700f66f3c13f79b200aea97bf540a1469720",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              76.974,
+              76.974
+            ],
+            "tap_width_ps": [
+              147.484,
+              147.488
+            ],
+            "insertion_ps": [
+              121.86,
+              122.152
+            ],
+            "branch_ps": [
+              59.985,
+              59.985
+            ],
+            "leaf_ps": [
+              61.875,
+              62.167
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "width_ps": [
+              148.64,
+              148.735
+            ],
+            "rise_20_80_ps": [
+              50.821,
+              51.561
+            ],
+            "fall_80_20_ps": [
+              48.058,
+              48.23
+            ],
+            "min_peak_v": 1.75041,
+            "data_minus_pulse_ps": [
+              68.64,
+              69.187
+            ],
+            "data_width_ps": [
+              179.368,
+              179.859
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              159.257,
+              159.257
+            ],
+            "tap_width_ps": [
+              237.214,
+              237.215
+            ],
+            "insertion_ps": [
+              129.179,
+              129.247
+            ],
+            "branch_ps": [
+              60.335,
+              60.335
+            ],
+            "leaf_ps": [
+              68.844,
+              68.912
+            ],
+            "skew_ps": [
+              0.011,
+              0.01,
+              0.01
+            ],
+            "width_ps": [
+              240.784,
+              241.251
+            ],
+            "rise_20_80_ps": [
+              56.287,
+              57.791
+            ],
+            "fall_80_20_ps": [
+              49.454,
+              52.358
+            ],
+            "min_peak_v": 1.85255,
+            "data_minus_pulse_ps": [
+              37.01,
+              48.745
+            ],
+            "data_width_ps": [
+              162.413,
+              166.169
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -20.688,
+              -20.455
+            ],
+            "input_overlap_ps": [
+              179.368,
+              179.859
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              244.001,
+              244.001
+            ],
+            "tap_width_ps": [
+              236.452,
+              236.452
+            ],
+            "insertion_ps": [
+              129.236,
+              131.103
+            ],
+            "branch_ps": [
+              60.335,
+              60.336
+            ],
+            "leaf_ps": [
+              68.9,
+              70.768
+            ],
+            "skew_ps": [
+              1.732,
+              1.672,
+              1.837
+            ],
+            "width_ps": [
+              238.491,
+              245.094
+            ],
+            "rise_20_80_ps": [
+              54.328,
+              60.945
+            ],
+            "fall_80_20_ps": [
+              50.942,
+              52.704
+            ],
+            "min_peak_v": 1.83971,
+            "data_minus_pulse_ps": [
+              32.037,
+              36.33
+            ],
+            "data_width_ps": [
+              161.498,
+              161.662
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -48.392,
+              -44.694
+            ],
+            "input_overlap_ps": [
+              161.276,
+              163.264
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+        }
+      },
+      "wires": {
+        "roots_ps": [
+          200,
+          1200,
+          2200
+        ],
+        "step_ps": 4,
+        "stop_ps": 3451.0,
+        "supply_v": 1.8,
+        "temperature_c": 25,
+        "period_ps": 1000,
+        "length_scale": [
+          0.5,
+          1.5
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "f9bf5b2fe1de9e6ad1e9c5b4912784f6aa5f5e1fca52ca2c8572a70c5128fd00",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              76.974,
+              76.974
+            ],
+            "tap_width_ps": [
+              147.484,
+              147.488
+            ],
+            "insertion_ps": [
+              121.86,
+              122.152
+            ],
+            "branch_ps": [
+              59.985,
+              59.985
+            ],
+            "leaf_ps": [
+              61.875,
+              62.167
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "width_ps": [
+              148.64,
+              148.735
+            ],
+            "rise_20_80_ps": [
+              50.82,
+              51.561
+            ],
+            "fall_80_20_ps": [
+              48.057,
+              48.233
+            ],
+            "min_peak_v": 1.7504,
+            "data_minus_pulse_ps": [
+              68.622,
+              69.191
+            ],
+            "data_width_ps": [
+              179.246,
+              179.895
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              159.253,
+              159.253
+            ],
+            "tap_width_ps": [
+              237.248,
+              237.248
+            ],
+            "insertion_ps": [
+              112.815,
+              145.066
+            ],
+            "branch_ps": [
+              54.073,
+              66.541
+            ],
+            "leaf_ps": [
+              58.742,
+              78.526
+            ],
+            "skew_ps": [
+              32.251,
+              32.242,
+              31.969
+            ],
+            "width_ps": [
+              240.521,
+              242.022
+            ],
+            "rise_20_80_ps": [
+              50.906,
+              64.112
+            ],
+            "fall_80_20_ps": [
+              40.785,
+              59.134
+            ],
+            "min_peak_v": 1.8445,
+            "data_minus_pulse_ps": [
+              36.424,
+              59.538
+            ],
+            "data_width_ps": [
+              160.591,
+              170.103
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -36.534,
+              -4.105
+            ],
+            "input_overlap_ps": [
+              179.246,
+              179.895
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              244.001,
+              244.001
+            ],
+            "tap_width_ps": [
+              236.451,
+              236.452
+            ],
+            "insertion_ps": [
+              128.919,
+              131.022
+            ],
+            "branch_ps": [
+              60.336,
+              60.337
+            ],
+            "leaf_ps": [
+              68.582,
+              70.686
+            ],
+            "skew_ps": [
+              1.906,
+              1.859,
+              2.062
+            ],
+            "width_ps": [
+              238.795,
+              245.189
+            ],
+            "rise_20_80_ps": [
+              53.735,
+              60.822
+            ],
+            "fall_80_20_ps": [
+              51.491,
+              52.789
+            ],
+            "min_peak_v": 1.83888,
+            "data_minus_pulse_ps": [
+              28.734,
+              33.664
+            ],
+            "data_width_ps": [
+              161.541,
+              161.818
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -52.805,
+              -48.71
+            ],
+            "input_overlap_ps": [
+              165.183,
+              167.343
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+        }
+      },
+      "threshold": {
+        "roots_ps": [
+          200,
+          1200,
+          2200
+        ],
+        "step_ps": 4,
+        "stop_ps": 3451.0,
+        "supply_v": 1.8,
+        "temperature_c": 25,
+        "period_ps": 1000,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 25,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "94208bfefa28557f6a6c738fbb6cd2dcf9c24004a46143a511932087cedccdd2",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              76.974,
+              76.974
+            ],
+            "tap_width_ps": [
+              147.484,
+              147.488
+            ],
+            "insertion_ps": [
+              121.86,
+              122.152
+            ],
+            "branch_ps": [
+              59.985,
+              59.985
+            ],
+            "leaf_ps": [
+              61.875,
+              62.167
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "width_ps": [
+              148.64,
+              148.735
+            ],
+            "rise_20_80_ps": [
+              50.821,
+              51.561
+            ],
+            "fall_80_20_ps": [
+              48.057,
+              48.231
+            ],
+            "min_peak_v": 1.7504,
+            "data_minus_pulse_ps": [
+              68.636,
+              69.186
+            ],
+            "data_width_ps": [
+              179.35,
+              179.861
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              159.257,
+              159.257
+            ],
+            "tap_width_ps": [
+              237.217,
+              237.217
+            ],
+            "insertion_ps": [
+              124.868,
+              133.782
+            ],
+            "branch_ps": [
+              58.706,
+              62.035
+            ],
+            "leaf_ps": [
+              66.162,
+              71.747
+            ],
+            "skew_ps": [
+              8.862,
+              8.856,
+              8.806
+            ],
+            "width_ps": [
+              240.364,
+              241.401
+            ],
+            "rise_20_80_ps": [
+              55.388,
+              58.96
+            ],
+            "fall_80_20_ps": [
+              47.625,
+              51.671
+            ],
+            "min_peak_v": 1.85137,
+            "data_minus_pulse_ps": [
+              40.14,
+              51.605
+            ],
+            "data_width_ps": [
+              162.817,
+              167.171
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -25.224,
+              -16.148
+            ],
+            "input_overlap_ps": [
+              179.35,
+              179.861
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              244.001,
+              244.001
+            ],
+            "tap_width_ps": [
+              236.452,
+              236.452
+            ],
+            "insertion_ps": [
+              129.162,
+              131.084
+            ],
+            "branch_ps": [
+              60.335,
+              60.336
+            ],
+            "leaf_ps": [
+              68.826,
+              70.748
+            ],
+            "skew_ps": [
+              1.77,
+              1.714,
+              1.889
+            ],
+            "width_ps": [
+              238.559,
+              245.115
+            ],
+            "rise_20_80_ps": [
+              54.16,
+              60.91
+            ],
+            "fall_80_20_ps": [
+              51.088,
+              52.729
+            ],
+            "min_peak_v": 1.83951,
+            "data_minus_pulse_ps": [
+              31.207,
+              35.645
+            ],
+            "data_width_ps": [
+              161.52,
+              161.709
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -49.533,
+              -45.708
+            ],
+            "input_overlap_ps": [
+              162.236,
+              164.301
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+        }
+      },
+      "pruned": {
+        "roots_ps": [
+          200,
+          1200,
+          2200
+        ],
+        "step_ps": 4,
+        "stop_ps": 3451.0,
+        "supply_v": 1.8,
+        "temperature_c": 25,
+        "period_ps": 1000,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 1,
+            "leaves": 2,
+            "outputs": 10,
+            "inverters": 3,
+            "wire_ff": 21.0297,
+            "padding_ff": 60.08038,
+            "n_width_um": 7.1
+          }
+        ],
+        "deck_sha256": "b2b6fe8f01cb4ad15db69125a4c35c3ad128be250ed6c80cb1e29ae34824c715",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              76.974,
+              76.974
+            ],
+            "tap_width_ps": [
+              147.484,
+              147.488
+            ],
+            "insertion_ps": [
+              121.86,
+              122.152
+            ],
+            "branch_ps": [
+              59.985,
+              59.985
+            ],
+            "leaf_ps": [
+              61.875,
+              62.167
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "width_ps": [
+              148.64,
+              148.735
+            ],
+            "rise_20_80_ps": [
+              50.821,
+              51.561
+            ],
+            "fall_80_20_ps": [
+              48.058,
+              48.23
+            ],
+            "min_peak_v": 1.75041,
+            "data_minus_pulse_ps": [
+              68.64,
+              69.187
+            ],
+            "data_width_ps": [
+              179.368,
+              179.859
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              159.257,
+              159.257
+            ],
+            "tap_width_ps": [
+              237.214,
+              237.215
+            ],
+            "insertion_ps": [
+              129.179,
+              129.247
+            ],
+            "branch_ps": [
+              60.335,
+              60.335
+            ],
+            "leaf_ps": [
+              68.844,
+              68.912
+            ],
+            "skew_ps": [
+              0.011,
+              0.01,
+              0.01
+            ],
+            "width_ps": [
+              240.785,
+              241.251
+            ],
+            "rise_20_80_ps": [
+              56.287,
+              57.791
+            ],
+            "fall_80_20_ps": [
+              49.454,
+              52.364
+            ],
+            "min_peak_v": 1.85255,
+            "data_minus_pulse_ps": [
+              37.011,
+              48.745
+            ],
+            "data_width_ps": [
+              162.411,
+              166.166
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -20.688,
+              -20.455
+            ],
+            "input_overlap_ps": [
+              179.368,
+              179.859
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              244.346,
+              244.347
+            ],
+            "tap_width_ps": [
+              237.549,
+              237.55
+            ],
+            "insertion_ps": [
+              131.897,
+              133.947
+            ],
+            "branch_ps": [
+              63.115,
+              63.116
+            ],
+            "leaf_ps": [
+              68.782,
+              70.832
+            ],
+            "skew_ps": [
+              1.877,
+              1.824,
+              2.014
+            ],
+            "width_ps": [
+              238.581,
+              245.068
+            ],
+            "rise_20_80_ps": [
+              53.77,
+              60.699
+            ],
+            "fall_80_20_ps": [
+              51.728,
+              53.016
+            ],
+            "min_peak_v": 1.83907,
+            "data_minus_pulse_ps": [
+              29.446,
+              34.251
+            ],
+            "data_width_ps": [
+              161.482,
+              161.664
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -51.577,
+              -47.741
+            ],
+            "input_overlap_ps": [
+              161.276,
+              163.255
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+        }
+      }
+    },
+    "ff": {
+      "nominal": {
+        "roots_ps": [
+          200,
+          900,
+          1600
+        ],
+        "step_ps": 2.5,
+        "stop_ps": 2476.0,
+        "supply_v": 1.95,
+        "temperature_c": -40,
+        "period_ps": 700,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "503d99eec11836443f850dd635b6bc31e88bf113d59cd345164aed11b3e9b9a8",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              48.458,
+              48.458
+            ],
+            "tap_width_ps": [
+              96.702,
+              96.706
+            ],
+            "insertion_ps": [
+              80.684,
+              80.851
+            ],
+            "branch_ps": [
+              39.957,
+              39.957
+            ],
+            "leaf_ps": [
+              40.727,
+              40.894
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "width_ps": [
+              94.62,
+              94.723
+            ],
+            "rise_20_80_ps": [
+              34.487,
+              34.963
+            ],
+            "fall_80_20_ps": [
+              34.539,
+              34.684
+            ],
+            "min_peak_v": 1.88662,
+            "data_minus_pulse_ps": [
+              40.634,
+              40.786
+            ],
+            "data_width_ps": [
+              116.194,
+              116.558
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              101.411,
+              101.411
+            ],
+            "tap_width_ps": [
+              153.566,
+              153.567
+            ],
+            "insertion_ps": [
+              86.395,
+              86.461
+            ],
+            "branch_ps": [
+              40.077,
+              40.078
+            ],
+            "leaf_ps": [
+              46.317,
+              46.383
+            ],
+            "skew_ps": [
+              0.04,
+              0.041,
+              0.054
+            ],
+            "width_ps": [
+              152.089,
+              152.471
+            ],
+            "rise_20_80_ps": [
+              37.82,
+              38.99
+            ],
+            "fall_80_20_ps": [
+              35.968,
+              37.617
+            ],
+            "min_peak_v": 1.9981,
+            "data_minus_pulse_ps": [
+              18.283,
+              26.456
+            ],
+            "data_width_ps": [
+              107.518,
+              109.911
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -17.98,
+              -17.774
+            ],
+            "input_overlap_ps": [
+              116.194,
+              116.558
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              156.105,
+              156.105
+            ],
+            "tap_width_ps": [
+              153.085,
+              153.085
+            ],
+            "insertion_ps": [
+              85.573,
+              87.425
+            ],
+            "branch_ps": [
+              40.076,
+              40.077
+            ],
+            "leaf_ps": [
+              45.496,
+              47.349
+            ],
+            "skew_ps": [
+              1.723,
+              1.695,
+              1.829
+            ],
+            "width_ps": [
+              151.642,
+              155.866
+            ],
+            "rise_20_80_ps": [
+              36.903,
+              42.104
+            ],
+            "fall_80_20_ps": [
+              38.058,
+              38.833
+            ],
+            "min_peak_v": 1.98159,
+            "data_minus_pulse_ps": [
+              14.912,
+              18.685
+            ],
+            "data_width_ps": [
+              100.788,
+              101.596
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -36.471,
+              -33.465
+            ],
+            "input_overlap_ps": [
+              106.99,
+              108.274
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823"
+        }
+      },
+      "wires": {
+        "roots_ps": [
+          200,
+          900,
+          1600
+        ],
+        "step_ps": 2.5,
+        "stop_ps": 2476.0,
+        "supply_v": 1.95,
+        "temperature_c": -40,
+        "period_ps": 700,
+        "length_scale": [
+          0.5,
+          1.5
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "a5a6c31b0af9385b0bdafad18ac2dc6a88cf31a298e36aa920aafcdb29fbdd77",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              48.458,
+              48.458
+            ],
+            "tap_width_ps": [
+              96.702,
+              96.706
+            ],
+            "insertion_ps": [
+              80.684,
+              80.851
+            ],
+            "branch_ps": [
+              39.957,
+              39.957
+            ],
+            "leaf_ps": [
+              40.727,
+              40.894
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "width_ps": [
+              94.62,
+              94.723
+            ],
+            "rise_20_80_ps": [
+              34.487,
+              34.963
+            ],
+            "fall_80_20_ps": [
+              34.538,
+              34.687
+            ],
+            "min_peak_v": 1.8866,
+            "data_minus_pulse_ps": [
+              40.622,
+              40.789
+            ],
+            "data_width_ps": [
+              116.108,
+              116.552
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              101.41,
+              101.41
+            ],
+            "tap_width_ps": [
+              153.591,
+              153.592
+            ],
+            "insertion_ps": [
+              74.81,
+              97.094
+            ],
+            "branch_ps": [
+              35.393,
+              44.728
+            ],
+            "leaf_ps": [
+              39.417,
+              52.367
+            ],
+            "skew_ps": [
+              22.284,
+              22.253,
+              21.947
+            ],
+            "width_ps": [
+              152.238,
+              153.755
+            ],
+            "rise_20_80_ps": [
+              34.185,
+              43.859
+            ],
+            "fall_80_20_ps": [
+              29.502,
+              43.261
+            ],
+            "min_peak_v": 1.98705,
+            "data_minus_pulse_ps": [
+              18.644,
+              33.765
+            ],
+            "data_width_ps": [
+              104.325,
+              113.046
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -28.588,
+              -6.177
+            ],
+            "input_overlap_ps": [
+              116.108,
+              116.552
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              156.105,
+              156.105
+            ],
+            "tap_width_ps": [
+              153.085,
+              153.085
+            ],
+            "insertion_ps": [
+              85.269,
+              87.349
+            ],
+            "branch_ps": [
+              40.076,
+              40.077
+            ],
+            "leaf_ps": [
+              45.192,
+              47.272
+            ],
+            "skew_ps": [
+              1.953,
+              1.928,
+              2.06
+            ],
+            "width_ps": [
+              152.008,
+              155.955
+            ],
+            "rise_20_80_ps": [
+              36.739,
+              42.066
+            ],
+            "fall_80_20_ps": [
+              38.326,
+              38.867
+            ],
+            "min_peak_v": 1.98089,
+            "data_minus_pulse_ps": [
+              12.182,
+              16.47
+            ],
+            "data_width_ps": [
+              101.584,
+              102.711
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -39.728,
+              -36.358
+            ],
+            "input_overlap_ps": [
+              110.051,
+              111.483
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823"
+        }
+      },
+      "threshold": {
+        "roots_ps": [
+          200,
+          900,
+          1600
+        ],
+        "step_ps": 2.5,
+        "stop_ps": 2476.0,
+        "supply_v": 1.95,
+        "temperature_c": -40,
+        "period_ps": 700,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 25,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "eaf67e907553ac70a97f0129fc98230dba7eba9edc59a0b81de8cb80e1e47f60",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              48.458,
+              48.458
+            ],
+            "tap_width_ps": [
+              96.702,
+              96.706
+            ],
+            "insertion_ps": [
+              80.684,
+              80.851
+            ],
+            "branch_ps": [
+              39.957,
+              39.957
+            ],
+            "leaf_ps": [
+              40.727,
+              40.894
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "width_ps": [
+              94.62,
+              94.723
+            ],
+            "rise_20_80_ps": [
+              34.487,
+              34.963
+            ],
+            "fall_80_20_ps": [
+              34.538,
+              34.684
+            ],
+            "min_peak_v": 1.88661,
+            "data_minus_pulse_ps": [
+              40.632,
+              40.785
+            ],
+            "data_width_ps": [
+              116.178,
+              116.56
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              101.41,
+              101.41
+            ],
+            "tap_width_ps": [
+              153.569,
+              153.57
+            ],
+            "insertion_ps": [
+              84.112,
+              88.873
+            ],
+            "branch_ps": [
+              39.216,
+              40.978
+            ],
+            "leaf_ps": [
+              44.896,
+              47.897
+            ],
+            "skew_ps": [
+              4.761,
+              4.756,
+              4.703
+            ],
+            "width_ps": [
+              151.783,
+              152.637
+            ],
+            "rise_20_80_ps": [
+              37.048,
+              39.827
+            ],
+            "fall_80_20_ps": [
+              34.898,
+              37.26
+            ],
+            "min_peak_v": 1.99705,
+            "data_minus_pulse_ps": [
+              19.952,
+              27.879
+            ],
+            "data_width_ps": [
+              106.713,
+              110.515
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -20.388,
+              -15.469
+            ],
+            "input_overlap_ps": [
+              116.178,
+              116.56
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              156.105,
+              156.105
+            ],
+            "tap_width_ps": [
+              153.085,
+              153.085
+            ],
+            "insertion_ps": [
+              85.512,
+              87.409
+            ],
+            "branch_ps": [
+              40.076,
+              40.077
+            ],
+            "leaf_ps": [
+              45.435,
+              47.332
+            ],
+            "skew_ps": [
+              1.767,
+              1.74,
+              1.874
+            ],
+            "width_ps": [
+              151.713,
+              155.885
+            ],
+            "rise_20_80_ps": [
+              36.869,
+              42.096
+            ],
+            "fall_80_20_ps": [
+              38.115,
+              38.841
+            ],
+            "min_peak_v": 1.98145,
+            "data_minus_pulse_ps": [
+              14.4,
+              18.287
+            ],
+            "data_width_ps": [
+              100.902,
+              101.772
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -37.101,
+              -34.013
+            ],
+            "input_overlap_ps": [
+              107.56,
+              108.891
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823"
+        }
+      },
+      "pruned": {
+        "roots_ps": [
+          200,
+          900,
+          1600
+        ],
+        "step_ps": 2.5,
+        "stop_ps": 2476.0,
+        "supply_v": 1.95,
+        "temperature_c": -40,
+        "period_ps": 700,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 1,
+            "leaves": 2,
+            "outputs": 10,
+            "inverters": 3,
+            "wire_ff": 21.0297,
+            "padding_ff": 60.08038,
+            "n_width_um": 7.1
+          }
+        ],
+        "deck_sha256": "0298bd15559a3f8fd013822432870ac3494c0f5953d3734bc7abb7010e8c090a",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              48.458,
+              48.458
+            ],
+            "tap_width_ps": [
+              96.702,
+              96.706
+            ],
+            "insertion_ps": [
+              80.684,
+              80.851
+            ],
+            "branch_ps": [
+              39.957,
+              39.957
+            ],
+            "leaf_ps": [
+              40.727,
+              40.894
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "width_ps": [
+              94.62,
+              94.723
+            ],
+            "rise_20_80_ps": [
+              34.487,
+              34.963
+            ],
+            "fall_80_20_ps": [
+              34.539,
+              34.684
+            ],
+            "min_peak_v": 1.88662,
+            "data_minus_pulse_ps": [
+              40.634,
+              40.786
+            ],
+            "data_width_ps": [
+              116.194,
+              116.558
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              101.411,
+              101.411
+            ],
+            "tap_width_ps": [
+              153.566,
+              153.567
+            ],
+            "insertion_ps": [
+              86.395,
+              86.461
+            ],
+            "branch_ps": [
+              40.077,
+              40.078
+            ],
+            "leaf_ps": [
+              46.317,
+              46.383
+            ],
+            "skew_ps": [
+              0.04,
+              0.041,
+              0.054
+            ],
+            "width_ps": [
+              152.09,
+              152.471
+            ],
+            "rise_20_80_ps": [
+              37.82,
+              38.99
+            ],
+            "fall_80_20_ps": [
+              35.968,
+              37.62
+            ],
+            "min_peak_v": 1.99811,
+            "data_minus_pulse_ps": [
+              18.284,
+              26.456
+            ],
+            "data_width_ps": [
+              107.518,
+              109.908
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -17.98,
+              -17.774
+            ],
+            "input_overlap_ps": [
+              116.194,
+              116.558
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              156.823,
+              156.823
+            ],
+            "tap_width_ps": [
+              153.774,
+              153.775
+            ],
+            "insertion_ps": [
+              88.588,
+              90.745
+            ],
+            "branch_ps": [
+              42.968,
+              42.968
+            ],
+            "leaf_ps": [
+              45.62,
+              47.777
+            ],
+            "skew_ps": [
+              2.047,
+              2.022,
+              2.14
+            ],
+            "width_ps": [
+              152.004,
+              155.921
+            ],
+            "rise_20_80_ps": [
+              36.918,
+              42.266
+            ],
+            "fall_80_20_ps": [
+              39.269,
+              39.528
+            ],
+            "min_peak_v": 1.97909,
+            "data_minus_pulse_ps": [
+              11.237,
+              15.687
+            ],
+            "data_width_ps": [
+              100.662,
+              101.489
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -40.516,
+              -37.181
+            ],
+            "input_overlap_ps": [
+              106.959,
+              108.25
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823"
+        }
+      }
+    },
+    "ss": {
+      "nominal": {
+        "roots_ps": [
+          200,
+          3200,
+          6200
+        ],
+        "step_ps": 10,
+        "stop_ps": 9951.0,
+        "supply_v": 1.4,
+        "temperature_c": -40,
+        "period_ps": 3000,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "fb61ba47fad09aae39f3db5e4c63b322cddee1aa4df3e22bcd0dc87ca1c60b0e",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              188.478,
+              188.478
+            ],
+            "tap_width_ps": [
+              485.224,
+              485.23
+            ],
+            "insertion_ps": [
+              312.471,
+              313.657
+            ],
+            "branch_ps": [
+              132.364,
+              132.364
+            ],
+            "leaf_ps": [
+              180.107,
+              181.293
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.002
+            ],
+            "width_ps": [
+              578.304,
+              579.282
+            ],
+            "rise_20_80_ps": [
+              142.971,
+              144.755
+            ],
+            "fall_80_20_ps": [
+              90.587,
+              90.847
+            ],
+            "min_peak_v": 1.44727,
+            "data_minus_pulse_ps": [
+              215.593,
+              217.826
+            ],
+            "data_width_ps": [
+              691.525,
+              693.381
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              427.62,
+              427.623
+            ],
+            "tap_width_ps": [
+              748.246,
+              748.249
+            ],
+            "insertion_ps": [
+              328.03,
+              328.452
+            ],
+            "branch_ps": [
+              133.16,
+              133.16
+            ],
+            "leaf_ps": [
+              194.87,
+              195.292
+            ],
+            "skew_ps": [
+              0.001,
+              0.002,
+              0.008
+            ],
+            "width_ps": [
+              835.425,
+              837.242
+            ],
+            "rise_20_80_ps": [
+              165.175,
+              167.899
+            ],
+            "fall_80_20_ps": [
+              94.541,
+              95.962
+            ],
+            "min_peak_v": 1.46026,
+            "data_minus_pulse_ps": [
+              149.175,
+              191.842
+            ],
+            "data_width_ps": [
+              611.966,
+              641.838
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -37.942,
+              -36.878
+            ],
+            "input_overlap_ps": [
+              691.525,
+              693.381
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              677.165,
+              677.165
+            ],
+            "tap_width_ps": [
+              741.035,
+              741.036
+            ],
+            "insertion_ps": [
+              329.193,
+              341.939
+            ],
+            "branch_ps": [
+              133.16,
+              133.16
+            ],
+            "leaf_ps": [
+              196.033,
+              208.779
+            ],
+            "skew_ps": [
+              12.642,
+              12.507,
+              12.362
+            ],
+            "width_ps": [
+              824.976,
+              829.984
+            ],
+            "rise_20_80_ps": [
+              162.647,
+              185.519
+            ],
+            "fall_80_20_ps": [
+              101.282,
+              105.639
+            ],
+            "min_peak_v": 1.44986,
+            "data_minus_pulse_ps": [
+              153.907,
+              171.005
+            ],
+            "data_width_ps": [
+              545.904,
+              557.381
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -111.948,
+              -94.275
+            ],
+            "input_overlap_ps": [
+              632.981,
+              638.357
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3"
+        }
+      },
+      "wires": {
+        "roots_ps": [
+          200,
+          3200,
+          6200
+        ],
+        "step_ps": 10,
+        "stop_ps": 9951.0,
+        "supply_v": 1.4,
+        "temperature_c": -40,
+        "period_ps": 3000,
+        "length_scale": [
+          0.5,
+          1.5
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "c3f1fb752988e186850831ac688a4432c88091fb06f3cb9fb6d3e56996284cf4",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              188.478,
+              188.478
+            ],
+            "tap_width_ps": [
+              485.224,
+              485.23
+            ],
+            "insertion_ps": [
+              312.471,
+              313.657
+            ],
+            "branch_ps": [
+              132.364,
+              132.364
+            ],
+            "leaf_ps": [
+              180.107,
+              181.293
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.002
+            ],
+            "width_ps": [
+              578.303,
+              579.282
+            ],
+            "rise_20_80_ps": [
+              142.97,
+              144.755
+            ],
+            "fall_80_20_ps": [
+              90.586,
+              90.847
+            ],
+            "min_peak_v": 1.44727,
+            "data_minus_pulse_ps": [
+              215.559,
+              217.87
+            ],
+            "data_width_ps": [
+              691.4,
+              693.469
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              427.609,
+              427.611
+            ],
+            "tap_width_ps": [
+              748.25,
+              748.253
+            ],
+            "insertion_ps": [
+              290.139,
+              367.514
+            ],
+            "branch_ps": [
+              122.425,
+              143.788
+            ],
+            "leaf_ps": [
+              167.714,
+              223.726
+            ],
+            "skew_ps": [
+              77.014,
+              77.066,
+              77.375
+            ],
+            "width_ps": [
+              822.722,
+              851.267
+            ],
+            "rise_20_80_ps": [
+              142.573,
+              187.636
+            ],
+            "fall_80_20_ps": [
+              77.149,
+              114.142
+            ],
+            "min_peak_v": 1.45435,
+            "data_minus_pulse_ps": [
+              160.862,
+              210.323
+            ],
+            "data_width_ps": [
+              596.932,
+              655.756
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -77.047,
+              1.293
+            ],
+            "input_overlap_ps": [
+              691.4,
+              693.469
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              677.165,
+              677.165
+            ],
+            "tap_width_ps": [
+              741.036,
+              741.036
+            ],
+            "insertion_ps": [
+              329.773,
+              342.073
+            ],
+            "branch_ps": [
+              133.162,
+              133.162
+            ],
+            "leaf_ps": [
+              196.611,
+              208.911
+            ],
+            "skew_ps": [
+              12.218,
+              12.121,
+              11.905
+            ],
+            "width_ps": [
+              824.374,
+              829.823
+            ],
+            "rise_20_80_ps": [
+              160.661,
+              185.197
+            ],
+            "fall_80_20_ps": [
+              101.552,
+              105.653
+            ],
+            "min_peak_v": 1.44962,
+            "data_minus_pulse_ps": [
+              141.012,
+              160.609
+            ],
+            "data_width_ps": [
+              554.446,
+              566.691
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -126.459,
+              -108.81
+            ],
+            "input_overlap_ps": [
+              646.44,
+              652.215
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3"
+        }
+      },
+      "threshold": {
+        "roots_ps": [
+          200,
+          3200,
+          6200
+        ],
+        "step_ps": 10,
+        "stop_ps": 9951.0,
+        "supply_v": 1.4,
+        "temperature_c": -40,
+        "period_ps": 3000,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 25,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 10,
+            "inverters": 10,
+            "wire_ff": 43.2489,
+            "padding_ff": 235.56582,
+            "n_width_um": 23.8
+          }
+        ],
+        "deck_sha256": "7a7fc7519fa5c36f4824ec9ae361ff9ae9946b728dca22d2604358a47e30e120",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              188.478,
+              188.478
+            ],
+            "tap_width_ps": [
+              485.224,
+              485.23
+            ],
+            "insertion_ps": [
+              312.471,
+              313.657
+            ],
+            "branch_ps": [
+              132.364,
+              132.364
+            ],
+            "leaf_ps": [
+              180.107,
+              181.293
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.002
+            ],
+            "width_ps": [
+              578.303,
+              579.282
+            ],
+            "rise_20_80_ps": [
+              142.97,
+              144.755
+            ],
+            "fall_80_20_ps": [
+              90.587,
+              90.847
+            ],
+            "min_peak_v": 1.44727,
+            "data_minus_pulse_ps": [
+              215.572,
+              217.853
+            ],
+            "data_width_ps": [
+              691.466,
+              693.433
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              427.623,
+              427.625
+            ],
+            "tap_width_ps": [
+              748.247,
+              748.249
+            ],
+            "insertion_ps": [
+              307.595,
+              352.138
+            ],
+            "branch_ps": [
+              126.986,
+              139.892
+            ],
+            "leaf_ps": [
+              180.609,
+              212.246
+            ],
+            "skew_ps": [
+              44.269,
+              44.308,
+              44.444
+            ],
+            "width_ps": [
+              826.07,
+              849.226
+            ],
+            "rise_20_80_ps": [
+              155.189,
+              179.313
+            ],
+            "fall_80_20_ps": [
+              86.371,
+              105.446
+            ],
+            "min_peak_v": 1.45742,
+            "data_minus_pulse_ps": [
+              162.33,
+              201.77
+            ],
+            "data_width_ps": [
+              601.534,
+              649.234
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -61.771,
+              -16.263
+            ],
+            "input_overlap_ps": [
+              691.466,
+              693.433
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              677.165,
+              677.165
+            ],
+            "tap_width_ps": [
+              741.036,
+              741.036
+            ],
+            "insertion_ps": [
+              329.489,
+              342.016
+            ],
+            "branch_ps": [
+              133.161,
+              133.161
+            ],
+            "leaf_ps": [
+              196.328,
+              208.855
+            ],
+            "skew_ps": [
+              12.427,
+              12.317,
+              12.137
+            ],
+            "width_ps": [
+              824.669,
+              829.902
+            ],
+            "rise_20_80_ps": [
+              161.598,
+              185.336
+            ],
+            "fall_80_20_ps": [
+              101.437,
+              105.648
+            ],
+            "min_peak_v": 1.44972,
+            "data_minus_pulse_ps": [
+              147.221,
+              165.512
+            ],
+            "data_width_ps": [
+              550.23,
+              562.063
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -119.672,
+              -102.085
+            ],
+            "input_overlap_ps": [
+              640.231,
+              645.703
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3"
+        }
+      },
+      "pruned": {
+        "roots_ps": [
+          200,
+          3200,
+          6200
+        ],
+        "step_ps": 10,
+        "stop_ps": 9951.0,
+        "supply_v": 1.4,
+        "temperature_c": -40,
+        "period_ps": 3000,
+        "length_scale": [
+          1,
+          1
+        ],
+        "shift_mv": 0,
+        "counts": [
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 32,
+            "inverters": 10,
+            "wire_ff": 73.22016,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 2,
+            "leaves": 8,
+            "outputs": 64,
+            "inverters": 10,
+            "wire_ff": 116.81472,
+            "padding_ff": 0.0,
+            "n_width_um": 23.8
+          },
+          {
+            "branches": 1,
+            "leaves": 2,
+            "outputs": 10,
+            "inverters": 3,
+            "wire_ff": 21.0297,
+            "padding_ff": 60.08038,
+            "n_width_um": 7.1
+          }
+        ],
+        "deck_sha256": "5cade14018a8e3b6646f2feb3a987b5dfeffb50889b924c5d99a771cfd4fbe9f",
+        "banks": [
+          {
+            "tap_delay_ps": [
+              188.478,
+              188.478
+            ],
+            "tap_width_ps": [
+              485.224,
+              485.23
+            ],
+            "insertion_ps": [
+              312.471,
+              313.657
+            ],
+            "branch_ps": [
+              132.364,
+              132.364
+            ],
+            "leaf_ps": [
+              180.107,
+              181.293
+            ],
+            "skew_ps": [
+              0.0,
+              0.0,
+              0.002
+            ],
+            "width_ps": [
+              578.303,
+              579.282
+            ],
+            "rise_20_80_ps": [
+              142.971,
+              144.755
+            ],
+            "fall_80_20_ps": [
+              90.586,
+              90.847
+            ],
+            "min_peak_v": 1.44727,
+            "data_minus_pulse_ps": [
+              215.593,
+              217.826
+            ],
+            "data_width_ps": [
+              691.525,
+              693.381
+            ],
+            "events": 96,
+            "last_input_minus_pulse_ps": null,
+            "input_overlap_ps": null
+          },
+          {
+            "tap_delay_ps": [
+              427.62,
+              427.623
+            ],
+            "tap_width_ps": [
+              748.246,
+              748.249
+            ],
+            "insertion_ps": [
+              328.03,
+              328.452
+            ],
+            "branch_ps": [
+              133.16,
+              133.16
+            ],
+            "leaf_ps": [
+              194.87,
+              195.292
+            ],
+            "skew_ps": [
+              0.001,
+              0.002,
+              0.008
+            ],
+            "width_ps": [
+              835.425,
+              837.242
+            ],
+            "rise_20_80_ps": [
+              165.176,
+              167.899
+            ],
+            "fall_80_20_ps": [
+              94.542,
+              95.962
+            ],
+            "min_peak_v": 1.46027,
+            "data_minus_pulse_ps": [
+              149.206,
+              191.842
+            ],
+            "data_width_ps": [
+              611.966,
+              641.837
+            ],
+            "events": 192,
+            "last_input_minus_pulse_ps": [
+              -37.942,
+              -36.878
+            ],
+            "input_overlap_ps": [
+              691.525,
+              693.381
+            ]
+          },
+          {
+            "tap_delay_ps": [
+              680.1,
+              680.1
+            ],
+            "tap_width_ps": [
+              741.837,
+              741.838
+            ],
+            "insertion_ps": [
+              338.577,
+              350.871
+            ],
+            "branch_ps": [
+              142.207,
+              142.207
+            ],
+            "leaf_ps": [
+              196.37,
+              208.664
+            ],
+            "skew_ps": [
+              12.201,
+              12.108,
+              11.917
+            ],
+            "width_ps": [
+              830.623,
+              835.695
+            ],
+            "rise_20_80_ps": [
+              159.564,
+              183.578
+            ],
+            "fall_80_20_ps": [
+              102.396,
+              104.364
+            ],
+            "min_peak_v": 1.44884,
+            "data_minus_pulse_ps": [
+              143.051,
+              161.902
+            ],
+            "data_width_ps": [
+              544.656,
+              555.403
+            ],
+            "events": 30,
+            "last_input_minus_pulse_ps": [
+              -123.813,
+              -106.594
+            ],
+            "input_overlap_ps": [
+              632.976,
+              638.325
+            ]
+          }
+        ],
+        "includes_sha256": {
+          "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+          "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+          "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+          "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+          "models.spice": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3"
+        }
+      }
+    }
+  }
+}

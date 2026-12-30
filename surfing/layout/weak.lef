@@ -1,0 +1,116 @@
+VERSION 5.8 ;
+MACRO inv_055
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  SIZE 1.840 BY 5.440 ;
+  SYMMETRY X Y ;
+  SITE unithddbl ;
+  PIN vss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met1 ;
+      RECT 0.000 -0.170 1.840 0.170 ;
+      RECT 0.200 -0.145 0.490 0.145 ;
+      RECT 0.775 -0.145 1.065 0.145 ;
+    END
+  END vss
+  PIN vdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met1 ;
+      RECT 0.000 5.270 1.840 5.610 ;
+      RECT 0.200 5.295 0.490 5.585 ;
+      RECT 0.775 5.295 1.065 5.585 ;
+    END
+  END vdd
+  PIN in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 0.550 1.970 0.830 2.350 ;
+      RECT 0.605 2.075 1.005 2.245 ;
+      RECT 0.760 2.030 1.080 2.290 ;
+    END
+  END in
+  PIN out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 1.220 4.390 1.540 4.650 ;
+      RECT 1.295 4.435 1.695 4.605 ;
+      RECT 1.470 4.330 1.750 4.710 ;
+    END
+  END out
+  OBS
+    LAYER li1 ;
+      RECT 0.000 0.000 1.840 5.440 ;
+    LAYER met1 ;
+      RECT 0.775 2.015 1.065 2.305 ;
+      RECT 0.790 2.000 1.050 2.320 ;
+      RECT 0.790 2.030 1.050 2.290 ;
+      RECT 1.235 4.375 1.525 4.665 ;
+      RECT 1.250 4.360 1.510 4.680 ;
+  END
+END inv_055
+MACRO inv_050
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  SIZE 1.840 BY 5.440 ;
+  SYMMETRY X Y ;
+  SITE unithddbl ;
+  PIN vss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met1 ;
+      RECT 0.000 -0.170 1.840 0.170 ;
+      RECT 0.200 -0.145 0.490 0.145 ;
+      RECT 0.775 -0.145 1.065 0.145 ;
+    END
+  END vss
+  PIN vdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met1 ;
+      RECT 0.000 5.270 1.840 5.610 ;
+      RECT 0.200 5.295 0.490 5.585 ;
+      RECT 0.775 5.295 1.065 5.585 ;
+    END
+  END vdd
+  PIN in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 0.550 1.970 0.830 2.350 ;
+      RECT 0.605 2.075 1.005 2.245 ;
+      RECT 0.760 2.030 1.080 2.290 ;
+    END
+  END in
+  PIN out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+      RECT 1.220 4.390 1.540 4.650 ;
+      RECT 1.295 4.435 1.695 4.605 ;
+      RECT 1.470 4.330 1.750 4.710 ;
+    END
+  END out
+  OBS
+    LAYER li1 ;
+      RECT 0.000 0.000 1.840 5.440 ;
+    LAYER met1 ;
+      RECT 0.775 2.015 1.065 2.305 ;
+      RECT 0.790 2.000 1.050 2.320 ;
+      RECT 0.790 2.030 1.050 2.290 ;
+      RECT 1.235 4.375 1.525 4.665 ;
+      RECT 1.250 4.360 1.510 4.680 ;
+  END
+END inv_050
+END LIBRARY

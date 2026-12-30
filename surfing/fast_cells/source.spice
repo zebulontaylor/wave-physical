@@ -1,0 +1,41 @@
+* Dual-rail pulses return to 00 between words. Dimensions in um.
+.subckt ndev d g s w=1
+Xfet d g s 0 sky130_fd_pr__nfet_01v8 l=0.15 w={w}
+.ends
+
+.subckt pdev d g vdd w=2
+Xfet d g vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w={w}
+.ends
+
+.subckt relay_driver in out vdd
+Xn out in 0 ndev w=1
+Xp out in vdd pdev w=2
+.ends
+
+.subckt sbuf_static at af yt yf vdd
+Xnt gt at 0 ndev w=.7
+Xpt gt at vdd pdev w=1.42
+Xnf gf af 0 ndev w=.7
+Xpf gf af vdd pdev w=1.42
+Xdt gt yt vdd relay_driver
+Xdf gf yf vdd relay_driver
+.ends
+
+.subckt driver in out vdd
+Xn out in 0 ndev w=0.75
+Xp out in vdd pdev w=2
+.ends
+
+.subckt sand_static at af bt bf yt yf vdd
+* True rail needs overlapping true pulses. Either false pulse selects yf.
+Xnt1 gt at midt ndev w=1
+Xnt2 midt bt 0 ndev w=1
+Xpt1 gt at vdd pdev w=0.5
+Xpt2 gt bt vdd pdev w=0.5
+Xnf1 gf af 0 ndev w=0.55
+Xnf2 gf bf 0 ndev w=0.55
+Xpf1 midf af vdd pdev w=1.2
+Xpf2 gf bf midf vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2
+Xdt gt yt vdd driver
+Xdf gf yf vdd driver
+.ends

@@ -1,0 +1,399 @@
+{
+  "schedule": {
+    "slots": "RAAIAI",
+    "ramp": 100,
+    "high": 380,
+    "step": 3,
+    "pre": 350,
+    "post": 100,
+    "supply": 1.8,
+    "trim": {
+      "start": 3.42,
+      "taps": [
+        1.43,
+        15.64,
+        3.2,
+        9.19,
+        3.53,
+        14.4,
+        4.35,
+        8.19,
+        6.68,
+        8,
+        4,
+        6,
+        3
+      ],
+      "select": 14.41
+    },
+    "wire_ohm": 0,
+    "reset_pre": 600,
+    "request_ramp": 80,
+    "origin": 700,
+    "hold_request": false,
+    "count": 5
+  },
+  "gate": {
+    "stages": 5,
+    "delay_ff": 2,
+    "interstage_ff": 1,
+    "inverter": "inv_8",
+    "enable_ff": 8,
+    "enable_ohm": 80
+  },
+  "hardware": {
+    "added": {
+      "clkdlybuf4s25_1": 5,
+      "clkinv_2": 1,
+      "nand2_2": 1,
+      "inv_8": 1
+    },
+    "removed": {
+      "clkbuf_4": 1
+    },
+    "added_area_um2": 72.5696,
+    "net_area_um2": 65.0624,
+    "nand2_2_sha256": "a4dd825bb4736c99c87150940593acf1445f951ae34270390c36b61c4c60610f"
+  },
+  "inherited_spef_sha256": "2c2e62a73d08b8876a37582b69bdc887f1dcd6b92da20274c7ce32f360ab3a6c",
+  "cases": {
+    "original": {
+      "ngspice": "ngspice-45.2",
+      "includes_sha256": {
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "hd.spice": "5bd13969f41aa52934775571b22d8c08ba61a65673ceab682068fc8304a258fc",
+        "latch.spice": "fbe5be6e7af6d3ff69a1cb5ffceca30aeda66bcc8dd5fe8268f2208777b1900e"
+      },
+      "deck_sha256": "32698168ef4832d15b26d9a4135e996c108e690352c269536fb1cf0cb6167a12",
+      "samples_sha256": "5ff8330495eb362bf386fe3114bf9400dbb4ed2ee5c9704ea181003646956e72",
+      "pins_sha256": "dde20490087e0ea4ada42158d055402300d97ad36c01e9d1e35e7cf869baa1e4",
+      "iv_sha256": "02dc51c2f0b68c7f3670a460ff3635be0de66cb8b5700f428c11692e358dab79",
+      "enable": {
+        "data_slew_ps": [
+          24.014,
+          36.157
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.5,
+          "hold": 133.5,
+          "low": 5581
+        }
+      },
+      "pins": 22,
+      "checked_pulses": 297,
+      "root_skew_ps": [
+        1.967,
+        1.978
+      ],
+      "branch_delay_ps": [
+        126.042,
+        126.499
+      ],
+      "measurements": {
+        "clk": {
+          "rise_ps": [
+            1198.374,
+            3766.385
+          ],
+          "high_ps": [
+            328.904,
+            329.596
+          ]
+        },
+        "port_clk": {
+          "rise_ps": [
+            1411.521,
+            3979.523
+          ],
+          "high_ps": [
+            301.678,
+            302.358
+          ]
+        },
+        "select": {
+          "rise_ps": [
+            1448.263,
+            1456.902
+          ],
+          "high_ps": [
+            3642.39,
+            3642.62
+          ]
+        },
+        "sp0": {
+          "rise_ps": [
+            1539.916,
+            4107.906
+          ],
+          "high_ps": [
+            305.073,
+            305.746
+          ]
+        },
+        "cappa": {
+          "rise_ps": [
+            1543.181,
+            4111.167
+          ],
+          "high_ps": [
+            304.078,
+            304.756
+          ]
+        },
+        "caproot0": {
+          "rise_ps": [
+            1563.329,
+            4131.287
+          ],
+          "high_ps": [
+            299.777,
+            300.474
+          ]
+        },
+        "caproot1": {
+          "rise_ps": [
+            1560.56,
+            4128.528
+          ],
+          "high_ps": [
+            301.045,
+            301.736
+          ]
+        }
+      },
+      "power": {
+        "supply_charge_pc": 16.749481,
+        "supply_energy_pj": 30.149065,
+        "slot_pj": [
+          0.017715,
+          10.023625,
+          10.007942,
+          0.074805,
+          9.950214,
+          0.074764
+        ],
+        "peak_mw": 7.636372,
+        "mean_mw": 0.810459,
+        "samples": 12538
+      }
+    },
+    "gated": {
+      "ngspice": "ngspice-45.2",
+      "includes_sha256": {
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "hd.spice": "5bd13969f41aa52934775571b22d8c08ba61a65673ceab682068fc8304a258fc",
+        "latch.spice": "fbe5be6e7af6d3ff69a1cb5ffceca30aeda66bcc8dd5fe8268f2208777b1900e"
+      },
+      "deck_sha256": "57960007015daf72026752c0732a3f23fd4c3d5191536eea6eec3115635026e9",
+      "samples_sha256": "ce2763f853894b42edd5bc15bc24e96da2031103d15dd2c86274c57dae8df793",
+      "pins_sha256": "1be245f5faeaa219c1242cd67a4a48a7f7953c40cbc8a9c6af3b03314e9c8a41",
+      "iv_sha256": "4b9680a1449dad536d30bb0fff67da4b7f694c96e8f917cc1b1f9e40192fb4a5",
+      "enable": {
+        "data_slew_ps": [
+          24.014,
+          36.157
+        ],
+        "clock_slew_ps": [
+          60.0,
+          60.0
+        ],
+        "guarded_ps": {
+          "setup": 197,
+          "hold": 32,
+          "low": 239
+        },
+        "slack_ps": {
+          "setup": 30.5,
+          "hold": 133.5,
+          "low": 5581
+        }
+      },
+      "pins": 24,
+      "checked_pulses": 288,
+      "root_skew_ps": [
+        2.18,
+        2.264
+      ],
+      "branch_delay_ps": [
+        129.393,
+        130.059
+      ],
+      "measurements": {
+        "clk": {
+          "rise_ps": [
+            1198.373,
+            3766.378
+          ],
+          "high_ps": [
+            328.907,
+            329.587
+          ]
+        },
+        "port_clk": {
+          "rise_ps": [
+            1412.398,
+            3980.324
+          ],
+          "high_ps": [
+            301.113,
+            301.779
+          ]
+        },
+        "select": {
+          "rise_ps": [
+            1452.788,
+            1461.428
+          ],
+          "high_ps": [
+            3642.433,
+            3642.656
+          ]
+        },
+        "sp0": {
+          "rise_ps": [
+            1544.696,
+            2193.139
+          ],
+          "high_ps": [
+            300.573,
+            301.186
+          ]
+        },
+        "cappa": {
+          "rise_ps": [
+            1544.636,
+            4112.262
+          ],
+          "high_ps": [
+            303.54,
+            304.237
+          ]
+        },
+        "caproot0": {
+          "rise_ps": [
+            1564.791,
+            4132.388
+          ],
+          "high_ps": [
+            299.183,
+            299.93
+          ]
+        },
+        "caproot1": {
+          "rise_ps": [
+            1562.022,
+            4129.633
+          ],
+          "high_ps": [
+            300.468,
+            301.192
+          ]
+        }
+      },
+      "permit_margin_ps": {
+        "after_second": 131.042,
+        "before_third": 65.456,
+        "after_fifth": 1815.03,
+        "before_restart": 1381.611
+      },
+      "power": {
+        "supply_charge_pc": 17.17083,
+        "supply_energy_pj": 30.907494,
+        "slot_pj": [
+          0.017715,
+          10.158058,
+          10.261115,
+          0.192821,
+          10.085661,
+          0.192123
+        ],
+        "peak_mw": 8.213803,
+        "mean_mw": 0.830847,
+        "samples": 12538,
+        "gate_pj": 1.878719
+      }
+    }
+  },
+  "edge_change_ps": {
+    "clk": {
+      "rise_ps": [
+        -0.017,
+        0.0
+      ],
+      "fall_ps": [
+        -0.016,
+        0.005
+      ]
+    },
+    "port_clk": {
+      "rise_ps": [
+        0.801,
+        0.882
+      ],
+      "fall_ps": [
+        0.227,
+        0.43
+      ]
+    },
+    "select": {
+      "rise_ps": [
+        4.525,
+        4.527
+      ],
+      "fall_ps": [
+        4.562,
+        4.568
+      ]
+    },
+    "sp0": {
+      "rise_ps": [
+        4.542,
+        4.785
+      ],
+      "fall_ps": [
+        0.14,
+        0.204
+      ]
+    },
+    "cappa": {
+      "rise_ps": [
+        1.047,
+        1.462
+      ],
+      "fall_ps": [
+        0.584,
+        0.837
+      ]
+    },
+    "caproot0": {
+      "rise_ps": [
+        1.043,
+        1.472
+      ],
+      "fall_ps": [
+        0.567,
+        0.818
+      ]
+    },
+    "caproot1": {
+      "rise_ps": [
+        1.05,
+        1.471
+      ],
+      "fall_ps": [
+        0.572,
+        0.825
+      ]
+    }
+  },
+  "fixture_change_pj": 0.758429
+}

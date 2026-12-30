@@ -1,0 +1,8564 @@
+{
+  "source_sha256": {
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "io/aperture.py": "ff8ebc44983ad539a54214e853ae24918ec69a38e0c7b811d54fb5f908d14a93",
+    "io/ss_pulse.json": "8c4caf7795f64abe2c9ef91bf9527925ff00c548195ccd331812b91521c9440f",
+    "io/boundary.py": "e4940cbeac54aca5c585d31716d9ef2027701205668814c860962967497d0c11",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "io/sense.spice": "2a5c92a7333d3d07fad032eb9b946034a63bc7b41ca38a8f8a69d0920f9dee22",
+    "io/sense2.spice": "b8f0bb4b3e10cbd5251eae45b45d41ea72fa6cec0c144ae4bcf05b1cac831d59",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "layout/deck.py": "0f645579f29b5d77a0a18dc1f1a20108d765bb21cf4d551ecd28ebca16d46dd1",
+    "layout/support.spice": "338eb2941871061e82be162bd63eecf278fecf190a02c24da668fca90ee7f2ae",
+    "layout/sense.spice": "922d904fb57639fb90293dd01ca519afc17e6e287afd5640732e70371de3e7fb",
+    "layout/sense2.spice": "2c7fccce0e709b68bf88215debf0b7e17c28da8b61e9575ce4832043b1c0d671",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551"
+  },
+  "revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "ngspice": "ngspice-45.2",
+  "supply_v": 1.4,
+  "temperature_c": -40,
+  "bits": "1010",
+  "envelope": {
+    "ss": {
+      "min_width_ps": 350,
+      "min_gap_ps": 1200,
+      "max_settle_ps": 900,
+      "min_contamination_ps": 250
+    }
+  },
+  "measured": {
+    "points": 120,
+    "max_settle_ps": 759.101,
+    "min_contamination_ps": 327.558,
+    "max_recovery_ps": 621.845,
+    "min_dwell_ps": 1193.949
+  },
+  "trials": [
+    {
+      "cell": "surf_rx",
+      "layout": false,
+      "mv": 0,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "09443a240208e6963c2dccd186bc80e57356f8159a2524f9ddaf28885af48920",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 389.637,
+          "settle_ps": [
+            602.113,
+            694.49
+          ],
+          "contamination_ps": [
+            401.183,
+            468.076
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 419.729,
+          "settle_ps": [
+            536.825,
+            633.241
+          ],
+          "contamination_ps": [
+            402.97,
+            471.004
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 431.747,
+          "settle_ps": [
+            516.97,
+            633.313
+          ],
+          "contamination_ps": [
+            405.059,
+            471.29
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 443.649,
+          "settle_ps": [
+            510.919,
+            633.396
+          ],
+          "contamination_ps": [
+            407.045,
+            471.49
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 455.484,
+          "settle_ps": [
+            507.812,
+            633.382
+          ],
+          "contamination_ps": [
+            408.866,
+            471.672
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 478.107,
+          "settle_ps": [
+            505.472,
+            633.226
+          ],
+          "contamination_ps": [
+            411.333,
+            471.723
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 504.777,
+          "settle_ps": [
+            506.774,
+            633.104
+          ],
+          "contamination_ps": [
+            412.882,
+            471.593
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 544.568,
+          "settle_ps": [
+            511.559,
+            633.029
+          ],
+          "contamination_ps": [
+            413.597,
+            471.573
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1861.419,
+          "settle_ps": [
+            624.513,
+            741.305
+          ],
+          "contamination_ps": [
+            402.518,
+            466.321
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1922.491,
+          "settle_ps": [
+            548.525,
+            631.635
+          ],
+          "contamination_ps": [
+            404.126,
+            469.987
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1934.072,
+          "settle_ps": [
+            519.779,
+            631.935
+          ],
+          "contamination_ps": [
+            406.007,
+            470.29
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1945.848,
+          "settle_ps": [
+            512.656,
+            632.069
+          ],
+          "contamination_ps": [
+            407.917,
+            470.463
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1957.579,
+          "settle_ps": [
+            509.149,
+            632.109
+          ],
+          "contamination_ps": [
+            409.688,
+            470.613
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1979.935,
+          "settle_ps": [
+            506.465,
+            632.184
+          ],
+          "contamination_ps": [
+            412.119,
+            470.658
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2006.457,
+          "settle_ps": [
+            507.44,
+            632.122
+          ],
+          "contamination_ps": [
+            413.579,
+            470.502
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2046.287,
+          "settle_ps": [
+            512.179,
+            631.907
+          ],
+          "contamination_ps": [
+            414.194,
+            470.415
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": false,
+      "mv": -25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "8be18a805649a50e8f6393e30a27f52d67a6d90f8644b3c3e3b38a662d012c04",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 408.833,
+          "settle_ps": [
+            542.541,
+            585.277
+          ],
+          "contamination_ps": [
+            374.109,
+            436.71
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 432.078,
+          "settle_ps": [
+            477.251,
+            585.667
+          ],
+          "contamination_ps": [
+            377.745,
+            437.441
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 443.771,
+          "settle_ps": [
+            473.348,
+            585.73
+          ],
+          "contamination_ps": [
+            379.502,
+            437.579
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 455.154,
+          "settle_ps": [
+            471.353,
+            585.723
+          ],
+          "contamination_ps": [
+            380.877,
+            437.655
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 466.283,
+          "settle_ps": [
+            470.556,
+            585.633
+          ],
+          "contamination_ps": [
+            381.917,
+            437.63
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 477.031,
+          "settle_ps": [
+            470.474,
+            585.638
+          ],
+          "contamination_ps": [
+            382.669,
+            437.589
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 497.919,
+          "settle_ps": [
+            472.161,
+            585.586
+          ],
+          "contamination_ps": [
+            383.505,
+            437.449
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 523.524,
+          "settle_ps": [
+            475.129,
+            585.458
+          ],
+          "contamination_ps": [
+            383.982,
+            437.425
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 562.765,
+          "settle_ps": [
+            477.439,
+            585.307
+          ],
+          "contamination_ps": [
+            384.072,
+            437.411
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1912.621,
+          "settle_ps": [
+            570.809,
+            582.359
+          ],
+          "contamination_ps": [
+            374.98,
+            434.033
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1933.736,
+          "settle_ps": [
+            478.873,
+            584.687
+          ],
+          "contamination_ps": [
+            378.423,
+            436.527
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1945.357,
+          "settle_ps": [
+            474.488,
+            584.79
+          ],
+          "contamination_ps": [
+            380.147,
+            436.681
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1956.666,
+          "settle_ps": [
+            472.314,
+            584.859
+          ],
+          "contamination_ps": [
+            381.525,
+            436.709
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1967.768,
+          "settle_ps": [
+            471.341,
+            584.775
+          ],
+          "contamination_ps": [
+            382.543,
+            436.674
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1978.438,
+          "settle_ps": [
+            471.116,
+            584.793
+          ],
+          "contamination_ps": [
+            383.231,
+            436.633
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1999.446,
+          "settle_ps": [
+            472.715,
+            584.618
+          ],
+          "contamination_ps": [
+            384.064,
+            436.485
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2024.964,
+          "settle_ps": [
+            475.716,
+            584.505
+          ],
+          "contamination_ps": [
+            384.469,
+            436.404
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2064.243,
+          "settle_ps": [
+            477.974,
+            584.253
+          ],
+          "contamination_ps": [
+            384.496,
+            436.381
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": false,
+      "mv": 25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "aa34b4f4da3f8ef23ea734fa145905fefb0e07c0c3434b6dea53585510631dbf",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 414.726,
+          "settle_ps": [
+            656.506,
+            719.775
+          ],
+          "contamination_ps": [
+            432.758,
+            509.563
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 426.736,
+          "settle_ps": [
+            573.706,
+            688.192
+          ],
+          "contamination_ps": [
+            434.927,
+            509.854
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 451.16,
+          "settle_ps": [
+            550.841,
+            688.273
+          ],
+          "contamination_ps": [
+            439.433,
+            510.275
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 480.548,
+          "settle_ps": [
+            545.455,
+            688.179
+          ],
+          "contamination_ps": [
+            443.727,
+            510.574
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 522.831,
+          "settle_ps": [
+            547.305,
+            687.762
+          ],
+          "contamination_ps": [
+            446.593,
+            510.491
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1342.8,
+          "settle_ps": [
+            677.217,
+            1316.982
+          ],
+          "contamination_ps": [
+            433.676,
+            505.293
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1894.32,
+          "settle_ps": [
+            678.253,
+            776.484
+          ],
+          "contamination_ps": [
+            434.816,
+            508.167
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1930.613,
+          "settle_ps": [
+            587.87,
+            685.998
+          ],
+          "contamination_ps": [
+            436.611,
+            508.638
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1954.293,
+          "settle_ps": [
+            553.389,
+            686.454
+          ],
+          "contamination_ps": [
+            440.747,
+            509.097
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1983.136,
+          "settle_ps": [
+            546.906,
+            686.654
+          ],
+          "contamination_ps": [
+            444.789,
+            509.367
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2024.864,
+          "settle_ps": [
+            548.176,
+            686.609
+          ],
+          "contamination_ps": [
+            447.473,
+            509.238
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": false,
+      "mv": -25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "f0b95540d523b0d7646a75bbfee60b50e40941e07cfc7cce26beda669387a930",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 542.981,
+          "settle_ps": [
+            565.324,
+            584.581
+          ],
+          "contamination_ps": [
+            417.109,
+            442.65
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 587.617,
+          "settle_ps": [
+            551.983,
+            584.459
+          ],
+          "contamination_ps": [
+            420.399,
+            447.103
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 629.82,
+          "settle_ps": [
+            550.526,
+            584.287
+          ],
+          "contamination_ps": [
+            421.467,
+            450.123
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1373.468,
+          "settle_ps": [
+            576.797,
+            1235.226
+          ],
+          "contamination_ps": [
+            428.689,
+            439.174
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2050.153,
+          "settle_ps": [
+            577.325,
+            583.44
+          ],
+          "contamination_ps": [
+            429.159,
+            443.109
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2089.055,
+          "settle_ps": [
+            552.853,
+            583.503
+          ],
+          "contamination_ps": [
+            429.143,
+            447.558
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2131.412,
+          "settle_ps": [
+            551.126,
+            583.189
+          ],
+          "contamination_ps": [
+            429.176,
+            450.6
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": false,
+      "mv": 25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "9d15f833a6e8a5278421a83d9f4f5340245cbc3ee6feab41e27052ca7bd8c56c",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "min_dwell_ps": 276.275,
+          "settle_ps": [
+            499.489,
+            686.226
+          ],
+          "contamination_ps": [
+            362.502,
+            506.137
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 300.172,
+          "settle_ps": [
+            471.511,
+            687.615
+          ],
+          "contamination_ps": [
+            367.787,
+            507.656
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 323.994,
+          "settle_ps": [
+            465.539,
+            688.711
+          ],
+          "contamination_ps": [
+            372.705,
+            509.186
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 335.685,
+          "settle_ps": [
+            464.531,
+            689.013
+          ],
+          "contamination_ps": [
+            374.698,
+            509.786
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 347.179,
+          "settle_ps": [
+            464.562,
+            689.168
+          ],
+          "contamination_ps": [
+            376.347,
+            510.229
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 358.253,
+          "settle_ps": [
+            465.272,
+            689.341
+          ],
+          "contamination_ps": [
+            377.593,
+            510.584
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 369.084,
+          "settle_ps": [
+            466.159,
+            689.45
+          ],
+          "contamination_ps": [
+            378.534,
+            510.888
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 390.218,
+          "settle_ps": [
+            468.865,
+            689.537
+          ],
+          "contamination_ps": [
+            379.755,
+            511.348
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 416.045,
+          "settle_ps": [
+            472.152,
+            689.439
+          ],
+          "contamination_ps": [
+            380.485,
+            511.726
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 455.808,
+          "settle_ps": [
+            474.366,
+            689.08
+          ],
+          "contamination_ps": [
+            380.888,
+            511.643
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1788.123,
+          "settle_ps": [
+            616.295,
+            682.016
+          ],
+          "contamination_ps": [
+            370.139,
+            501.956
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1807.287,
+          "settle_ps": [
+            481.709,
+            685.377
+          ],
+          "contamination_ps": [
+            372.664,
+            506.619
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1830.048,
+          "settle_ps": [
+            470.72,
+            686.221
+          ],
+          "contamination_ps": [
+            376.269,
+            508.167
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1841.358,
+          "settle_ps": [
+            468.46,
+            686.482
+          ],
+          "contamination_ps": [
+            377.84,
+            508.708
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1852.145,
+          "settle_ps": [
+            467.707,
+            686.855
+          ],
+          "contamination_ps": [
+            379.0,
+            509.158
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1862.815,
+          "settle_ps": [
+            467.533,
+            687.083
+          ],
+          "contamination_ps": [
+            379.899,
+            509.463
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1873.277,
+          "settle_ps": [
+            468.25,
+            687.31
+          ],
+          "contamination_ps": [
+            380.587,
+            509.752
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1893.62,
+          "settle_ps": [
+            470.327,
+            687.663
+          ],
+          "contamination_ps": [
+            381.283,
+            510.226
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1918.773,
+          "settle_ps": [
+            473.255,
+            687.906
+          ],
+          "contamination_ps": [
+            381.68,
+            510.536
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1957.772,
+          "settle_ps": [
+            475.245,
+            687.931
+          ],
+          "contamination_ps": [
+            381.702,
+            510.404
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": true,
+      "mv": 0,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "c3d0d1b4b0d07a548dfcef9184d32a501c19caa1ff2ae6827fe1ce48e260bab9",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 469.802,
+          "settle_ps": [
+            706.692,
+            807.402
+          ],
+          "contamination_ps": [
+            499.035,
+            575.269
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 513.218,
+          "settle_ps": [
+            636.429,
+            757.706
+          ],
+          "contamination_ps": [
+            506.924,
+            578.751
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1965.419,
+          "settle_ps": [
+            747.649,
+            829.269
+          ],
+          "contamination_ps": [
+            500.61,
+            573.734
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2015.336,
+          "settle_ps": [
+            637.52,
+            756.058
+          ],
+          "contamination_ps": [
+            507.394,
+            577.705
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": true,
+      "mv": -25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "ee642d2c9d724c0728273bd97c4a396144a0e54e181383ae41b44df5899e929b",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 465.588,
+          "settle_ps": [
+            633.456,
+            698.282
+          ],
+          "contamination_ps": [
+            463.869,
+            534.339
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 494.546,
+          "settle_ps": [
+            592.421,
+            699.066
+          ],
+          "contamination_ps": [
+            468.612,
+            535.2
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 538.701,
+          "settle_ps": [
+            581.682,
+            699.205
+          ],
+          "contamination_ps": [
+            473.905,
+            535.458
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1417.519,
+          "settle_ps": [
+            689.076,
+            1288.28
+          ],
+          "contamination_ps": [
+            463.088,
+            530.054
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1967.999,
+          "settle_ps": [
+            641.483,
+            696.688
+          ],
+          "contamination_ps": [
+            464.686,
+            533.285
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1996.087,
+          "settle_ps": [
+            593.429,
+            697.901
+          ],
+          "contamination_ps": [
+            468.987,
+            534.326
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2039.658,
+          "settle_ps": [
+            581.791,
+            698.278
+          ],
+          "contamination_ps": [
+            473.936,
+            534.537
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": true,
+      "mv": 25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "03a34e146769aea4201785e745ec6873263758bf992394c80ff50228285d26ca",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 490.149,
+          "settle_ps": [
+            766.546,
+            862.541
+          ],
+          "contamination_ps": [
+            540.881,
+            618.046
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1993.158,
+          "settle_ps": [
+            813.556,
+            889.374
+          ],
+          "contamination_ps": [
+            543.002,
+            618.813
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": true,
+      "mv": -25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "6b640e50458c04139eadd318e51b241b3b46211df02cf9342a6574a2c77ebc1f",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": true,
+      "mv": 25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "784fec5dd0d557a96638a9c310098db40495fc73877f5f94ff5b64b0ea594c91",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 288.274,
+          "settle_ps": [
+            709.696,
+            2215.581
+          ],
+          "contamination_ps": [
+            440.376,
+            614.255
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 292.436,
+          "settle_ps": [
+            668.047,
+            809.054
+          ],
+          "contamination_ps": [
+            441.49,
+            621.386
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 304.899,
+          "settle_ps": [
+            616.055,
+            809.838
+          ],
+          "contamination_ps": [
+            444.737,
+            620.613
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 316.598,
+          "settle_ps": [
+            598.052,
+            811.289
+          ],
+          "contamination_ps": [
+            447.886,
+            620.717
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 339.076,
+          "settle_ps": [
+            582.08,
+            814.951
+          ],
+          "contamination_ps": [
+            454.027,
+            622.36
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 366.244,
+          "settle_ps": [
+            574.065,
+            819.742
+          ],
+          "contamination_ps": [
+            460.986,
+            625.106
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 407.574,
+          "settle_ps": [
+            574.507,
+            824.536
+          ],
+          "contamination_ps": [
+            468.11,
+            628.138
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1471.238,
+          "settle_ps": [
+            809.211,
+            1300.478
+          ],
+          "contamination_ps": [
+            460.394,
+            617.05
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1814.099,
+          "settle_ps": [
+            808.207,
+            815.551
+          ],
+          "contamination_ps": [
+            459.65,
+            618.877
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1824.743,
+          "settle_ps": [
+            652.074,
+            815.244
+          ],
+          "contamination_ps": [
+            459.987,
+            619.316
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1846.406,
+          "settle_ps": [
+            600.975,
+            816.198
+          ],
+          "contamination_ps": [
+            462.605,
+            621.226
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1873.434,
+          "settle_ps": [
+            583.553,
+            818.665
+          ],
+          "contamination_ps": [
+            467.099,
+            624.088
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1913.825,
+          "settle_ps": [
+            578.104,
+            821.889
+          ],
+          "contamination_ps": [
+            471.714,
+            627.079
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": false,
+      "mv": 0,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "973480d0f6bc645ae1c180c2949b42bcfb6a5de80b68d8599346a5096225ba44",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "min_dwell_ps": 345.593,
+          "settle_ps": [
+            486.444,
+            585.033
+          ],
+          "contamination_ps": [
+            350.626,
+            422.282
+          ]
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "min_dwell_ps": 358.847,
+          "settle_ps": [
+            463.901,
+            595.496
+          ],
+          "contamination_ps": [
+            354.344,
+            432.896
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 383.407,
+          "settle_ps": [
+            456.817,
+            595.523
+          ],
+          "contamination_ps": [
+            358.93,
+            433.175
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 407.195,
+          "settle_ps": [
+            455.297,
+            595.395
+          ],
+          "contamination_ps": [
+            362.59,
+            433.335
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 418.586,
+          "settle_ps": [
+            455.968,
+            595.255
+          ],
+          "contamination_ps": [
+            363.841,
+            433.356
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 429.441,
+          "settle_ps": [
+            456.778,
+            595.173
+          ],
+          "contamination_ps": [
+            364.614,
+            433.29
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 440.097,
+          "settle_ps": [
+            457.954,
+            595.058
+          ],
+          "contamination_ps": [
+            365.154,
+            433.222
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 450.614,
+          "settle_ps": [
+            459.308,
+            594.94
+          ],
+          "contamination_ps": [
+            365.554,
+            433.139
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 471.084,
+          "settle_ps": [
+            461.968,
+            594.87
+          ],
+          "contamination_ps": [
+            365.955,
+            433.006
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 496.351,
+          "settle_ps": [
+            464.51,
+            594.746
+          ],
+          "contamination_ps": [
+            366.097,
+            432.957
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 535.788,
+          "settle_ps": [
+            465.697,
+            594.372
+          ],
+          "contamination_ps": [
+            366.16,
+            432.865
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1848.306,
+          "settle_ps": [
+            501.339,
+            585.324
+          ],
+          "contamination_ps": [
+            353.63,
+            423.328
+          ]
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1862.838,
+          "settle_ps": [
+            469.046,
+            593.838
+          ],
+          "contamination_ps": [
+            356.676,
+            431.874
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1886.611,
+          "settle_ps": [
+            459.735,
+            594.137
+          ],
+          "contamination_ps": [
+            360.748,
+            432.156
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1909.877,
+          "settle_ps": [
+            457.134,
+            594.197
+          ],
+          "contamination_ps": [
+            364.074,
+            432.3
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1921.135,
+          "settle_ps": [
+            457.521,
+            594.117
+          ],
+          "contamination_ps": [
+            365.252,
+            432.267
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1931.937,
+          "settle_ps": [
+            458.116,
+            594.024
+          ],
+          "contamination_ps": [
+            365.962,
+            432.193
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1942.401,
+          "settle_ps": [
+            459.225,
+            594.014
+          ],
+          "contamination_ps": [
+            366.414,
+            432.084
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1952.82,
+          "settle_ps": [
+            460.465,
+            593.919
+          ],
+          "contamination_ps": [
+            366.739,
+            431.993
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1973.167,
+          "settle_ps": [
+            462.954,
+            593.825
+          ],
+          "contamination_ps": [
+            366.992,
+            431.858
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1998.497,
+          "settle_ps": [
+            465.437,
+            593.575
+          ],
+          "contamination_ps": [
+            367.072,
+            431.76
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2037.797,
+          "settle_ps": [
+            466.633,
+            593.185
+          ],
+          "contamination_ps": [
+            366.982,
+            431.626
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": false,
+      "mv": -25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "f655b0e7a99794056572b2e27c9f3c347f0b42731654ab7b7bfc41fa393b6975",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "min_dwell_ps": 360.296,
+          "settle_ps": [
+            431.302,
+            549.991
+          ],
+          "contamination_ps": [
+            330.287,
+            401.101
+          ]
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "min_dwell_ps": 384.212,
+          "settle_ps": [
+            425.066,
+            550.142
+          ],
+          "contamination_ps": [
+            334.354,
+            401.495
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 407.345,
+          "settle_ps": [
+            424.257,
+            550.008
+          ],
+          "contamination_ps": [
+            337.353,
+            401.647
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 428.96,
+          "settle_ps": [
+            425.84,
+            549.875
+          ],
+          "contamination_ps": [
+            338.836,
+            401.516
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 439.345,
+          "settle_ps": [
+            427.055,
+            549.842
+          ],
+          "contamination_ps": [
+            339.187,
+            401.438
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 449.666,
+          "settle_ps": [
+            428.299,
+            549.791
+          ],
+          "contamination_ps": [
+            339.458,
+            401.393
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 459.817,
+          "settle_ps": [
+            429.591,
+            549.785
+          ],
+          "contamination_ps": [
+            339.602,
+            401.321
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 469.988,
+          "settle_ps": [
+            430.714,
+            549.73
+          ],
+          "contamination_ps": [
+            339.719,
+            401.298
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 490.212,
+          "settle_ps": [
+            432.321,
+            549.546
+          ],
+          "contamination_ps": [
+            339.757,
+            401.262
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 515.465,
+          "settle_ps": [
+            432.931,
+            549.342
+          ],
+          "contamination_ps": [
+            339.806,
+            401.187
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 554.537,
+          "settle_ps": [
+            433.129,
+            549.229
+          ],
+          "contamination_ps": [
+            339.766,
+            401.1
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1316.568,
+          "settle_ps": [
+            539.322,
+            1114.02
+          ],
+          "contamination_ps": [
+            329.385,
+            399.332
+          ]
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1863.063,
+          "settle_ps": [
+            434.431,
+            548.715
+          ],
+          "contamination_ps": [
+            331.778,
+            400.115
+          ]
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1886.46,
+          "settle_ps": [
+            427.007,
+            549.141
+          ],
+          "contamination_ps": [
+            335.602,
+            400.592
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1909.237,
+          "settle_ps": [
+            425.628,
+            549.158
+          ],
+          "contamination_ps": [
+            338.395,
+            400.701
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1930.847,
+          "settle_ps": [
+            426.813,
+            548.962
+          ],
+          "contamination_ps": [
+            339.809,
+            400.552
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1941.133,
+          "settle_ps": [
+            427.976,
+            548.955
+          ],
+          "contamination_ps": [
+            340.088,
+            400.456
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1951.427,
+          "settle_ps": [
+            429.173,
+            548.888
+          ],
+          "contamination_ps": [
+            340.314,
+            400.389
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1961.754,
+          "settle_ps": [
+            430.49,
+            548.719
+          ],
+          "contamination_ps": [
+            340.473,
+            400.311
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1971.81,
+          "settle_ps": [
+            431.588,
+            548.722
+          ],
+          "contamination_ps": [
+            340.532,
+            400.248
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1992.059,
+          "settle_ps": [
+            433.161,
+            548.443
+          ],
+          "contamination_ps": [
+            340.502,
+            400.218
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2017.203,
+          "settle_ps": [
+            433.811,
+            548.287
+          ],
+          "contamination_ps": [
+            340.49,
+            400.121
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2056.328,
+          "settle_ps": [
+            433.851,
+            548.08
+          ],
+          "contamination_ps": [
+            340.407,
+            399.954
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": false,
+      "mv": 25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "a3561d9c84127b3efe0eda2bf2ea5826c9ba5b8210dd6f87eab31c977b7fbcd1",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "min_dwell_ps": 328.13,
+          "settle_ps": [
+            528.206,
+            647.315
+          ],
+          "contamination_ps": [
+            375.445,
+            468.311
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 352.421,
+          "settle_ps": [
+            501.932,
+            647.797
+          ],
+          "contamination_ps": [
+            380.219,
+            469.097
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 377.752,
+          "settle_ps": [
+            493.088,
+            647.81
+          ],
+          "contamination_ps": [
+            385.563,
+            469.274
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 390.23,
+          "settle_ps": [
+            491.273,
+            647.77
+          ],
+          "contamination_ps": [
+            388.0,
+            469.348
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 402.527,
+          "settle_ps": [
+            490.434,
+            647.671
+          ],
+          "contamination_ps": [
+            390.198,
+            469.415
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 414.357,
+          "settle_ps": [
+            490.645,
+            647.581
+          ],
+          "contamination_ps": [
+            391.938,
+            469.433
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 425.823,
+          "settle_ps": [
+            491.403,
+            647.439
+          ],
+          "contamination_ps": [
+            393.261,
+            469.446
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 447.638,
+          "settle_ps": [
+            493.84,
+            647.111
+          ],
+          "contamination_ps": [
+            394.749,
+            469.367
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 473.763,
+          "settle_ps": [
+            497.311,
+            646.836
+          ],
+          "contamination_ps": [
+            395.599,
+            469.177
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 513.343,
+          "settle_ps": [
+            501.837,
+            646.59
+          ],
+          "contamination_ps": [
+            395.933,
+            469.027
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1838.486,
+          "settle_ps": [
+            584.881,
+            643.012
+          ],
+          "contamination_ps": [
+            381.498,
+            465.419
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1858.59,
+          "settle_ps": [
+            511.19,
+            645.613
+          ],
+          "contamination_ps": [
+            384.203,
+            467.968
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1882.631,
+          "settle_ps": [
+            498.249,
+            645.811
+          ],
+          "contamination_ps": [
+            388.442,
+            468.09
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1894.727,
+          "settle_ps": [
+            495.211,
+            645.894
+          ],
+          "contamination_ps": [
+            390.621,
+            468.15
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1906.566,
+          "settle_ps": [
+            493.672,
+            645.919
+          ],
+          "contamination_ps": [
+            392.485,
+            468.184
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1918.226,
+          "settle_ps": [
+            493.127,
+            645.824
+          ],
+          "contamination_ps": [
+            394.05,
+            468.221
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1929.398,
+          "settle_ps": [
+            493.513,
+            645.86
+          ],
+          "contamination_ps": [
+            395.258,
+            468.193
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1950.777,
+          "settle_ps": [
+            495.493,
+            645.701
+          ],
+          "contamination_ps": [
+            396.478,
+            468.082
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1976.497,
+          "settle_ps": [
+            498.744,
+            645.556
+          ],
+          "contamination_ps": [
+            397.053,
+            467.855
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2015.837,
+          "settle_ps": [
+            503.045,
+            645.276
+          ],
+          "contamination_ps": [
+            397.113,
+            467.667
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": false,
+      "mv": -25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "57a738f90c553987e019730355e125b493a1d804766c772d7ec22f3fdc4f08a9",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 445.579,
+          "settle_ps": [
+            518.818,
+            549.0
+          ],
+          "contamination_ps": [
+            370.21,
+            400.679
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 480.87,
+          "settle_ps": [
+            506.346,
+            548.986
+          ],
+          "contamination_ps": [
+            376.342,
+            400.637
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 493.089,
+          "settle_ps": [
+            501.435,
+            548.978
+          ],
+          "contamination_ps": [
+            377.392,
+            400.572
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 505.163,
+          "settle_ps": [
+            498.45,
+            548.897
+          ],
+          "contamination_ps": [
+            378.059,
+            400.528
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 516.921,
+          "settle_ps": [
+            497.015,
+            548.885
+          ],
+          "contamination_ps": [
+            378.562,
+            400.468
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 528.33,
+          "settle_ps": [
+            496.379,
+            548.799
+          ],
+          "contamination_ps": [
+            378.956,
+            400.42
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 550.013,
+          "settle_ps": [
+            497.409,
+            548.597
+          ],
+          "contamination_ps": [
+            379.449,
+            400.408
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 575.774,
+          "settle_ps": [
+            500.525,
+            548.472
+          ],
+          "contamination_ps": [
+            379.758,
+            400.338
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 615.028,
+          "settle_ps": [
+            504.92,
+            548.335
+          ],
+          "contamination_ps": [
+            379.947,
+            400.222
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 256.759,
+          "settle_ps": [
+            497.057,
+            2191.379
+          ],
+          "contamination_ps": [
+            348.138,
+            391.43
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1947.152,
+          "settle_ps": [
+            540.808,
+            565.315
+          ],
+          "contamination_ps": [
+            386.901,
+            398.998
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1982.674,
+          "settle_ps": [
+            508.767,
+            548.083
+          ],
+          "contamination_ps": [
+            390.757,
+            399.655
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1994.928,
+          "settle_ps": [
+            503.268,
+            548.01
+          ],
+          "contamination_ps": [
+            392.294,
+            399.576
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2006.968,
+          "settle_ps": [
+            500.064,
+            547.977
+          ],
+          "contamination_ps": [
+            392.22,
+            399.48
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2018.855,
+          "settle_ps": [
+            498.28,
+            547.84
+          ],
+          "contamination_ps": [
+            392.203,
+            399.425
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2030.222,
+          "settle_ps": [
+            497.512,
+            547.753
+          ],
+          "contamination_ps": [
+            392.194,
+            399.359
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2051.931,
+          "settle_ps": [
+            498.412,
+            547.555
+          ],
+          "contamination_ps": [
+            392.151,
+            399.486
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2077.69,
+          "settle_ps": [
+            501.355,
+            547.402
+          ],
+          "contamination_ps": [
+            392.112,
+            400.093
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2117.007,
+          "settle_ps": [
+            505.808,
+            547.176
+          ],
+          "contamination_ps": [
+            392.041,
+            400.183
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": false,
+      "mv": 25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "aff8aed243a3c83a91d63d93b83d233629761cb2fcd42564f5eccbe42bb3d7e1",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "min_dwell_ps": 220.818,
+          "settle_ps": [
+            436.417,
+            630.625
+          ],
+          "contamination_ps": [
+            311.443,
+            454.984
+          ]
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "min_dwell_ps": 255.826,
+          "settle_ps": [
+            415.018,
+            646.54
+          ],
+          "contamination_ps": [
+            322.366,
+            467.664
+          ]
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "min_dwell_ps": 279.0,
+          "settle_ps": [
+            415.291,
+            648.675
+          ],
+          "contamination_ps": [
+            327.675,
+            469.334
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 302.252,
+          "settle_ps": [
+            417.894,
+            649.119
+          ],
+          "contamination_ps": [
+            331.371,
+            470.06
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 324.548,
+          "settle_ps": [
+            421.267,
+            649.076
+          ],
+          "contamination_ps": [
+            333.624,
+            470.299
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 335.394,
+          "settle_ps": [
+            422.851,
+            648.971
+          ],
+          "contamination_ps": [
+            334.365,
+            470.357
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 346.04,
+          "settle_ps": [
+            424.506,
+            648.894
+          ],
+          "contamination_ps": [
+            334.934,
+            470.449
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 356.594,
+          "settle_ps": [
+            425.87,
+            648.786
+          ],
+          "contamination_ps": [
+            335.38,
+            470.478
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 367.028,
+          "settle_ps": [
+            427.207,
+            648.663
+          ],
+          "contamination_ps": [
+            335.691,
+            470.517
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 387.764,
+          "settle_ps": [
+            428.783,
+            648.338
+          ],
+          "contamination_ps": [
+            336.102,
+            470.439
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 413.479,
+          "settle_ps": [
+            429.679,
+            647.951
+          ],
+          "contamination_ps": [
+            336.43,
+            470.237
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 452.938,
+          "settle_ps": [
+            429.935,
+            647.733
+          ],
+          "contamination_ps": [
+            336.672,
+            470.08
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1723.003,
+          "settle_ps": [
+            478.18,
+            641.823
+          ],
+          "contamination_ps": [
+            324.826,
+            461.872
+          ]
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1764.75,
+          "settle_ps": [
+            425.513,
+            644.923
+          ],
+          "contamination_ps": [
+            329.673,
+            466.675
+          ]
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1787.093,
+          "settle_ps": [
+            421.814,
+            646.259
+          ],
+          "contamination_ps": [
+            333.352,
+            468.3
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1809.119,
+          "settle_ps": [
+            422.362,
+            646.866
+          ],
+          "contamination_ps": [
+            335.985,
+            468.97
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1830.086,
+          "settle_ps": [
+            424.296,
+            647.047
+          ],
+          "contamination_ps": [
+            337.134,
+            469.133
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1840.316,
+          "settle_ps": [
+            425.684,
+            647.131
+          ],
+          "contamination_ps": [
+            337.447,
+            469.199
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1850.48,
+          "settle_ps": [
+            426.941,
+            647.113
+          ],
+          "contamination_ps": [
+            337.593,
+            469.261
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1860.594,
+          "settle_ps": [
+            428.028,
+            647.109
+          ],
+          "contamination_ps": [
+            337.703,
+            469.279
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1870.705,
+          "settle_ps": [
+            429.067,
+            647.097
+          ],
+          "contamination_ps": [
+            337.803,
+            469.278
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1890.843,
+          "settle_ps": [
+            430.434,
+            646.958
+          ],
+          "contamination_ps": [
+            337.8,
+            469.183
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1916.012,
+          "settle_ps": [
+            431.066,
+            646.711
+          ],
+          "contamination_ps": [
+            337.723,
+            468.94
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1955.233,
+          "settle_ps": [
+            431.137,
+            646.433
+          ],
+          "contamination_ps": [
+            337.666,
+            468.732
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": true,
+      "mv": 0,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "67de5f94145f2fa00042e61168f9a50fcf5f56ec05cd0667bd23767846285b26",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 368.874,
+          "settle_ps": [
+            618.682,
+            699.993
+          ],
+          "contamination_ps": [
+            428.867,
+            520.704
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 379.895,
+          "settle_ps": [
+            597.276,
+            700.716
+          ],
+          "contamination_ps": [
+            430.611,
+            521.335
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 391.691,
+          "settle_ps": [
+            584.335,
+            701.053
+          ],
+          "contamination_ps": [
+            432.744,
+            521.757
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 403.765,
+          "settle_ps": [
+            575.12,
+            701.264
+          ],
+          "contamination_ps": [
+            435.029,
+            522.014
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 416.095,
+          "settle_ps": [
+            568.458,
+            701.348
+          ],
+          "contamination_ps": [
+            437.443,
+            522.186
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 440.564,
+          "settle_ps": [
+            561.019,
+            701.433
+          ],
+          "contamination_ps": [
+            441.997,
+            522.388
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 469.936,
+          "settle_ps": [
+            558.946,
+            701.225
+          ],
+          "contamination_ps": [
+            446.161,
+            522.459
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 512.402,
+          "settle_ps": [
+            562.329,
+            700.298
+          ],
+          "contamination_ps": [
+            448.7,
+            521.815
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 796.103,
+          "settle_ps": [
+            685.973,
+            1831.859
+          ],
+          "contamination_ps": [
+            438.398,
+            509.753
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1878.559,
+          "settle_ps": [
+            666.643,
+            697.349
+          ],
+          "contamination_ps": [
+            435.908,
+            519.394
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1887.933,
+          "settle_ps": [
+            617.502,
+            698.348
+          ],
+          "contamination_ps": [
+            436.281,
+            520.399
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1898.465,
+          "settle_ps": [
+            597.173,
+            698.86
+          ],
+          "contamination_ps": [
+            437.326,
+            520.814
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1909.663,
+          "settle_ps": [
+            584.231,
+            699.173
+          ],
+          "contamination_ps": [
+            438.836,
+            521.025
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1921.168,
+          "settle_ps": [
+            575.175,
+            699.403
+          ],
+          "contamination_ps": [
+            440.572,
+            521.183
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1944.6,
+          "settle_ps": [
+            564.799,
+            699.711
+          ],
+          "contamination_ps": [
+            444.311,
+            521.367
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1973.063,
+          "settle_ps": [
+            560.937,
+            699.764
+          ],
+          "contamination_ps": [
+            447.827,
+            521.37
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2014.51,
+          "settle_ps": [
+            563.387,
+            699.196
+          ],
+          "contamination_ps": [
+            449.705,
+            520.687
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": true,
+      "mv": -25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "d740f7a7735934b0f4ea5dc7620395fe6427b9c9bd79131820dc9dca06eeb4ba",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "min_dwell_ps": 263.459,
+          "settle_ps": [
+            557.531,
+            848.139
+          ],
+          "contamination_ps": [
+            392.867,
+            471.972
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 374.265,
+          "settle_ps": [
+            561.635,
+            646.155
+          ],
+          "contamination_ps": [
+            400.42,
+            481.884
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 397.233,
+          "settle_ps": [
+            536.45,
+            646.769
+          ],
+          "contamination_ps": [
+            404.001,
+            482.602
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 409.139,
+          "settle_ps": [
+            529.425,
+            646.954
+          ],
+          "contamination_ps": [
+            406.092,
+            482.837
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 421.113,
+          "settle_ps": [
+            524.695,
+            647.025
+          ],
+          "contamination_ps": [
+            408.138,
+            482.993
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 433.01,
+          "settle_ps": [
+            521.789,
+            647.107
+          ],
+          "contamination_ps": [
+            410.118,
+            483.13
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 444.734,
+          "settle_ps": [
+            520.27,
+            647.063
+          ],
+          "contamination_ps": [
+            411.797,
+            483.222
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 467.461,
+          "settle_ps": [
+            519.88,
+            646.745
+          ],
+          "contamination_ps": [
+            414.206,
+            483.119
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 494.181,
+          "settle_ps": [
+            521.883,
+            646.275
+          ],
+          "contamination_ps": [
+            415.456,
+            482.668
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 534.602,
+          "settle_ps": [
+            526.539,
+            645.49
+          ],
+          "contamination_ps": [
+            416.092,
+            482.349
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1630.489,
+          "settle_ps": [
+            635.812,
+            941.992
+          ],
+          "contamination_ps": [
+            405.326,
+            472.748
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1879.968,
+          "settle_ps": [
+            576.865,
+            644.336
+          ],
+          "contamination_ps": [
+            404.304,
+            481.047
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1901.167,
+          "settle_ps": [
+            542.361,
+            645.247
+          ],
+          "contamination_ps": [
+            406.414,
+            481.783
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1912.564,
+          "settle_ps": [
+            533.629,
+            645.515
+          ],
+          "contamination_ps": [
+            408.079,
+            481.943
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1924.095,
+          "settle_ps": [
+            527.733,
+            645.735
+          ],
+          "contamination_ps": [
+            409.83,
+            482.105
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1935.758,
+          "settle_ps": [
+            523.987,
+            645.779
+          ],
+          "contamination_ps": [
+            411.537,
+            482.234
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1947.088,
+          "settle_ps": [
+            521.92,
+            645.907
+          ],
+          "contamination_ps": [
+            412.996,
+            482.289
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1969.387,
+          "settle_ps": [
+            520.966,
+            645.728
+          ],
+          "contamination_ps": [
+            415.114,
+            482.171
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1995.724,
+          "settle_ps": [
+            522.472,
+            645.348
+          ],
+          "contamination_ps": [
+            416.072,
+            481.696
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2035.829,
+          "settle_ps": [
+            526.863,
+            644.554
+          ],
+          "contamination_ps": [
+            416.383,
+            481.364
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": true,
+      "mv": 25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "0fe0f4130643895e48223fc7121c9481f4d78b45d186eae35c1f5cda4b8bf05d",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 179.312,
+          "settle_ps": [
+            630.617,
+            1602.642
+          ],
+          "contamination_ps": [
+            425.787,
+            561.864
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 361.296,
+          "settle_ps": [
+            685.107,
+            860.808
+          ],
+          "contamination_ps": [
+            459.491,
+            564.454
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 370.996,
+          "settle_ps": [
+            663.445,
+            760.267
+          ],
+          "contamination_ps": [
+            461.263,
+            565.383
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 381.627,
+          "settle_ps": [
+            643.429,
+            761.835
+          ],
+          "contamination_ps": [
+            463.463,
+            566.072
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 404.951,
+          "settle_ps": [
+            621.306,
+            763.701
+          ],
+          "contamination_ps": [
+            468.652,
+            566.884
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 436.223,
+          "settle_ps": [
+            607.568,
+            764.176
+          ],
+          "contamination_ps": [
+            475.398,
+            567.206
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 483.412,
+          "settle_ps": [
+            603.327,
+            763.747
+          ],
+          "contamination_ps": [
+            483.159,
+            567.239
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 316.439,
+          "settle_ps": [
+            666.772,
+            2303.833
+          ],
+          "contamination_ps": [
+            470.272,
+            559.184
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1636.333,
+          "settle_ps": [
+            750.005,
+            1078.527
+          ],
+          "contamination_ps": [
+            472.468,
+            562.404
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1882.572,
+          "settle_ps": [
+            745.925,
+            759.348
+          ],
+          "contamination_ps": [
+            471.921,
+            564.217
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1892.187,
+          "settle_ps": [
+            676.762,
+            760.108
+          ],
+          "contamination_ps": [
+            472.295,
+            565.005
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1913.861,
+          "settle_ps": [
+            637.082,
+            761.006
+          ],
+          "contamination_ps": [
+            474.867,
+            565.774
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1943.183,
+          "settle_ps": [
+            615.428,
+            761.56
+          ],
+          "contamination_ps": [
+            479.744,
+            566.032
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1988.179,
+          "settle_ps": [
+            606.457,
+            761.812
+          ],
+          "contamination_ps": [
+            485.991,
+            565.979
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": true,
+      "mv": -25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "4f0ab65f8cfa3e4b72d2583fa98598abd6dbaa67faa70dcb4cac5d425d7f9fe9",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 56.337,
+          "settle_ps": [
+            524.062,
+            1031.387
+          ],
+          "contamination_ps": [
+            343.127,
+            482.359
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 480.739,
+          "settle_ps": [
+            603.736,
+            661.973
+          ],
+          "contamination_ps": [
+            440.277,
+            482.336
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 550.364,
+          "settle_ps": [
+            614.38,
+            645.303
+          ],
+          "contamination_ps": [
+            451.208,
+            481.925
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 607.093,
+          "settle_ps": [
+            610.693,
+            644.599
+          ],
+          "contamination_ps": [
+            456.318,
+            487.83
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1525.839,
+          "settle_ps": [
+            637.354,
+            1128.183
+          ],
+          "contamination_ps": [
+            474.016,
+            479.758
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2007.448,
+          "settle_ps": [
+            637.579,
+            666.69
+          ],
+          "contamination_ps": [
+            474.138,
+            481.25
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2062.422,
+          "settle_ps": [
+            628.026,
+            644.393
+          ],
+          "contamination_ps": [
+            473.761,
+            481.815
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2108.761,
+          "settle_ps": [
+            611.674,
+            643.575
+          ],
+          "contamination_ps": [
+            473.638,
+            488.336
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense",
+      "layout": true,
+      "mv": 25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "596040dce52e76b80ac299257412e18c0151d88d938f6ebe9c6e77b290c6e97e",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "min_dwell_ps": 217.971,
+          "settle_ps": [
+            561.736,
+            729.025
+          ],
+          "contamination_ps": [
+            366.996,
+            552.368
+          ]
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "min_dwell_ps": 240.32,
+          "settle_ps": [
+            530.288,
+            735.533
+          ],
+          "contamination_ps": [
+            375.854,
+            558.036
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 261.51,
+          "settle_ps": [
+            515.288,
+            742.759
+          ],
+          "contamination_ps": [
+            384.27,
+            560.227
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 280.39,
+          "settle_ps": [
+            508.263,
+            750.994
+          ],
+          "contamination_ps": [
+            391.384,
+            562.863
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 290.026,
+          "settle_ps": [
+            507.002,
+            754.62
+          ],
+          "contamination_ps": [
+            394.645,
+            564.036
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 299.906,
+          "settle_ps": [
+            506.703,
+            757.623
+          ],
+          "contamination_ps": [
+            397.528,
+            565.063
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 310.111,
+          "settle_ps": [
+            507.317,
+            760.081
+          ],
+          "contamination_ps": [
+            400.192,
+            565.943
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 320.5,
+          "settle_ps": [
+            508.415,
+            761.932
+          ],
+          "contamination_ps": [
+            402.432,
+            566.663
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 341.459,
+          "settle_ps": [
+            511.46,
+            764.425
+          ],
+          "contamination_ps": [
+            405.885,
+            567.555
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 368.443,
+          "settle_ps": [
+            515.806,
+            765.316
+          ],
+          "contamination_ps": [
+            408.759,
+            567.967
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 410.298,
+          "settle_ps": [
+            522.263,
+            764.981
+          ],
+          "contamination_ps": [
+            411.279,
+            568.1
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1620.405,
+          "settle_ps": [
+            746.228,
+            1008.251
+          ],
+          "contamination_ps": [
+            404.458,
+            548.656
+          ]
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1747.602,
+          "settle_ps": [
+            593.602,
+            753.3
+          ],
+          "contamination_ps": [
+            400.903,
+            556.631
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1766.695,
+          "settle_ps": [
+            548.942,
+            754.85
+          ],
+          "contamination_ps": [
+            401.545,
+            558.974
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1787.162,
+          "settle_ps": [
+            528.638,
+            757.212
+          ],
+          "contamination_ps": [
+            404.374,
+            561.735
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1797.859,
+          "settle_ps": [
+            523.063,
+            758.299
+          ],
+          "contamination_ps": [
+            406.158,
+            562.924
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1808.556,
+          "settle_ps": [
+            519.737,
+            759.344
+          ],
+          "contamination_ps": [
+            407.899,
+            564.018
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1819.371,
+          "settle_ps": [
+            517.918,
+            760.204
+          ],
+          "contamination_ps": [
+            409.575,
+            564.9
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1830.053,
+          "settle_ps": [
+            517.267,
+            760.963
+          ],
+          "contamination_ps": [
+            411.016,
+            565.617
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1850.923,
+          "settle_ps": [
+            517.742,
+            761.977
+          ],
+          "contamination_ps": [
+            412.901,
+            566.475
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1876.094,
+          "settle_ps": [
+            520.245,
+            762.68
+          ],
+          "contamination_ps": [
+            413.774,
+            566.824
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1914.975,
+          "settle_ps": [
+            524.76,
+            763.002
+          ],
+          "contamination_ps": [
+            413.977,
+            566.87
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": 0,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "7bdcd3880ddf7ea54ab339a43edf684c0e4fb23ef41b26f7a68adaf897fda0e1",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            391.185
+          ],
+          "min_dwell_ps": 1853.776,
+          "settle_ps": [
+            440.238,
+            594.385
+          ],
+          "contamination_ps": [
+            348.16,
+            431.885
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            391.185
+          ],
+          "min_dwell_ps": 1878.594,
+          "settle_ps": [
+            442.174,
+            593.594
+          ],
+          "contamination_ps": [
+            352.188,
+            430.991
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            391.185
+          ],
+          "min_dwell_ps": 1901.378,
+          "settle_ps": [
+            445.242,
+            593.518
+          ],
+          "contamination_ps": [
+            354.897,
+            430.965
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            391.185
+          ],
+          "min_dwell_ps": 1912.193,
+          "settle_ps": [
+            446.772,
+            593.41
+          ],
+          "contamination_ps": [
+            355.604,
+            430.844
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1933.133,
+          "settle_ps": [
+            449.958,
+            593.25
+          ],
+          "contamination_ps": [
+            356.383,
+            430.688
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1988.979,
+          "settle_ps": [
+            455.627,
+            592.694
+          ],
+          "contamination_ps": [
+            356.674,
+            430.413
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 2028.238,
+          "settle_ps": [
+            456.287,
+            592.302
+          ],
+          "contamination_ps": [
+            356.54,
+            430.182
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            403.325
+          ],
+          "min_dwell_ps": 2124.703,
+          "settle_ps": [
+            456.157,
+            591.781
+          ],
+          "contamination_ps": [
+            356.484,
+            429.722
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            409.395
+          ],
+          "min_dwell_ps": 2215.365,
+          "settle_ps": [
+            456.249,
+            591.101
+          ],
+          "contamination_ps": [
+            356.466,
+            429.046
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": 0,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "7c42a7fc0b4eb75d74c7a3b4c3100cb0d55901e26cdafe14954e9414557c7485",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            366.905,
+            391.185
+          ],
+          "min_dwell_ps": 1319.791,
+          "settle_ps": [
+            446.708,
+            585.758
+          ],
+          "contamination_ps": [
+            355.548,
+            423.278
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1332.286,
+          "settle_ps": [
+            449.885,
+            594.04
+          ],
+          "contamination_ps": [
+            356.327,
+            431.461
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1388.081,
+          "settle_ps": [
+            455.546,
+            593.534
+          ],
+          "contamination_ps": [
+            356.615,
+            431.221
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1427.292,
+          "settle_ps": [
+            456.2,
+            593.19
+          ],
+          "contamination_ps": [
+            356.482,
+            431.082
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            366.905,
+            403.325
+          ],
+          "min_dwell_ps": 1523.62,
+          "settle_ps": [
+            456.073,
+            592.805
+          ],
+          "contamination_ps": [
+            356.425,
+            430.728
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            366.905,
+            409.395
+          ],
+          "min_dwell_ps": 1614.02,
+          "settle_ps": [
+            456.157,
+            592.389
+          ],
+          "contamination_ps": [
+            356.409,
+            430.346
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": -25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "ad983ea6a2439dbb88f3ddb052ef6a5838b0ac2f88be33637750970d30cf583e",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            366.905
+          ],
+          "min_dwell_ps": 1878.588,
+          "settle_ps": [
+            412.178,
+            548.633
+          ],
+          "contamination_ps": [
+            327.221,
+            399.523
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            366.905
+          ],
+          "min_dwell_ps": 1901.66,
+          "settle_ps": [
+            415.032,
+            547.609
+          ],
+          "contamination_ps": [
+            329.269,
+            398.635
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            366.905
+          ],
+          "min_dwell_ps": 1922.655,
+          "settle_ps": [
+            417.806,
+            547.47
+          ],
+          "contamination_ps": [
+            330.125,
+            398.463
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            372.975
+          ],
+          "min_dwell_ps": 1933.069,
+          "settle_ps": [
+            419.194,
+            547.282
+          ],
+          "contamination_ps": [
+            330.351,
+            398.328
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            372.975
+          ],
+          "min_dwell_ps": 1953.417,
+          "settle_ps": [
+            421.664,
+            547.153
+          ],
+          "contamination_ps": [
+            330.57,
+            398.239
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            372.975
+          ],
+          "min_dwell_ps": 2008.735,
+          "settle_ps": [
+            423.745,
+            546.75
+          ],
+          "contamination_ps": [
+            330.485,
+            398.074
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            348.695,
+            379.045
+          ],
+          "min_dwell_ps": 2047.995,
+          "settle_ps": [
+            423.786,
+            546.394
+          ],
+          "contamination_ps": [
+            330.389,
+            397.775
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            348.695,
+            379.045
+          ],
+          "min_dwell_ps": 2144.373,
+          "settle_ps": [
+            423.766,
+            545.997
+          ],
+          "contamination_ps": [
+            330.37,
+            397.41
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            348.695,
+            379.045
+          ],
+          "min_dwell_ps": 2234.994,
+          "settle_ps": [
+            423.654,
+            545.413
+          ],
+          "contamination_ps": [
+            330.407,
+            396.852
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": -25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "3f195dfa1b99748008b3c74cb4f001520fbb9848c690e5a7f1cf5ccbc952b30c",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            372.975
+          ],
+          "min_dwell_ps": 1340.556,
+          "settle_ps": [
+            419.125,
+            539.746
+          ],
+          "contamination_ps": [
+            330.302,
+            390.864
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            372.975
+          ],
+          "min_dwell_ps": 1352.689,
+          "settle_ps": [
+            421.591,
+            547.828
+          ],
+          "contamination_ps": [
+            330.517,
+            398.929
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            372.975
+          ],
+          "min_dwell_ps": 1407.964,
+          "settle_ps": [
+            423.663,
+            547.469
+          ],
+          "contamination_ps": [
+            330.433,
+            398.797
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            348.695,
+            379.045
+          ],
+          "min_dwell_ps": 1447.112,
+          "settle_ps": [
+            423.706,
+            547.224
+          ],
+          "contamination_ps": [
+            330.336,
+            398.586
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            348.695,
+            379.045
+          ],
+          "min_dwell_ps": 1543.413,
+          "settle_ps": [
+            423.683,
+            546.907
+          ],
+          "contamination_ps": [
+            330.32,
+            398.321
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            348.695,
+            379.045
+          ],
+          "min_dwell_ps": 1633.752,
+          "settle_ps": [
+            423.577,
+            546.603
+          ],
+          "contamination_ps": [
+            330.355,
+            398.021
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": 25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "d4016f47a62e1d77b4d8b164f6706680255a41139a3266b739b9cc7bfaa8cc41",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            391.185,
+            415.465
+          ],
+          "min_dwell_ps": 1823.59,
+          "settle_ps": [
+            475.677,
+            646.69
+          ],
+          "contamination_ps": [
+            370.279,
+            468.65
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            391.185,
+            415.465
+          ],
+          "min_dwell_ps": 1849.037,
+          "settle_ps": [
+            473.934,
+            646.114
+          ],
+          "contamination_ps": [
+            375.151,
+            467.886
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            391.185,
+            421.535
+          ],
+          "min_dwell_ps": 1873.628,
+          "settle_ps": [
+            475.642,
+            646.113
+          ],
+          "contamination_ps": [
+            379.742,
+            467.729
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            391.185,
+            421.535
+          ],
+          "min_dwell_ps": 1885.519,
+          "settle_ps": [
+            477.207,
+            646.143
+          ],
+          "contamination_ps": [
+            381.662,
+            467.683
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            391.185,
+            421.535
+          ],
+          "min_dwell_ps": 1908.415,
+          "settle_ps": [
+            480.481,
+            646.003
+          ],
+          "contamination_ps": [
+            384.417,
+            467.639
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            391.185,
+            427.605
+          ],
+          "min_dwell_ps": 1965.584,
+          "settle_ps": [
+            489.252,
+            645.618
+          ],
+          "contamination_ps": [
+            386.202,
+            467.259
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            391.185,
+            427.605
+          ],
+          "min_dwell_ps": 2005.036,
+          "settle_ps": [
+            492.557,
+            645.107
+          ],
+          "contamination_ps": [
+            386.144,
+            466.948
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            397.255,
+            433.675
+          ],
+          "min_dwell_ps": 2101.631,
+          "settle_ps": [
+            492.941,
+            644.354
+          ],
+          "contamination_ps": [
+            385.985,
+            466.499
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            397.255,
+            433.675
+          ],
+          "min_dwell_ps": 2192.451,
+          "settle_ps": [
+            492.915,
+            643.567
+          ],
+          "contamination_ps": [
+            386.018,
+            465.754
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": 25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "c0aaff18c301517bc1799252c9843ccd89e2eaf81c552529da832e45b24c3203",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            391.185,
+            421.535
+          ],
+          "min_dwell_ps": 1293.134,
+          "settle_ps": [
+            477.13,
+            638.476
+          ],
+          "contamination_ps": [
+            381.61,
+            460.154
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            391.185,
+            421.535
+          ],
+          "min_dwell_ps": 1307.44,
+          "settle_ps": [
+            480.397,
+            646.918
+          ],
+          "contamination_ps": [
+            384.358,
+            468.489
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            391.185,
+            427.605
+          ],
+          "min_dwell_ps": 1364.619,
+          "settle_ps": [
+            489.158,
+            646.517
+          ],
+          "contamination_ps": [
+            386.136,
+            468.161
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            391.185,
+            427.605
+          ],
+          "min_dwell_ps": 1403.922,
+          "settle_ps": [
+            492.456,
+            646.153
+          ],
+          "contamination_ps": [
+            386.075,
+            467.961
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            397.255,
+            433.675
+          ],
+          "min_dwell_ps": 1500.406,
+          "settle_ps": [
+            492.829,
+            645.512
+          ],
+          "contamination_ps": [
+            385.917,
+            467.614
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            397.255,
+            433.675
+          ],
+          "min_dwell_ps": 1590.826,
+          "settle_ps": [
+            492.817,
+            645.127
+          ],
+          "contamination_ps": [
+            385.953,
+            467.245
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": -25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "cd28453ff0f1eab0f5e499d585d15b74d1b8745c27f2f1561d691b753bcfb14e",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            360.835,
+            391.185
+          ],
+          "min_dwell_ps": 1925.164,
+          "settle_ps": [
+            486.995,
+            547.64
+          ],
+          "contamination_ps": [
+            372.804,
+            398.589
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1950.807,
+          "settle_ps": [
+            480.389,
+            546.617
+          ],
+          "contamination_ps": [
+            377.424,
+            397.677
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1975.673,
+          "settle_ps": [
+            479.931,
+            546.47
+          ],
+          "contamination_ps": [
+            382.143,
+            397.481
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1987.865,
+          "settle_ps": [
+            480.637,
+            546.284
+          ],
+          "contamination_ps": [
+            384.149,
+            397.349
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 2011.026,
+          "settle_ps": [
+            483.427,
+            546.161
+          ],
+          "contamination_ps": [
+            387.187,
+            397.273
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            372.975,
+            397.255
+          ],
+          "min_dwell_ps": 2068.529,
+          "settle_ps": [
+            491.965,
+            545.755
+          ],
+          "contamination_ps": [
+            388.252,
+            397.113
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            372.975,
+            397.255
+          ],
+          "min_dwell_ps": 2107.814,
+          "settle_ps": [
+            495.616,
+            545.451
+          ],
+          "contamination_ps": [
+            388.148,
+            396.824
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            379.045,
+            397.255
+          ],
+          "min_dwell_ps": 2204.078,
+          "settle_ps": [
+            496.164,
+            545.019
+          ],
+          "contamination_ps": [
+            387.946,
+            396.429
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            379.045,
+            397.255
+          ],
+          "min_dwell_ps": 2294.648,
+          "settle_ps": [
+            496.023,
+            544.432
+          ],
+          "contamination_ps": [
+            387.815,
+            395.88
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": -25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "8340fd7a4061a8fadb02d2f7bad77ffedb5cf447f4898b79a378962e920bfedc",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1395.416,
+          "settle_ps": [
+            480.545,
+            538.681
+          ],
+          "contamination_ps": [
+            384.096,
+            389.795
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            366.905,
+            397.255
+          ],
+          "min_dwell_ps": 1410.27,
+          "settle_ps": [
+            483.353,
+            546.862
+          ],
+          "contamination_ps": [
+            386.884,
+            397.978
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            372.975,
+            397.255
+          ],
+          "min_dwell_ps": 1467.719,
+          "settle_ps": [
+            491.883,
+            546.498
+          ],
+          "contamination_ps": [
+            386.771,
+            397.843
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            372.975,
+            397.255
+          ],
+          "min_dwell_ps": 1506.946,
+          "settle_ps": [
+            495.515,
+            546.254
+          ],
+          "contamination_ps": [
+            386.649,
+            397.638
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            379.045,
+            397.255
+          ],
+          "min_dwell_ps": 1603.096,
+          "settle_ps": [
+            496.066,
+            545.936
+          ],
+          "contamination_ps": [
+            386.43,
+            397.347
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            379.045,
+            397.255
+          ],
+          "min_dwell_ps": 1693.373,
+          "settle_ps": [
+            495.918,
+            545.639
+          ],
+          "contamination_ps": [
+            386.346,
+            397.071
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": 25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "5bae89f58242eef74c8027c22719f49cffbd4f9ecef603bcbf822de126fbe6d1",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            336.555,
+            421.535
+          ],
+          "min_dwell_ps": 1776.932,
+          "settle_ps": [
+            409.339,
+            647.881
+          ],
+          "contamination_ps": [
+            324.813,
+            469.674
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            421.535
+          ],
+          "min_dwell_ps": 1799.356,
+          "settle_ps": [
+            412.513,
+            647.349
+          ],
+          "contamination_ps": [
+            326.705,
+            468.984
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            421.535
+          ],
+          "min_dwell_ps": 1820.118,
+          "settle_ps": [
+            415.589,
+            647.346
+          ],
+          "contamination_ps": [
+            327.464,
+            468.859
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            427.605
+          ],
+          "min_dwell_ps": 1830.28,
+          "settle_ps": [
+            416.948,
+            647.33
+          ],
+          "contamination_ps": [
+            327.61,
+            468.806
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            427.605
+          ],
+          "min_dwell_ps": 1850.583,
+          "settle_ps": [
+            419.086,
+            647.235
+          ],
+          "contamination_ps": [
+            327.818,
+            468.752
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            427.605
+          ],
+          "min_dwell_ps": 1905.895,
+          "settle_ps": [
+            421.094,
+            646.831
+          ],
+          "contamination_ps": [
+            327.726,
+            468.383
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            433.675
+          ],
+          "min_dwell_ps": 1945.316,
+          "settle_ps": [
+            420.976,
+            646.314
+          ],
+          "contamination_ps": [
+            327.63,
+            468.059
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            439.745
+          ],
+          "min_dwell_ps": 2042.081,
+          "settle_ps": [
+            420.904,
+            645.531
+          ],
+          "contamination_ps": [
+            327.612,
+            467.612
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            342.625,
+            439.745
+          ],
+          "min_dwell_ps": 2132.897,
+          "settle_ps": [
+            420.887,
+            644.756
+          ],
+          "contamination_ps": [
+            327.652,
+            466.875
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": false,
+      "mv": 25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "1631c424ea982b175a3e8d835d8e49e43aa3cd723b312a51ada6838c6a5b888a",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            427.605
+          ],
+          "min_dwell_ps": 1237.808,
+          "settle_ps": [
+            416.882,
+            639.75
+          ],
+          "contamination_ps": [
+            327.558,
+            461.319
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            427.605
+          ],
+          "min_dwell_ps": 1249.645,
+          "settle_ps": [
+            419.019,
+            648.12
+          ],
+          "contamination_ps": [
+            327.765,
+            469.599
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            427.605
+          ],
+          "min_dwell_ps": 1304.902,
+          "settle_ps": [
+            421.012,
+            647.772
+          ],
+          "contamination_ps": [
+            327.673,
+            469.283
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            433.675
+          ],
+          "min_dwell_ps": 1344.254,
+          "settle_ps": [
+            420.893,
+            647.325
+          ],
+          "contamination_ps": [
+            327.578,
+            469.067
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            439.745
+          ],
+          "min_dwell_ps": 1440.907,
+          "settle_ps": [
+            420.824,
+            646.652
+          ],
+          "contamination_ps": [
+            327.559,
+            468.723
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            342.625,
+            439.745
+          ],
+          "min_dwell_ps": 1531.33,
+          "settle_ps": [
+            420.805,
+            646.27
+          ],
+          "contamination_ps": [
+            327.599,
+            468.367
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": 0,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "6799b4a01eac7042bf2aa7f277b159599fdfa6a17568bccf8391e6c23a40fb9e",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            555.075,
+            561.145
+          ],
+          "min_dwell_ps": 1825.977,
+          "settle_ps": [
+            583.487,
+            690.7
+          ],
+          "contamination_ps": [
+            416.676,
+            512.798
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            555.075,
+            561.145
+          ],
+          "min_dwell_ps": 1845.975,
+          "settle_ps": [
+            557.719,
+            692.242
+          ],
+          "contamination_ps": [
+            418.217,
+            514.297
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            555.075,
+            561.145
+          ],
+          "min_dwell_ps": 1867.69,
+          "settle_ps": [
+            545.626,
+            693.685
+          ],
+          "contamination_ps": [
+            421.375,
+            515.577
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            555.075,
+            567.215
+          ],
+          "min_dwell_ps": 1879.266,
+          "settle_ps": [
+            542.641,
+            694.077
+          ],
+          "contamination_ps": [
+            423.343,
+            515.872
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            555.075,
+            567.215
+          ],
+          "min_dwell_ps": 1903.05,
+          "settle_ps": [
+            540.416,
+            694.463
+          ],
+          "contamination_ps": [
+            427.513,
+            516.063
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            555.075,
+            573.285
+          ],
+          "min_dwell_ps": 1966.032,
+          "settle_ps": [
+            545.408,
+            694.277
+          ],
+          "contamination_ps": [
+            435.309,
+            515.728
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            549.005,
+            573.285
+          ],
+          "min_dwell_ps": 2006.893,
+          "settle_ps": [
+            551.129,
+            693.358
+          ],
+          "contamination_ps": [
+            436.251,
+            514.837
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            549.005,
+            573.285
+          ],
+          "min_dwell_ps": 2104.477,
+          "settle_ps": [
+            557.978,
+            691.649
+          ],
+          "contamination_ps": [
+            436.126,
+            514.55
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            549.005,
+            579.355
+          ],
+          "min_dwell_ps": 2195.336,
+          "settle_ps": [
+            557.861,
+            690.72
+          ],
+          "contamination_ps": [
+            436.057,
+            513.91
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": 0,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "fcddf3be34d94dae31d0b86cd953408bd6f43714a1ccbb4fa0a3dca38407e875",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            555.075,
+            567.215
+          ],
+          "min_dwell_ps": 1283.444,
+          "settle_ps": [
+            542.516,
+            689.841
+          ],
+          "contamination_ps": [
+            423.285,
+            511.609
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            555.075,
+            567.215
+          ],
+          "min_dwell_ps": 1302.229,
+          "settle_ps": [
+            540.321,
+            695.225
+          ],
+          "contamination_ps": [
+            427.454,
+            516.797
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            555.075,
+            573.285
+          ],
+          "min_dwell_ps": 1365.202,
+          "settle_ps": [
+            545.324,
+            695.034
+          ],
+          "contamination_ps": [
+            435.236,
+            516.506
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            549.005,
+            573.285
+          ],
+          "min_dwell_ps": 1405.918,
+          "settle_ps": [
+            551.04,
+            694.257
+          ],
+          "contamination_ps": [
+            436.174,
+            515.704
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            549.005,
+            573.285
+          ],
+          "min_dwell_ps": 1503.405,
+          "settle_ps": [
+            557.887,
+            692.644
+          ],
+          "contamination_ps": [
+            436.049,
+            515.517
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            549.005,
+            579.355
+          ],
+          "min_dwell_ps": 1593.933,
+          "settle_ps": [
+            557.77,
+            692.049
+          ],
+          "contamination_ps": [
+            435.982,
+            515.256
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": -25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "548065c829ec98c9b98cc279d90c39227577bc73fd49a7dd784d02fdb4fd066e",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            524.725
+          ],
+          "min_dwell_ps": 1848.917,
+          "settle_ps": [
+            513.361,
+            639.401
+          ],
+          "contamination_ps": [
+            388.319,
+            476.0
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            524.725
+          ],
+          "min_dwell_ps": 1871.942,
+          "settle_ps": [
+            504.697,
+            639.68
+          ],
+          "contamination_ps": [
+            391.622,
+            476.129
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            530.795
+          ],
+          "min_dwell_ps": 1895.412,
+          "settle_ps": [
+            502.223,
+            640.088
+          ],
+          "contamination_ps": [
+            395.499,
+            476.435
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            530.795
+          ],
+          "min_dwell_ps": 1907.08,
+          "settle_ps": [
+            502.227,
+            640.251
+          ],
+          "contamination_ps": [
+            397.331,
+            476.416
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            530.795
+          ],
+          "min_dwell_ps": 1930.312,
+          "settle_ps": [
+            503.65,
+            640.198
+          ],
+          "contamination_ps": [
+            400.51,
+            476.432
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            512.585,
+            536.865
+          ],
+          "min_dwell_ps": 1989.025,
+          "settle_ps": [
+            510.732,
+            639.282
+          ],
+          "contamination_ps": [
+            403.307,
+            475.608
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            512.585,
+            536.865
+          ],
+          "min_dwell_ps": 2028.932,
+          "settle_ps": [
+            515.393,
+            638.436
+          ],
+          "contamination_ps": [
+            403.368,
+            475.304
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            512.585,
+            536.865
+          ],
+          "min_dwell_ps": 2125.851,
+          "settle_ps": [
+            517.169,
+            637.379
+          ],
+          "contamination_ps": [
+            403.23,
+            475.148
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            512.585,
+            542.935
+          ],
+          "min_dwell_ps": 2216.214,
+          "settle_ps": [
+            517.123,
+            637.007
+          ],
+          "contamination_ps": [
+            403.222,
+            474.567
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": -25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "83324c7bdef6812c23068881011b036af5b9f4f95739bf6bce2d894a5cab5851",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            518.655,
+            530.795
+          ],
+          "min_dwell_ps": 1311.519,
+          "settle_ps": [
+            502.146,
+            635.757
+          ],
+          "contamination_ps": [
+            397.277,
+            471.985
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            518.655,
+            530.795
+          ],
+          "min_dwell_ps": 1329.576,
+          "settle_ps": [
+            503.576,
+            640.874
+          ],
+          "contamination_ps": [
+            400.45,
+            477.069
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            512.585,
+            536.865
+          ],
+          "min_dwell_ps": 1388.302,
+          "settle_ps": [
+            510.658,
+            639.936
+          ],
+          "contamination_ps": [
+            403.238,
+            476.277
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            512.585,
+            536.865
+          ],
+          "min_dwell_ps": 1428.07,
+          "settle_ps": [
+            515.311,
+            639.23
+          ],
+          "contamination_ps": [
+            403.3,
+            476.077
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            512.585,
+            536.865
+          ],
+          "min_dwell_ps": 1524.91,
+          "settle_ps": [
+            517.079,
+            638.255
+          ],
+          "contamination_ps": [
+            403.164,
+            475.992
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            512.585,
+            542.935
+          ],
+          "min_dwell_ps": 1614.992,
+          "settle_ps": [
+            517.037,
+            638.161
+          ],
+          "contamination_ps": [
+            403.153,
+            475.703
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": 25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "431501937d0e303c2ff64cb85cace2ff28fde29a41687fb8abd8b97b45aedc1b",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            591.495,
+            603.635
+          ],
+          "min_dwell_ps": 1804.778,
+          "settle_ps": [
+            716.715,
+            747.597
+          ],
+          "contamination_ps": [
+            452.376,
+            552.308
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            597.565,
+            603.635
+          ],
+          "min_dwell_ps": 1820.099,
+          "settle_ps": [
+            650.151,
+            750.493
+          ],
+          "contamination_ps": [
+            450.593,
+            555.306
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            597.565,
+            603.635
+          ],
+          "min_dwell_ps": 1838.311,
+          "settle_ps": [
+            613.855,
+            753.345
+          ],
+          "contamination_ps": [
+            451.656,
+            558.179
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            597.565,
+            603.635
+          ],
+          "min_dwell_ps": 1848.53,
+          "settle_ps": [
+            602.763,
+            754.373
+          ],
+          "contamination_ps": [
+            452.903,
+            559.242
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            597.565,
+            609.705
+          ],
+          "min_dwell_ps": 1870.429,
+          "settle_ps": [
+            589.849,
+            755.964
+          ],
+          "contamination_ps": [
+            456.393,
+            560.711
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            597.565,
+            615.775
+          ],
+          "min_dwell_ps": 1935.941,
+          "settle_ps": [
+            584.712,
+            757.182
+          ],
+          "contamination_ps": [
+            468.123,
+            561.243
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            597.565,
+            615.775
+          ],
+          "min_dwell_ps": 1980.089,
+          "settle_ps": [
+            590.21,
+            756.626
+          ],
+          "contamination_ps": [
+            472.716,
+            560.598
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            585.425,
+            615.775
+          ],
+          "min_dwell_ps": 2078.988,
+          "settle_ps": [
+            603.176,
+            754.515
+          ],
+          "contamination_ps": [
+            473.502,
+            559.482
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            591.495,
+            615.775
+          ],
+          "min_dwell_ps": 2170.481,
+          "settle_ps": [
+            604.346,
+            752.914
+          ],
+          "contamination_ps": [
+            473.395,
+            558.823
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": 25,
+      "bias": false,
+      "step_ps": 6.07,
+      "deck_sha256": "f251faab4c3eb51e331414df8b8e447cd9b3925ea573060dc2d0c17b56fe6c52",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            597.565,
+            603.635
+          ],
+          "min_dwell_ps": 1252.251,
+          "settle_ps": [
+            602.523,
+            750.576
+          ],
+          "contamination_ps": [
+            452.826,
+            555.396
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            597.565,
+            609.705
+          ],
+          "min_dwell_ps": 1269.545,
+          "settle_ps": [
+            589.697,
+            756.779
+          ],
+          "contamination_ps": [
+            456.324,
+            561.494
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            597.565,
+            615.775
+          ],
+          "min_dwell_ps": 1334.988,
+          "settle_ps": [
+            584.624,
+            758.067
+          ],
+          "contamination_ps": [
+            468.055,
+            562.096
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            597.565,
+            615.775
+          ],
+          "min_dwell_ps": 1379.03,
+          "settle_ps": [
+            590.119,
+            757.606
+          ],
+          "contamination_ps": [
+            472.636,
+            561.622
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            585.425,
+            615.775
+          ],
+          "min_dwell_ps": 1477.784,
+          "settle_ps": [
+            603.075,
+            755.632
+          ],
+          "contamination_ps": [
+            473.416,
+            560.587
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            591.495,
+            615.775
+          ],
+          "min_dwell_ps": 1568.831,
+          "settle_ps": [
+            604.239,
+            754.477
+          ],
+          "contamination_ps": [
+            473.308,
+            560.348
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": -25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "205cba471860bdbddaa06af8f0c30b305f67db5fb0910ad5b02c42c82796b73c",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            542.935,
+            597.565
+          ],
+          "min_dwell_ps": 675.495,
+          "settle_ps": [
+            623.056,
+            1884.379
+          ],
+          "contamination_ps": [
+            459.841,
+            475.445
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            530.795,
+            597.565
+          ],
+          "min_dwell_ps": 1863.144,
+          "settle_ps": [
+            629.969,
+            723.423
+          ],
+          "contamination_ps": [
+            456.305,
+            475.039
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            524.725,
+            597.565
+          ],
+          "min_dwell_ps": 1956.258,
+          "settle_ps": [
+            630.386,
+            650.101
+          ],
+          "contamination_ps": [
+            455.535,
+            475.724
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            524.725,
+            597.565
+          ],
+          "min_dwell_ps": 1966.783,
+          "settle_ps": [
+            630.462,
+            639.35
+          ],
+          "contamination_ps": [
+            456.133,
+            475.703
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            524.725,
+            597.565
+          ],
+          "min_dwell_ps": 1989.571,
+          "settle_ps": [
+            606.179,
+            639.278
+          ],
+          "contamination_ps": [
+            458.849,
+            475.678
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            530.795,
+            591.495
+          ],
+          "min_dwell_ps": 2056.899,
+          "settle_ps": [
+            589.295,
+            638.371
+          ],
+          "contamination_ps": [
+            466.168,
+            474.862
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            536.865,
+            591.495
+          ],
+          "min_dwell_ps": 2101.774,
+          "settle_ps": [
+            592.975,
+            637.504
+          ],
+          "contamination_ps": [
+            466.136,
+            475.278
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            536.865,
+            591.495
+          ],
+          "min_dwell_ps": 2199.617,
+          "settle_ps": [
+            605.842,
+            636.622
+          ],
+          "contamination_ps": [
+            466.068,
+            476.239
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            530.795,
+            591.495
+          ],
+          "min_dwell_ps": 2289.858,
+          "settle_ps": [
+            607.118,
+            636.224
+          ],
+          "contamination_ps": [
+            465.987,
+            476.082
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": -25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "ed429d717ced349a51fc37ad1c5abc78f349e72332a68f88bc28eb5b6d9f2f90",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            524.725,
+            597.565
+          ],
+          "min_dwell_ps": 1371.226,
+          "settle_ps": [
+            628.87,
+            634.828
+          ],
+          "contamination_ps": [
+            456.054,
+            471.213
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            524.725,
+            597.565
+          ],
+          "min_dwell_ps": 1388.865,
+          "settle_ps": [
+            605.957,
+            639.913
+          ],
+          "contamination_ps": [
+            458.778,
+            476.321
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            530.795,
+            591.495
+          ],
+          "min_dwell_ps": 1456.161,
+          "settle_ps": [
+            589.192,
+            639.043
+          ],
+          "contamination_ps": [
+            464.535,
+            475.532
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            536.865,
+            591.495
+          ],
+          "min_dwell_ps": 1500.874,
+          "settle_ps": [
+            592.889,
+            638.321
+          ],
+          "contamination_ps": [
+            464.523,
+            475.334
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            536.865,
+            591.495
+          ],
+          "min_dwell_ps": 1598.696,
+          "settle_ps": [
+            605.735,
+            637.455
+          ],
+          "contamination_ps": [
+            464.433,
+            476.15
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            530.795,
+            591.495
+          ],
+          "min_dwell_ps": 1688.579,
+          "settle_ps": [
+            607.007,
+            637.415
+          ],
+          "contamination_ps": [
+            464.352,
+            475.995
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": 25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "ea49d636934b924e1978d5748ea7a05531b48b796a1e6bb27c8347721608bf3d",
+      "rows": [
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 300,
+          "reject": "latch inputs did not recover"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            603.635
+          ],
+          "min_dwell_ps": 1737.42,
+          "settle_ps": [
+            501.519,
+            748.542
+          ],
+          "contamination_ps": [
+            385.962,
+            552.696
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            609.705
+          ],
+          "min_dwell_ps": 1758.334,
+          "settle_ps": [
+            497.844,
+            751.304
+          ],
+          "contamination_ps": [
+            389.638,
+            555.689
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            609.705
+          ],
+          "min_dwell_ps": 1779.449,
+          "settle_ps": [
+            497.796,
+            754.121
+          ],
+          "contamination_ps": [
+            393.57,
+            558.633
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            609.705
+          ],
+          "min_dwell_ps": 1790.23,
+          "settle_ps": [
+            498.334,
+            755.186
+          ],
+          "contamination_ps": [
+            395.417,
+            559.72
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            615.775
+          ],
+          "min_dwell_ps": 1811.568,
+          "settle_ps": [
+            500.668,
+            756.836
+          ],
+          "contamination_ps": [
+            398.404,
+            561.301
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            615.775
+          ],
+          "min_dwell_ps": 1867.653,
+          "settle_ps": [
+            508.552,
+            758.249
+          ],
+          "contamination_ps": [
+            400.902,
+            562.05
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            518.655,
+            615.775
+          ],
+          "min_dwell_ps": 1907.223,
+          "settle_ps": [
+            513.03,
+            757.732
+          ],
+          "contamination_ps": [
+            400.955,
+            561.501
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            512.585,
+            615.775
+          ],
+          "min_dwell_ps": 2005.244,
+          "settle_ps": [
+            514.718,
+            755.571
+          ],
+          "contamination_ps": [
+            400.816,
+            560.314
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1800,
+          "recovery_ps": [
+            512.585,
+            621.845
+          ],
+          "min_dwell_ps": 2096.974,
+          "settle_ps": [
+            514.587,
+            753.814
+          ],
+          "contamination_ps": [
+            400.788,
+            559.653
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx_sense2",
+      "layout": true,
+      "mv": 25,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "00c17bfbc32233323ac610257372a827c40bfefc80d61f501d8f4b1975cfc498",
+      "rows": [
+        {
+          "width_ps": 350,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            518.655,
+            609.705
+          ],
+          "min_dwell_ps": 1193.949,
+          "settle_ps": [
+            498.265,
+            751.413
+          ],
+          "contamination_ps": [
+            395.362,
+            555.946
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            518.655,
+            615.775
+          ],
+          "min_dwell_ps": 1210.709,
+          "settle_ps": [
+            500.587,
+            757.635
+          ],
+          "contamination_ps": [
+            398.344,
+            562.075
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            518.655,
+            615.775
+          ],
+          "min_dwell_ps": 1266.733,
+          "settle_ps": [
+            508.478,
+            759.101
+          ],
+          "contamination_ps": [
+            400.835,
+            562.892
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            518.655,
+            615.775
+          ],
+          "min_dwell_ps": 1306.135,
+          "settle_ps": [
+            512.956,
+            758.749
+          ],
+          "contamination_ps": [
+            400.884,
+            562.477
+          ]
+        },
+        {
+          "width_ps": 560,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            512.585,
+            615.775
+          ],
+          "min_dwell_ps": 1404.099,
+          "settle_ps": [
+            514.634,
+            756.65
+          ],
+          "contamination_ps": [
+            400.749,
+            561.393
+          ]
+        },
+        {
+          "width_ps": 650,
+          "gap_ps": 1200,
+          "recovery_ps": [
+            512.585,
+            621.845
+          ],
+          "min_dwell_ps": 1495.317,
+          "settle_ps": [
+            514.507,
+            755.405
+          ],
+          "contamination_ps": [
+            400.722,
+            561.152
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": false,
+      "mv": -50,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "5c8d4a5b83ef163f430d38520e46cfa615867b91664e2d1c6f67f70cc9b836cf",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 544.711,
+          "settle_ps": [
+            523.873,
+            606.719
+          ],
+          "contamination_ps": [
+            387.43,
+            488.895
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 2054.612,
+          "settle_ps": [
+            534.862,
+            607.902
+          ],
+          "contamination_ps": [
+            398.514,
+            489.32
+          ]
+        }
+      ]
+    },
+    {
+      "cell": "surf_rx",
+      "layout": false,
+      "mv": 50,
+      "bias": true,
+      "step_ps": 6.07,
+      "deck_sha256": "d0747528c20a046e6d26f914563ab5e967ba6714e9e5d3e9af42b30c69da33c6",
+      "rows": [
+        {
+          "width_ps": 240,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 300,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 300,
+          "min_dwell_ps": 204.082,
+          "settle_ps": [
+            418.705,
+            748.845
+          ],
+          "contamination_ps": [
+            332.926,
+            558.378
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 300,
+          "min_dwell_ps": 230.708,
+          "settle_ps": [
+            424.01,
+            749.229
+          ],
+          "contamination_ps": [
+            339.938,
+            554.257
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 300,
+          "min_dwell_ps": 241.683,
+          "settle_ps": [
+            426.406,
+            750.339
+          ],
+          "contamination_ps": [
+            342.022,
+            554.208
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 300,
+          "min_dwell_ps": 252.273,
+          "settle_ps": [
+            428.505,
+            751.484
+          ],
+          "contamination_ps": [
+            343.757,
+            554.575
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 300,
+          "min_dwell_ps": 262.562,
+          "settle_ps": [
+            430.689,
+            752.611
+          ],
+          "contamination_ps": [
+            345.173,
+            555.102
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 300,
+          "min_dwell_ps": 272.743,
+          "settle_ps": [
+            432.553,
+            753.596
+          ],
+          "contamination_ps": [
+            346.339,
+            555.615
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 300,
+          "min_dwell_ps": 293.515,
+          "settle_ps": [
+            435.38,
+            754.607
+          ],
+          "contamination_ps": [
+            348.121,
+            556.353
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 300,
+          "min_dwell_ps": 319.792,
+          "settle_ps": [
+            437.55,
+            754.841
+          ],
+          "contamination_ps": [
+            349.632,
+            557.006
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 300,
+          "min_dwell_ps": 360.16,
+          "settle_ps": [
+            439.128,
+            754.852
+          ],
+          "contamination_ps": [
+            351.012,
+            557.748
+          ]
+        },
+        {
+          "width_ps": 240,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 280,
+          "gap_ps": 1800,
+          "reject": "Q glitch or missing change"
+        },
+        {
+          "width_ps": 300,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1625.386,
+          "settle_ps": [
+            438.333,
+            820.529
+          ],
+          "contamination_ps": [
+            345.915,
+            598.123
+          ]
+        },
+        {
+          "width_ps": 320,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1709.799,
+          "settle_ps": [
+            433.638,
+            759.312
+          ],
+          "contamination_ps": [
+            349.111,
+            556.329
+          ]
+        },
+        {
+          "width_ps": 340,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1738.915,
+          "settle_ps": [
+            433.707,
+            752.211
+          ],
+          "contamination_ps": [
+            351.125,
+            552.843
+          ]
+        },
+        {
+          "width_ps": 350,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1750.434,
+          "settle_ps": [
+            434.335,
+            751.345
+          ],
+          "contamination_ps": [
+            351.779,
+            552.937
+          ]
+        },
+        {
+          "width_ps": 360,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1761.096,
+          "settle_ps": [
+            435.545,
+            751.079
+          ],
+          "contamination_ps": [
+            352.176,
+            553.354
+          ]
+        },
+        {
+          "width_ps": 370,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1771.238,
+          "settle_ps": [
+            436.714,
+            751.228
+          ],
+          "contamination_ps": [
+            352.466,
+            553.915
+          ]
+        },
+        {
+          "width_ps": 380,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1781.337,
+          "settle_ps": [
+            437.751,
+            751.37
+          ],
+          "contamination_ps": [
+            352.707,
+            554.393
+          ]
+        },
+        {
+          "width_ps": 400,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1801.134,
+          "settle_ps": [
+            439.613,
+            751.707
+          ],
+          "contamination_ps": [
+            352.841,
+            555.13
+          ]
+        },
+        {
+          "width_ps": 425,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1825.742,
+          "settle_ps": [
+            440.619,
+            752.118
+          ],
+          "contamination_ps": [
+            352.86,
+            555.711
+          ]
+        },
+        {
+          "width_ps": 464,
+          "gap_ps": 1800,
+          "min_dwell_ps": 1864.153,
+          "settle_ps": [
+            441.042,
+            752.656
+          ],
+          "contamination_ps": [
+            352.808,
+            556.422
+          ]
+        }
+      ]
+    }
+  ]
+}

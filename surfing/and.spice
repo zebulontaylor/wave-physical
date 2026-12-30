@@ -1,0 +1,31 @@
+* Dimensions in micrometres with .option scale=1u. Estimate an isolated
+* 0.29 um diffusion on each side of the gate, including its junction load.
+.subckt ndev d g s w=1
+Xfet d g s 0 sky130_fd_pr__nfet_01v8 l=0.15 w={w}
++ ad={0.29*w} as={0.29*w} pd={2*(0.29+w)} ps={2*(0.29+w)}
+.ends
+
+.subckt pdev d g vdd w=2
+Xfet d g vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w={w}
++ ad={0.29*w} as={0.29*w} pd={2*(0.29+w)} ps={2*(0.29+w)}
+.ends
+
+.subckt inv in out vdd wn=0.55
+Xn out in 0 ndev w={wn}
+Xp out in vdd pdev w={2*wn}
+.ends
+
+* Winters and Greenstreet, Fig. 8. With fast low, the stack must
+* overpower the weak keeper. With fast high, N3 biases y upward.
+.subckt surf a b fast y vdd assist=0.8
+Xn1 g a mid ndev w=1.5
+Xn2 mid b 0 ndev w=1.5
+Xp2 g fast vdd pdev w=0.42
+Xn3 vdd fast y ndev w={assist}
+Xi1 g y vdd inv wn=1
+* A delayed, inverted copy of y resets the dynamic node.
+Xi2 y r2 vdd inv
+Xi3 r2 r3 vdd inv
+Xi4 r3 pre vdd inv
+Xp1 g pre vdd pdev w=1.5
+.ends

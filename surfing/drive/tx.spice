@@ -1,0 +1,11 @@
+* Same d and launch devices as surf_tx. Two parallel inverters on each
+* NAND output charge a single rail. The timing tree still drives two NANDs.
+.subckt drive_tx d launch one zero vdd
+Xd d db vdd inv
+Xtrue launch d tb vdd io_nand wn=1.35 wp=1.15
+Xfalse launch db fb vdd io_nand wn=1.35 wp=1.15
+Xt0 tb one vdd inv wn=1.6
+Xf0 fb zero vdd inv wn=1.6
+Xt1 tb one vdd inv wn=1.6
+Xf1 fb zero vdd inv wn=1.6
+.ends

@@ -1,0 +1,792 @@
+{
+  "variation": null,
+  "name": "dot4",
+  "source": {
+    "rise_ps": 200,
+    "period_ps": 720,
+    "words": [
+      0,
+      4294967295,
+      201976051,
+      3083770367,
+      4221873135,
+      4221873135
+    ],
+    "stop_ps": 6200
+  },
+  "deck_sha256": "a30e6293d28f6fea857be63c7ef55e44e79341425e04e741f17f71913afd660d",
+  "includes_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "fanout.spice": "919f8d360e54fd4c089e4545953d836b9f5e628387e4c377d71eafc32b180438",
+    "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "keeper.spice": "6dc510b6898f5a45b918bdd761baf5919e8df286624d197d6a60987a71725a64",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+  },
+  "samples_sha256": "2f39295fc489fa82f53104faa58e3273ef4cc4bbedf2456161c6f37733dfe5b1",
+  "step_ps": 5,
+  "supply_v": 1.8,
+  "temperature_c": 25,
+  "assist": true,
+  "balance_ff": 0,
+  "by_output": true,
+  "spine_wn_um": 1.15,
+  "sized": false,
+  "tapered": true,
+  "supply_energy_pj": 436.383665,
+  "ngspice": "ngspice-45.2",
+  "samples": 1350,
+  "q": [
+    {
+      "time_ps": 1640.0,
+      "word": 0,
+      "stable_ps": [
+        0,
+        2112.5
+      ]
+    },
+    {
+      "time_ps": 2360.0,
+      "word": 900,
+      "stable_ps": [
+        2213.5,
+        2797.5
+      ]
+    },
+    {
+      "time_ps": 3080.0,
+      "word": 123,
+      "stable_ps": [
+        2933.5,
+        3512.5
+      ]
+    },
+    {
+      "time_ps": 3800.0,
+      "word": 552,
+      "stable_ps": [
+        3647.5,
+        4252.5
+      ]
+    },
+    {
+      "time_ps": 4520.0,
+      "word": 471,
+      "stable_ps": [
+        4377.5,
+        6200.0
+      ]
+    },
+    {
+      "time_ps": 5240.0,
+      "word": 471,
+      "stable_ps": [
+        4377.5,
+        6200.0
+      ]
+    }
+  ],
+  "timing": {
+    "corner": "tt",
+    "period_ps": 720
+  },
+  "levels": [
+    {
+      "level": 0,
+      "count": 32,
+      "data_delay_ps": [
+        281.537,
+        284.015
+      ],
+      "data_width_ps": [
+        185.287,
+        190.828
+      ],
+      "fast_delay_ps": [
+        198.59,
+        199.157
+      ],
+      "fast_width_ps": [
+        147.914,
+        148.05
+      ],
+      "data_minus_fast_ps": [
+        82.517,
+        85.224
+      ],
+      "min_fast_peak_v": 1.73285,
+      "min_data_peak_v": 1.82628,
+      "max_inactive_v": 0.01699,
+      "min_low_gap_ps": 528.992
+    },
+    {
+      "level": 1,
+      "count": 64,
+      "data_delay_ps": [
+        339.045,
+        355.977
+      ],
+      "data_width_ps": [
+        166.71,
+        190.438
+      ],
+      "fast_delay_ps": [
+        287.702,
+        288.035
+      ],
+      "fast_width_ps": [
+        232.478,
+        234.504
+      ],
+      "data_minus_fast_ps": [
+        51.138,
+        68.144
+      ],
+      "min_fast_peak_v": 1.84995,
+      "min_data_peak_v": 1.82299,
+      "max_inactive_v": 0.33152,
+      "min_low_gap_ps": 522.071,
+      "enable_minus_fast_ps": [
+        -4.441,
+        -3.693
+      ],
+      "gate_delay_ps": [
+        55.254,
+        72.08
+      ]
+    },
+    {
+      "level": 2,
+      "count": 45,
+      "data_delay_ps": [
+        402.252,
+        448.144
+      ],
+      "data_width_ps": [
+        152.299,
+        203.035
+      ],
+      "fast_delay_ps": [
+        379.642,
+        380.756
+      ],
+      "fast_width_ps": [
+        212.29,
+        215.058
+      ],
+      "data_minus_fast_ps": [
+        21.741,
+        67.464
+      ],
+      "min_fast_peak_v": 1.84205,
+      "min_data_peak_v": 1.76579,
+      "max_inactive_v": 0.56507,
+      "min_low_gap_ps": 512.099,
+      "enable_minus_fast_ps": [
+        -41.518,
+        -23.868
+      ],
+      "gate_delay_ps": [
+        53.831,
+        95.156
+      ]
+    },
+    {
+      "level": 3,
+      "count": 33,
+      "data_delay_ps": [
+        465.87,
+        535.465
+      ],
+      "data_width_ps": [
+        149.868,
+        212.395
+      ],
+      "fast_delay_ps": [
+        450.671,
+        453.375
+      ],
+      "fast_width_ps": [
+        215.591,
+        218.768
+      ],
+      "data_minus_fast_ps": [
+        15.037,
+        84.55
+      ],
+      "min_fast_peak_v": 1.83059,
+      "min_data_peak_v": 1.76106,
+      "max_inactive_v": 0.62027,
+      "min_low_gap_ps": 500.761,
+      "enable_minus_fast_ps": [
+        -50.833,
+        -2.815
+      ],
+      "gate_delay_ps": [
+        50.845,
+        93.814
+      ]
+    },
+    {
+      "level": 4,
+      "count": 23,
+      "data_delay_ps": [
+        542.035,
+        615.03
+      ],
+      "data_width_ps": [
+        146.928,
+        210.474
+      ],
+      "fast_delay_ps": [
+        524.132,
+        524.693
+      ],
+      "fast_width_ps": [
+        215.588,
+        216.674
+      ],
+      "data_minus_fast_ps": [
+        17.573,
+        90.749
+      ],
+      "min_fast_peak_v": 1.84768,
+      "min_data_peak_v": 1.7586,
+      "max_inactive_v": 0.70697,
+      "min_low_gap_ps": 503.988,
+      "enable_minus_fast_ps": [
+        -58.592,
+        11.186
+      ],
+      "gate_delay_ps": [
+        51.12,
+        93.344
+      ]
+    },
+    {
+      "level": 5,
+      "count": 18,
+      "data_delay_ps": [
+        615.183,
+        695.103
+      ],
+      "data_width_ps": [
+        146.013,
+        194.813
+      ],
+      "fast_delay_ps": [
+        597.257,
+        599.723
+      ],
+      "fast_width_ps": [
+        214.881,
+        218.757
+      ],
+      "data_minus_fast_ps": [
+        17.926,
+        97.603
+      ],
+      "min_fast_peak_v": 1.83448,
+      "min_data_peak_v": 1.76484,
+      "max_inactive_v": 0.76999,
+      "min_low_gap_ps": 523.48,
+      "enable_minus_fast_ps": [
+        -51.971,
+        17.53
+      ],
+      "gate_delay_ps": [
+        51.578,
+        87.957
+      ]
+    },
+    {
+      "level": 6,
+      "count": 14,
+      "data_delay_ps": [
+        684.112,
+        774.088
+      ],
+      "data_width_ps": [
+        145.801,
+        194.251
+      ],
+      "fast_delay_ps": [
+        670.62,
+        671.645
+      ],
+      "fast_width_ps": [
+        215.159,
+        216.414
+      ],
+      "data_minus_fast_ps": [
+        12.832,
+        103.352
+      ],
+      "min_fast_peak_v": 1.8429,
+      "min_data_peak_v": 1.81502,
+      "max_inactive_v": 0.68307,
+      "min_low_gap_ps": 517.287,
+      "enable_minus_fast_ps": [
+        -56.097,
+        24.367
+      ],
+      "gate_delay_ps": [
+        48.353,
+        91.855
+      ]
+    },
+    {
+      "level": 7,
+      "count": 14,
+      "data_delay_ps": [
+        753.488,
+        839.73
+      ],
+      "data_width_ps": [
+        145.842,
+        175.799
+      ],
+      "fast_delay_ps": [
+        743.732,
+        744.741
+      ],
+      "fast_width_ps": [
+        214.358,
+        216.02
+      ],
+      "data_minus_fast_ps": [
+        9.073,
+        95.842
+      ],
+      "min_fast_peak_v": 1.84165,
+      "min_data_peak_v": 1.78926,
+      "max_inactive_v": 0.29413,
+      "min_low_gap_ps": 521.322,
+      "enable_minus_fast_ps": [
+        -60.303,
+        30.2
+      ],
+      "gate_delay_ps": [
+        56.203,
+        73.34
+      ]
+    },
+    {
+      "level": 8,
+      "count": 13,
+      "data_delay_ps": [
+        823.11,
+        907.807
+      ],
+      "data_width_ps": [
+        145.828,
+        187.224
+      ],
+      "fast_delay_ps": [
+        817.121,
+        818.366
+      ],
+      "fast_width_ps": [
+        213.964,
+        216.262
+      ],
+      "data_minus_fast_ps": [
+        5.987,
+        90.668
+      ],
+      "min_fast_peak_v": 1.83916,
+      "min_data_peak_v": 1.8096,
+      "max_inactive_v": 0.33362,
+      "min_low_gap_ps": 526.842,
+      "enable_minus_fast_ps": [
+        -63.656,
+        22.601
+      ],
+      "gate_delay_ps": [
+        55.951,
+        77.142
+      ]
+    },
+    {
+      "level": 9,
+      "count": 12,
+      "data_delay_ps": [
+        891.227,
+        968.072
+      ],
+      "data_width_ps": [
+        145.813,
+        188.247
+      ],
+      "fast_delay_ps": [
+        889.707,
+        892.261
+      ],
+      "fast_width_ps": [
+        214.187,
+        217.18
+      ],
+      "data_minus_fast_ps": [
+        1.181,
+        77.78
+      ],
+      "min_fast_peak_v": 1.83942,
+      "min_data_peak_v": 1.80094,
+      "max_inactive_v": 0.31162,
+      "min_low_gap_ps": 524.742,
+      "enable_minus_fast_ps": [
+        -66.936,
+        15.702
+      ],
+      "gate_delay_ps": [
+        53.067,
+        80.257
+      ]
+    },
+    {
+      "level": 10,
+      "count": 11,
+      "data_delay_ps": [
+        960.79,
+        1033.975
+      ],
+      "data_width_ps": [
+        145.674,
+        185.739
+      ],
+      "fast_delay_ps": [
+        962.723,
+        965.925
+      ],
+      "fast_width_ps": [
+        212.535,
+        216.824
+      ],
+      "data_minus_fast_ps": [
+        -1.935,
+        70.782
+      ],
+      "min_fast_peak_v": 1.83723,
+      "min_data_peak_v": 1.76689,
+      "max_inactive_v": 0.49412,
+      "min_low_gap_ps": 533.711,
+      "enable_minus_fast_ps": [
+        -71.959,
+        2.269
+      ],
+      "gate_delay_ps": [
+        57.535,
+        84.938
+      ]
+    },
+    {
+      "level": 11,
+      "count": 10,
+      "data_delay_ps": [
+        1033.365,
+        1101.062
+      ],
+      "data_width_ps": [
+        145.148,
+        173.401
+      ],
+      "fast_delay_ps": [
+        1036.357,
+        1039.578
+      ],
+      "fast_width_ps": [
+        211.439,
+        216.603
+      ],
+      "data_minus_fast_ps": [
+        -2.993,
+        64.289
+      ],
+      "min_fast_peak_v": 1.83342,
+      "min_data_peak_v": 1.87349,
+      "max_inactive_v": 0.41139,
+      "min_low_gap_ps": 543.748,
+      "enable_minus_fast_ps": [
+        -75.568,
+        -5.445
+      ],
+      "gate_delay_ps": [
+        61.843,
+        91.111
+      ]
+    }
+  ],
+  "overlap": [
+    {
+      "new_launch": 1,
+      "input_span_ps": [
+        1201.822,
+        1203.837
+      ],
+      "old_gates_high": 28,
+      "before_first_old_output_ps": 40.579,
+      "before_last_old_output_ps": 85.344,
+      "old_arithmetic_high": 6,
+      "old_arithmetic_pending": 3,
+      "witness": {
+        "pin": "n288",
+        "rise_ps": 1128.638,
+        "fall_ps": 1316.885
+      }
+    },
+    {
+      "new_launch": 2,
+      "input_span_ps": [
+        1921.537,
+        1923.939
+      ],
+      "old_gates_high": 27,
+      "before_first_old_output_ps": 30.085,
+      "before_last_old_output_ps": 87.086,
+      "old_arithmetic_high": 5,
+      "old_arithmetic_pending": 3,
+      "witness": {
+        "pin": "t291",
+        "rise_ps": 1844.301,
+        "fall_ps": 1998.344
+      }
+    },
+    {
+      "new_launch": 3,
+      "input_span_ps": [
+        2641.552,
+        2644.015
+      ],
+      "old_gates_high": 26,
+      "before_first_old_output_ps": 41.332,
+      "before_last_old_output_ps": 93.026,
+      "old_arithmetic_high": 6,
+      "old_arithmetic_pending": 3,
+      "witness": {
+        "pin": "n290",
+        "rise_ps": 2565.3,
+        "fall_ps": 2718.829
+      }
+    },
+    {
+      "new_launch": 4,
+      "input_span_ps": [
+        3361.568,
+        3364.011
+      ],
+      "old_gates_high": 28,
+      "before_first_old_output_ps": 32.861,
+      "before_last_old_output_ps": 97.051,
+      "old_arithmetic_high": 4,
+      "old_arithmetic_pending": 4,
+      "witness": {
+        "pin": "n291",
+        "rise_ps": 3286.273,
+        "fall_ps": 3438.499
+      }
+    },
+    {
+      "new_launch": 5,
+      "input_span_ps": [
+        4081.606,
+        4083.819
+      ],
+      "old_gates_high": 26,
+      "before_first_old_output_ps": 30.464,
+      "before_last_old_output_ps": 91.757,
+      "old_arithmetic_high": 4,
+      "old_arithmetic_pending": 4,
+      "witness": {
+        "pin": "t290",
+        "rise_ps": 4009.749,
+        "fall_ps": 4161.355
+      }
+    }
+  ],
+  "variant": "fused",
+  "taper": true,
+  "graph_sha256": "2b59159e36f78a477e2df2595ceeb261895bebf2064a0299ea1f30a3b517f108",
+  "root_ps": [
+    200.0,
+    920.0,
+    1640.0,
+    2360.0,
+    3080.0,
+    3800.0
+  ],
+  "tx_rises_ps": [
+    [
+      481.606,
+      484.009
+    ],
+    [
+      1201.822,
+      1203.837
+    ],
+    [
+      1921.537,
+      1923.939
+    ],
+    [
+      2641.552,
+      2644.015
+    ],
+    [
+      3361.568,
+      3364.011
+    ],
+    [
+      4081.606,
+      4083.819
+    ]
+  ],
+  "result_rises_ps": [
+    [
+      1244.416,
+      1289.181
+    ],
+    [
+      1954.024,
+      2011.025
+    ],
+    [
+      2685.347,
+      2737.041
+    ],
+    [
+      3396.872,
+      3461.062
+    ],
+    [
+      4114.283,
+      4175.576
+    ],
+    [
+      4833.365,
+      4881.961
+    ]
+  ],
+  "q_edges": [
+    {
+      "rise_ps": [
+        2854.347,
+        4282.184
+      ],
+      "fall_ps": [
+        3537.823
+      ],
+      "peak_v": [
+        1.87133
+      ]
+    },
+    {
+      "rise_ps": [
+        2862.316,
+        4296.899
+      ],
+      "fall_ps": [
+        3551.881
+      ],
+      "peak_v": [
+        1.87085
+      ]
+    },
+    {
+      "rise_ps": [
+        2149.206,
+        4301.687
+      ],
+      "fall_ps": [
+        2834.007
+      ],
+      "peak_v": [
+        1.87158
+      ]
+    },
+    {
+      "rise_ps": [
+        2874.951
+      ],
+      "fall_ps": [
+        4277.81
+      ],
+      "peak_v": [
+        1.87137
+      ]
+    },
+    {
+      "rise_ps": [
+        2887.019,
+        4316.483
+      ],
+      "fall_ps": [
+        3568.356
+      ],
+      "peak_v": [
+        1.87152
+      ]
+    },
+    {
+      "rise_ps": [
+        2896.433
+      ],
+      "fall_ps": [
+        4299.055
+      ],
+      "peak_v": [
+        1.87154
+      ]
+    },
+    {
+      "rise_ps": [
+        2901.048,
+        4333.497
+      ],
+      "fall_ps": [
+        3590.456
+      ],
+      "peak_v": [
+        1.87111
+      ]
+    },
+    {
+      "rise_ps": [
+        2179.967,
+        4339.149
+      ],
+      "fall_ps": [
+        2878.259
+      ],
+      "peak_v": [
+        1.87148
+      ]
+    },
+    {
+      "rise_ps": [
+        2173.447,
+        4345.748
+      ],
+      "fall_ps": [
+        2866.92
+      ],
+      "peak_v": [
+        1.87082
+      ]
+    },
+    {
+      "rise_ps": [
+        2136.15,
+        3616.433
+      ],
+      "fall_ps": [
+        2826.051,
+        4310.845
+      ],
+      "peak_v": [
+        1.87073,
+        1.87083
+      ]
+    }
+  ]
+}

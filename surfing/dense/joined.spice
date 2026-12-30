@@ -1,0 +1,471 @@
+.subckt sbuf at af fast yt yf vdd
+X0 yt fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X1 yf fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X2 yf gf vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X3 0 gt yt 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.215 pd=1.43
+X4 0 gf yf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.215 pd=1.43
+X5 vdd fast gt vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+X6 gt at 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.215 ps=1.43 ad=0.3 pd=2.6
+X7 gf af 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.215 ps=1.43 ad=0.3 pd=2.6
+X8 yt gt vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X9 vdd fast gf vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+C0 vdd fast 0.6138f
+C1 vdd gt 0.50339f
+C2 vdd gf 0.43725f
+C3 vdd yt 0.2803f
+C4 vdd yf 0.27532f
+C5 vdd at 0.0312f
+C6 vdd af 0.02813f
+C7 fast gt 0.20406f
+C8 fast gf 0.19155f
+C9 fast yt 0.14431f
+C10 fast yf 0.05407f
+C11 fast at 0.02884f
+C12 fast af 0.00228f
+C13 gt gf 0.00512f
+C14 gt yt 0.1596f
+C15 gt yf 0.00122f
+C16 gt at 0.1176f
+C17 gt af 0.00251f
+C18 gf yt 0.04968f
+C19 gf yf 0.16102f
+C20 gf at 0.06245f
+C21 gf af 0.13565f
+C22 yt yf 0.0381f
+C23 yt at 0.13174f
+C24 yt af 0.00179f
+C25 yf at 0.02272f
+C26 yf af 0.12888f
+C27 at af 0.00206f
+C28 af 0 0.30086f
+C29 at 0 0.16727f
+C30 yf 0 0.247f
+C31 yt 0 0.18128f
+C32 gf 0 0.39062f
+C33 gt 0 0.4114f
+C34 fast 0 0.49556f
+C35 vdd 0 2.29453f
+.ends
+.subckt sand at af bt bf fast yt yf vdd
+X0 yt fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X1 gf af 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.215 ps=1.43 ad=0.155 pd=1.31
+X2 gt at x11_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.45 pd=3.6
+X3 vdd fast gf vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+X4 0 gt yt 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.28125 pd=1.93
+X5 0 bf gf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.155 ps=1.31 ad=0.3 pd=2.6
+X6 vdd fast gt vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+X7 yf fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X8 yf gf vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X9 x11_mid bt 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.28125 ps=1.93 ad=0.2325 pd=1.81
+X10 yt gt vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X11 0 gf yf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.215 pd=1.43
+C0 vdd fast 0.62761f
+C1 vdd gt 0.5077f
+C2 vdd gf 0.44248f
+C3 vdd yt 0.29411f
+C4 vdd at 0.06163f
+C5 vdd yf 0.29484f
+C6 vdd bt 0.0295f
+C7 vdd x11_mid 0.00112f
+C8 vdd bf 0.05956f
+C9 vdd af 0.02801f
+C10 fast gt 0.20289f
+C11 fast gf 0.19171f
+C12 fast yt 0.12462f
+C13 fast at 0.05798f
+C14 fast yf 0.05406f
+C15 fast bt 0.02822f
+C16 fast x11_mid 0.00115f
+C18 fast af 0.0022f
+C19 gt gf 0.00385f
+C20 gt yt 0.15899f
+C21 gt at 0.07767f
+C22 gt yf 0.00173f
+C23 gt bt 0.06484f
+C24 gt x11_mid 0.02064f
+C26 gt af 0.00239f
+C27 gf yt 0.02994f
+C28 gf at 0.07282f
+C29 gf yf 0.16102f
+C30 gf bt 0.01186f
+C31 gf bf 0.05801f
+C32 gf af 0.1374f
+C33 yt at 0.06623f
+C34 yt yf 0.02934f
+C35 yt bt 0.07334f
+C36 yt x11_mid 0.00376f
+C38 yt af 0.00143f
+C39 at yf 0.02609f
+C40 at bt 0.09465f
+C41 at x11_mid 0.00674f
+C43 at af 0.00206f
+C45 yf bf 0.0306f
+C46 yf af 0.12888f
+C47 bt x11_mid 0.00201f
+C51 x11_mid af 0.00149f
+C52 bf af 0.12181f
+C53 af 0 0.24647f
+C54 bf 0 0.25451f
+C55 x11_mid 0 0.00944f
+C56 bt 0 0.12064f
+C57 yf 0 0.21493f
+C58 at 0 0.14361f
+C59 yt 0 0.18f
+C60 gf 0 0.4205f
+C61 gt 0 0.41368f
+C62 fast 0 0.50501f
+C63 vdd 0 2.63785f
+.ends
+.subckt sxor at af bt bf fast yt yf vdd
+X0 yt fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X1 x00_mid bf 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.28125 ps=1.93 ad=0.2325 pd=1.81
+X2 0 bt x11_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.45 pd=3.6
+X3 gt af x01_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X4 0 bf x10_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.45 pd=3.6
+X5 yf gf vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X6 0 gf yf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.28125 pd=1.93
+X7 0 gt yt 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.28125 pd=1.93
+X8 yf fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X9 gf af x00_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X10 vdd fast gt vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+X11 x11_mid at gf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X12 x10_mid at gt 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X13 x01_mid bt 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.28125 ps=1.93 ad=0.2325 pd=1.81
+X14 yt gt vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X15 vdd fast gf vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+C0 vdd fast 0.65297f
+C1 vdd gt 0.46227f
+C2 vdd gf 0.4614f
+C3 vdd yt 0.31435f
+C4 vdd af 0.12283f
+C5 vdd bf 0.08166f
+C6 vdd yf 0.32248f
+C7 vdd bt 0.12761f
+C8 vdd at 0.04966f
+C10 vdd x10_mid 0.00159f
+C13 fast gt 0.19865f
+C14 fast gf 0.18955f
+C15 fast yt 0.1189f
+C16 fast af 0.01239f
+C17 fast bf 0.04781f
+C18 fast yf 0.05404f
+C19 fast bt 0.15872f
+C20 fast at 0.00632f
+C22 gt yt 0.15899f
+C23 gt af 0.10152f
+C24 gt bf 0.04067f
+C26 gt bt 0.07111f
+C27 gt at 0.07692f
+C28 gt x01_mid 0.02064f
+C29 gt x10_mid 0.02041f
+C30 gf yt 0.01713f
+C31 gf af 0.09701f
+C32 gf bf 0.20423f
+C33 gf yf 0.15723f
+C34 gf bt 0.08889f
+C35 gf at 0.1003f
+C36 gf x00_mid 0.02064f
+C37 gf x11_mid 0.02041f
+C38 yt af 0.06788f
+C40 yt yf 0.02196f
+C41 yt bt 0.07334f
+C42 yt at 0.00146f
+C43 yt x01_mid 0.00392f
+C44 af bf 0.14885f
+C45 af yf 0.07464f
+C46 af bt 0.217f
+C47 af at 0.54006f
+C48 af x01_mid 0.01038f
+C49 af x10_mid 0.00746f
+C50 af x00_mid 0.01218f
+C51 af x11_mid 0.00391f
+C52 bf yf 0.11246f
+C53 bf bt 0.26077f
+C54 bf at 0.29505f
+C56 bf x10_mid 0.00243f
+C57 bf x00_mid 0.00256f
+C59 yf bt 0.04087f
+C60 yf at 0.06161f
+C62 yf x00_mid 0.00353f
+C63 bt at 0.15098f
+C64 bt x01_mid 0.00401f
+C67 bt x11_mid 0.00355f
+C68 at x01_mid 0.00105f
+C69 at x10_mid 0.009f
+C70 at x00_mid 0.00416f
+C71 at x11_mid 0.00677f
+C72 x11_mid 0 0.01256f
+C73 x00_mid 0 0.00885f
+C74 x10_mid 0 0.01252f
+C75 x01_mid 0 0.00889f
+C76 at 0 0.26889f
+C77 bt 0 0.35208f
+C78 yf 0 0.18869f
+C79 bf 0 0.22985f
+C80 af 0 0.52105f
+C81 yt 0 0.18007f
+C82 gf 0 0.42324f
+C83 gt 0 0.48127f
+C84 fast 0 0.50228f
+C85 vdd 0 3.38819f
+.ends
+.subckt smaj at af bt bf ct cf fast yt yf vdd
+X0 yf fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X1 yt fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X2 gf af xabf_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X3 0 cf xbcf_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X4 gt at xabt_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X5 0 ct xbct_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X6 0 gf yf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.28125 pd=1.93
+X7 0 gt yt 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.28125 pd=1.93
+X8 vdd fast gf vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+X9 vdd fast gt vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+X10 xabf_mid bf 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.28125 ps=1.93 ad=0.2325 pd=1.81
+X11 xcaf_mid af 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X12 xbcf_mid bf gf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X13 gf cf xcaf_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.45 pd=3.6
+X14 yf gf vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X15 xbct_mid bt gt 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X16 xcat_mid at 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X17 xabt_mid bt 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.28125 ps=1.93 ad=0.2325 pd=1.81
+X18 gt ct xcat_mid 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.45 pd=3.6
+X19 yt gt vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+C0 vdd fast 0.68078f
+C1 vdd gt 0.52476f
+C2 vdd gf 0.47616f
+C3 vdd yt 0.32685f
+C4 vdd at 0.08224f
+C5 vdd ct 0.10537f
+C6 vdd yf 0.33956f
+C7 vdd bt 0.0454f
+C11 vdd af 0.07791f
+C12 vdd cf 0.11391f
+C13 vdd bf 0.05542f
+C17 fast gt 0.20306f
+C18 fast gf 0.19199f
+C19 fast yt 0.11618f
+C20 fast at 0.01729f
+C21 fast ct 0.09838f
+C22 fast yf 0.05403f
+C23 fast bt 0.03712f
+C25 fast xbct_mid 0.00101f
+C26 fast af 0.0013f
+C28 fast bf 0.00105f
+C29 gt gf 0.00315f
+C30 gt yt 0.15569f
+C31 gt at 0.16509f
+C32 gt ct 0.08736f
+C33 gt yf 0.00196f
+C34 gt bt 0.1625f
+C35 gt xabt_mid 0.02064f
+C36 gt xbct_mid 0.02097f
+C37 gt xcat_mid 0.0209f
+C38 gt af 0.00144f
+C41 gf yt 0.0118f
+C42 gf at 0.00964f
+C43 gf ct 0.07497f
+C44 gf yf 0.15711f
+C46 gf af 0.16509f
+C47 gf cf 0.08736f
+C48 gf bf 0.1625f
+C49 gf xabf_mid 0.02064f
+C50 gf xbcf_mid 0.02097f
+C51 gf xcaf_mid 0.0209f
+C52 yt at 0.0354f
+C54 yt yf 0.01754f
+C55 yt bt 0.13165f
+C56 yt xabt_mid 0.00137f
+C57 at ct 0.29881f
+C58 at yf 0.0161f
+C59 at bt 0.40588f
+C60 at xabt_mid 0.00968f
+C61 at xbct_mid 0.01316f
+C62 at xcat_mid 0.01057f
+C63 at af 0.01488f
+C65 at bf 0.0016f
+C67 ct yf 0.00944f
+C68 ct bt 0.0989f
+C70 ct xbct_mid 0.00295f
+C71 ct xcat_mid 0.00552f
+C73 ct cf 0.00563f
+C78 yf xcat_mid 0.00108f
+C79 yf af 0.0354f
+C81 yf bf 0.13165f
+C82 yf xabf_mid 0.00137f
+C83 bt xabt_mid 0.00949f
+C84 bt xbct_mid 0.00667f
+C87 bt bf 0.00488f
+C91 xcat_mid af 0.001f
+C93 af cf 0.29881f
+C94 af bf 0.40588f
+C95 af xabf_mid 0.00968f
+C96 af xbcf_mid 0.01316f
+C97 af xcaf_mid 0.01057f
+C98 cf bf 0.0989f
+C100 cf xbcf_mid 0.00295f
+C101 cf xcaf_mid 0.00552f
+C102 bf xabf_mid 0.00949f
+C103 bf xbcf_mid 0.00667f
+C105 xcaf_mid 0 0.01197f
+C106 xbcf_mid 0 0.01252f
+C107 xabf_mid 0 0.00854f
+C108 bf 0 0.21721f
+C109 cf 0 0.32985f
+C110 af 0 0.40167f
+C111 xcat_mid 0 0.01197f
+C112 xbct_mid 0 0.01252f
+C113 xabt_mid 0 0.00854f
+C114 bt 0 0.20443f
+C115 yf 0 0.18019f
+C116 ct 0 0.24524f
+C117 at 0 0.37214f
+C118 yt 0 0.18056f
+C119 gf 0 0.52966f
+C120 gt 0 0.558f
+C121 fast 0 0.54202f
+C122 vdd 0 4.04048f
+.ends
+.subckt sxor3 at af bt bf ct cf fast yt yf vdd
+X0 yt fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X1 gf at u1 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X2 v1 bt u0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.45 pd=3.6
+X3 vdd fast gf vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+X4 u0 bf v0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X5 u1 af gt 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X6 0 gt yt 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.28125 pd=1.93
+X7 yf fast vdd 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.8 as=0.232 ps=2.18 ad=0.2505 pd=1.56
+X8 vdd gt gf vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.42 as=0.2226 ps=1.9 ad=0.2226 pd=1.9
+X9 v1 ct 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.28125 ps=1.93 ad=0.2325 pd=1.81
+X10 vdd fast gt vdd sky130_fd_pr__pfet_01v8 l=0.15 w=1.2 as=0.348 ps=2.98 ad=0.442 pd=2.56
+X11 yf gf vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X12 u1 bf v1 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X13 u0 af gf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X14 gt at u0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.2325 pd=1.81
+X15 v0 bt u1 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.2325 ps=1.81 ad=0.45 pd=3.6
+X16 v0 cf 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1.5 as=0.28125 ps=1.93 ad=0.2325 pd=1.81
+X17 yt gt vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 as=0.442 ps=2.56 ad=0.62 pd=4.62
+X18 0 gf yf 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.2505 ps=1.56 ad=0.28125 pd=1.93
+X19 vdd gf gt vdd sky130_fd_pr__pfet_01v8 l=0.15 w=0.42 as=0.2226 ps=1.9 ad=0.2226 pd=1.9
+C0 vdd fast 0.55328f
+C1 vdd gt 0.92584f
+C2 vdd gf 0.97885f
+C3 vdd yt 0.25959f
+C4 vdd bf 0.10935f
+C5 vdd af 0.11948f
+C6 vdd yf 0.26193f
+C7 vdd cf 0.04682f
+C8 vdd at 0.04603f
+C9 vdd bt 0.19295f
+C10 vdd v0 0.05435f
+C11 vdd u0 0.02843f
+C12 vdd u1 0.03678f
+C13 vdd ct 0.04543f
+C14 vdd v1 0.00428f
+C15 fast gt 0.25059f
+C16 fast gf 0.17796f
+C17 fast yt 0.08036f
+C18 fast bf 0.05203f
+C19 fast af 0.17284f
+C20 fast yf 0.03299f
+C21 fast cf 0.055f
+C22 fast at 0.03243f
+C23 fast bt 0.11578f
+C24 fast v0 0.00349f
+C25 fast u0 0.00427f
+C26 fast u1 0.00557f
+C27 fast ct 0.00118f
+C29 gt gf 0.30423f
+C30 gt yt 0.29173f
+C31 gt bf 0.06842f
+C32 gt af 0.01093f
+C33 gt yf 0.10815f
+C34 gt cf 0.07343f
+C35 gt at 0.05882f
+C36 gt bt 0.30952f
+C37 gt v0 0.0546f
+C38 gt u0 0.08072f
+C39 gt u1 0.05045f
+C42 gf yt 0.00919f
+C43 gf bf 0.0671f
+C44 gf af 0.09289f
+C45 gf yf 0.25977f
+C46 gf cf 0.00108f
+C47 gf at 0.10022f
+C48 gf bt 0.09619f
+C49 gf v0 0.00216f
+C50 gf u0 0.06519f
+C51 gf u1 0.11406f
+C52 gf ct 0.06673f
+C53 gf v1 0.0542f
+C54 yt bf 0.04457f
+C56 yt yf 0.01124f
+C57 yt cf 0.153f
+C59 yt bt 0.01125f
+C60 yt v0 0.01245f
+C61 yt u0 0.00297f
+C63 bf af 0.1196f
+C64 bf yf 0.10071f
+C65 bf cf 0.11193f
+C66 bf at 0.60019f
+C67 bf bt 0.00806f
+C68 bf v0 0.04073f
+C69 bf u0 0.05314f
+C70 bf u1 0.10266f
+C71 bf ct 0.11499f
+C72 bf v1 0.03555f
+C73 af yf 0.0244f
+C75 af at 0.52982f
+C76 af bt 0.33344f
+C77 af v0 0.01306f
+C78 af u0 0.03416f
+C79 af u1 0.01142f
+C80 af ct 0.04098f
+C81 af v1 0.01319f
+C83 yf at 0.03478f
+C84 yf bt 0.07426f
+C85 yf v0 0.00214f
+C86 yf u0 0.01818f
+C87 yf u1 0.10362f
+C88 yf ct 0.153f
+C89 yf v1 0.01245f
+C90 cf at 0.00906f
+C91 cf bt 0.01286f
+C92 cf v0 0.00965f
+C93 cf u0 0.00185f
+C94 cf ct 0.00459f
+C95 at bt 0.02924f
+C96 at v0 0.01442f
+C97 at u0 0.04071f
+C98 at u1 0.02606f
+C99 at ct 0.01495f
+C100 at v1 0.01324f
+C101 bt v0 0.01978f
+C102 bt u0 0.01421f
+C103 bt u1 0.02262f
+C104 bt ct 0.04555f
+C105 bt v1 0.02103f
+C106 v0 u0 0.11835f
+C107 v0 u1 0.0851f
+C108 u0 u1 0.35246f
+C109 u0 ct 0.00297f
+C110 u0 v1 0.11876f
+C111 u1 ct 0.01542f
+C112 u1 v1 0.08392f
+C113 ct v1 0.00924f
+C114 v1 0 0.19846f
+C115 ct 0 0.08054f
+C116 u1 0 0.03253f
+C117 u0 0 0.56753f
+C118 v0 0 0.16648f
+C119 bt 0 0.2758f
+C120 at 0 0.17188f
+C121 cf 0 0.09464f
+C122 yf 0 0.10533f
+C123 af 0 0.22916f
+C124 bf 0 0.33459f
+C125 yt 0 0.18854f
+C126 gf 0 0.3731f
+C127 gt 0 0.48034f
+C128 fast 0 0.4665f
+C129 vdd 0 3.71468f
+.ends

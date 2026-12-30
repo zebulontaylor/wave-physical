@@ -1,0 +1,87 @@
+{
+  "design": "fused",
+  "period_ps": 480,
+  "read_ps": 1440,
+  "input_margins": {
+    "data_center_ps": -96,
+    "ramp_ps": 30,
+    "tx_10pct": {
+      "rising_ps": [
+        164.022,
+        164.416
+      ],
+      "falling_ps": [
+        378.305,
+        379.369
+      ],
+      "changed_bits": 164,
+      "ramp_end_to_rise": {
+        "ps": 245.111,
+        "bit": 8,
+        "new_word": 3
+      },
+      "fall_to_next_ramp": {
+        "ps": -10.369,
+        "bit": 32,
+        "new_word": 1
+      }
+    },
+    "tx_50pct": {
+      "rising_ps": [
+        198.392,
+        199.122
+      ],
+      "falling_ps": [
+        346.371,
+        346.984
+      ],
+      "changed_bits": 164,
+      "ramp_end_to_rise": {
+        "ps": 279.572,
+        "bit": 8,
+        "new_word": 3
+      },
+      "fall_to_next_ramp": {
+        "ps": 22.023,
+        "bit": 53,
+        "new_word": 3
+      }
+    }
+  },
+  "passed": true,
+  "deck_sha256": "434a2f2a79176eafec758f55ca92fe267f3ac1231387e5956cfa5b99464e82d4",
+  "samples_sha256": "8db9f344648fb7d9c190112fea6d285e25057755c09fd709f5539aa464705e18",
+  "launches": 6,
+  "energy_pj_per_tile": 286.224728,
+  "tile_giga_per_s": 2.083333,
+  "data_pulses": 7704,
+  "timing_leaf_pulses": 6552,
+  "q_bits": 240,
+  "min_q_before_ps": 112.5,
+  "min_q_after_ps": 192.5,
+  "min_lead_ps": 253.78,
+  "min_product_lead_ps": 181.032,
+  "min_arithmetic_high": 80,
+  "min_lead_two_back_ps": -225.647,
+  "min_peak_v": 1.73519,
+  "min_data_width_ps": 145.156,
+  "max_inactive_v": 0.83599,
+  "trials": [
+    {
+      "cycles": 2,
+      "shift_ps": 0,
+      "passed": false
+    },
+    {
+      "cycles": 2,
+      "shift_ps": 240,
+      "passed": false
+    },
+    {
+      "cycles": 3,
+      "shift_ps": 0,
+      "passed": true
+    }
+  ],
+  "trace_sha256": "057d010faa26729277b93582a21c7ba4b8b54534e9e0f8eb9466232353d24c39"
+}

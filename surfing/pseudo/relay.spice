@@ -1,0 +1,14 @@
+* Both rails share a tap. The pull-ups limit the pulse widening per stage.
+.subckt psrail a fast y vdd
+Xtop g fast mid ndev w=0.8
+Xbot mid a 0 ndev w=2.58
+Xclk g fast vdd pdev w=0.42
+Xdata g a vdd pdev w=0.42
+Xn y g 0 ndev w=0.8
+Xp y g vdd pdev w=2
+.ends
+
+.subckt psbuf at af fast yt yf vdd
+Xtt at fast yt vdd psrail
+Xff af fast yf vdd psrail
+.ends

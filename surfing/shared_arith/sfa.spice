@@ -1,0 +1,53 @@
+.subckt sfa at af bt bf ct cf fast st sf kt kf vdd
+* Discharged nodes encode C (v), B xor C (u) and A xor B xor C (g).
+Xat1 gt at u0 ndev w=1.35
+Xat0 gf at u1 ndev w=1.35
+Xaf1 gt af u1 ndev w=1.35
+Xaf0 gf af u0 ndev w=1.35
+Xbt1 u1 bt v0 ndev w=1.35
+Xbt0 u0 bt v1 ndev w=1.35
+Xbf1 u1 bf v1 ndev w=1.35
+Xbf0 u0 bf v0 ndev w=1.35
+Xct v1 ct 0 ndev w=1.35
+Xcf v0 cf 0 ndev w=1.35
+Xkt gt gf vdd pdev w=0.42
+Xkf gf gt vdd pdev w=0.42
+Xrst gt fast vdd pdev w=1.2
+Xrsf gf fast vdd pdev w=1.2
+Xbst vdd fast st ndev w=1
+Xbsf vdd fast sf ndev w=1
+Xst gt st vdd inv wn=1
+Xsf gf sf vdd inv wn=1
+
+* Carry reads all three levels. Recharge the four intermediate nodes, too.
+Xpu0 u0 fast vdd pdev w=0.8
+Xpu1 u1 fast vdd pdev w=0.8
+Xpv0 v0 fast vdd pdev w=0.8
+Xpv1 v1 fast vdd pdev w=0.8
+
+* For B=C choose C. Otherwise choose the opposite of the sum.
+Xkt0 kt u0 nt ndev w=1
+Xkt1 kt v1 nt ndev w=1
+Xkt2 nt u1 0 ndev w=1
+Xkt3 nt gf 0 ndev w=1
+Xkf0 kf u0 nf ndev w=1
+Xkf1 kf v0 nf ndev w=1
+Xkf2 nf u1 0 ndev w=1
+Xkf3 nf gt 0 ndev w=1
+Xpt0 pt0 v1 vdd pdev w=2
+Xpt1 kt u0 pt0 vdd pdev2 w=2
+Xpt2 pt1 u1 vdd pdev w=2
+Xpt3 kt gf pt1 vdd pdev2 w=2
+Xpf0 pf0 v0 vdd pdev w=2
+Xpf1 kf u0 pf0 vdd pdev2 w=2
+Xpf2 pf1 u1 vdd pdev w=2
+Xpf3 kf gt pf1 vdd pdev2 w=2
+Xbkt vdd fast kt ndev w=1
+Xbkf vdd fast kf ndev w=1
+.ends
+
+* A series PMOS needs its body wired to vdd independently of its source.
+.subckt pdev2 d g s vdd w=2
+Xfet d g s vdd sky130_fd_pr__pfet_01v8 l=0.15 w={w}
++ ad={0.29*w} as={0.29*w} pd={2*(0.29+w)} ps={2*(0.29+w)}
+.ends

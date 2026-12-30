@@ -1,0 +1,25 @@
+* Include ../and.spice and io.spice first. Each output pair drives
+* two dual-rail inputs. All copies share the data and launch NANDs.
+.subckt surf_tx4 d launch t0 f0 t1 f1 t2 f2 t3 f3 vdd wn=0.95
+Xd d db vdd inv
+Xtrue launch d tb vdd io_nand wn=1.35 wp=1.15
+Xfalse launch db fb vdd io_nand wn=1.35 wp=1.15
+Xt0 tb t0 vdd inv wn={wn}
+Xf0 fb f0 vdd inv wn={wn}
+Xt1 tb t1 vdd inv wn={wn}
+Xf1 fb f1 vdd inv wn={wn}
+Xt2 tb t2 vdd inv wn={wn}
+Xf2 fb f2 vdd inv wn={wn}
+Xt3 tb t3 vdd inv wn={wn}
+Xf3 fb f3 vdd inv wn={wn}
+.ends
+
+.subckt surf_tx2 d launch t0 f0 t1 f1 vdd wn=1.25
+Xd d db vdd inv
+Xtrue launch d tb vdd io_nand wn=1.35 wp=1.15
+Xfalse launch db fb vdd io_nand wn=1.35 wp=1.15
+Xt0 tb t0 vdd inv wn={wn}
+Xf0 fb f0 vdd inv wn={wn}
+Xt1 tb t1 vdd inv wn={wn}
+Xf1 fb f1 vdd inv wn={wn}
+.ends

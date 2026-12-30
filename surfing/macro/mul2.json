@@ -1,0 +1,351 @@
+{
+  "versions": {
+    "magic": "8.3.722",
+    "klayout": "KLayout 0.29.8",
+    "ngspice": "ngspice-45.2"
+  },
+  "model_revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "sources_sha256": {
+    "macro/route.py": "95f287932425ab9035eb482cbc193778a83423d5a96284386c677df4188a93be",
+    "macro/extract.py": "09988ba7eb56726cd0347396e33b5491f43f58a2baa53347ed81b2a7d4c4afe7",
+    "macro/run.py": "610e3cec46708ec5cad730eb1c4b425c0bad3505fb6eafeacb049d316ef04b43",
+    "macro/measure.py": "46da3e0cd07dfc93e28db8f067185190c5a05536bda68386eaececd4cb0bde5b",
+    "layout/build.py": "e61ce5c822f8cb755b34d92e6be9775816677657b6802e558e99e845303a3319",
+    "layout/cells.py": "c59ad8768cef995a6682ca4c31438f6f4b65ad4d19a863db94b0c4ea52ac7218",
+    "layout/support.py": "b75350368a97081bd6d44a2d03cae57bffd2b7eb1ddc5320558cf2adc7c62265",
+    "layout/deck.py": "0f645579f29b5d77a0a18dc1f1a20108d765bb21cf4d551ecd28ebca16d46dd1",
+    "layout/compare.py": "b39262939e78e5156bb5bb937dba8440a8282de0c1fc3372c8dd54b886802b1f",
+    "layout/setup.sh": "726aeff39246d1dd0e93f7624d8479cd5d733ca6a77c043e6a954564e1786156",
+    "arithmetic/add2.py": "50f8f61e90713388fbb548d11af71aaed042d6e131710bbc77ab91c1f1fc9063",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "macro/mul2.py": "bf6e1a8aaac3e663a2b2fb3571d67ea70848389adb6161af66b03cde2fe0f41e"
+  },
+  "rules_sha256": {
+    "sky130A-cifin.tech": "40f66da5cd9513f94ec9d9f9ad3f31f1b73f3672be61a0967dcb494cee865c99",
+    "sky130A-cifout.tech": "283b4e0ce512518d4c1bcfacb967f08d6ed5d266ce4afa3463c52ea86521d3b5",
+    "sky130A-drc.tech": "4497b06a8cdae7ce41b3c996fde8154ef82067c2e705031f581d2fa8be0f4d01",
+    "sky130A-extract.tech": "b276dcdf0e381434bd6a6bdf72027551f3cc7f6fc69a9d0f7d6dc44fda91fe99",
+    "sky130A.tech": "531ec7a192b8b4f32c904dd1c28b0e8fb841240d399cdb6b4a5d286707970796",
+    "sky130.lydrc": "6c3b2cd6d691965a858af4e4ccc716447118f25dcb6e22dad3f35fcc9ccdf66b"
+  },
+  "geometry": {
+    "fets": 784,
+    "schematic_fets": 756,
+    "nodes": 366,
+    "rc_nodes": 3949,
+    "resistors": 5433,
+    "capacitors": 6679,
+    "total_ff": 797.33907,
+    "coupling_ff": 280.45055,
+    "flat_total_ff": 794.25164,
+    "incident_ff": {
+      "a0f": 7.27827,
+      "a0t": 12.23078,
+      "a1f": 7.84128,
+      "a1t": 10.75354,
+      "b0f": 14.14861,
+      "b0t": 13.3288,
+      "b1f": 13.06039,
+      "b1t": 11.86407,
+      "clear": 19.77804,
+      "clk": 2.57721,
+      "d0": 1.39517,
+      "d1": 1.44403,
+      "d2": 1.41652,
+      "d3": 1.45594,
+      "f0": 13.92358,
+      "f1": 24.90217,
+      "f2": 18.09287,
+      "f3": 21.98929,
+      "f4": 22.00224,
+      "f5": 23.3548,
+      "fclk1": 4.74371,
+      "fclk2": 4.51795,
+      "fclk3": 4.63731,
+      "fclk4": 5.20249,
+      "fclk5": 4.97483,
+      "fclk6": 4.95092,
+      "fclk7": 3.04216,
+      "fclk8": 0.66285,
+      "fneg0": 3.01167,
+      "fneg1": 3.30893,
+      "fneg2": 3.81757,
+      "fneg3": 5.37723,
+      "fneg4": 5.79832,
+      "fneg5": 6.23741,
+      "fneg6": 4.96083,
+      "fneg7": 4.06641,
+      "funused0": 0.65016,
+      "funused1": 0.66913,
+      "funused2": 0.67539,
+      "funused3": 0.65996,
+      "m0f": 5.24053,
+      "m0t": 4.57549,
+      "m1f": 4.84658,
+      "m1t": 5.89223,
+      "m2f": 4.16317,
+      "m2t": 4.44425,
+      "m3f": 3.89651,
+      "m3t": 4.5843,
+      "p0f": 3.87272,
+      "p0t": 4.3058,
+      "p1f": 4.64195,
+      "p1t": 5.49565,
+      "p2f": 4.47463,
+      "p2t": 5.76197,
+      "p3f": 3.78305,
+      "p3t": 3.5799,
+      "q0": 0.64981,
+      "q1": 0.63764,
+      "q2": 0.64825,
+      "q3": 0.63885,
+      "u0f": 3.83337,
+      "u0t": 3.40608,
+      "u1f": 9.92526,
+      "u1t": 12.16811,
+      "u2f": 11.58127,
+      "u2t": 10.6354,
+      "u3f": 3.30135,
+      "u3t": 3.45365,
+      "v0f": 3.22623,
+      "v0t": 3.14457,
+      "v1f": 4.73551,
+      "v1t": 4.68835,
+      "v2f": 3.95062,
+      "v2t": 3.61393,
+      "v3f": 3.30326,
+      "v3t": 3.69543,
+      "w0f": 5.71719,
+      "w0t": 4.89077,
+      "w1f": 5.59396,
+      "w1t": 5.52344,
+      "w2f": 9.43184,
+      "w2t": 11.6736,
+      "w3f": 8.27017,
+      "w3t": 8.8915
+    },
+    "magic_drc_errors": 0,
+    "klayout_drc_items": 0,
+    "gds_roundtrip": true,
+    "mos_graph_match": true,
+    "rc_graph_match": true,
+    "cells": 54,
+    "width_um": 92.92,
+    "height_um": 32.98,
+    "footprint_um2": 3064.5016,
+    "cell_area_um2": 2397.2992,
+    "routed_nets": 71,
+    "signal_probes": 84,
+    "drawing_sha256": "610e1daaaade1c4cc745b2e0b205c20c9faf9681db0c4c278a463774098304eb",
+    "flat_sha256": "b9727512bbcc0b61477cde54d2ae310d53991ef77cea8b150bf2c7014e2508b2",
+    "rc_sha256": "7b2170797ff6d87f07d28efa14e15344393d568632c62e5b82e9007b472da759",
+    "body_sha256": "0faadc40d846b535abfeab2fdc5f146d533b611500bf33720d3ea377609c507b"
+  },
+  "runs": [
+    {
+      "name": "mul2_tt",
+      "launches": 16,
+      "period_ps": 680,
+      "step_ps": 5,
+      "corner": "tt",
+      "deck_sha256": "c3bdc546bcd72a71496afa795ed1039f3e6c01acf8027201fa05fba8e804e9eb",
+      "supply_energy_pj_per_launch": 6.716187,
+      "voltage_range_v": {
+        "vdd": [
+          1.63465,
+          1.82236
+        ],
+        "vss": [
+          -0.10468,
+          0.15634
+        ],
+        "dynamic": [
+          -0.1843,
+          1.98767
+        ]
+      },
+      "output_words": [
+        0,
+        9,
+        0,
+        1,
+        0,
+        2,
+        0,
+        3,
+        0,
+        3,
+        6,
+        4,
+        6,
+        2,
+        0,
+        0
+      ],
+      "partial_product_overlap_ps": [
+        37.474,
+        38.559,
+        43.957,
+        37.477,
+        44.766,
+        38.528,
+        40.97,
+        37.071,
+        49.386,
+        40.602,
+        37.211,
+        47.505,
+        37.374,
+        41.24,
+        49.08
+      ],
+      "old_arithmetic_high": [
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3t"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2t",
+          "p3f"
+        ],
+        [
+          "p2t",
+          "p3f"
+        ],
+        [
+          "p2t",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ],
+        [
+          "p2f",
+          "p3f"
+        ]
+      ],
+      "overlap_ps": 37.071,
+      "result_rise_ps": [
+        799.385,
+        878.549
+      ],
+      "width_ps": [
+        245.774,
+        278.534
+      ],
+      "result_range_v": [
+        -0.06046,
+        1.86468
+      ],
+      "q_edges": 20,
+      "q_change_ps": [
+        1031.763,
+        1142.4
+      ],
+      "q_sample_ps": 1360,
+      "q_guard_ps": 20,
+      "q_window_ps": [
+        1192.5,
+        1672.5
+      ],
+      "tx_overlap_ps": [
+        135.41,
+        151.346,
+        152.28,
+        146.417,
+        152.149,
+        147.459,
+        151.73,
+        146.754,
+        151.987,
+        143.685,
+        147.427,
+        153.207,
+        145.629,
+        148.006,
+        153.452
+      ],
+      "before_first_old_output_ps": [
+        -112.5967,
+        -98.8913,
+        -95.8442,
+        -104.2368,
+        -95.9217,
+        -100.7975,
+        -96.4932,
+        -104.065,
+        -96.3533,
+        -107.3417,
+        -100.7165,
+        -94.8688,
+        -102.4814,
+        -100.1217,
+        -94.8309
+      ],
+      "receiving_gates": {
+        "pins": 304,
+        "pulses": 3200,
+        "min_peak_v": 1.70089,
+        "max_low_v": 0.03664,
+        "relative_rise_ps": [
+          0.418,
+          1.937
+        ]
+      },
+      "tx_hold_ps": 164.652,
+      "passed": true,
+      "assisted": true,
+      "shift_mv": 0,
+      "trace_sha256": "3ed55bedd8134c520ed92730f5c048aceb3aee5ccecd17c5d520a9535c0b63eb",
+      "samples_sha256": "c033d716d7ec436b71102c4880adb6b63fdd1a569d21ff2c617dafa27464107b",
+      "models_sha256": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+    }
+  ],
+  "stage_spread_ps": {},
+  "stage_relative_spread_ps": {}
+}

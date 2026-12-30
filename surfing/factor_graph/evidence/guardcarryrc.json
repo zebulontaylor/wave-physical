@@ -1,0 +1,201 @@
+{
+  "annotation": {
+    "resistors": 1978,
+    "ground_caps": 2556,
+    "coupling_caps": 6298,
+    "internal_nodes": 580,
+    "ground_ff": 2257.91382,
+    "coupling_ff": 1266.298249,
+    "connected_pins": 2022,
+    "external_ports": 44,
+    "route": "factor_balanced",
+    "coupled": true,
+    "spef_sha256": "03d601ac21ed52250379a56f053ff7012a044d5dc52313318bce5d03e9855e07",
+    "graph_sha256": "be14508a4fec03d4834cc0ff3361c02208eff1dcb01a857b78f96adce8471841",
+    "ideal_deck_sha256": "b5892f7390cb4dc51818d6d54efcd33272371d5dd617d6d6676dfd3131c0de1c",
+    "substitutions": {
+      "xb0_clk10": [
+        "inv_115",
+        "inv_055"
+      ],
+      "xb0_clk11": [
+        "inv_115",
+        "inv_055"
+      ],
+      "xb0_clk12": [
+        "inv_115",
+        "inv_095"
+      ],
+      "xb0_clk7": [
+        "inv_080",
+        "inv_070"
+      ],
+      "xb0_clk8": [
+        "inv_080",
+        "inv_070"
+      ],
+      "xb0_neg10": [
+        "inv_115",
+        "inv_055"
+      ],
+      "xb0_neg11": [
+        "inv_115",
+        "inv_095"
+      ],
+      "xb0_neg6": [
+        "inv_080",
+        "inv_070"
+      ],
+      "xb0_neg7": [
+        "inv_080",
+        "inv_070"
+      ],
+      "xb0_neg9": [
+        "inv_115",
+        "inv_055"
+      ]
+    },
+    "source_variant": "balanced",
+    "placement_sha256": "273469a1a55ebf58fa0eb7d30d982bfcd92478c8d08148449a5dbb3f3cc4e5f3",
+    "ladder": {
+      "changed": 24,
+      "area_um2": 0,
+      "widths_nm": [
+        550,
+        550,
+        800,
+        950,
+        950,
+        800,
+        700,
+        700,
+        950,
+        550,
+        550,
+        950
+      ]
+    },
+    "generated_masters": 334,
+    "variant": "guard",
+    "cell_area_um2": 11696.2176,
+    "model": "coupled",
+    "logic_graph_sha256": "4ac69542e0eb01ae5843f4cdb4ddc9700ffe08a76dcd30eed7bf4d416fdc4b14"
+  },
+  "source": {
+    "rise_ps": 200,
+    "period_ps": 680,
+    "words": [
+      0,
+      4294967295,
+      352264191,
+      620699647,
+      352264191,
+      620699647
+    ],
+    "stop_ps": 6000
+  },
+  "data_offset_ps": 70,
+  "corner": "tt",
+  "ngspice": "ngspice-45.2",
+  "step_ps": 5,
+  "samples_sha256": "fc15650103fc921376001619db428d595c7b74033ee01ba8d900d2f7071d4faf",
+  "deck_sha256": "ba7437d9cd9083184c642193ae5f37b582ef48e273d92edb1c2b9e05ab26c4d5",
+  "includes_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+    "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b",
+    "tight.spice": "4e4745f763052bbf22a7656dfcb28a9987d92001927710bb7fb25d7562db92b5"
+  },
+  "coverage": {
+    "drivers": 268,
+    "gate_input_pairs": 496,
+    "receivers": 10,
+    "transmitters": 32,
+    "gates": {
+      "sand": 70,
+      "sxor": 6,
+      "smaj": 54,
+      "sxor3": 54,
+      "sbuf": 20
+    },
+    "assists": 236
+  },
+  "verdict": "fail",
+  "errors": {
+    "data_missing": 1,
+    "sink_missing": 2,
+    "data_runt": 3,
+    "data_overlap": 1,
+    "sink_overlap": 2,
+    "receiver_runt": 3,
+    "q": 1,
+    "race_check_incomplete": 2,
+    "guarded_read": 1
+  },
+  "data_extrema": {
+    "lowest_peak": {
+      "v": 0.90022,
+      "pin": "pin_xrx8_one",
+      "pulse_on_pin": 1
+    },
+    "highest_trough": {
+      "v": 0.63907,
+      "pair": [
+        "pin_xg265_at",
+        "pin_xg265_af"
+      ],
+      "after_event": 0
+    }
+  },
+  "guarded_read_ps": [],
+  "common_q_bands_ps": [],
+  "inputs_at_half_supply": {
+    "incomplete": [
+      207,
+      208
+    ],
+    "all": {
+      "events": 1212,
+      "overlap": {
+        "ps": 56.192,
+        "gate": 264,
+        "word": 3
+      },
+      "gap": {
+        "ps": -20.533,
+        "gate": 264,
+        "word": 1
+      }
+    },
+    "same_tap": {
+      "events": 24,
+      "overlap": {
+        "ps": 104.56,
+        "gate": 259,
+        "word": 3
+      },
+      "gap": {
+        "ps": 6.573,
+        "gate": 259,
+        "word": 3
+      }
+    }
+  },
+  "energy_per_launch_pj": 61.914873,
+  "first_error": {
+    "data": {
+      "pin": 178,
+      "reason": "missing"
+    },
+    "sink": {
+      "pin": "pin_xg207_bt",
+      "reason": "missing"
+    },
+    "receiver": {
+      "pin": 6,
+      "reason": "runt"
+    }
+  },
+  "min_hold_ps": 174.901,
+  "min_setup_ps": 111.83
+}

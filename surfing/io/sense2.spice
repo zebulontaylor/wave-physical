@@ -1,0 +1,20 @@
+* Include and.spice and io.spice. Move 0.65 um from the PMOS to the NMOS
+* to pull the active-low latch input down sooner and release it later.
+.subckt rx_input2 in out vdd
+Xn out in 0 ndev w=1.20
+Xp out in vdd pdev w=0.45
+.ends
+
+.subckt surf_rx_sense2 one zero clear q vdd
+Xt one setb vdd rx_input2
+Xf zero resetb vdd rx_input2
+Xc clear clearb vdd inv
+Xs setb qb qint vdd io_nand
+Xn1 qb resetb mid1 ndev w=1.4
+Xn2 mid1 clearb mid2 ndev w=1.4
+Xn3 mid2 qint 0 ndev w=1.4
+Xp1 qb resetb vdd pdev w=1
+Xp2 qb clearb vdd pdev w=1
+Xp3 qb qint vdd pdev w=1
+Xq qb q vdd inv wn=1
+.ends

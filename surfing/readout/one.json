@@ -1,0 +1,191 @@
+{
+  "simulator": "ngspice-45.2",
+  "inputs": {
+    "rail_width_ps": [
+      145.171,
+      151.747
+    ],
+    "max_edge_shift_ps": 0.048
+  },
+  "deck_sha256": "7864bf6b9111b0111a563790e153923ec36d958fb649ac0ebeb22d64a98bd41f",
+  "samples_sha256": "23ee94f5996fdc2d8280c5ae1ec86de17a78eae7b453ebb9526eb7f662e47c3d",
+  "includes_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "hd.spice": "5bd13969f41aa52934775571b22d8c08ba61a65673ceab682068fc8304a258fc",
+    "io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633"
+  },
+  "kind": "one",
+  "step_ps": 3,
+  "measured": {
+    "capture": [
+      {
+        "index": 0,
+        "bank": 0,
+        "word": 0,
+        "bits": 40,
+        "settle_ps": 0,
+        "offset_ps": [
+          1704.863,
+          1704.863
+        ],
+        "setup_ps": 1904.863,
+        "hold_ps": 185.357
+      },
+      {
+        "index": 1,
+        "bank": 0,
+        "word": 967312282500,
+        "bits": 40,
+        "settle_ps": 292.631,
+        "offset_ps": [
+          1704.864,
+          1704.875
+        ],
+        "setup_ps": 201.469,
+        "hold_ps": 153.525
+      },
+      {
+        "index": 2,
+        "bank": 0,
+        "word": 132199345275,
+        "bits": 40,
+        "settle_ps": 292.637,
+        "offset_ps": [
+          1704.852,
+          1704.874
+        ],
+        "setup_ps": 207.863,
+        "hold_ps": 139.726
+      },
+      {
+        "index": 3,
+        "bank": 0,
+        "word": 503090541048,
+        "bits": 40,
+        "settle_ps": 292.641,
+        "offset_ps": [
+          1704.848,
+          1704.865
+        ],
+        "setup_ps": 200.264,
+        "hold_ps": 154.735
+      },
+      {
+        "index": 4,
+        "bank": 0,
+        "word": 596421086727,
+        "bits": 40,
+        "settle_ps": 292.641,
+        "offset_ps": [
+          1704.848,
+          1704.87
+        ],
+        "setup_ps": 191.459,
+        "hold_ps": 1175.13
+      },
+      {
+        "index": 5,
+        "bank": 0,
+        "word": 596421086727,
+        "bits": 40,
+        "settle_ps": 0,
+        "offset_ps": [
+          1704.853,
+          1704.855
+        ],
+        "setup_ps": 671.454,
+        "hold_ps": 695.145
+      }
+    ],
+    "clock_edges": 120,
+    "rail_edges": 240,
+    "high_ps": [
+      221.165,
+      221.189
+    ],
+    "low_ps": [
+      258.8,
+      258.849
+    ],
+    "clock_slew_ps": [
+      17.411,
+      17.812
+    ],
+    "data_slew_ps": [
+      33.795,
+      39.578
+    ],
+    "cq_ps": [
+      194.733,
+      232.353
+    ],
+    "rail_width_ps": [
+      145.162,
+      151.733
+    ],
+    "common_ps": [
+      1513.4,
+      1844.6
+    ]
+  },
+  "summary": {
+    "source_phase_ps": 1680,
+    "measured_ps": {
+      "setup": [
+        191.459,
+        1904.863
+      ],
+      "hold": [
+        139.726,
+        1175.13
+      ],
+      "settle": [
+        0,
+        292.641
+      ],
+      "offset": [
+        1704.848,
+        1704.875
+      ],
+      "high": [
+        221.165,
+        221.189
+      ],
+      "low": [
+        258.8,
+        258.849
+      ],
+      "clock_slew": [
+        17.411,
+        17.812
+      ],
+      "data_slew": [
+        33.795,
+        39.578
+      ]
+    },
+    "budget_ps": {
+      "setup": 179,
+      "hold": 38,
+      "high": 209,
+      "low": 247,
+      "clock_slew": 20,
+      "data_slew": 80
+    },
+    "margin_ps": {
+      "setup": 12.459,
+      "hold": 101.726,
+      "high": 12.165,
+      "low": 11.8,
+      "clock_slew": 2.188,
+      "data_slew": 40.422
+    },
+    "passed": true,
+    "cells": {
+      "dfxtp_1": 40,
+      "clkinv_4": 20
+    },
+    "area_um2": 975.936
+  }
+}

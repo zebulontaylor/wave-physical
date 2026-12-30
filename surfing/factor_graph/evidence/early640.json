@@ -1,0 +1,133 @@
+{
+  "annotation": {
+    "ideal": true,
+    "ladder": {
+      "changed": 8,
+      "area_um2": 0,
+      "widths_nm": [
+        550,
+        550,
+        800,
+        950,
+        1150
+      ]
+    },
+    "generated_masters": 334,
+    "variant": "early",
+    "cell_area_um2": 11683.7056,
+    "model": "nominal",
+    "logic_graph_sha256": "b5fbd61e95c874f8878df7ac3d936ec070e17806083ea5389223717772762996"
+  },
+  "source": {
+    "rise_ps": 200,
+    "period_ps": 640,
+    "words": [
+      0,
+      4294967295,
+      201976051,
+      3083770367,
+      4221873135,
+      4221873135
+    ],
+    "stop_ps": 5800
+  },
+  "data_offset_ps": 70,
+  "corner": "tt",
+  "ngspice": "ngspice-45.2",
+  "step_ps": 5,
+  "samples_sha256": "6cc4d9c6699d0058b85ccaffda3947447db3210c32e581822fd19e4cc762ed89",
+  "deck_sha256": "ce10de27f9335d825d4b8b629bd15d9dd0c87f872daec93afde4fe113a46e545",
+  "includes_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+    "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b",
+    "tight.spice": "4e4745f763052bbf22a7656dfcb28a9987d92001927710bb7fb25d7562db92b5"
+  },
+  "coverage": {
+    "drivers": 267,
+    "gate_input_pairs": 495,
+    "receivers": 10,
+    "transmitters": 32,
+    "gates": {
+      "sand": 70,
+      "smaj": 54,
+      "sxor3": 54,
+      "sxor": 6,
+      "sbuf": 19
+    },
+    "assists": 235
+  },
+  "verdict": "fail",
+  "errors": {
+    "data_runt": 1,
+    "data_missing": 2,
+    "phase_skew": 1,
+    "receiver_missing": 2,
+    "q": 1,
+    "input_separation": 1,
+    "guarded_read": 1
+  },
+  "data_extrema": {
+    "lowest_peak": {
+      "v": 1.61121,
+      "pin": "t251",
+      "pulse_on_pin": 0
+    },
+    "highest_trough": {
+      "v": 0.03323,
+      "pair": [
+        "t264",
+        "n264"
+      ],
+      "after_event": 1
+    }
+  },
+  "guarded_read_ps": [],
+  "common_q_bands_ps": [],
+  "inputs_at_half_supply": {
+    "incomplete": [],
+    "all": {
+      "events": 1218,
+      "overlap": {
+        "ps": 74.694,
+        "gate": 262,
+        "word": 1
+      },
+      "gap": {
+        "ps": -9.234,
+        "gate": 265,
+        "word": 2
+      }
+    },
+    "same_tap": {
+      "events": 72,
+      "overlap": {
+        "ps": 192.859,
+        "gate": 244,
+        "word": 1
+      },
+      "gap": {
+        "ps": 66.3,
+        "gate": 226,
+        "word": 1
+      }
+    }
+  },
+  "energy_per_launch_pj": 56.107093,
+  "first_error": {
+    "data": {
+      "pin": 251,
+      "reason": "runt"
+    },
+    "phase": {
+      "pin": 261,
+      "reason": "skew"
+    },
+    "receiver": {
+      "pin": 6,
+      "reason": "missing"
+    }
+  },
+  "min_hold_ps": 183.722,
+  "min_setup_ps": 105.004
+}

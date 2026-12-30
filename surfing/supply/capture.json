@@ -1,0 +1,917 @@
+{
+  "ngspice": "ngspice-45.2",
+  "hd_revision": "9cb2d7cb8ed4619094263614039a61b6b2d22a88",
+  "model_revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "source_sha256": {
+    "arithmetic/add2.py": "50f8f61e90713388fbb548d11af71aaed042d6e131710bbc77ab91c1f1fc9063",
+    "models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "sweep.py": "47c20ae20f5948291fbbd12755f8f257f9e0716354d701257bd409551484c2bf",
+    "tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551",
+    "and.spice": "a93df1879c76ae4ca842c8fe509ed7b190d3bedbad7a28d7a601ee8590af931f",
+    "cells/dual.spice": "066c4b84b683bcc42cd36c7b33bd48d36f6d189c60a118527fafd23aa057e786",
+    "pulses/chain.py": "70e944269c80baf9a519421c3da235986e3b3f2fa0d028ae2820edbed889e19c",
+    "pulses/chain.spice": "d6387ed523fd79e9eb7e1ccea3b433f261cf29185ce64131c11174de89a430e0",
+    "io/io.spice": "322e8f10503ed2e070cd2609d0eb2d787de44da0fd8d689daf3f474e7f26a73d",
+    "area/hd.json": "165a79104858de807b11963fdb3046ac88fc61ad4bdd6403cd35aa7349cd131a",
+    "reference/hd.py": "6ee78b68af96e2d90976f43e645b370d5a228d122303059bcd1326d6fe6cd934",
+    "reference/models.sha256": "5bd7eac6329c08e82c8b4ac11096d23cfa0d6d880d74a24a2d6cce5276cc8423",
+    "reference/measure.py": "35b38a1e16eb44d68f7f1c8cb2599415355e1cd4faa857b1ccf10a72e9005ae3",
+    "sync/check.py": "f684e31f0cdeec718cac5ed832f7f2a9f957b54b121cee0d4d3e5ab0d9845bde",
+    "sync/limits.json": "293e49f943c9007b0d69542ec9bd96135b1d35dc339fd75b9b4a864b90a63ddd",
+    "supply/sag.py": "12cd202135d7e57653431018e0f49a599f701806860b2211baef6572f0a0be5c",
+    "supply/capture.py": "bfedabb5803a1be4af814f010ac2bd0f11266bc4b79847b10af39dd133c77670",
+    "supply/clock16.json": "83f0ff0be52500e4379a1dba44ae396c1d799f20697d9448f585fc0aadbb283b"
+  },
+  "budget_ps": {
+    "setup": 167,
+    "hold": 26,
+    "input_setup": 161,
+    "input_hold": 26,
+    "clock_high": 209,
+    "clock_low": 247,
+    "tx_lead": 20,
+    "tx_trail": 26
+  },
+  "limits": {
+    "sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "file": "sky130_fd_sc_hd__tt_025C_1v80.lib",
+    "max_data_slew_ps": 80,
+    "max_clock_slew_ps": 20,
+    "min_slew_ps": 10,
+    "min_high": 183,
+    "min_low": 221,
+    "setup_rising": 135,
+    "hold_rising": 0
+  },
+  "margin_16ps": {
+    "high_ps": 8.101,
+    "low_ps": 5.584
+  },
+  "runs": {
+    "capture": {
+      "captured": [
+        0,
+        6,
+        1,
+        2,
+        3
+      ],
+      "missed_at_3t": [],
+      "output_edges": {
+        "out0": {
+          "rise_ps": [
+            3041.011,
+            4140.928
+          ],
+          "fall_ps": [
+            1903.74,
+            3553.86
+          ],
+          "peak_v": [
+            1.8733,
+            1.87352
+          ]
+        },
+        "out1": {
+          "rise_ps": [
+            2490.899,
+            3590.924
+          ],
+          "fall_ps": [
+            1903.74,
+            3003.84
+          ],
+          "peak_v": [
+            1.8733,
+            1.87329
+          ]
+        },
+        "out2": {
+          "rise_ps": [
+            2490.899
+          ],
+          "fall_ps": [
+            1903.74,
+            3003.864
+          ],
+          "peak_v": [
+            1.8733,
+            1.87331
+          ]
+        }
+      },
+      "clock_ps": [
+        1711.723,
+        2262.089,
+        2812.093,
+        3362.096,
+        3912.105
+      ],
+      "clock_fall_ps": [
+        1928.88,
+        2479.167,
+        3029.177,
+        3579.186,
+        4129.193
+      ],
+      "read_ps": [
+        2207.052,
+        2757.093,
+        3307.096,
+        3857.104,
+        4407.105
+      ],
+      "settle_ps": [
+        215.277,
+        290.907
+      ],
+      "valid_ps": [
+        259.096,
+        335.089
+      ],
+      "latency_ps": [
+        1211.723,
+        1212.105
+      ],
+      "result_ps": [
+        1427.0,
+        1503.0
+      ],
+      "clock_width_ps": [
+        217.078,
+        217.157
+      ],
+      "low_ps": [
+        332.919,
+        333.209
+      ],
+      "clock_slew_ps": [
+        12.856,
+        14.109
+      ],
+      "data_slew_ps": [
+        33.848,
+        39.602
+      ],
+      "driver_delay_ps": [
+        52.905,
+        52.922
+      ],
+      "clock_to_q_ps": [
+        191.747,
+        228.918
+      ],
+      "spacing_ps": [
+        550.003,
+        550.366
+      ],
+      "available_setup_ps": [
+        223.589,
+        2262.089
+      ],
+      "available_hold_ps": [
+        218.911,
+        3437.907
+      ],
+      "slack_ps": {
+        "setup": 56.589,
+        "hold": 192.911,
+        "high": 8.078,
+        "low": 85.919,
+        "clock_slew": 5.891,
+        "data_slew": 40.398,
+        "min_slew": 2.856
+      },
+      "passed": true,
+      "step_ps": 2,
+      "deck_sha256": "8eb132dd9a9f18950b85a2e77605b930aacfd0ffc7487c56d3350e78adbc811d"
+    },
+    "capture_logic": {
+      "captured": [
+        0,
+        6,
+        1,
+        2,
+        3
+      ],
+      "missed_at_3t": [],
+      "output_edges": {
+        "out0": {
+          "rise_ps": [
+            3041.002,
+            4140.928
+          ],
+          "fall_ps": [
+            1903.731,
+            3553.86
+          ],
+          "peak_v": [
+            1.87331,
+            1.87352
+          ]
+        },
+        "out1": {
+          "rise_ps": [
+            2490.881,
+            3590.924
+          ],
+          "fall_ps": [
+            1903.731,
+            3003.828
+          ],
+          "peak_v": [
+            1.87331,
+            1.87328
+          ]
+        },
+        "out2": {
+          "rise_ps": [
+            2490.88
+          ],
+          "fall_ps": [
+            1903.731,
+            3003.85
+          ],
+          "peak_v": [
+            1.87331,
+            1.8733
+          ]
+        }
+      },
+      "clock_ps": [
+        1711.713,
+        2262.069,
+        2812.083,
+        3362.096,
+        3912.105
+      ],
+      "clock_fall_ps": [
+        1928.871,
+        2479.148,
+        3029.168,
+        3579.186,
+        4129.194
+      ],
+      "read_ps": [
+        2207.033,
+        2757.082,
+        3307.095,
+        3857.104,
+        4407.105
+      ],
+      "settle_ps": [
+        215.287,
+        290.917
+      ],
+      "valid_ps": [
+        259.096,
+        335.069
+      ],
+      "latency_ps": [
+        1211.713,
+        1212.105
+      ],
+      "result_ps": [
+        1427.0,
+        1503.0
+      ],
+      "clock_width_ps": [
+        217.079,
+        217.158
+      ],
+      "low_ps": [
+        332.919,
+        333.198
+      ],
+      "clock_slew_ps": [
+        12.855,
+        14.11
+      ],
+      "data_slew_ps": [
+        33.846,
+        39.596
+      ],
+      "driver_delay_ps": [
+        52.904,
+        52.922
+      ],
+      "clock_to_q_ps": [
+        191.745,
+        228.919
+      ],
+      "spacing_ps": [
+        550.009,
+        550.356
+      ],
+      "available_setup_ps": [
+        179.569,
+        2262.069
+      ],
+      "available_hold_ps": [
+        222.917,
+        3437.917
+      ],
+      "slack_ps": {
+        "setup": 12.569,
+        "hold": 196.917,
+        "high": 8.079,
+        "low": 85.919,
+        "clock_slew": 5.89,
+        "data_slew": 40.404,
+        "min_slew": 2.855
+      },
+      "passed": true,
+      "step_ps": 2,
+      "deck_sha256": "f4229b9268aff2cc3521a1b082689e842c1240543eea0aa7203f3b12459fa5e1"
+    },
+    "capture_timing": {
+      "captured": [
+        0,
+        6,
+        1,
+        2,
+        3
+      ],
+      "missed_at_3t": [
+        [
+          1,
+          "out1"
+        ],
+        [
+          1,
+          "out2"
+        ]
+      ],
+      "output_edges": {
+        "out0": {
+          "rise_ps": [
+            3114.122,
+            4140.928
+          ],
+          "fall_ps": [
+            2064.319,
+            3554.722
+          ],
+          "peak_v": [
+            1.87334,
+            1.87316
+          ]
+        },
+        "out1": {
+          "rise_ps": [
+            2653.911,
+            3592.01
+          ],
+          "fall_ps": [
+            2064.319,
+            3076.537
+          ],
+          "peak_v": [
+            1.87334,
+            1.87318
+          ]
+        },
+        "out2": {
+          "rise_ps": [
+            2653.897
+          ],
+          "fall_ps": [
+            2064.319,
+            3076.534
+          ],
+          "peak_v": [
+            1.87334,
+            1.87318
+          ]
+        }
+      },
+      "clock_ps": [
+        1871.962,
+        2425.099,
+        2885.196,
+        3363.245,
+        3912.105
+      ],
+      "clock_fall_ps": [
+        2114.333,
+        2637.58,
+        3096.312,
+        3580.021,
+        4129.194
+      ],
+      "read_ps": [
+        2369.785,
+        2839.186,
+        3315.44,
+        3857.219,
+        4407.105
+      ],
+      "settle_ps": [
+        216.538,
+        290.895
+      ],
+      "valid_ps": [
+        170.196,
+        336.599
+      ],
+      "latency_ps": [
+        1212.105,
+        1375.099
+      ],
+      "result_ps": [
+        1503.0,
+        1665.0
+      ],
+      "clock_width_ps": [
+        211.116,
+        242.371
+      ],
+      "low_ps": [
+        247.616,
+        332.084
+      ],
+      "clock_slew_ps": [
+        12.85,
+        14.124
+      ],
+      "data_slew_ps": [
+        33.816,
+        39.596
+      ],
+      "driver_delay_ps": [
+        52.911,
+        60.233
+      ],
+      "clock_to_q_ps": [
+        191.338,
+        228.926
+      ],
+      "spacing_ps": [
+        460.097,
+        553.137
+      ],
+      "available_setup_ps": [
+        228.245,
+        2425.099
+      ],
+      "available_hold_ps": [
+        119.901,
+        3364.804
+      ],
+      "slack_ps": {
+        "setup": 61.245,
+        "hold": 93.901,
+        "high": 2.116,
+        "low": 0.616,
+        "clock_slew": 5.876,
+        "data_slew": 40.404,
+        "min_slew": 2.85
+      },
+      "passed": true,
+      "step_ps": 2,
+      "deck_sha256": "f80e9c6c0415e2d605e9ea0da2054a27ceea8d7ddc44d03bf06396caa6f755fd"
+    },
+    "capture_both": {
+      "captured": [
+        0,
+        6,
+        1,
+        2,
+        3
+      ],
+      "missed_at_3t": [
+        [
+          1,
+          "out1"
+        ],
+        [
+          1,
+          "out2"
+        ]
+      ],
+      "output_edges": {
+        "out0": {
+          "rise_ps": [
+            3114.132,
+            4140.928
+          ],
+          "fall_ps": [
+            2064.32,
+            3554.724
+          ],
+          "peak_v": [
+            1.87334,
+            1.87316
+          ]
+        },
+        "out1": {
+          "rise_ps": [
+            2653.905,
+            3592.012
+          ],
+          "fall_ps": [
+            2064.32,
+            3076.547
+          ],
+          "peak_v": [
+            1.87334,
+            1.87317
+          ]
+        },
+        "out2": {
+          "rise_ps": [
+            2653.896
+          ],
+          "fall_ps": [
+            2064.32,
+            3076.545
+          ],
+          "peak_v": [
+            1.87334,
+            1.87317
+          ]
+        }
+      },
+      "clock_ps": [
+        1871.963,
+        2425.096,
+        2885.205,
+        3363.248,
+        3912.105
+      ],
+      "clock_fall_ps": [
+        2114.335,
+        2637.562,
+        3096.328,
+        3580.023,
+        4129.194
+      ],
+      "read_ps": [
+        2369.783,
+        2839.194,
+        3315.444,
+        3857.219,
+        4407.105
+      ],
+      "settle_ps": [
+        216.537,
+        290.895
+      ],
+      "valid_ps": [
+        170.205,
+        336.596
+      ],
+      "latency_ps": [
+        1212.105,
+        1375.096
+      ],
+      "result_ps": [
+        1503.0,
+        1665.0
+      ],
+      "clock_width_ps": [
+        211.123,
+        242.372
+      ],
+      "low_ps": [
+        247.643,
+        332.082
+      ],
+      "clock_slew_ps": [
+        12.849,
+        14.124
+      ],
+      "data_slew_ps": [
+        33.816,
+        39.667
+      ],
+      "driver_delay_ps": [
+        52.91,
+        60.232
+      ],
+      "clock_to_q_ps": [
+        191.34,
+        228.927
+      ],
+      "spacing_ps": [
+        460.109,
+        553.133
+      ],
+      "available_setup_ps": [
+        217.096,
+        2425.096
+      ],
+      "available_hold_ps": [
+        127.404,
+        3364.795
+      ],
+      "slack_ps": {
+        "setup": 50.096,
+        "hold": 101.404,
+        "high": 2.123,
+        "low": 0.643,
+        "clock_slew": 5.876,
+        "data_slew": 40.333,
+        "min_slew": 2.849
+      },
+      "passed": true,
+      "step_ps": 2,
+      "deck_sha256": "e272678e378d81dd006d6143fcb091c82658a1931c18b8627f9d78fc020b9a00"
+    },
+    "capture_both_fine": {
+      "captured": [
+        0,
+        6,
+        1,
+        2,
+        3
+      ],
+      "missed_at_3t": [
+        [
+          1,
+          "out1"
+        ],
+        [
+          1,
+          "out2"
+        ]
+      ],
+      "output_edges": {
+        "out0": {
+          "rise_ps": [
+            3113.941,
+            4140.711
+          ],
+          "fall_ps": [
+            2064.142,
+            3554.503
+          ],
+          "peak_v": [
+            1.87379,
+            1.87359
+          ]
+        },
+        "out1": {
+          "rise_ps": [
+            2653.758,
+            3591.796
+          ],
+          "fall_ps": [
+            2064.142,
+            3076.352
+          ],
+          "peak_v": [
+            1.87379,
+            1.87359
+          ]
+        },
+        "out2": {
+          "rise_ps": [
+            2653.749
+          ],
+          "fall_ps": [
+            2064.142,
+            3076.349
+          ],
+          "peak_v": [
+            1.87379,
+            1.87359
+          ]
+        }
+      },
+      "clock_ps": [
+        1871.813,
+        2424.965,
+        2885.034,
+        3363.048,
+        3911.907
+      ],
+      "clock_fall_ps": [
+        2114.192,
+        2637.429,
+        3096.142,
+        3579.821,
+        4128.982
+      ],
+      "read_ps": [
+        2369.65,
+        2839.027,
+        3315.247,
+        3857.021,
+        4406.907
+      ],
+      "settle_ps": [
+        216.187,
+        289.593
+      ],
+      "valid_ps": [
+        170.534,
+        336.965
+      ],
+      "latency_ps": [
+        1211.907,
+        1374.965
+      ],
+      "result_ps": [
+        1501.5,
+        1664.5
+      ],
+      "clock_width_ps": [
+        211.108,
+        242.379
+      ],
+      "low_ps": [
+        247.605,
+        332.086
+      ],
+      "clock_slew_ps": [
+        12.753,
+        14.1
+      ],
+      "data_slew_ps": [
+        33.788,
+        39.655
+      ],
+      "driver_delay_ps": [
+        52.899,
+        60.231
+      ],
+      "clock_to_q_ps": [
+        191.315,
+        228.907
+      ],
+      "spacing_ps": [
+        460.069,
+        553.152
+      ],
+      "available_setup_ps": [
+        217.465,
+        2424.965
+      ],
+      "available_hold_ps": [
+        128.035,
+        3364.966
+      ],
+      "slack_ps": {
+        "setup": 50.465,
+        "hold": 102.035,
+        "high": 2.108,
+        "low": 0.605,
+        "clock_slew": 5.9,
+        "data_slew": 40.345,
+        "min_slew": 2.753
+      },
+      "passed": true,
+      "step_ps": 1,
+      "deck_sha256": "3677b8946042b3ad6860b23d8437c163db0ccdf507d19d479df6c847bc62834d"
+    },
+    "capture_timing_fine": {
+      "captured": [
+        0,
+        6,
+        1,
+        2,
+        3
+      ],
+      "missed_at_3t": [
+        [
+          1,
+          "out1"
+        ],
+        [
+          1,
+          "out2"
+        ]
+      ],
+      "output_edges": {
+        "out0": {
+          "rise_ps": [
+            3113.933,
+            4140.711
+          ],
+          "fall_ps": [
+            2064.14,
+            3554.501
+          ],
+          "peak_v": [
+            1.87379,
+            1.8736
+          ]
+        },
+        "out1": {
+          "rise_ps": [
+            2653.759,
+            3591.793
+          ],
+          "fall_ps": [
+            2064.14,
+            3076.343
+          ],
+          "peak_v": [
+            1.87379,
+            1.87359
+          ]
+        },
+        "out2": {
+          "rise_ps": [
+            2653.745
+          ],
+          "fall_ps": [
+            2064.14,
+            3076.34
+          ],
+          "peak_v": [
+            1.87379,
+            1.87359
+          ]
+        }
+      },
+      "clock_ps": [
+        1871.811,
+        2424.964,
+        2885.027,
+        3363.046,
+        3911.906
+      ],
+      "clock_fall_ps": [
+        2114.186,
+        2637.443,
+        3096.128,
+        3579.819,
+        4128.982
+      ],
+      "read_ps": [
+        2369.649,
+        2839.021,
+        3315.244,
+        3857.02,
+        4406.906
+      ],
+      "settle_ps": [
+        216.189,
+        289.594
+      ],
+      "valid_ps": [
+        170.527,
+        336.964
+      ],
+      "latency_ps": [
+        1211.906,
+        1374.964
+      ],
+      "result_ps": [
+        1501.5,
+        1664.5
+      ],
+      "clock_width_ps": [
+        211.101,
+        242.375
+      ],
+      "low_ps": [
+        247.584,
+        332.087
+      ],
+      "clock_slew_ps": [
+        12.753,
+        14.1
+      ],
+      "data_slew_ps": [
+        33.788,
+        39.567
+      ],
+      "driver_delay_ps": [
+        52.9,
+        60.232
+      ],
+      "clock_to_q_ps": [
+        191.313,
+        228.906
+      ],
+      "spacing_ps": [
+        460.063,
+        553.153
+      ],
+      "available_setup_ps": [
+        227.546,
+        2424.964
+      ],
+      "available_hold_ps": [
+        119.536,
+        3364.973
+      ],
+      "slack_ps": {
+        "setup": 60.546,
+        "hold": 93.536,
+        "high": 2.101,
+        "low": 0.584,
+        "clock_slew": 5.9,
+        "data_slew": 40.433,
+        "min_slew": 2.753
+      },
+      "passed": true,
+      "step_ps": 1,
+      "deck_sha256": "4c8b1a7eda3772eba3930cab280d898257e6cc493987dfacf307b999e6f1b38e"
+    }
+  }
+}
