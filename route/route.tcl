@@ -8,6 +8,11 @@ proc platform_file {path} {
 }
 
 sta::set_thread_count 1
+set seeded [expr {[info exists ::env(WAVE_SEED_ODB)] && $::env(WAVE_SEED_ODB) ne ""}]
+if {$seeded} {
+    read_liberty $pdk/sky130_fd_sc_hd__tt_025C_1v80.lib
+    read_db $::env(WAVE_SEED_ODB)
+} else {
 read_lef [platform_file $tech_lef]
 read_lef [platform_file $std_cell_lef]
 read_liberty $pdk/sky130_fd_sc_hd__tt_025C_1v80.lib
@@ -60,6 +65,7 @@ if {[info exists ::env(WAVE_CAPTURE_STAGES)] && $::env(WAVE_CAPTURE_STAGES) > 0}
     delay_bank_clock capture $::env(WAVE_CAPTURE_STAGES)
     set cts_args {-no_insertion_delay}
 }
+}
 
 set clock_port clk
 if {[info exists ::env(WAVE_CLOCK_PORT)]} {
@@ -68,6 +74,7 @@ if {[info exists ::env(WAVE_CLOCK_PORT)]} {
 create_clock -period 10 [get_ports $clock_port]
 set_input_transition 0.1 [get_ports $clock_port]
 
+if {!$seeded} {
 # Both variants get the same die and core. OpenROAD snaps rows to the site grid.
 set core 130
 if {[info exists ::env(WAVE_CORE_UM)]} {
@@ -81,6 +88,7 @@ source [platform_file $tracks_file]
 tapcell {*}$tapcell_args
 source [platform_file $pdn_cfg]
 pdngen
+}
 
 set_routing_layers -signal $global_routing_layers -clock $global_routing_clock_layers
 foreach adjustment $global_routing_layer_adjustments {
@@ -91,6 +99,9 @@ set_wire_rc -signal -layer $wire_rc_layer
 set_wire_rc -clock -layer $wire_rc_layer_clk
 set_dont_use $dont_use
 
+if {$seeded} {
+    source incremental.tcl
+} else {
 set placement {-density 0.36 -pad_left 1 -pad_right 1}
 global_placement {*}$placement -skip_io
 place_pins -hor_layers $io_placer_hor_layer -ver_layers $io_placer_ver_layer
@@ -133,6 +144,7 @@ set_propagated_clock [all_clocks]
 
 pin_access
 global_route -guide_file route.guide -congestion_iterations 100
+}
 # Diode placement can change the routed geometry. Recheck both rules after rerouting.
 for {set pass 0} {$pass <= 4} {incr pass} {
     detailed_route -no_pin_access -output_drc drc.rpt -verbose 0

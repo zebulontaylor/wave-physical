@@ -18,6 +18,7 @@ from timing.window import solve, unique_keys
 
 sys.path.insert(0, str(ROOT))
 from equiv.check import check, graph
+import incremental
 
 
 def read(path):
@@ -136,6 +137,41 @@ def verify_hashes(paths, hashes):
             raise ValueError(f"{path} changed. Start a fresh trial.")
 
 
+def prepare_seed(args, build, counts, inputs):
+    """Validate the original mapping and the physical inputs before loading OpenDB."""
+    top = args.top
+    seed = args.seed_trial.resolve(strict=True)
+    if seed.name == top and seed.parent.name == "route":
+        seed = seed.parent.parent
+    route = seed / "route" / top
+    folder = seed / top
+    manifest = read(route / "trial.json")
+    if (manifest["top"] != top or manifest["bits"] != list(counts)
+            or manifest["core_um"] != args.core_um
+            or manifest.get("launch_clock_stages", 0) != args.launch_clock_stages
+            or manifest.get("capture_clock_stages", 0) != getattr(args, "capture_clock_stages", 0)
+            or manifest.get("capture_clock_drive", 1) != 1):
+        raise ValueError("seed trial has a different top, register inventory, floorplan or clock plan")
+    hashes = manifest["sha256"]
+    files = [*inputs, folder / "mapped.v", folder / "mapped.json", route / "routed.v",
+             route / "routed.spef", route / "timing.json", route / "equivalence.json"]
+    if "base.v" in hashes:
+        files += [folder / "base.v", folder / "plan.json"]
+    files += [route / name for name in ("routed.odb", "routed.def") if name in hashes]
+    verify_hashes(files, hashes)
+    target = build / top
+    original = "base.v" if "base.v" in hashes else "mapped.v"
+    if hashes[original] != digest(target / "base.v"):
+        raise ValueError("seed trial has a different original mapping")
+    before = read(folder / "mapped.json")["modules"][top]
+    after = read(target / "mapped.json")["modules"][top]
+    destination = build / "route" / top
+    destination.mkdir(parents=True, exist_ok=False)
+    incremental.write_edits(destination / "seed.edits", before, after, read(target / "plan.json"))
+    return dict(seed=str(seed), seed_trial_sha256=digest(route / "trial.json"),
+                seed_odb_sha256=hashes.get("routed.odb") or digest(route / "routed.odb"))
+
+
 def windows(timing, summary, cycles):
     if (set(summary["corners"]) != set(CORNERS)
             or [c["name"] for c in timing["corners"]] != list(CORNERS)):
@@ -186,7 +222,8 @@ def verify_capture_clocks(mapped, routed, stages, drive=1):
 
 
 def finalize(build, top, sources, libs, core_um, counts, launch_stages=0, *,
-             wave_cycles=2, pipeline_cycles=None, capture_stages=0, refit_capture=False):
+             wave_cycles=2, pipeline_cycles=None, capture_stages=0, refit_capture=False,
+             reuse=None):
     """Check the physical result and publish its manifest only after both proofs."""
     folder = build / top
     routed = build / "route" / top
@@ -222,6 +259,9 @@ def finalize(build, top, sources, libs, core_um, counts, launch_stages=0, *,
     files = [*sources, folder / "mapped.json", folder / "stats.json", routed / "openroad.log",
              routed / "summary.json"]
     files.append(routed / "route.tcl")
+    files.extend((routed / "routed.odb", routed / "routed.def"))
+    if reuse:
+        files.extend(routed / name for name in ("incremental.tcl", "seed.edits", "seed.v", "seed.def"))
     if (folder / "tile_map.json").exists():
         files.append(folder / "tile_map.json")
     if plan.exists():
@@ -261,6 +301,8 @@ write_json clock_check.json
                     delay_cells=sum(delays.values()), delay_cell_counts=dict(delays),
                     delay_area_um2=round(delay_area, 6),
                     sha256={**summary["sha256"], **fingerprints(files)}, windows=limits)
+    if reuse:
+        manifest["reuse"] = incremental.measure(routed, reuse)
     if top.endswith("_wave") and wave_cycles != 2:
         manifest["wave_cycles"] = wave_cycles
     if pipeline_cycles is not None:
@@ -288,6 +330,9 @@ write_json clock_check.json
 
 def trial(args):
     top = args.top
+    seed = getattr(args, "seed_trial", None)
+    if seed and not args.plan:
+        raise ValueError("--seed-trial requires a complete replacement --plan")
     design, variant = top.rsplit("_", 1)
     if args.rtl:
         source = args.rtl.resolve(strict=True)
@@ -325,8 +370,14 @@ def trial(args):
     args.routed = False
     screen(args, design, variant, libs, build=build, source=source,
            expected_counts=counts, remap=False, extra_rtl=extras)
+    seed_odb = ""
+    reuse = None
+    if seed:
+        reuse = prepare_seed(args, build, counts, inputs)
+        seed_odb = str(Path(reuse["seed"]) / "route" / top / "routed.odb")
     subprocess.run([ROOT / "route/run.sh", "--top", top], check=True,
                    env={**os.environ, "WAVE_BUILD_DIR": str(build),
+                        "WAVE_SEED_ODB": seed_odb,
                         "WAVE_CLOCK_PORT": "clk",
                         "WAVE_LAUNCH_STAGES": str(args.launch_clock_stages),
                         "WAVE_CAPTURE_STAGES": str(getattr(args, "capture_clock_stages", 0)),
@@ -338,7 +389,7 @@ def trial(args):
     verify_hashes(artifacts, expected)
     finalize(build, top, sources, libs, args.core_um, counts, args.launch_clock_stages,
              wave_cycles=getattr(args, "wave_cycles", None) or 2,
-             capture_stages=getattr(args, "capture_clock_stages", 0))
+             capture_stages=getattr(args, "capture_clock_stages", 0), reuse=reuse)
 
 
 def main():
@@ -353,6 +404,8 @@ def main():
                         help="capture edge index for a wave trial's period windows (default 2)")
     parser.add_argument("--bits", nargs=3, type=int, metavar=("LAUNCH", "OUTPUT", "MIDDLE"))
     parser.add_argument("--plan", type=Path, help="JSON edits bound to the mapped netlist hash")
+    parser.add_argument("--seed-trial", type=Path,
+                        help="reuse a completed trial's placement, clocks and routing with a replacement plan")
     parser.add_argument("--tile-map", type=Path,
                         help="replicate a mapped dot4csa_wave or dot4compact_wave directory")
     parser.add_argument("--launch-clock-stages", type=int, default=0,

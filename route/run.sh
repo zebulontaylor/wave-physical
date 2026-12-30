@@ -32,6 +32,9 @@ for top in "${tops[@]}"; do
     sha256sum "../../$top/mapped.v" > mapped.sha256.tmp
     # Tcl streams its input. Keep the running job independent of script edits.
     cp "$root/route/route.tcl" route.tcl
+    if [[ -n ${WAVE_SEED_ODB:-} ]]; then
+        cp "$root/route/incremental.tcl" incremental.tcl
+    fi
     echo "Routing $top in $PWD"
     "$openroad" -no_init -exit -threads 4 route.tcl > openroad.log 2>&1 || {
         status=$?

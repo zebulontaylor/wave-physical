@@ -5,6 +5,7 @@ import unittest
 from screen import clock_ranges, dump, inventory
 from share_delays import sequences, share
 from trial import apply_edits, CORNERS, fingerprints, PREFIX, verify_capture_clocks, verify_hashes, windows
+from incremental import changes, geometry
 
 TOP = "test_block_wave"
 BUFFER = PREFIX + "dlygate4sd3_1"
@@ -36,6 +37,51 @@ def apply(netlist, *edits, expected_hash="abc"):
 
 
 class TrialTest(unittest.TestCase):
+    def test_replacement_plan_reuses_only_unchanged_connections(self):
+        before, after = fixture(), fixture()
+        apply(before, DELAY, dict(instance="second", resize=PREFIX + "xor2_2"))
+        replacement = dict(DELAY, count=1, also=["second/A"])
+        apply(after, replacement)
+        old = before["modules"][TOP]
+        new = after["modules"][TOP]
+        self.assertEqual(list(changes(old, new, dict(edits=[replacement]))), [
+            ("remove", "wp_delay_0_1"),
+            ("resize", "second", PREFIX + "xor2_1"),
+            ("connect", "first", "A", "wp_delay_0_0", "X"),
+            ("connect", "second", "A", "wp_delay_0_0", "X"),
+        ])
+        self.assertEqual(list(changes(new, old, dict(edits=[DELAY]))), [
+            ("resize", "second", PREFIX + "xor2_2"),
+            ("insert", "wp_delay_0_1", BUFFER, "first"),
+            ("connect", "first", "A", "wp_delay_0_1", "X"),
+            ("connect", "second", "A", "launch", "Q"),
+            ("connect", "wp_delay_0_1", "A", "wp_delay_0_0", "X"),
+        ])
+
+    def test_geometry_excludes_fillers_taps_and_power(self):
+        with TemporaryDirectory() as tmp:
+            layout = Path(tmp) / "routed.def"
+            layout.write_text(f"""DESIGN {TOP} ;
+COMPONENTS 3 ;
+    - first {SHORT} + PLACED ( 100 200 ) FS ;
+    - fill {PREFIX}fill_4 + SOURCE DIST + PLACED ( 200 200 ) FS ;
+    - tap {PREFIX}tapvpwrvgnd_1 + FIXED ( 300 200 ) FS ;
+END COMPONENTS
+SPECIALNETS 1 ;
+    - VDD + ROUTED met5 ( 0 0 ) ( * 100 ) ;
+END SPECIALNETS
+NETS 2 ;
+    - unused ( first X ) + USE SIGNAL ;
+    - data ( first A ) + USE SIGNAL
+      + ROUTED met1 ( 100 200 ) ( * 300 )
+      NEW met1 ( 100 300 ) M1M2_PR ;
+END NETS
+END DESIGN
+""")
+            cells, routes = geometry(layout)
+            self.assertEqual(cells, {"first": (SHORT, "( 100 200 ) FS")})
+            self.assertEqual(routes, {"data": "met1 ( 100 200 ) ( * 300 )\n      NEW met1 ( 100 300 ) M1M2_PR"})
+
     def test_capture_chain_is_ordered_and_exclusive(self):
         mapped = fixture()["modules"][TOP]
         routed = fixture()["modules"][TOP]

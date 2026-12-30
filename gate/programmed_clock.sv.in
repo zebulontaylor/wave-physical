@@ -1,0 +1,25 @@
+    // The last capture can finish before the next falling edge. Check the
+    // complete cycles shared by all launch and capture clocks.
+    wire [N+M-1:0] clock_bank = {capture_clk, launch_clk};
+    for (genvar j = 0; j < N+M; j++) begin : pulse_checks
+        longint first, rise_time, fall_time, high_time, low_time;
+        initial begin
+            wait (ready);
+            @(posedge clock_bank[j]);
+            first = now_fs();
+            rise_time = first;
+            for (int i = 0; i < Words-1; i++) begin
+                @(negedge clock_bank[j]);
+                fall_time = now_fs();
+                @(posedge clock_bank[j]);
+                if (i == 0) begin
+                    high_time = fall_time - rise_time;
+                    low_time = now_fs() - fall_time;
+                end
+                if (fall_time - rise_time != high_time || now_fs() - fall_time != low_time)
+                    $fatal(1, "Clock %0d changed pulse width on cycle %0d", j, i);
+                rise_time = now_fs();
+            end
+            $display("CLOCK %0d %0d %0d %0d %0d", j, first, high_time, low_time, Words-1);
+        end
+    end

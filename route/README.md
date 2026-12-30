@@ -102,6 +102,35 @@ with width slack `S` and uncertainty `U` requires at least
 contribute. This check covers register clock widths. Use the
 [timed bench](../gate/README.md) for data transitions.
 
+## Reuse a routed trial
+
+Pass the completed build to `--seed-trial` and use a fresh trial name.
+The replacement plan lists every desired edit against the original
+`mapped.v`. For example, this changes the `example` dot product from
+`csa2` to `csa5`.
+
+```sh
+python3 scripts/trial.py --name csa5_retry --top dot4csa_wave \
+  --rtl ../wave-array/rtl/dot4csa.sv --bits 32 10 0 \
+  --seed-trial build/trials/example \
+  --plan ../wave-lab/reports/arithmetic/plans/csa5.json
+```
+
+Keep the same RTL, libraries, original mapping, core size and clock
+settings. The driver checks the seed's hashes and compares the loaded
+database with its routed netlist and DEF. OpenROAD keeps the floorplan,
+pins and clock tree. It adds or removes delay stages, changes drive
+strengths and reconnects changed loads. Legalization can move nearby
+cells. Incremental global routing updates affected nets, then detailed
+routing checks the full design using the surviving wires.
+
+Every trial extracts fresh parasitics, checks the route and repeats timing
+and equivalence. In `trial.json`, `reuse.retained_cells` counts instances
+with the same name, master, location and orientation as in the seed.
+`reuse.retained_routes` counts nets with the same name and identical
+routed DEF geometry. Compare these counts with `prior_cells` and
+`prior_routes`. The counts exclude fillers, taps and special nets.
+
 ## Replicate a mapped kernel
 
 To keep the same logic in each dot product, route one unedited kernel and

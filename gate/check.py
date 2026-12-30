@@ -28,13 +28,14 @@ WIDTHS = {"parity_wave": (64, 0, 1),
 FIRST_SOURCE_FS = 50_001_000
 
 
-def clock_insertions(sdf, captures):
-    """Follow the rising edge through the single-root, non-inverting buffer tree."""
+def clock_paths(sdf, *, falling=False):
+    """Read interconnect and clock buffer arcs for one output polarity."""
     if "(TIMESCALE 1ns)" not in sdf:
         raise ValueError("expected the OpenSTA 1 ns SDF timescale")
-    # OpenSTA prints six decimals of ns. The last field of the first triplet
-    # gives the MAXIMUM delay for a rise, already exact to the femtosecond.
-    rise = r" \([0-9.]+:[0-9.]+:(\d+\.\d{6})\)"
+    # The last field of each OpenSTA triplet is the MAXIMUM delay in ns.
+    delay = r" \([0-9.]+:[0-9.]+:(\d+\.\d{6})\)"
+    if falling:
+        delay = r" \([0-9.]+:[0-9.]+:\d+\.\d{6}\)" + delay
     paths = {}
 
     def add(src, dest, delay):
@@ -42,12 +43,18 @@ def clock_insertions(sdf, captures):
             raise ValueError(f"multiple drivers at {dest}")
         paths[dest] = src, int(delay.replace(".", ""))
 
-    for src, dest, delay in re.findall(r"\(INTERCONNECT (\S+) (\S+)" + rise, sdf):
-        add(src, dest, delay)
-    for cell, delay in re.findall(r'\(CELLTYPE "sky130_fd_sc_hd__clkbuf_\d+"\)\s+'
+    for src, dest, value in re.findall(r"\(INTERCONNECT (\S+) (\S+)" + delay, sdf):
+        add(src, dest, value)
+    for cell, value in re.findall(r'\(CELLTYPE "sky130_fd_sc_hd__clkbuf_\d+"\)\s+'
                                   r"\(INSTANCE (\w+)\)\s+\(DELAY\s+\(ABSOLUTE\s+"
-                                  r"\(IOPATH A X" + rise, sdf):
-        add(cell + "/A", cell + "/X", delay)
+                                  r"\(IOPATH A X" + delay, sdf):
+        add(cell + "/A", cell + "/X", value)
+    return paths
+
+
+def clock_insertions(sdf, captures, *, falling=False):
+    """Follow one edge through the single-root, non-inverting buffer tree."""
+    paths = clock_paths(sdf, falling=falling)
     result = {}
     for inst in captures:
         dest, total, seen = inst + "/CLK", 0, set()
@@ -77,6 +84,10 @@ def load_clocks(trial, logs, tag, manifest):
     pins = manifest["captures"]
     if manifest.get("check_launch_clocks"):
         pins = pins + manifest["launches"]
+    if "integrated" in manifest:
+        from gate import integrated
+        code = manifest["integrated"]["cases"][tag]["code"]
+        return integrated.clock_insertions(sdf.decode(), pins, code)[0]
     return clock_insertions(sdf.decode(), pins)
 
 
@@ -287,6 +298,10 @@ def check_hashes(logs, manifest, hashes, cases):
 
 def banks(folder, manifest):
     """Check custom bank order and load answers before opening any simulator logs."""
+    if "integrated" in manifest:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from gate import integrated
+        return integrated.banks(folder, manifest)
     if "custom" not in manifest:
         if manifest["top"] == "dot4csa_wave" and manifest.get("storage") in ("latch", "fall"):
             return (32, 10, 10), None
@@ -333,8 +348,21 @@ def check(trial, logs):
             if rows.keys() != endpoints:
                 raise ValueError("timing endpoints do not match the midpoint and capture banks")
             clocks = load_clocks(trial, logs, tag, manifest)
+            options = {}
+            if "programmed" in manifest:
+                sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+                from gate import programmable
+                options = programmable.clock_reference(manifest["programmed"]["cases"][tag])
+            if "integrated" in manifest:
+                from gate import integrated
+                anchor = manifest["integrated"]["cases"][tag]["drive_reference"]
+                options = dict(drive_clock_fs=clocks[anchor])
             check_case(logs, case, period, latency, manifest, rows, data["uncertainty_ps"], clocks, result,
-                       vectors=vectors)
+                       vectors=vectors, **options)
+            if "programmed" in manifest and result["passed"]:
+                programmable.check_clock(trial, logs, tag, period, latency, manifest, clocks, result)
+            if "integrated" in manifest and result["passed"]:
+                integrated.check_clock(trial, logs, tag, period, latency, manifest, clocks, result)
         except (OSError, IndexError, KeyError, TypeError, ValueError) as error:
             record_error(result, str(error))
     return reports
